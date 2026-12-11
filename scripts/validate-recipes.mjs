@@ -3,6 +3,7 @@
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { RECIPES, COUNTRIES, DIETS } from '../src/data/recipes.js';
+import { bestBasket, storeRanking } from '../src/data/stores.js';
 import credits from '../src/data/image-credits.json' with { type: 'json' };
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -75,6 +76,19 @@ for (const recipe of RECIPES) {
   }
   if (!Number.isFinite(recipe.costPerServing) || recipe.costPerServing <= 0) {
     errors.push(`${label} : coût par portion invalide`);
+  }
+
+  const ranking = storeRanking(recipe);
+  const cheapestStore = ranking[0].total;
+  const bestTotal = bestBasket(recipe);
+  if (ranking.some(({ total }) => !Number.isFinite(total) || total <= 0)) {
+    errors.push(`${label} : panier par enseigne invalide`);
+  }
+  if (bestTotal > cheapestStore + 0.001) {
+    errors.push(`${label} : le meilleur prix éclaté dépasse l'enseigne la moins chère`);
+  }
+  if (bestTotal <= 0) {
+    errors.push(`${label} : panier meilleur prix invalide`);
   }
 }
 

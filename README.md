@@ -1,4 +1,4 @@
-# MealCost — Encyclopédie culinaire
+﻿# MealCost — Encyclopédie culinaire
 
 Site statique de découverte de recettes traditionnelles : histoire, ingrédients authentiques,
 variantes locales, difficulté, temps de préparation et coût réel par personne.
@@ -17,7 +17,7 @@ data-driven : ajouter une recette ne demande aucune nouvelle page HTML.
 
 | URL | Contenu |
 | --- | --- |
-| `/` | Encyclopédie : hero, filtres, catalogue de 24 recettes, coût par pays, méthode, crédits |
+| `/` | Encyclopédie : hero, filtres, catalogue de 24 recettes, crédits photos |
 | `/recette.html?recette=slug` | Fiche recette : histoire, ingrédients ajustables, étapes, variantes, coût par pays |
 | `/panier.html` | Panier optimisé multi-magasins (page historique conservée) |
 
@@ -33,10 +33,11 @@ Exemples de fiches :
 src/
   data/
     recipes.js          # 24 recettes + pays + helpers de formatage
+    stores.js           # 4 enseignes, catégories d'ingrédients, prix par magasin
     image-credits.json  # auteurs, licences et sources Wikimedia Commons
   js/
-    catalog.js          # filtres, recherche, tri, coût par pays, crédits
-    recipe.js           # fiche dynamique, calculateur, JSON-LD Recipe
+    catalog.js          # filtres, recherche, tri, crédits
+    recipe.js           # fiche dynamique, calculateur, choix de l'enseigne, JSON-LD Recipe
 ```
 
 Chaque recette de `RECIPES` contient :
@@ -78,6 +79,23 @@ prennent la nouvelle recette en compte automatiquement.
 
 Le calculateur de portions ajuste les quantités et le coût total de 1 à 12 portions ;
 le coût par personne reste constant.
+
+## Choix de l'enseigne
+
+Sur chaque fiche, le bloc « Où faire les courses ? » propose :
+
+- **Meilleur prix** : chaque ingrédient est acheté dans l'enseigne la moins chère, avec le nom
+  du magasin affiché sous le prix.
+- **E.Leclerc, Lidl, Intermarché, Carrefour** : tout le panier est chiffré dans la même enseigne.
+
+Le panneau « Panier complet par enseigne » classe les quatre enseignes pour la recette et affiche
+le gain du mode « meilleur prix » par rapport au panier mono-enseigne le plus avantageux.
+
+Le modèle (`src/data/stores.js`) applique un **écart de prix par rayon** (fruits et légumes,
+boucherie, poissonnerie, crémerie, boulangerie, épicerie, cave, épices) au coût de référence
+de chaque ingrédient. Les montants restent des **estimations** : ils servent à comparer les
+enseignes, pas à garantir un prix en caisse. `npm run validate:data` vérifie que le panier
+« meilleur prix » ne dépasse jamais l'enseigne la moins chère.
 
 ## Méthode des coûts
 
@@ -162,6 +180,9 @@ des recettes persistées ou un cache de prix.
 10. **`.gitignore`** : `node_modules/`, `dist/`, `build/`, `.vercel/`, `.env`, `.env.*`, logs.
 11. **Node fixé** (`.nvmrc` = 22, `engines` dans `package.json`).
 12. **Variables SEO** `VITE_SITE_URL` et `VITE_INDEXABLE` ajoutées au projet Vercel.
+13. **Choix de l'enseigne** sur chaque fiche : panier mono-magasin (E.Leclerc, Lidl,
+    Intermarché, Carrefour) ou meilleur prix ingrédient par ingrédient, avec comparatif des
+    paniers et économie affichée.
 
 ## Crédits images
 

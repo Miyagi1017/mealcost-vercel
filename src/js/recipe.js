@@ -8,6 +8,14 @@ import {
   costByCountry,
 } from '../data/recipes.js';
 import credits from '../data/image-credits.json';
+import {
+  STORES,
+  ingredientCategory,
+  priceAtStore,
+  bestPrice,
+  bestBasket,
+  storeRanking,
+} from '../data/stores.js';
 
 const params = new URLSearchParams(window.location.search);
 const slug = params.get('recette') || 'ramen-miso-oeuf-mollet';
@@ -124,7 +132,7 @@ function renderRecipe() {
         <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
           <p class="font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Coût / personne</p>
           <p class="mt-1 font-headline text-headline-md text-savings-green tabular-nums" id="stat-per-serving">${formatEuro(recipe.costPerServing)}</p>
-          <p class="font-body text-[11px] text-light-on-surface-variant">Prix supermarché France</p>
+          <p class="font-body text-[11px] text-light-on-surface-variant" id="stat-store-label">Meilleur prix par ingrédient</p>
         </div>
         <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
           <p class="font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Temps total</p>
@@ -203,7 +211,7 @@ function renderRecipe() {
           </section>
         </div>
 
-        <aside class="flex flex-col gap-gutter-md lg:sticky lg:top-24">
+        <aside class="flex flex-col gap-gutter-md">
           <section class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden" aria-labelledby="ingredients-title">
             <div class="p-gutter-lg flex flex-col gap-gutter-md">
               <div class="flex items-center justify-between gap-gutter-sm">
@@ -219,6 +227,13 @@ function renderRecipe() {
                 </div>
               </div>
               <p class="font-body text-body-sm text-light-on-surface-variant">Pour <span id="servings-copy">${recipe.servings} portions</span> · quantités ajustables de 1 à 12.</p>
+              <div class="flex flex-col gap-2 rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <p class="font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Où faire les courses ?</p>
+                  <span class="font-body text-[10px] text-light-on-surface-variant">Prix estimés</span>
+                </div>
+                <div id="store-picker" class="flex flex-wrap gap-1.5" role="group" aria-label="Choisir une enseigne"></div>
+              </div>
               <div id="ingredients-list" class="divide-y divide-light-outline-variant"></div>
               <div class="flex items-baseline justify-between border-t border-light-outline-variant pt-gutter-md">
                 <div>
@@ -230,8 +245,15 @@ function renderRecipe() {
                   <span id="per-serving" class="font-headline text-headline-md text-savings-green tabular-nums">${formatEuro(recipe.costPerServing)}</span>
                 </div>
               </div>
+              <div class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <p class="font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Panier complet par enseigne</p>
+                  <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">storefront</span>
+                </div>
+                <div id="store-comparison" class="mt-2 flex flex-col"></div>
+              </div>
               <p class="rounded bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-[11px] text-light-on-surface-variant">
-                Coût indicatif calculé sur des prix de supermarché en France, hors énergie et assaisonnement de base.
+                Prix estimés par enseigne à partir d'un panier moyen en France, hors énergie. Le mode « meilleur prix » choisit l'enseigne la moins chère ingrédient par ingrédient.
               </p>
             </div>
           </section>
@@ -244,10 +266,6 @@ function renderRecipe() {
             <p class="mt-2 font-body text-body-sm text-light-on-surface-variant">
               ${recipe.country} · moyenne de ${formatEuro(countryCost.average)} par personne sur ${countryCost.count} recette${countryCost.count > 1 ? 's' : ''} du catalogue, de ${formatEuro(countryCost.min)} à ${formatEuro(countryCost.max)}.
             </p>
-            <a href="/#pays" class="mt-gutter-sm inline-flex items-center gap-1 font-label text-label-sm text-light-primary hover:underline">
-              Comparer tous les pays
-              <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
-            </a>
           </section>
 
           <section aria-labelledby="related-title" class="flex flex-col gap-gutter-sm">
@@ -290,29 +308,133 @@ function renderRecipe() {
   `;
 
   let servings = recipe.servings;
+  let storeMode = 'best';
+
+  const renderStorePicker = () => {
+    const picker = document.getElementById('store-picker');
+    if (!picker) return;
+    const options = [
+      { id: 'best', name: 'Meilleur prix' },
+      ...STORES,
+    ];
+    picker.innerHTML = options
+      .map(
+        (store) =>
+          `<button type="button" data-store="${store.id}" aria-pressed="${storeMode === store.id}">${store.name}</button>`,
+      )
+      .join('');
+    picker.querySelectorAll('[data-store]').forEach((button) => {
+      const active = button.dataset.store === storeMode;
+      const base =
+        'inline-flex items-center gap-1 rounded-full border px-2.5 py-1 font-label text-[10px] transition-colors';
+      button.className = active
+        ? `${base} ${
+            button.dataset.store === 'best'
+              ? 'border-savings-green bg-savings-green text-white'
+              : 'border-light-primary-container bg-light-primary-container text-white'
+          }`
+        : `${base} border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:border-light-primary hover:text-light-primary`;
+    });
+  };
+
+  const renderComparison = (ratio, bestTotal) => {
+    const container = document.getElementById('store-comparison');
+    if (!container) return;
+    const ranking = storeRanking(recipe, ratio);
+    const cheapest = ranking[0];
+    const savings = cheapest.total - bestTotal;
+    const rows = ranking
+      .map(({ store, total }, index) => {
+        const active = storeMode === store.id;
+        return `
+          <button type="button" data-store-row="${store.id}" class="flex w-full items-center justify-between gap-2 rounded px-2 py-1.5 text-left transition-colors ${
+            active ? 'bg-mint-soft' : 'hover:bg-light-surface-container-high'
+          }">
+            <span class="flex min-w-0 items-center gap-1.5 font-body text-body-sm ${
+              index === 0 ? 'font-title text-light-on-surface' : 'text-light-on-surface-variant'
+            }">
+              ${store.name}
+              ${
+                index === 0
+                  ? '<span class="shrink-0 rounded-full bg-savings-green/10 px-1.5 py-0.5 font-label text-[9px] uppercase tracking-wide text-savings-green">Le moins cher</span>'
+                  : ''
+              }
+            </span>
+            <span class="shrink-0 font-mono text-mono-sm tabular-nums ${
+              index === 0 ? 'text-savings-green' : 'text-light-on-surface-variant'
+            }">${formatEuro(total)}</span>
+          </button>
+        `;
+      })
+      .join('');
+    container.innerHTML = `${rows}
+      <div class="mt-1 flex items-center justify-between gap-2 border-t border-light-outline-variant px-2 pt-2">
+        <span class="flex items-center gap-1.5 font-title text-title-sm text-light-on-surface">
+          <span class="material-symbols-outlined text-title-sm text-savings-green" aria-hidden="true">auto_awesome</span>
+          Meilleur prix éclaté
+        </span>
+        <span class="shrink-0 font-mono text-mono-sm tabular-nums text-savings-green">${formatEuro(bestTotal)}</span>
+      </div>
+      ${
+        savings > 0.004
+          ? `<p class="px-2 pb-1 font-body text-[10px] text-light-on-surface-variant">−${formatEuro(
+              savings,
+            )} vs ${cheapest.store.name}, en répartissant les achats.</p>`
+          : `<p class="px-2 pb-1 font-body text-[10px] text-light-on-surface-variant">Identique au panier ${cheapest.store.name} : cette enseigne est déjà la moins chère sur chaque ingrédient.</p>`
+      }
+    `;
+  };
 
   const renderIngredients = () => {
     const ratio = servings / recipe.servings;
     const list = document.getElementById('ingredients-list');
+    let total = 0;
     list.innerHTML = recipe.ingredients
-      .map(
-        (ingredient) => `
+      .map((ingredient) => {
+        const category = ingredientCategory(ingredient.name);
+        const base = ingredient.cost * ratio;
+        let price;
+        let storeName = '';
+        if (storeMode === 'best') {
+          const best = bestPrice(base, category);
+          price = best.price;
+          storeName = best.store.name;
+        } else {
+          price = priceAtStore(base, storeMode, category);
+        }
+        total += price;
+        return `
         <div class="flex items-start justify-between gap-3 py-2.5">
           <div class="min-w-0">
             <p class="font-title text-title-sm text-light-on-surface">${ingredient.name}</p>
             <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${formatNumber(ingredient.qty * ratio)} ${ingredient.unit}</p>
           </div>
-          <span class="shrink-0 font-mono text-mono-sm text-savings-green tabular-nums">${formatEuro(ingredient.cost * ratio)}</span>
+          <div class="shrink-0 text-right">
+            <p class="font-mono text-mono-sm text-savings-green tabular-nums">${formatEuro(price)}</p>
+            ${storeMode === 'best' ? `<p class="font-label text-[9px] uppercase tracking-wide text-light-primary">${storeName}</p>` : ''}
+          </div>
         </div>
-      `,
-      )
+      `;
+      })
       .join('');
+
+    const bestTotal = bestBasket(recipe, ratio);
     document.getElementById('servings-label').textContent = String(servings);
     document.getElementById('servings-copy').textContent = `${servings} portion${servings > 1 ? 's' : ''}`;
-    document.getElementById('total-cost').textContent = formatEuro(recipe.totalCost * ratio);
-    document.getElementById('per-serving').textContent = formatEuro(recipe.costPerServing);
+    document.getElementById('total-cost').textContent = formatEuro(total);
+    document.getElementById('per-serving').textContent = formatEuro(total / servings);
+    document.getElementById('stat-per-serving').textContent = formatEuro(total / servings);
+    const storeLabel = document.getElementById('stat-store-label');
+    if (storeLabel) {
+      storeLabel.textContent =
+        storeMode === 'best'
+          ? 'Meilleur prix par ingrédient'
+          : `Prix ${STORES.find((store) => store.id === storeMode)?.name ?? 'enseigne'}`;
+    }
     document.getElementById('servings-minus').disabled = servings <= 1;
     document.getElementById('servings-plus').disabled = servings >= 12;
+    renderStorePicker();
+    renderComparison(ratio, bestTotal);
   };
 
   document.getElementById('servings-minus').addEventListener('click', () => {
@@ -321,6 +443,18 @@ function renderRecipe() {
   });
   document.getElementById('servings-plus').addEventListener('click', () => {
     servings = Math.min(12, servings + 1);
+    renderIngredients();
+  });
+  document.getElementById('store-picker').addEventListener('click', (event) => {
+    const button = event.target.closest('[data-store]');
+    if (!button) return;
+    storeMode = button.dataset.store;
+    renderIngredients();
+  });
+  document.getElementById('store-comparison').addEventListener('click', (event) => {
+    const button = event.target.closest('[data-store-row]');
+    if (!button) return;
+    storeMode = button.dataset.storeRow;
     renderIngredients();
   });
 

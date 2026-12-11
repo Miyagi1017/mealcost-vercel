@@ -63,17 +63,9 @@
           <span class="font-label text-label-lg flex-1">Toutes les recettes</span>
           <span class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-mint-accent font-mono text-mono-sm tabular-nums" id="recipe-total">24</span>
         </a>
-        <a href="/#pays" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors whitespace-nowrap">
-          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">public</span>
-          <span class="font-label text-label-lg">Coût par pays</span>
-        </a>
         <a href="/panier.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors whitespace-nowrap">
           <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_basket</span>
           <span class="font-label text-label-lg">Liste de courses</span>
-        </a>
-        <a href="/#methode" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors whitespace-nowrap">
-          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
-          <span class="font-label text-label-lg">Méthode</span>
         </a>
       </nav>
 
@@ -86,8 +78,8 @@
           <p class="font-body text-body-sm text-sidebar-muted mb-gutter-md">
             Un socle éditorial vérifié, conçu pour accueillir 1 000 recettes par lots.
           </p>
-          <a href="/#methode" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-mint-accent text-light-primary font-label text-label-sm hover:bg-light-on-primary-container transition-colors">
-            <span>Voir la méthode</span>
+          <a href="/#recipes" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-mint-accent text-light-primary font-label text-label-sm hover:bg-light-on-primary-container transition-colors">
+            <span>Explorer le catalogue</span>
             <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
           </a>
         </div>
@@ -139,25 +131,6 @@
               Histoires, ingrédients authentiques, variantes locales et coût réel par personne.
               Filtrez par régime, pays, difficulté ou budget, puis ouvrez chaque fiche pour ajuster les portions.
             </p>
-          </div>
-
-          <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-sm" aria-label="Chiffres du catalogue">
-            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
-              <p class="font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Recettes vérifiées</p>
-              <p class="mt-1 font-headline text-headline-lg text-light-on-surface tabular-nums" id="recipe-total-stat">24</p>
-            </div>
-            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
-              <p class="font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Pays représentés</p>
-              <p class="mt-1 font-headline text-headline-lg text-light-on-surface tabular-nums" id="country-total-stat">20</p>
-            </div>
-            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
-              <p class="font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Filtres de régime</p>
-              <p class="mt-1 font-headline text-headline-lg text-light-on-surface tabular-nums">4</p>
-            </div>
-            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
-              <p class="font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Coût moyen / personne</p>
-              <p class="mt-1 font-headline text-headline-lg text-savings-green tabular-nums" id="average-cost">—</p>
-            </div>
           </div>
         </section>
 
@@ -233,52 +206,6 @@
           </div>
         </section>
 
-        <!-- Cost by country -->
-        <section id="pays" class="flex flex-col gap-gutter-md scroll-mt-24">
-          <div class="max-w-3xl">
-            <span class="font-label text-label-sm uppercase tracking-wider text-savings-green block mb-gutter-xs">COÛT PAR PERSONNE & PAR PAYS</span>
-            <h2 class="font-headline text-headline-lg text-light-on-surface">Combien coûte une assiette, selon le pays ?</h2>
-            <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">
-              Moyenne des recettes du catalogue pour chaque pays, sur la base de prix de supermarché en France.
-              Les écarts reflètent surtout le prix des protéines et des épices, pas le niveau de vie local.
-            </p>
-          </div>
-          <div id="country-bars" class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter-xl gap-y-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg"></div>
-          <p class="font-body text-[11px] text-light-on-surface-variant">
-            Lecture : un pays avec plusieurs recettes affiche sa moyenne, son minimum et son maximum par personne.
-            Les prix sont indicatifs et varient selon la saison, la ville et la qualité des produits.
-          </p>
-        </section>
-
-        <!-- Method -->
-        <section id="methode" class="flex flex-col gap-gutter-md scroll-mt-24">
-          <div class="max-w-3xl">
-            <span class="font-label text-label-sm uppercase tracking-wider text-savings-green block mb-gutter-xs">MÉTHODE ÉDITORIALE</span>
-            <h2 class="font-headline text-headline-lg text-light-on-surface">Un socle vérifié, pensé pour grandir.</h2>
-            <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">
-              Cette version pilote contient 24 recettes documentées. L'architecture est prête à recevoir les prochaines par lots,
-              sans refonte des pages ni des filtres.
-            </p>
-          </div>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
-            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg">
-              <span class="material-symbols-outlined text-[28px] text-light-primary" aria-hidden="true">history_edu</span>
-              <h3 class="mt-2 font-title text-title-lg text-light-on-surface">Histoire vérifiée</h3>
-              <p class="mt-1 font-body text-body-sm text-light-on-surface-variant">Chaque fiche replace le plat dans son pays, sa région et son contexte historique, sans folklore inventé.</p>
-            </div>
-            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg">
-              <span class="material-symbols-outlined text-[28px] text-savings-green" aria-hidden="true">calculate</span>
-              <h3 class="mt-2 font-title text-title-lg text-light-on-surface">Coût calculé</h3>
-              <p class="mt-1 font-body text-body-sm text-light-on-surface-variant">Les ingrédients sont chiffrés un par un, puis divisés par le nombre de portions. Le calculateur ajuste tout de 1 à 12 portions.</p>
-            </div>
-            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg">
-              <span class="material-symbols-outlined text-[28px] text-light-primary" aria-hidden="true">photo_library</span>
-              <h3 class="mt-2 font-title text-title-lg text-light-on-surface">Photos attribuées</h3>
-              <p class="mt-1 font-body text-body-sm text-light-on-surface-variant">Les visuels viennent de Wikimedia Commons. Auteur, licence et source sont crédités sous chaque photo et en bas de page.</p>
-            </div>
-          </div>
-        </section>
-
         <!-- Credits -->
         <section id="credits" class="scroll-mt-24">
           <details class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
@@ -293,7 +220,6 @@
           </p>
           <div class="flex flex-wrap items-center gap-gutter-md font-label text-label-sm">
             <a href="/#recipes" class="text-light-primary hover:underline">Catalogue</a>
-            <a href="/#pays" class="text-light-primary hover:underline">Coût par pays</a>
             <a href="/panier.html" class="text-light-primary hover:underline">Liste de courses</a>
             <a href="/#credits" class="text-light-primary hover:underline">Crédits</a>
           </div>

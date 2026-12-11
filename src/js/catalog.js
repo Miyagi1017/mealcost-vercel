@@ -134,33 +134,6 @@ const render = () => {
   });
 };
 
-const renderCountryCosts = () => {
-  const container = document.getElementById('country-bars');
-  if (!container) return;
-  const groups = costByCountry();
-  const max = Math.max(...groups.map((group) => group.average));
-  container.innerHTML = groups
-    .map(
-      (group) => `
-      <div class="flex flex-col gap-1.5">
-        <div class="flex items-baseline justify-between gap-2">
-          <span class="font-title text-title-sm text-light-on-surface">
-            <span class="font-mono text-mono-sm text-light-on-surface-variant">${group.code}</span>
-            ${group.name}
-            <span class="font-body text-body-sm text-light-on-surface-variant">(${group.count})</span>
-          </span>
-          <span class="font-mono text-mono-sm tabular-nums text-savings-green">${formatEuro(group.average)}</span>
-        </div>
-        <div class="h-2 w-full overflow-hidden rounded-full bg-light-surface-container-high">
-          <div class="h-full rounded-full bg-gradient-to-r from-light-primary to-savings-green" style="width:${Math.max(6, (group.average / max) * 100).toFixed(1)}%"></div>
-        </div>
-        <span class="font-body text-[11px] text-light-on-surface-variant">de ${formatEuro(group.min)} à ${formatEuro(group.max)} / personne</span>
-      </div>
-    `,
-    )
-    .join('');
-};
-
 const renderCredits = () => {
   const container = document.getElementById('credits-list');
   if (!container) return;
@@ -257,20 +230,10 @@ const initControls = () => {
 
   const total = document.getElementById('recipe-total');
   if (total) total.textContent = String(RECIPES.length);
-  const totalStat = document.getElementById('recipe-total-stat');
-  if (totalStat) totalStat.textContent = String(RECIPES.length);
   const countryTotal = document.getElementById('country-total');
   if (countryTotal) countryTotal.textContent = String(costByCountry().length);
-  const countryTotalStat = document.getElementById('country-total-stat');
-  if (countryTotalStat) countryTotalStat.textContent = String(costByCountry().length);
-  const average = document.getElementById('average-cost');
-  if (average) {
-    const avg = RECIPES.reduce((sum, recipe) => sum + recipe.costPerServing, 0) / RECIPES.length;
-    average.textContent = formatEuro(avg);
-  }
 };
 
 initControls();
 render();
-renderCountryCosts();
 renderCredits();
