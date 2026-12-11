@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MealCost">
+  <rect width="64" height="64" rx="14" fill="#A52E55"/>
+  <path d="M46 17c-15 0-27 9-27 23 0 3 1 5 2 7 3-13 12-21 24-24-10 5-18 13-21 25 14 1 25-9 25-24 0-3-2-6-3-7Z" fill="#FFD6E2"/>
+  <circle cx="27" cy="45" r="2.5" fill="#FFF8F8"/>
+</svg>

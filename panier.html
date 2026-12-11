@@ -1,0 +1,305 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MealCost — Panier Optimisé 3D</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Persistent Forest Sidebar -->
+    <aside class="w-full lg:w-64 lg:fixed lg:inset-y-0 lg:left-0 bg-sidebar-bg text-sidebar-text flex flex-col p-gutter-md lg:p-gutter-lg z-20 shrink-0">
+      <!-- Brand -->
+      <div class="flex items-center gap-gutter-sm pb-gutter-lg">
+        <div class="w-10 h-10 rounded-md bg-mint-accent text-light-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">eco</span>
+        </div>
+        <div>
+          <div class="font-headline text-headline-md text-light-on-primary leading-none tracking-tight">
+            meal<span class="text-mint-accent">cost</span>
+          </div>
+          <span class="font-label text-label-sm uppercase tracking-wider text-sidebar-muted" data-design-text-token="label-sm">CUISINER INTELLIGEMMENT</span>
+        </div>
+      </div>
+
+      <!-- Workspace Pill -->
+      <div class="hidden lg:flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-sidebar-surface border border-sidebar-border mb-gutter-lg">
+        <div class="w-8 h-8 rounded-full bg-mint-accent text-light-primary flex items-center justify-center font-headline text-title-sm shrink-0">
+          MC
+        </div>
+        <div class="min-w-0 flex-1">
+          <p class="font-title text-title-sm text-light-on-primary truncate" data-design-text-token="title-sm">Espace personnel</p>
+          <p class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Open Prices v0.6</p>
+        </div>
+        <span class="material-symbols-outlined text-title-lg text-sidebar-muted" aria-hidden="true">chevron_right</span>
+      </div>
+
+      <!-- Navigation -->
+      <div class="hidden lg:block font-label text-label-sm uppercase tracking-wider text-sidebar-muted px-gutter-sm pb-gutter-sm" data-design-text-token="label-sm">
+        MENU PRINCIPAL
+      </div>
+      <nav aria-label="Navigation principale" class="flex lg:flex-col gap-gutter-xs overflow-x-auto lg:overflow-visible">
+        <a href="/" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Accueil</span>
+        </a>
+        <a href="/" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">skillet</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Mes recettes</span>
+        </a>
+        <a href="#prices" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">storefront</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Prix &amp; magasins</span>
+        </a>
+        <a href="/panier.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded bg-sidebar-surface text-mint-accent whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_basket</span>
+          <span class="font-label text-label-lg flex-1" data-design-text-token="label-lg">Liste de courses</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-mint-accent font-mono text-mono-sm tabular-nums">
+            <span data-design-text-token="mono-sm">14</span>
+          </span>
+        </a>
+        <a href="#planning" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_today</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Planning repas</span>
+        </a>
+      </nav>
+
+      <!-- Sidebar Footer -->
+      <div class="hidden lg:block mt-auto pt-gutter-lg">
+        <div class="rounded-md bg-sidebar-surface border border-sidebar-border p-gutter-md mb-gutter-md">
+          <div class="w-8 h-8 rounded bg-light-primary-container text-mint-accent flex items-center justify-center mb-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">savings</span>
+          </div>
+          <p class="font-title text-title-sm text-light-on-primary mb-gutter-xs" data-design-text-token="title-sm">Chaque euro compte.</p>
+          <p class="font-body text-body-sm text-sidebar-muted mb-gutter-md" data-design-text-token="body-sm">
+            Optimisez vos courses entre Tang Frères, E.Leclerc et Carrefour.
+          </p>
+          <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-mint-accent text-light-primary font-label text-label-sm hover:bg-light-on-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">Optimiser le panier</span>
+            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_outward</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm pt-gutter-md border-t border-sidebar-border">
+          <div class="w-8 h-8 rounded-full bg-mint-accent text-light-primary flex items-center justify-center font-title text-title-sm shrink-0">
+            U
+          </div>
+          <div class="min-w-0 flex-1">
+            <p class="font-title text-title-sm text-light-on-primary" data-design-text-token="title-sm">Camille Laurent</p>
+            <p class="font-body text-body-sm text-sidebar-muted" data-design-text-token="body-sm">Paris 13e · 75013</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 lg:ml-64 flex flex-col min-w-0">
+      <!-- Topbar -->
+      <header class="sticky top-0 z-10 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg lg:px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm font-body text-body-sm text-light-on-surface-variant">
+          <span data-design-text-token="body-sm">MealCost</span>
+          <span aria-hidden="true">/</span>
+          <span data-design-text-token="body-sm">Liste de courses</span>
+          <span aria-hidden="true">/</span>
+          <span class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Panier Optimisé</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <span data-component-id="badge-status-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-label text-label-sm">
+            <span class="inline-block w-2 h-2 rounded-full bg-savings-green" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm">Open Prices synchronisé</span>
+          </span>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-lg">Optimiser mon panier</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg lg:px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+        <!-- Page Header -->
+        <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div>
+            <span class="font-label text-label-sm uppercase tracking-wider text-savings-green block mb-gutter-xs" data-design-text-token="label-sm">
+              MULTI-MAGASINS · PANIER OPTIMISÉ
+            </span>
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Panier Optimisé en Temps Réel
+            </h1>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose mt-gutter-xs text-pretty" data-design-text-token="body-md">
+              14 ingrédients consolidés depuis vos recettes vers les 3 enseignes les plus avantageuses de votre secteur.
+            </p>
+          </div>
+        </section>
+
+        <!-- KPI Row -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+          <!-- KPI 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <div>
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Panier multi-magasins</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tang Frères + Leclerc + Carrefour</p>
+              </div>
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-mint-soft text-savings-green shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">savings</span>
+              </span>
+            </header>
+            <div class="flex items-baseline gap-gutter-sm">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">42,80 €</span>
+              <span class="font-mono text-mono-sm text-savings-green tabular-nums" data-design-text-token="mono-sm">Optimal</span>
+            </div>
+          </article>
+
+          <!-- KPI 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <div>
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Meilleur mono-magasin</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">E.Leclerc Ivry · 14 produits</p>
+              </div>
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface-container-low text-light-on-surface-variant shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">store</span>
+              </span>
+            </header>
+            <div class="flex items-baseline gap-gutter-sm">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">57,40 €</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">+14,60 €</span>
+            </div>
+          </article>
+
+          <!-- KPI 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <div>
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Budget hebdomadaire</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">57 % engagés cette semaine</p>
+              </div>
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-amber-bg text-amber-text shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">pie_chart</span>
+              </span>
+            </header>
+            <div class="flex items-baseline gap-gutter-sm">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">75,00 €</span>
+              <span class="font-mono text-mono-sm text-savings-green tabular-nums" data-design-text-token="mono-sm">32,20 € restants</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- Store Cluster Breakdown -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+          <div data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm hover:border-savings-green transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Tang Frères · Paris 13e</h3>
+              <span class="font-mono text-mono-md text-savings-green tabular-nums" data-design-text-token="mono-md">16,45 €</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              6 ingrédients · Riz jasmin, sauce soja, nouilles udon, huile sésame, gingembre, pak choï
+            </p>
+          </div>
+
+          <div data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm hover:border-savings-green transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">E.Leclerc · Ivry</h3>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">15,20 €</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              5 ingrédients · Poulet fermier, lait demi-écrémé, œufs plein air, beurre doux, oignons
+            </p>
+          </div>
+
+          <div data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm hover:border-savings-green transition-colors duration-state-change ease-state-change">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Carrefour · Bercy</h3>
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">11,15 €</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              3 ingrédients · Tomates concassées, huile d’olive vierge, pâtes rigatoni
+            </p>
+          </div>
+        </section>
+
+        <!-- Consolidated Basket Table -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <div class="p-gutter-lg border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Détail des offres retenues</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Priorité aux relevés communautaires Open Prices par rapport aux tarifs indicatifs.
+              </p>
+            </div>
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-mint-soft text-light-primary-container border border-light-outline-variant font-label text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Synchroniser Open Prices</span>
+            </button>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <th class="px-gutter-lg py-gutter-sm font-label text-label-sm text-light-on-surface-variant">Produit</th>
+                  <th class="px-gutter-lg py-gutter-sm font-label text-label-sm text-light-on-surface-variant">Quantité recette</th>
+                  <th class="px-gutter-lg py-gutter-sm font-label text-label-sm text-light-on-surface-variant">Enseigne optimale</th>
+                  <th class="px-gutter-lg py-gutter-sm font-label text-label-sm text-light-on-surface-variant">Coût d’achat</th>
+                  <th class="px-gutter-lg py-gutter-sm font-label text-label-sm text-light-on-surface-variant">Source</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-gutter-sm font-title text-title-sm text-light-on-surface">Riz Jasmin Parfumé 5 kg</td>
+                  <td class="px-gutter-lg py-gutter-sm font-mono text-mono-sm text-light-on-surface-variant tabular-nums">600 g</td>
+                  <td class="px-gutter-lg py-gutter-sm font-body text-body-sm text-light-on-surface">Tang Frères · Paris 13e</td>
+                  <td class="px-gutter-lg py-gutter-sm font-mono text-mono-md text-savings-green tabular-nums">8,90 €</td>
+                  <td class="px-gutter-lg py-gutter-sm">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-label text-label-sm">Open Prices</span>
+                  </td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-gutter-sm font-title text-title-sm text-light-on-surface">Filet de Poulet Fermier 600 g</td>
+                  <td class="px-gutter-lg py-gutter-sm font-mono text-mono-sm text-light-on-surface-variant tabular-nums">600 g</td>
+                  <td class="px-gutter-lg py-gutter-sm font-body text-body-sm text-light-on-surface">E.Leclerc · Ivry</td>
+                  <td class="px-gutter-lg py-gutter-sm font-mono text-mono-md text-savings-green tabular-nums">7,45 €</td>
+                  <td class="px-gutter-lg py-gutter-sm">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">Catalogue</span>
+                  </td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-gutter-sm font-title text-title-sm text-light-on-surface">Sauce Soja Naturelle 500 ml</td>
+                  <td class="px-gutter-lg py-gutter-sm font-mono text-mono-sm text-light-on-surface-variant tabular-nums">120 ml</td>
+                  <td class="px-gutter-lg py-gutter-sm font-body text-body-sm text-light-on-surface">Tang Frères · Paris 13e</td>
+                  <td class="px-gutter-lg py-gutter-sm font-mono text-mono-md text-savings-green tabular-nums">2,35 €</td>
+                  <td class="px-gutter-lg py-gutter-sm">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-label text-label-sm">Open Prices</span>
+                  </td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-gutter-lg py-gutter-sm font-title text-title-sm text-light-on-surface">Huile d’Olive Vierge Extra 75 cl</td>
+                  <td class="px-gutter-lg py-gutter-sm font-mono text-mono-sm text-light-on-surface-variant tabular-nums">90 ml</td>
+                  <td class="px-gutter-lg py-gutter-sm font-body text-body-sm text-light-on-surface">Carrefour · Bercy</td>
+                  <td class="px-gutter-lg py-gutter-sm font-mono text-mono-md text-savings-green tabular-nums">6,20 €</td>
+                  <td class="px-gutter-lg py-gutter-sm">
+                    <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-amber-bg text-amber-text font-label text-label-sm">Données démo</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Three.js Motion Choreography -->
+
+
+</body></html>
