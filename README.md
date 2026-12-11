@@ -42,11 +42,16 @@ Le build doit produire `dist/index.html`, `dist/panier.html`, `dist/recette.html
    - Build command : `npm run build`
    - Output directory : `dist`
    - Install command : `npm install`
-4. Déployer. Aucune variable d'environnement à renseigner.
+4. Déployer, puis renseigner les deux variables d'environnement ci-dessous.
 
 ### Variables d'environnement
 
-Aucune variable n'est nécessaire. `.env.example` le documente et `.gitignore` exclut `.env` et `.env.*`.
+| Variable | Valeur production | Rôle |
+| --- | --- | --- |
+| `VITE_SITE_URL` | `https://mealcost-vercel.vercel.app` | URL publique canonique, utilisée pour `canonical`, Open Graph et Twitter Card. En preview, laisser vide : l'URL Vercel du déploiement est utilisée automatiquement. |
+| `VITE_INDEXABLE` | `true` | Autorise ou bloque l'indexation (`index, follow` / `noindex, nofollow`). Mettre `false` sur les previews pour éviter le contenu dupliqué. |
+
+`.env.example` documente ces variables. `.gitignore` exclut `.env` et `.env.*` (sauf `.env.example`).
 
 ### Base de données / Marketplace
 
@@ -61,6 +66,7 @@ Le projet d'origine ne contient ni SQLite ni serveur permanent : il n'y a donc *
 5. **Configuration Vercel** (`vercel.json`) : framework Vite, dossier `dist`, cache long pour les assets.
 6. **`.gitignore`** : `node_modules/`, `dist/`, `build/`, `.vercel/`, `.env`, `.env.*`, logs et fichiers système.
 7. **Version Node fixée** (`.nvmrc` = 22, `engines` dans `package.json`) pour des builds reproductibles.
+8. **Métadonnées SEO/partage** injectées au build : `canonical`, Open Graph et Twitter Card, pilotées par `VITE_SITE_URL` et `VITE_INDEXABLE`.
 
 ## Crédits images
 
