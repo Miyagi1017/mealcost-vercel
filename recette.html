@@ -173,6 +173,17 @@
           <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
             <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Étapes de préparation</h2>
 
+            <!-- Mise en place -->
+            <div class="rounded-md border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-lg text-savings-green" aria-hidden="true">checklist</span>
+                <span class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Mise en place</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Préparez un grand bain d’eau glacée, faites chauffer 4 bols et pesez tous les ingrédients. Coupez le gingembre, émincez les cébettes et sortez le miso à température ambiante : la cuisson sera plus fluide.
+              </p>
+            </div>
+
             <!-- Step 1 -->
             <div role="button" tabindex="0" id="card-step-0" onclick="setStep(0)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;)setStep(0)" class="bg-light-surface-container-lowest border-2 border-savings-green rounded-md p-gutter-lg flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change">
               <div class="flex items-center justify-between gap-gutter-sm">
@@ -180,8 +191,18 @@
                 <span class="font-mono text-mono-sm text-savings-green tabular-nums" id="step-cost-0" data-design-text-token="mono-sm">8 min · 3,40 €</span>
               </div>
               <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
-                Portez le dashi à frémissement doux avec l’ail et le gingembre râpé, puis délayez le miso blanc hors ébullition pour préserver les arômes.
+                Le bouillon est la base du ramen : il doit être parfumé, doux et jamais bouilli après l’ajout du miso.
               </p>
+              <ul class="mt-gutter-xs list-disc pl-5 space-y-1 font-body text-body-sm text-light-on-surface-variant">
+                <li>Versez 1 L de dashi dans une casserole avec 2 cm de gingembre râpé. Chauffez à 80 °C : de petites bulles doivent apparaître sur les bords.</li>
+                <li>Laissez infuser 5 min à couvert, puis retirez du feu. Délayez 80 g de miso blanc dans une louche de bouillon chaud.</li>
+                <li>Reversez le mélange dans la casserole et mélangez sans faire bouillir. Goûtez : le bouillon doit être salé juste comme il faut, avec une pointe de gingembre.</li>
+                <li>Réservez au chaud à couvert pendant la cuisson des nouilles et des œufs.</li>
+              </ul>
+              <div class="mt-gutter-xs rounded bg-mint-soft px-gutter-sm py-gutter-xs">
+                <p class="font-label text-label-sm text-light-primary">Le bon repère</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Un frémissement léger, jamais un gros bouillon : une ébullition franche rend le miso âcre et fait perdre ses arômes.</p>
+              </div>
             </div>
 
             <!-- Step 2 -->
@@ -191,8 +212,18 @@
                 <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" id="step-cost-1" data-design-text-token="mono-sm">6 min · 2,90 €</span>
               </div>
               <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
-                Plongez les nouilles udon fraîches 3 minutes dans l’eau bouillante, égouttez-les et formez un nid généreux au centre du bol de bouillon chaud.
+                Des nouilles souples, élastiques et bien chaudes : elles doivent former un nid qui retient le bouillon.
               </p>
+              <ul class="mt-gutter-xs list-disc pl-5 space-y-1 font-body text-body-sm text-light-on-surface-variant">
+                <li>Portez une grande casserole d’eau non salée à ébullition. L’eau doit être abondante pour que les nouilles ne collent pas.</li>
+                <li>Plongez 400 g d’udon fraîches, remuez délicatement et cuisez 3 min. Elles sont prêtes quand elles se plient sans casser.</li>
+                <li>Égouttez, rincez rapidement à l’eau chaude pour retirer l’amidon, puis secouez pour évacuer l’excédent d’eau.</li>
+                <li>Répartissez-les dans 4 bols préalablement chauffés et formez un nid au centre de chaque bol.</li>
+              </ul>
+              <div class="mt-gutter-xs rounded bg-mint-soft px-gutter-sm py-gutter-xs">
+                <p class="font-label text-label-sm text-light-primary">Astuce</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Ne les cuisez pas à l’avance : les udon durcissent en refroidissant et perdent leur élasticité.</p>
+              </div>
             </div>
 
             <!-- Step 3 -->
@@ -202,8 +233,18 @@
                 <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" id="step-cost-2" data-design-text-token="mono-sm">12 min · 3,20 €</span>
               </div>
               <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
-                Faites cuire les œufs 6 min 30 pour un cœur coulant, refroidissez dans l’eau glacée, écalez, coupez en deux et posez sur les nouilles.
+                Un jaune coulant, un blanc juste pris et un marinage court pour donner du goût : l’œuf est la signature du bol.
               </p>
+              <ul class="mt-gutter-xs list-disc pl-5 space-y-1 font-body text-body-sm text-light-on-surface-variant">
+                <li>Sortez 4 œufs du réfrigérateur 10 min avant. Plongez-les délicatement dans l’eau bouillante à l’aide d’une cuillère.</li>
+                <li>Cuisez 6 min 30 en maintenant un frémissement, puis transférez aussitôt dans un bain d’eau glacée pendant 3 min.</li>
+                <li>Écalez sous un filet d’eau froide. Marinez 15 min dans 60 ml de sauce soja et de mirin (40 ml de soja + 20 ml de mirin) pendant que le bouillon mijote, ou une nuit au réfrigérateur pour plus de goût.</li>
+                <li>Coupez chaque œuf en deux et posez-le sur les nouilles, jaune vers le haut.</li>
+              </ul>
+              <div class="mt-gutter-xs rounded bg-mint-soft px-gutter-sm py-gutter-xs">
+                <p class="font-label text-label-sm text-light-primary">Le bon repère</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Le blanc doit être pris et le jaune encore coulant. Si un œuf se fêle, plongez-le immédiatement dans l’eau glacée.</p>
+              </div>
             </div>
 
             <!-- Step 4 -->
@@ -213,8 +254,18 @@
                 <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" id="step-cost-3" data-design-text-token="mono-sm">9 min · 2,90 €</span>
               </div>
               <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
-                Ajoutez les feuilles de pak choï blanchies, la cébette émincée, une feuille de nori croustillante et quelques gouttes d’huile de sésame grillé.
+                Le dressage se fait en dernier, dans des bols brûlants, pour que le bouillon reste fumant à table.
               </p>
+              <ul class="mt-gutter-xs list-disc pl-5 space-y-1 font-body text-body-sm text-light-on-surface-variant">
+                <li>Portez une casserole d’eau à ébullition et blanchissez 220 g de pak choï 1 min 30. Rafraîchissez à l’eau glacée et égouttez.</li>
+                <li>Émincez finement 2 cébettes et coupez 2 feuilles de nori en fines lanières.</li>
+                <li>Disposez le pak choï et les œufs sur les nouilles, puis parsemez de cébette et de nori. Arrosez de 1 c. à café d’huile de sésame grillé.</li>
+                <li>Servez immédiatement. Ajoutez éventuellement un peu de sésame torréfié ou de shichimi togarashi.</li>
+              </ul>
+              <div class="mt-gutter-xs rounded bg-mint-soft px-gutter-sm py-gutter-xs">
+                <p class="font-label text-label-sm text-light-primary">Astuce</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Ajoutez le nori au dernier moment pour qu’il reste croustillant, et servez dans des bols préchauffés.</p>
+              </div>
             </div>
           </div>
 
