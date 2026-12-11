@@ -1,7 +1,9 @@
-<!DOCTYPE html><html lang="fr"><head>
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MealCost — Accueil · Recettes</title>
+  <title>MealCost — Encyclopédie culinaire mondiale</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
@@ -11,20 +13,20 @@
     }
     @keyframes dishMotion {
       0%, 100% { transform: scale(1.03) translate3d(0px, 0px, 0px); }
-      50% { transform: scale(1.12) translate3d(-8px, -5px, 0px); }
+      50% { transform: scale(1.1) translate3d(-7px, -4px, 0px); }
     }
-    .dish-photo-motion { animation: dishMotion 10s ease-in-out infinite; will-change: transform; }
-    .dish-card:hover .dish-photo-motion { animation-duration: 4.5s; }
+    .dish-photo-motion { animation: dishMotion 12s ease-in-out infinite; will-change: transform; }
+    .dish-card:hover .dish-photo-motion { animation-duration: 5s; }
+    [hidden] { display: none !important; }
   </style>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/src/styles.css">
 </head>
 <body class="bg-light-surface text-light-on-surface font-body antialiased">
 
-  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-screen flex flex-col lg:flex-row">
     <!-- Persistent Sidebar -->
     <aside class="w-full lg:w-64 lg:fixed lg:inset-y-0 lg:left-0 bg-sidebar-bg text-sidebar-text flex flex-col p-gutter-md lg:p-gutter-lg z-20 shrink-0">
-      <!-- Brand -->
       <div class="flex items-center gap-gutter-sm pb-gutter-lg">
         <div class="w-10 h-10 rounded-md bg-mint-accent text-light-primary flex items-center justify-center shrink-0">
           <span class="material-symbols-outlined text-headline-md" aria-hidden="true">eco</span>
@@ -33,75 +35,70 @@
           <div class="font-headline text-headline-md text-light-on-primary leading-none tracking-tight">
             meal<span class="text-mint-accent">cost</span>
           </div>
-          <span class="font-label text-label-sm uppercase tracking-wider text-sidebar-muted" data-design-text-token="label-sm">RECETTES &amp; COÛTS</span>
+          <span class="font-label text-label-sm uppercase tracking-wider text-sidebar-muted" data-design-text-token="label-sm">ENCYCLOPÉDIE CULINAIRE</span>
         </div>
       </div>
 
-      <!-- Workspace Pill -->
       <div class="hidden lg:flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-sidebar-surface border border-sidebar-border mb-gutter-lg">
         <div class="w-8 h-8 rounded-full bg-mint-accent text-light-primary flex items-center justify-center font-headline text-title-sm shrink-0">
           MC
         </div>
         <div class="min-w-0 flex-1">
-          <p class="font-title text-title-sm text-light-on-primary truncate" data-design-text-token="title-sm">Carnet de cuisine</p>
-          <p class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Coût par portion</p>
+          <p class="font-title text-title-sm text-light-on-primary truncate">Le tour du monde</p>
+          <p class="font-body text-body-sm text-sidebar-muted truncate">Coût par portion</p>
         </div>
-        <span class="material-symbols-outlined text-title-lg text-sidebar-muted" aria-hidden="true">chevron_right</span>
+        <span class="material-symbols-outlined text-title-lg text-sidebar-muted" aria-hidden="true">public</span>
       </div>
 
-      <!-- Navigation -->
-      <div class="hidden lg:block font-label text-label-sm uppercase tracking-wider text-sidebar-muted px-gutter-sm pb-gutter-sm" data-design-text-token="label-sm">
+      <div class="hidden lg:block font-label text-label-sm uppercase tracking-wider text-sidebar-muted px-gutter-sm pb-gutter-sm">
         MENU PRINCIPAL
       </div>
-      <nav aria-label="Navigation principale" class="flex lg:flex-col gap-gutter-xs overflow-x-auto lg:overflow-visible">
+      <nav aria-label="Navigation principale" class="flex lg:flex-col gap-gutter-xs overflow-x-auto lg:overflow-visible min-w-0 w-full">
         <a href="/" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded bg-sidebar-surface text-mint-accent whitespace-nowrap">
           <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
-          <span class="font-label text-label-lg" data-design-text-token="label-lg">Accueil</span>
+          <span class="font-label text-label-lg">Accueil</span>
         </a>
-        <a href="#recipes" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
+        <a href="/#recipes" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors whitespace-nowrap">
           <span class="material-symbols-outlined text-title-lg" aria-hidden="true">skillet</span>
-          <span class="font-label text-label-lg flex-1" data-design-text-token="label-lg">Mes recettes</span>
-          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-mint-accent font-mono text-mono-sm tabular-nums">
-            <span data-design-text-token="mono-sm">12</span>
-          </span>
+          <span class="font-label text-label-lg flex-1">Toutes les recettes</span>
+          <span class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-mint-accent font-mono text-mono-sm tabular-nums" id="recipe-total">24</span>
         </a>
-        <a href="#ingredients" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
-          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">nutrition</span>
-          <span class="font-label text-label-lg" data-design-text-token="label-lg">Ingrédients &amp; prix</span>
+        <a href="/#pays" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">public</span>
+          <span class="font-label text-label-lg">Coût par pays</span>
         </a>
-        <a href="/panier.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
+        <a href="/panier.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors whitespace-nowrap">
           <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_basket</span>
-          <span class="font-label text-label-lg" data-design-text-token="label-lg">Liste de courses</span>
+          <span class="font-label text-label-lg">Liste de courses</span>
         </a>
-        <a href="#planning" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
-          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_today</span>
-          <span class="font-label text-label-lg" data-design-text-token="label-lg">Planning repas</span>
+        <a href="/#methode" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+          <span class="font-label text-label-lg">Méthode</span>
         </a>
       </nav>
 
-      <!-- Sidebar Footer -->
       <div class="hidden lg:block mt-auto pt-gutter-lg">
         <div class="rounded-md bg-sidebar-surface border border-sidebar-border p-gutter-md mb-gutter-md">
           <div class="w-8 h-8 rounded bg-light-primary-container text-mint-accent flex items-center justify-center mb-gutter-sm">
             <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
           </div>
-          <p class="font-title text-title-sm text-light-on-primary mb-gutter-xs" data-design-text-token="title-sm">Cuisinez au juste prix.</p>
-          <p class="font-body text-body-sm text-sidebar-muted mb-gutter-md" data-design-text-token="body-sm">
-            Calculez le coût exact de chaque assiette selon vos ingrédients.
+          <p class="font-title text-title-sm text-light-on-primary mb-gutter-xs">24 fiches fondatrices.</p>
+          <p class="font-body text-body-sm text-sidebar-muted mb-gutter-md">
+            Un socle éditorial vérifié, conçu pour accueillir 1 000 recettes par lots.
           </p>
-          <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-mint-accent text-light-primary font-label text-label-sm hover:bg-light-on-primary-container transition-colors duration-state-change ease-state-change">
-            <span data-design-text-token="label-sm">Nouvelle recette</span>
+          <a href="/#methode" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-mint-accent text-light-primary font-label text-label-sm hover:bg-light-on-primary-container transition-colors">
+            <span>Voir la méthode</span>
             <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
-          </button>
+          </a>
         </div>
 
         <div class="flex items-center gap-gutter-sm pt-gutter-md border-t border-sidebar-border">
           <div class="w-8 h-8 rounded-full bg-mint-accent text-light-primary flex items-center justify-center font-title text-title-sm shrink-0">
-            U
+            MC
           </div>
           <div class="min-w-0 flex-1">
-            <p class="font-title text-title-sm text-light-on-primary" data-design-text-token="title-sm">Camille Laurent</p>
-            <p class="font-body text-body-sm text-sidebar-muted" data-design-text-token="body-sm">12 recettes actives</p>
+            <p class="font-title text-title-sm text-light-on-primary">Catalogue pilote</p>
+            <p class="font-body text-body-sm text-sidebar-muted">20 pays · 4 filtres</p>
           </div>
         </div>
       </div>
@@ -109,141 +106,202 @@
 
     <!-- Main Workspace -->
     <div class="flex-1 lg:ml-64 flex flex-col min-w-0">
-      <!-- Topbar -->
       <header class="sticky top-0 z-10 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg lg:px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
         <div class="flex items-center gap-gutter-sm font-body text-body-sm text-light-on-surface-variant">
-          <span data-design-text-token="body-sm">MealCost</span>
+          <span>MealCost</span>
           <span aria-hidden="true">/</span>
-          <span class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Accueil</span>
+          <span class="font-title text-title-sm text-light-on-surface">Encyclopédie</span>
         </div>
 
         <div class="flex items-center gap-gutter-sm">
-          <span data-component-id="badge-status-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-label text-label-sm">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-label text-label-sm">
             <span class="inline-block w-2 h-2 rounded-full bg-savings-green" aria-hidden="true"></span>
-            <span data-design-text-token="label-sm">12 recettes chiffrées</span>
+            <span id="country-total">20</span> pays couverts
           </span>
-          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
-            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
-            <span data-design-text-token="label-lg">Nouvelle recette</span>
-          </button>
+          <a href="/panier.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_basket</span>
+            <span>Liste de courses</span>
+          </a>
         </div>
       </header>
 
-      <!-- Main Content -->
-      <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg lg:px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
-        <!-- Page Header -->
-        <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
-          <div>
-            <span class="font-label text-label-sm uppercase tracking-wider text-savings-green block mb-gutter-xs" data-design-text-token="label-sm">
-              ACCUEIL · CARNET DE RECETTES
+      <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg lg:px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+        <!-- Hero -->
+        <section class="flex flex-col gap-gutter-md">
+          <div class="max-w-3xl">
+            <span class="font-label text-label-sm uppercase tracking-wider text-savings-green block mb-gutter-xs">
+              ENCYCLOPÉDIE CULINAIRE · 24 FICHES FONDATRICES
             </span>
-            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
-              Vos Recettes &amp; Coût par Portion
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              Le tour du monde, assiette par assiette.
             </h1>
-            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose mt-gutter-xs text-pretty" data-design-text-token="body-md">
-              Retrouvez vos plats favoris en photo avec leur coût total et leur prix exact par assiette.
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose mt-gutter-xs text-pretty">
+              Histoires, ingrédients authentiques, variantes locales et coût réel par personne.
+              Filtrez par régime, pays, difficulté ou budget, puis ouvrez chaque fiche pour ajuster les portions.
             </p>
           </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-sm" aria-label="Chiffres du catalogue">
+            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
+              <p class="font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Recettes vérifiées</p>
+              <p class="mt-1 font-headline text-headline-lg text-light-on-surface tabular-nums" id="recipe-total-stat">24</p>
+            </div>
+            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
+              <p class="font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Pays représentés</p>
+              <p class="mt-1 font-headline text-headline-lg text-light-on-surface tabular-nums" id="country-total-stat">20</p>
+            </div>
+            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
+              <p class="font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Filtres de régime</p>
+              <p class="mt-1 font-headline text-headline-lg text-light-on-surface tabular-nums">4</p>
+            </div>
+            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
+              <p class="font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Coût moyen / personne</p>
+              <p class="mt-1 font-headline text-headline-lg text-savings-green tabular-nums" id="average-cost">—</p>
+            </div>
+          </div>
         </section>
 
-        <!-- Recipe Cards with Cost per Serving -->
-        <section class="flex flex-col gap-gutter-md">
+        <!-- Catalogue -->
+        <section id="recipes" class="flex flex-col gap-gutter-md scroll-mt-24">
           <div class="flex flex-wrap items-end justify-between gap-gutter-sm">
             <div>
-              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Recettes du moment</h2>
-              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                Coût total et prix par portion calculés selon les quantités de chaque plat.
+              <h2 class="font-headline text-headline-lg text-light-on-surface">Explorer le catalogue</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">
+                Recherchez par plat, pays, région ou ingrédient. Les coûts sont indicatifs, en euros.
               </p>
             </div>
-            <span class="font-mono text-mono-sm text-savings-green tabular-nums" data-design-text-token="mono-sm">Coût moyen : 2,80 € / portion</span>
+            <span class="font-mono text-mono-sm text-savings-green tabular-nums" id="result-count">24 recettes</span>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
-            <!-- Recipe 1 -->
-            <div data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="dish-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green transition-colors duration-state-change ease-state-change">
-              <div class="relative h-44 overflow-hidden bg-sidebar-bg">
-                <img src="/images/ramen-miso.jpg" alt="Ramen Miso et Œuf Mollet" class="dish-photo-motion w-full h-full object-cover">
-                <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Japon · 35 min</span>
-                <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-sidebar-bg text-mint-accent font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">4 portions</span>
-              </div>
-              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
-                <div class="flex flex-col gap-gutter-xs">
-                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg"><a href="/recette.html" class="hover:text-light-primary transition-colors">Ramen Miso &amp; Œuf Mollet</a></h3>
-                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                    Bouillon miso blanc, nouilles udon, œuf mariné, cébette et huile de sésame.
-                  </p>
-                </div>
-                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-baseline justify-between">
-                  <div>
-                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Coût total</span>
-                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">12,40 €</span>
-                  </div>
-                  <div class="text-right">
-                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Par portion</span>
-                    <span class="font-headline text-headline-md text-savings-green tabular-nums" data-design-text-token="headline-md">3,10 €</span>
-                  </div>
-                </div>
-              </div>
+          <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-[1.6fr_1fr_1fr_1fr] gap-gutter-sm">
+              <label class="relative block">
+                <span class="sr-only">Rechercher une recette</span>
+                <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-title-lg text-light-on-surface-variant" aria-hidden="true">search</span>
+                <input id="search-input" type="search" placeholder="Ramen, Sénégal, pois chiches…" class="w-full rounded border border-light-outline-variant bg-light-surface px-10 py-2.5 font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <label class="block">
+                <span class="sr-only">Filtrer par pays</span>
+                <select id="country-filter" class="w-full rounded border border-light-outline-variant bg-light-surface px-3 py-2.5 font-body text-body-sm text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+                  <option value="all">Tous les pays</option>
+                </select>
+              </label>
+
+              <label class="block">
+                <span class="sr-only">Filtrer par difficulté</span>
+                <select id="difficulty-filter" class="w-full rounded border border-light-outline-variant bg-light-surface px-3 py-2.5 font-body text-body-sm text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+                  <option value="all">Toutes difficultés</option>
+                  <option value="Facile">Facile</option>
+                  <option value="Intermédiaire">Intermédiaire</option>
+                  <option value="Avancé">Avancé</option>
+                </select>
+              </label>
+
+              <label class="block">
+                <span class="sr-only">Trier les recettes</span>
+                <select id="sort-filter" class="w-full rounded border border-light-outline-variant bg-light-surface px-3 py-2.5 font-body text-body-sm text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+                  <option value="name">Trier : A → Z</option>
+                  <option value="cost-asc">Coût croissant</option>
+                  <option value="cost-desc">Coût décroissant</option>
+                  <option value="time-asc">Temps croissant</option>
+                  <option value="difficulty">Difficulté</option>
+                </select>
+              </label>
             </div>
 
-            <!-- Recipe 2 -->
-            <div data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="dish-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green transition-colors duration-state-change ease-state-change">
-              <div class="relative h-44 overflow-hidden bg-sidebar-bg">
-                <img src="/images/pates-pesto.jpg" alt="Pâtes au Pesto et Pignons" class="dish-photo-motion w-full h-full object-cover" style="animation-delay: -3.5s;">
-                <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Italie · 20 min</span>
-                <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-sidebar-bg text-mint-accent font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">2 portions</span>
-              </div>
-              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
-                <div class="flex flex-col gap-gutter-xs">
-                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pâtes au Pesto &amp; Pignons</h3>
-                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                    Rigatoni al dente, basilic frais mixé, parmesan affiné, ail et pignons grillés.
-                  </p>
-                </div>
-                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-baseline justify-between">
-                  <div>
-                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Coût total</span>
-                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">4,90 €</span>
-                  </div>
-                  <div class="text-right">
-                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Par portion</span>
-                    <span class="font-headline text-headline-md text-savings-green tabular-nums" data-design-text-token="headline-md">2,45 €</span>
-                  </div>
-                </div>
-              </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant mr-1">Régime</span>
+              <button type="button" data-diet="all" aria-pressed="true" class="inline-flex items-center gap-1.5 rounded-full border border-light-primary-container bg-light-primary-container px-3.5 py-2 font-label text-label-sm text-white transition-colors">Tous</button>
+              <button type="button" data-diet="vegetarien" aria-pressed="false" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-label text-label-sm text-light-on-surface-variant hover:border-light-primary hover:text-light-primary transition-colors">Végétarien</button>
+              <button type="button" data-diet="viande" aria-pressed="false" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-label text-label-sm text-light-on-surface-variant hover:border-light-primary hover:text-light-primary transition-colors">Viande</button>
+              <button type="button" data-diet="poisson" aria-pressed="false" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-label text-label-sm text-light-on-surface-variant hover:border-light-primary hover:text-light-primary transition-colors">Poisson</button>
+              <button type="button" data-diet="sans-gluten" aria-pressed="false" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-label text-label-sm text-light-on-surface-variant hover:border-light-primary hover:text-light-primary transition-colors">Sans gluten</button>
+              <button type="button" id="reset-filters" class="ml-auto inline-flex items-center gap-1.5 rounded-full px-3 py-2 font-label text-label-sm text-light-on-surface-variant hover:text-light-primary transition-colors">
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">restart_alt</span>
+                Réinitialiser
+              </button>
             </div>
+          </div>
 
-            <!-- Recipe 3 -->
-            <div data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="dish-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green transition-colors duration-state-change ease-state-change">
-              <div class="relative h-44 overflow-hidden bg-sidebar-bg">
-                <img src="/images/curry-thai.jpg" alt="Curry Vert Thaï au Poulet" class="dish-photo-motion w-full h-full object-cover" style="animation-delay: -7s;">
-                <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-amber-bg text-amber-text font-label text-label-sm" data-design-text-token="label-sm">Thaïlande · 30 min</span>
-                <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-sidebar-bg text-mint-accent font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">4 portions</span>
-              </div>
-              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
-                <div class="flex flex-col gap-gutter-xs">
-                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Curry Vert Thaï au Poulet</h3>
-                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                    Filet de poulet, lait de coco, pâte de curry vert, gingembre et riz jasmin parfumé.
-                  </p>
-                </div>
-                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-baseline justify-between">
-                  <div>
-                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Coût total</span>
-                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">11,40 €</span>
-                  </div>
-                  <div class="text-right">
-                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Par portion</span>
-                    <span class="font-headline text-headline-md text-savings-green tabular-nums" data-design-text-token="headline-md">2,85 €</span>
-                  </div>
-                </div>
-              </div>
+          <div id="recipe-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter-md"></div>
+
+          <div id="empty-state" hidden class="rounded-md border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-xl text-center">
+            <span class="material-symbols-outlined text-[40px] text-light-primary" aria-hidden="true">search_off</span>
+            <p class="mt-2 font-headline text-headline-md text-light-on-surface">Aucune recette ne correspond.</p>
+            <p class="mt-1 font-body text-body-sm text-light-on-surface-variant">Essayez un autre régime, un autre pays ou un terme plus large.</p>
+          </div>
+        </section>
+
+        <!-- Cost by country -->
+        <section id="pays" class="flex flex-col gap-gutter-md scroll-mt-24">
+          <div class="max-w-3xl">
+            <span class="font-label text-label-sm uppercase tracking-wider text-savings-green block mb-gutter-xs">COÛT PAR PERSONNE & PAR PAYS</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface">Combien coûte une assiette, selon le pays ?</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">
+              Moyenne des recettes du catalogue pour chaque pays, sur la base de prix de supermarché en France.
+              Les écarts reflètent surtout le prix des protéines et des épices, pas le niveau de vie local.
+            </p>
+          </div>
+          <div id="country-bars" class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter-xl gap-y-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg"></div>
+          <p class="font-body text-[11px] text-light-on-surface-variant">
+            Lecture : un pays avec plusieurs recettes affiche sa moyenne, son minimum et son maximum par personne.
+            Les prix sont indicatifs et varient selon la saison, la ville et la qualité des produits.
+          </p>
+        </section>
+
+        <!-- Method -->
+        <section id="methode" class="flex flex-col gap-gutter-md scroll-mt-24">
+          <div class="max-w-3xl">
+            <span class="font-label text-label-sm uppercase tracking-wider text-savings-green block mb-gutter-xs">MÉTHODE ÉDITORIALE</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface">Un socle vérifié, pensé pour grandir.</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">
+              Cette version pilote contient 24 recettes documentées. L'architecture est prête à recevoir les prochaines par lots,
+              sans refonte des pages ni des filtres.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg">
+              <span class="material-symbols-outlined text-[28px] text-light-primary" aria-hidden="true">history_edu</span>
+              <h3 class="mt-2 font-title text-title-lg text-light-on-surface">Histoire vérifiée</h3>
+              <p class="mt-1 font-body text-body-sm text-light-on-surface-variant">Chaque fiche replace le plat dans son pays, sa région et son contexte historique, sans folklore inventé.</p>
+            </div>
+            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg">
+              <span class="material-symbols-outlined text-[28px] text-savings-green" aria-hidden="true">calculate</span>
+              <h3 class="mt-2 font-title text-title-lg text-light-on-surface">Coût calculé</h3>
+              <p class="mt-1 font-body text-body-sm text-light-on-surface-variant">Les ingrédients sont chiffrés un par un, puis divisés par le nombre de portions. Le calculateur ajuste tout de 1 à 12 portions.</p>
+            </div>
+            <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg">
+              <span class="material-symbols-outlined text-[28px] text-light-primary" aria-hidden="true">photo_library</span>
+              <h3 class="mt-2 font-title text-title-lg text-light-on-surface">Photos attribuées</h3>
+              <p class="mt-1 font-body text-body-sm text-light-on-surface-variant">Les visuels viennent de Wikimedia Commons. Auteur, licence et source sont crédités sous chaque photo et en bas de page.</p>
             </div>
           </div>
         </section>
+
+        <!-- Credits -->
+        <section id="credits" class="scroll-mt-24">
+          <details class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
+            <summary class="cursor-pointer font-title text-title-sm text-light-on-surface">Crédits photos — Wikimedia Commons (24)</summary>
+            <div id="credits-list" class="mt-gutter-md grid grid-cols-1 md:grid-cols-2 gap-x-gutter-lg gap-y-gutter-xs"></div>
+          </details>
+        </section>
+
+        <footer class="border-t border-light-outline-variant pt-gutter-lg pb-gutter-md flex flex-col md:flex-row md:items-center justify-between gap-gutter-sm">
+          <p class="font-body text-body-sm text-light-on-surface-variant">
+            MealCost · Catalogue pilote de 24 recettes vérifiées, extensible à 1 000 fiches.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md font-label text-label-sm">
+            <a href="/#recipes" class="text-light-primary hover:underline">Catalogue</a>
+            <a href="/#pays" class="text-light-primary hover:underline">Coût par pays</a>
+            <a href="/panier.html" class="text-light-primary hover:underline">Liste de courses</a>
+            <a href="/#credits" class="text-light-primary hover:underline">Crédits</a>
+          </div>
+        </footer>
       </main>
     </div>
   </div>
 
-
-</body></html>
+  <script type="module" src="/src/js/catalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+// Valide le catalogue avant un build ou un ajout massif de recettes.
+// Usage : npm run validate:data
+import { existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { RECIPES, COUNTRIES, DIETS } from '../src/data/recipes.js';
+import credits from '../src/data/image-credits.json' with { type: 'json' };
+
+const root = fileURLToPath(new URL('..', import.meta.url));
+const errors = [];
+const warnings = [];
+const slugs = new Set();
+const creditSlugs = new Set(credits.map((credit) => credit.slug));
+
+for (const recipe of RECIPES) {
+  const label = recipe.slug || '(sans slug)';
+
+  if (!recipe.slug) errors.push(`${label} : slug manquant`);
+  if (slugs.has(recipe.slug)) errors.push(`${label} : slug dupliqué`);
+  slugs.add(recipe.slug);
+
+  for (const field of ['name', 'description', 'history', 'region', 'difficulty']) {
+    if (!recipe[field] || String(recipe[field]).trim().length < 3) {
+      errors.push(`${label} : champ ${field} manquant ou trop court`);
+    }
+  }
+
+  if (!['Facile', 'Intermédiaire', 'Avancé'].includes(recipe.difficulty)) {
+    errors.push(`${label} : difficulté invalide (${recipe.difficulty})`);
+  }
+  if (!COUNTRIES[recipe.countryCode]) errors.push(`${label} : countryCode inconnu (${recipe.countryCode})`);
+  if (!Number.isFinite(recipe.prep) || recipe.prep <= 0) errors.push(`${label} : prep invalide`);
+  if (!Number.isFinite(recipe.cook) || recipe.cook < 0) errors.push(`${label} : cook invalide`);
+  if (!Number.isInteger(recipe.servings) || recipe.servings <= 0) errors.push(`${label} : servings invalide`);
+
+  if (!Array.isArray(recipe.diets) || recipe.diets.length === 0) {
+    errors.push(`${label} : aucun régime`);
+  } else {
+    for (const diet of recipe.diets) {
+      if (!DIETS[diet]) errors.push(`${label} : régime inconnu (${diet})`);
+    }
+  }
+
+  if (!Array.isArray(recipe.ingredients) || recipe.ingredients.length < 5) {
+    errors.push(`${label} : moins de 5 ingrédients`);
+  } else {
+    for (const ingredient of recipe.ingredients) {
+      if (!ingredient.name || !Number.isFinite(ingredient.qty) || !ingredient.unit) {
+        errors.push(`${label} : ingrédient invalide (${JSON.stringify(ingredient)})`);
+      }
+      if (!Number.isFinite(ingredient.cost) || ingredient.cost < 0) {
+        errors.push(`${label} : coût d'ingrédient invalide (${ingredient.name})`);
+      }
+    }
+  }
+
+  if (!Array.isArray(recipe.variants) || recipe.variants.length < 1) {
+    errors.push(`${label} : aucune variante locale`);
+  }
+  if (!Array.isArray(recipe.steps) || recipe.steps.length < 3) {
+    errors.push(`${label} : moins de 3 étapes`);
+  } else {
+    for (const [index, step] of recipe.steps.entries()) {
+      if (!Array.isArray(step) || step.length < 2 || !step[0] || !step[1]) {
+        errors.push(`${label} : étape ${index + 1} invalide`);
+      }
+    }
+  }
+
+  const imagePath = `${root}public${recipe.image}`;
+  if (!recipe.image || !existsSync(imagePath)) {
+    errors.push(`${label} : image introuvable (${recipe.image})`);
+  }
+  if (!creditSlugs.has(recipe.slug)) {
+    warnings.push(`${label} : aucune crédit photo`);
+  }
+  if (!Number.isFinite(recipe.costPerServing) || recipe.costPerServing <= 0) {
+    errors.push(`${label} : coût par portion invalide`);
+  }
+}
+
+if (errors.length) {
+  console.error(`✗ ${errors.length} erreur(s) :`);
+  for (const error of errors) console.error(`  - ${error}`);
+  process.exit(1);
+}
+
+console.log(`✓ ${RECIPES.length} recettes valides, ${Object.keys(COUNTRIES).length} pays, ${credits.length} crédits photos.`);
+if (warnings.length) {
+  console.warn(`${warnings.length} avertissement(s) :`);
+  for (const warning of warnings) console.warn(`  - ${warning}`);
+}

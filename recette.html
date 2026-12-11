@@ -1,7 +1,10 @@
-<!DOCTYPE html><html lang="fr"><head>
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MealCost — Recette Étape par Étape 3D</title>
+  <title>MealCost — Fiche recette</title>
+  <meta name="description" content="Histoire, ingrédients authentiques, variantes locales et coût par personne d'une recette traditionnelle.">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
@@ -11,19 +14,18 @@
     }
     @keyframes dishMotion {
       0%, 100% { transform: scale(1.03) translate3d(0px, 0px, 0px); }
-      50% { transform: scale(1.11) translate3d(-6px, -4px, 0px); }
+      50% { transform: scale(1.1) translate3d(-7px, -4px, 0px); }
     }
-    .dish-photo-motion { animation: dishMotion 11s ease-in-out infinite; will-change: transform; }
+    .dish-photo-motion { animation: dishMotion 12s ease-in-out infinite; will-change: transform; }
   </style>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/src/styles.css">
 </head>
 <body class="bg-light-surface text-light-on-surface font-body antialiased">
 
-  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
-    <!-- Persistent Forest Sidebar -->
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Persistent Sidebar -->
     <aside class="w-full lg:w-64 lg:fixed lg:inset-y-0 lg:left-0 bg-sidebar-bg text-sidebar-text flex flex-col p-gutter-md lg:p-gutter-lg z-20 shrink-0">
-      <!-- Brand -->
       <div class="flex items-center gap-gutter-sm pb-gutter-lg">
         <div class="w-10 h-10 rounded-md bg-mint-accent text-light-primary flex items-center justify-center shrink-0">
           <span class="material-symbols-outlined text-headline-md" aria-hidden="true">eco</span>
@@ -32,75 +34,63 @@
           <div class="font-headline text-headline-md text-light-on-primary leading-none tracking-tight">
             meal<span class="text-mint-accent">cost</span>
           </div>
-          <span class="font-label text-label-sm uppercase tracking-wider text-sidebar-muted" data-design-text-token="label-sm">RECETTES &amp; COÛTS</span>
+          <span class="font-label text-label-sm uppercase tracking-wider text-sidebar-muted">ENCYCLOPÉDIE CULINAIRE</span>
         </div>
       </div>
 
-      <!-- Workspace Pill -->
       <div class="hidden lg:flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-sidebar-surface border border-sidebar-border mb-gutter-lg">
         <div class="w-8 h-8 rounded-full bg-mint-accent text-light-primary flex items-center justify-center font-headline text-title-sm shrink-0">
           MC
         </div>
         <div class="min-w-0 flex-1">
-          <p class="font-title text-title-sm text-light-on-primary truncate" data-design-text-token="title-sm">Carnet de cuisine</p>
-          <p class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Coût par portion</p>
+          <p class="font-title text-title-sm text-light-on-primary truncate">Fiche recette</p>
+          <p class="font-body text-body-sm text-sidebar-muted truncate">Histoire & coût</p>
         </div>
-        <span class="material-symbols-outlined text-title-lg text-sidebar-muted" aria-hidden="true">chevron_right</span>
+        <span class="material-symbols-outlined text-title-lg text-sidebar-muted" aria-hidden="true">menu_book</span>
       </div>
 
-      <!-- Navigation -->
-      <div class="hidden lg:block font-label text-label-sm uppercase tracking-wider text-sidebar-muted px-gutter-sm pb-gutter-sm" data-design-text-token="label-sm">
+      <div class="hidden lg:block font-label text-label-sm uppercase tracking-wider text-sidebar-muted px-gutter-sm pb-gutter-sm">
         MENU PRINCIPAL
       </div>
-      <nav aria-label="Navigation principale" class="flex lg:flex-col gap-gutter-xs overflow-x-auto lg:overflow-visible">
-        <a href="/" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
+      <nav aria-label="Navigation principale" class="flex lg:flex-col gap-gutter-xs overflow-x-auto lg:overflow-visible min-w-0 w-full">
+        <a href="/" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors whitespace-nowrap">
           <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
-          <span class="font-label text-label-lg" data-design-text-token="label-lg">Accueil</span>
+          <span class="font-label text-label-lg">Accueil</span>
         </a>
-        <a href="/" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded bg-sidebar-surface text-mint-accent whitespace-nowrap">
+        <a href="/#recipes" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded bg-sidebar-surface text-mint-accent whitespace-nowrap">
           <span class="material-symbols-outlined text-title-lg" aria-hidden="true">skillet</span>
-          <span class="font-label text-label-lg flex-1" data-design-text-token="label-lg">Mes recettes</span>
-          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-mint-accent font-mono text-mono-sm tabular-nums">
-            <span data-design-text-token="mono-sm">12</span>
-          </span>
+          <span class="font-label text-label-lg flex-1">Toutes les recettes</span>
+          <span class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-mint-accent font-mono text-mono-sm tabular-nums">24</span>
         </a>
-        <a href="#ingredients" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
-          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">nutrition</span>
-          <span class="font-label text-label-lg" data-design-text-token="label-lg">Ingrédients &amp; prix</span>
+        <a href="/#pays" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">public</span>
+          <span class="font-label text-label-lg">Coût par pays</span>
         </a>
-        <a href="/panier.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
+        <a href="/panier.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors whitespace-nowrap">
           <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_basket</span>
-          <span class="font-label text-label-lg" data-design-text-token="label-lg">Liste de courses</span>
-        </a>
-        <a href="#planning" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
-          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_today</span>
-          <span class="font-label text-label-lg" data-design-text-token="label-lg">Planning repas</span>
+          <span class="font-label text-label-lg">Liste de courses</span>
         </a>
       </nav>
 
-      <!-- Sidebar Footer -->
       <div class="hidden lg:block mt-auto pt-gutter-lg">
         <div class="rounded-md bg-sidebar-surface border border-sidebar-border p-gutter-md mb-gutter-md">
           <div class="w-8 h-8 rounded bg-light-primary-container text-mint-accent flex items-center justify-center mb-gutter-sm">
-            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">timer</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calculate</span>
           </div>
-          <p class="font-title text-title-sm text-light-on-primary mb-gutter-xs" data-design-text-token="title-sm">Cuisinez étape par étape.</p>
-          <p class="font-body text-body-sm text-sidebar-muted mb-gutter-md" data-design-text-token="body-sm">
-            Suivez chaque étape et le coût cumulé de votre recette.
+          <p class="font-title text-title-sm text-light-on-primary mb-gutter-xs">Ajustez les portions.</p>
+          <p class="font-body text-body-sm text-sidebar-muted mb-gutter-md">
+            Les quantités et le coût total se recalculent automatiquement, de 1 à 12 portions.
           </p>
-          <button type="button" onclick="setStep(3)" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-mint-accent text-light-primary font-label text-label-sm hover:bg-light-on-primary-container transition-colors duration-state-change ease-state-change">
-            <span data-design-text-token="label-sm">Voir le dressage final</span>
-            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_outward</span>
-          </button>
+          <a href="/#recipes" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-mint-accent text-light-primary font-label text-label-sm hover:bg-light-on-primary-container transition-colors">
+            <span>Explorer le catalogue</span>
+            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+          </a>
         </div>
-
         <div class="flex items-center gap-gutter-sm pt-gutter-md border-t border-sidebar-border">
-          <div class="w-8 h-8 rounded-full bg-mint-accent text-light-primary flex items-center justify-center font-title text-title-sm shrink-0">
-            U
-          </div>
+          <div class="w-8 h-8 rounded-full bg-mint-accent text-light-primary flex items-center justify-center font-title text-title-sm shrink-0">MC</div>
           <div class="min-w-0 flex-1">
-            <p class="font-title text-title-sm text-light-on-primary" data-design-text-token="title-sm">Camille Laurent</p>
-            <p class="font-body text-body-sm text-sidebar-muted" data-design-text-token="body-sm">12 recettes actives</p>
+            <p class="font-title text-title-sm text-light-on-primary">Catalogue pilote</p>
+            <p class="font-body text-body-sm text-sidebar-muted">24 recettes · 20 pays</p>
           </div>
         </div>
       </div>
@@ -108,290 +98,35 @@
 
     <!-- Main Workspace -->
     <div class="flex-1 lg:ml-64 flex flex-col min-w-0">
-      <!-- Contextual Detail Topbar -->
       <header class="sticky top-0 z-10 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg lg:px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
         <div class="flex items-center gap-gutter-sm">
-          <a href="/" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-mint-soft transition-colors duration-state-change">
+          <a href="/#recipes" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-mint-soft transition-colors">
             <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_back</span>
-            <span class="font-label text-label-sm" data-design-text-token="label-sm">Mes recettes</span>
+            <span class="font-label text-label-sm">Catalogue</span>
           </a>
           <span class="font-body text-body-sm text-light-on-surface-variant" aria-hidden="true">/</span>
-          <span class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Ramen Miso &amp; Œuf Mollet</span>
+          <span class="font-title text-title-sm text-light-on-surface">Fiche recette</span>
         </div>
-
-        <!-- Portion Stepper + Total Cost -->
-        <div class="flex items-center gap-gutter-md">
-          <div class="inline-flex items-center gap-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded px-gutter-sm py-gutter-xs">
-            <button type="button" onclick="changeServings(-1)" aria-label="Diminuer les portions" class="w-6 h-6 rounded flex items-center justify-center text-light-on-surface hover:bg-mint-soft">
-              <span class="material-symbols-outlined text-title-sm" aria-hidden="true">remove</span>
-            </button>
-            <span class="font-mono text-mono-sm text-light-on-surface tabular-nums px-gutter-xs" id="servings-label" data-design-text-token="mono-sm">4 portions</span>
-            <button type="button" onclick="changeServings(1)" aria-label="Augmenter les portions" class="w-6 h-6 rounded flex items-center justify-center text-light-on-surface hover:bg-mint-soft">
-              <span class="material-symbols-outlined text-title-sm" aria-hidden="true">add</span>
-            </button>
-          </div>
-
-          <div class="text-right">
-            <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Coût recette</span>
-            <span class="font-headline text-title-lg text-savings-green tabular-nums" id="header-total-cost" data-design-text-token="title-lg">12,40 € · 3,10 € / p.</span>
-          </div>
-        </div>
+        <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-label text-label-sm">
+          <span class="inline-block w-2 h-2 rounded-full bg-savings-green" aria-hidden="true"></span>
+          Encyclopédie MealCost
+        </span>
       </header>
 
-      <!-- Main Content -->
-      <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg lg:px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
-        <!-- Recipe Title & Step Controls -->
-        <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
-          <div>
-            <span class="font-label text-label-sm uppercase tracking-wider text-savings-green block mb-gutter-xs" data-design-text-token="label-sm">
-              JAPON · 35 MIN · RECETTE ÉTAPE PAR ÉTAPE
-            </span>
-            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
-              Ramen Miso &amp; Œuf Mollet
-            </h1>
-            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose mt-gutter-xs text-pretty" data-design-text-token="body-md">
-              Avancez étape par étape pour suivre la préparation et l’évolution du coût par portion.
+      <main id="recipe-root" class="flex-1 w-full">
+        <noscript>
+          <div class="max-w-2xl mx-auto px-gutter-lg py-gutter-xl text-center">
+            <h1 class="font-display text-display-lg text-light-on-surface">Activez JavaScript</h1>
+            <p class="mt-2 font-body text-body-md text-light-on-surface-variant">
+              Les fiches recettes sont générées à partir du catalogue. Vous pouvez aussi
+              <a href="/" class="text-light-primary underline">revenir à l'accueil</a>.
             </p>
           </div>
-
-          <!-- Step Navigation Buttons -->
-          <div class="flex items-center gap-gutter-sm self-start md:self-auto">
-            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="prevStep()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-mint-soft text-light-primary-container border border-light-outline-variant font-label text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change ease-state-change">
-              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
-              <span data-design-text-token="label-lg">Précédente</span>
-            </button>
-            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="nextStep()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change ease-state-change">
-              <span data-design-text-token="label-lg">Étape suivante</span>
-              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_right</span>
-            </button>
-          </div>
-        </section>
-
-        <!-- 2-Column Step Guide & Scaled Ingredients -->
-        <section class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-start">
-          <!-- Left: 4 Interactive Steps (2 cols) -->
-          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
-            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Étapes de préparation</h2>
-
-            <!-- Mise en place -->
-            <div class="rounded-md border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
-              <div class="flex items-center gap-gutter-xs">
-                <span class="material-symbols-outlined text-title-lg text-savings-green" aria-hidden="true">checklist</span>
-                <span class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Mise en place</span>
-              </div>
-              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                Préparez un grand bain d’eau glacée, faites chauffer 4 bols et pesez tous les ingrédients. Coupez le gingembre, émincez les cébettes et sortez le miso à température ambiante : la cuisson sera plus fluide.
-              </p>
-            </div>
-
-            <!-- Step 1 -->
-            <div role="button" tabindex="0" id="card-step-0" onclick="setStep(0)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;)setStep(0)" class="bg-light-surface-container-lowest border-2 border-savings-green rounded-md p-gutter-lg flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change">
-              <div class="flex items-center justify-between gap-gutter-sm">
-                <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">1. Préparer le bouillon miso &amp; dashi</span>
-                <span class="font-mono text-mono-sm text-savings-green tabular-nums" id="step-cost-0" data-design-text-token="mono-sm">8 min · 3,40 €</span>
-              </div>
-              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
-                Le bouillon est la base du ramen : il doit être parfumé, doux et jamais bouilli après l’ajout du miso.
-              </p>
-              <ul class="mt-gutter-xs list-disc pl-5 space-y-1 font-body text-body-sm text-light-on-surface-variant">
-                <li>Versez 1 L de dashi dans une casserole avec 2 cm de gingembre râpé. Chauffez à 80 °C : de petites bulles doivent apparaître sur les bords.</li>
-                <li>Laissez infuser 5 min à couvert, puis retirez du feu. Délayez 80 g de miso blanc dans une louche de bouillon chaud.</li>
-                <li>Reversez le mélange dans la casserole et mélangez sans faire bouillir. Goûtez : le bouillon doit être salé juste comme il faut, avec une pointe de gingembre.</li>
-                <li>Réservez au chaud à couvert pendant la cuisson des nouilles et des œufs.</li>
-              </ul>
-              <div class="mt-gutter-xs rounded bg-mint-soft px-gutter-sm py-gutter-xs">
-                <p class="font-label text-label-sm text-light-primary">Le bon repère</p>
-                <p class="font-body text-body-sm text-light-on-surface-variant">Un frémissement léger, jamais un gros bouillon : une ébullition franche rend le miso âcre et fait perdre ses arômes.</p>
-              </div>
-            </div>
-
-            <!-- Step 2 -->
-            <div role="button" tabindex="0" id="card-step-1" onclick="setStep(1)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;)setStep(1)" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs cursor-pointer hover:border-savings-green transition-colors duration-state-change">
-              <div class="flex items-center justify-between gap-gutter-sm">
-                <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">2. Cuire et déposer les nouilles udon</span>
-                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" id="step-cost-1" data-design-text-token="mono-sm">6 min · 2,90 €</span>
-              </div>
-              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
-                Des nouilles souples, élastiques et bien chaudes : elles doivent former un nid qui retient le bouillon.
-              </p>
-              <ul class="mt-gutter-xs list-disc pl-5 space-y-1 font-body text-body-sm text-light-on-surface-variant">
-                <li>Portez une grande casserole d’eau non salée à ébullition. L’eau doit être abondante pour que les nouilles ne collent pas.</li>
-                <li>Plongez 400 g d’udon fraîches, remuez délicatement et cuisez 3 min. Elles sont prêtes quand elles se plient sans casser.</li>
-                <li>Égouttez, rincez rapidement à l’eau chaude pour retirer l’amidon, puis secouez pour évacuer l’excédent d’eau.</li>
-                <li>Répartissez-les dans 4 bols préalablement chauffés et formez un nid au centre de chaque bol.</li>
-              </ul>
-              <div class="mt-gutter-xs rounded bg-mint-soft px-gutter-sm py-gutter-xs">
-                <p class="font-label text-label-sm text-light-primary">Astuce</p>
-                <p class="font-body text-body-sm text-light-on-surface-variant">Ne les cuisez pas à l’avance : les udon durcissent en refroidissant et perdent leur élasticité.</p>
-              </div>
-            </div>
-
-            <!-- Step 3 -->
-            <div role="button" tabindex="0" id="card-step-2" onclick="setStep(2)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;)setStep(2)" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs cursor-pointer hover:border-savings-green transition-colors duration-state-change">
-              <div class="flex items-center justify-between gap-gutter-sm">
-                <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">3. Cuire et trancher l’œuf mollet mariné</span>
-                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" id="step-cost-2" data-design-text-token="mono-sm">12 min · 3,20 €</span>
-              </div>
-              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
-                Un jaune coulant, un blanc juste pris et un marinage court pour donner du goût : l’œuf est la signature du bol.
-              </p>
-              <ul class="mt-gutter-xs list-disc pl-5 space-y-1 font-body text-body-sm text-light-on-surface-variant">
-                <li>Sortez 4 œufs du réfrigérateur 10 min avant. Plongez-les délicatement dans l’eau bouillante à l’aide d’une cuillère.</li>
-                <li>Cuisez 6 min 30 en maintenant un frémissement, puis transférez aussitôt dans un bain d’eau glacée pendant 3 min.</li>
-                <li>Écalez sous un filet d’eau froide. Marinez 15 min dans 60 ml de sauce soja et de mirin (40 ml de soja + 20 ml de mirin) pendant que le bouillon mijote, ou une nuit au réfrigérateur pour plus de goût.</li>
-                <li>Coupez chaque œuf en deux et posez-le sur les nouilles, jaune vers le haut.</li>
-              </ul>
-              <div class="mt-gutter-xs rounded bg-mint-soft px-gutter-sm py-gutter-xs">
-                <p class="font-label text-label-sm text-light-primary">Le bon repère</p>
-                <p class="font-body text-body-sm text-light-on-surface-variant">Le blanc doit être pris et le jaune encore coulant. Si un œuf se fêle, plongez-le immédiatement dans l’eau glacée.</p>
-              </div>
-            </div>
-
-            <!-- Step 4 -->
-            <div role="button" tabindex="0" id="card-step-3" onclick="setStep(3)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;)setStep(3)" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs cursor-pointer hover:border-savings-green transition-colors duration-state-change">
-              <div class="flex items-center justify-between gap-gutter-sm">
-                <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">4. Dressage pak choï, cébette &amp; sésame</span>
-                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" id="step-cost-3" data-design-text-token="mono-sm">9 min · 2,90 €</span>
-              </div>
-              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
-                Le dressage se fait en dernier, dans des bols brûlants, pour que le bouillon reste fumant à table.
-              </p>
-              <ul class="mt-gutter-xs list-disc pl-5 space-y-1 font-body text-body-sm text-light-on-surface-variant">
-                <li>Portez une casserole d’eau à ébullition et blanchissez 220 g de pak choï 1 min 30. Rafraîchissez à l’eau glacée et égouttez.</li>
-                <li>Émincez finement 2 cébettes et coupez 2 feuilles de nori en fines lanières.</li>
-                <li>Disposez le pak choï et les œufs sur les nouilles, puis parsemez de cébette et de nori. Arrosez de 1 c. à café d’huile de sésame grillé.</li>
-                <li>Servez immédiatement. Ajoutez éventuellement un peu de sésame torréfié ou de shichimi togarashi.</li>
-              </ul>
-              <div class="mt-gutter-xs rounded bg-mint-soft px-gutter-sm py-gutter-xs">
-                <p class="font-label text-label-sm text-light-primary">Astuce</p>
-                <p class="font-body text-body-sm text-light-on-surface-variant">Ajoutez le nori au dernier moment pour qu’il reste croustillant, et servez dans des bols préchauffés.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right: Motion Dish Photo + Scaled Ingredients & Cost Breakdown (1 col) -->
-          <aside class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
-            <div class="relative h-40 overflow-hidden bg-sidebar-bg">
-              <img src="/images/ramen-miso.jpg" alt="Ramen Miso et Œuf Mollet" class="dish-photo-motion w-full h-full object-cover">
-              <span class="absolute bottom-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-sidebar-bg text-mint-accent font-label text-label-sm" data-design-text-token="label-sm">Résultat attendu</span>
-            </div>
-            <div class="p-gutter-lg flex flex-col gap-gutter-md">
-              <div class="flex items-center justify-between gap-gutter-sm">
-                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Ingrédients &amp; prix</h2>
-                <span class="font-mono text-mono-sm text-savings-green tabular-nums" id="ing-servings-tag" data-design-text-token="mono-sm">4 portions</span>
-              </div>
-
-              <div id="ingredients-list" class="divide-y divide-light-outline-variant">
-                <!-- Populated & scaled dynamically by JS -->
-              </div>
-
-              <div class="pt-gutter-md border-t border-light-outline-variant flex items-baseline justify-between">
-                <div>
-                  <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Total recette</span>
-                  <span class="font-headline text-headline-md text-light-on-surface tabular-nums" id="total-cost-box" data-design-text-token="headline-md">12,40 €</span>
-                </div>
-                <div class="text-right">
-                  <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Par portion</span>
-                  <span class="font-headline text-headline-md text-savings-green tabular-nums" id="per-serving-box" data-design-text-token="headline-md">3,10 €</span>
-                </div>
-              </div>
-            </div>
-          </aside>
-        </section>
+        </noscript>
       </main>
     </div>
   </div>
 
-  <!-- Three.js Step-by-Step Culinary Assembly + Recipe Scaler -->
-  <script>
-    (function () {
-      // Recipe Data (base 4 portions)
-      const BASE_SERVINGS = 4;
-      let servings = 4;
-      let activeStep = 0;
-
-      const STEPS = [
-        { title: 'BOUILLON MISO', time: '8 min', baseCost: 3.40 },
-        { title: 'NOUILLES UDON', time: '6 min', baseCost: 2.90 },
-        { title: 'ŒUF MOLLET', time: '12 min', baseCost: 3.20 },
-        { title: 'DRESSAGE FINAL', time: '9 min', baseCost: 2.90 }
-      ];
-
-      const INGREDIENTS = [
-        { name: 'Pâte miso blanc', qty: 80, unit: 'g', baseCost: 2.10, step: 0 },
-        { name: 'Bouillon dashi & gingembre', qty: 1000, unit: 'ml', baseCost: 1.30, step: 0 },
-        { name: 'Nouilles udon fraîches', qty: 400, unit: 'g', baseCost: 2.90, step: 1 },
-        { name: 'Œufs plein air', qty: 4, unit: 'pcs', baseCost: 2.40, step: 2 },
-        { name: 'Sauce soja & mirin', qty: 60, unit: 'ml', baseCost: 0.80, step: 2 },
-        { name: 'Pak choï & cébette', qty: 220, unit: 'g', baseCost: 1.95, step: 3 },
-        { name: 'Nori & huile de sésame', qty: 20, unit: 'g', baseCost: 0.95, step: 3 }
-      ];
-
-      function fmtEuro(val) {
-        return val.toFixed(2).replace('.', ',') + ' €';
-      }
-
-      function renderCostUI() {
-        const ratio = servings / BASE_SERVINGS;
-        const total = 12.40 * ratio;
-        const perServing = total / servings;
-
-        document.getElementById('servings-label').textContent = `${servings} portion${servings > 1 ? 's' : ''}`;
-        document.getElementById('ing-servings-tag').textContent = `${servings} portion${servings > 1 ? 's' : ''}`;
-        document.getElementById('header-total-cost').textContent = `${fmtEuro(total)} · ${fmtEuro(perServing)} / p.`;
-        document.getElementById('total-cost-box').textContent = fmtEuro(total);
-        document.getElementById('per-serving-box').textContent = fmtEuro(perServing);
-
-        // Step card costs
-        STEPS.forEach((s, idx) => {
-          const el = document.getElementById('step-cost-' + idx);
-          if (el) el.textContent = `${s.time} · ${fmtEuro(s.baseCost * ratio)}`;
-        });
-
-        // Ingredients list
-        const listEl = document.getElementById('ingredients-list');
-        if (listEl) {
-          listEl.innerHTML = INGREDIENTS.map((ing) => {
-            const q = Math.round(ing.qty * ratio * 10) / 10;
-            const c = ing.baseCost * ratio;
-            const isStepMatch = ing.step === activeStep;
-            return `
-              <div class="py-gutter-sm flex items-center justify-between gap-gutter-sm ${isStepMatch ? 'bg-mint-soft -mx-gutter-sm px-gutter-sm rounded' : ''}">
-                <div>
-                  <p class="font-title text-title-sm text-light-on-surface">${ing.name}</p>
-                  <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${q} ${ing.unit} · Étape ${ing.step + 1}</p>
-                </div>
-                <span class="font-mono text-mono-md text-savings-green tabular-nums">${fmtEuro(c)}</span>
-              </div>
-            `;
-          }).join('');
-        }
-      }
-
-      // Initialize Step 0
-      window.setStep = function (idx) {
-        activeStep = Math.max(0, Math.min(3, idx));
-        for (let i = 0; i < 4; i++) {
-          const card = document.getElementById('card-step-' + i);
-          if (card) {
-            card.className = i === activeStep
-              ? 'bg-light-surface-container-lowest border-2 border-savings-green rounded-md p-gutter-lg flex flex-col gap-gutter-xs cursor-pointer transition-colors duration-state-change'
-              : 'bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-xs cursor-pointer hover:border-savings-green transition-colors duration-state-change';
-          }
-        }
-        renderCostUI();
-      };
-
-      window.nextStep = function () { window.setStep((activeStep + 1) % 4); };
-      window.prevStep = function () { window.setStep((activeStep + 3) % 4); };
-      window.changeServings = function (delta) {
-        servings = Math.max(1, Math.min(12, servings + delta));
-        renderCostUI();
-      };
-
-      window.setStep(0);
-    })();
-  </script>
-
-
-</body></html>
+  <script type="module" src="/src/js/recipe.js"></script>
+</body>
+</html>

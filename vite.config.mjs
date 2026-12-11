@@ -6,9 +6,9 @@ const here = (file) => fileURLToPath(new URL(file, import.meta.url));
 const PAGES = {
   '/index.html': {
     path: '/',
-    title: 'MealCost — Accueil · Recettes',
+    title: 'MealCost — Encyclopédie culinaire mondiale',
     description:
-      'Retrouvez vos recettes favorites avec leur coût total et leur prix exact par portion.',
+      '24 recettes traditionnelles vérifiées : histoire, ingrédients authentiques, variantes locales et coût réel par personne. Filtrez par régime, pays et budget.',
   },
   '/panier.html': {
     path: '/panier.html',
@@ -18,9 +18,9 @@ const PAGES = {
   },
   '/recette.html': {
     path: '/recette.html',
-    title: 'MealCost — Recette Étape par Étape',
+    title: 'MealCost — Fiche recette',
     description:
-      'Suivez une recette étape par étape et ajustez le coût total selon le nombre de portions.',
+      'Histoire, ingrédients authentiques, variantes locales et coût par personne d’une recette traditionnelle.',
   },
 };
 
