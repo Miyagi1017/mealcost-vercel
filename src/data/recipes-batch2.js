@@ -2017,7 +2017,7 @@ export const RAW_RECIPES_BATCH2 = [
         "Chauffez la plancha à feu moyen et frottez-la d'un voile des 20 ml d'huile.",
         "Posez les disques sans les serrer.",
         "Cuisez 5 min sans les déplacer.",
-        "Retournez et cuisez 5 min de plus.",
+        "Retournez et cuisez 5 min de plus, soit 10 min en tout.",
         "Ils sont dorés, gonflés, et sonnent creux quand on les tapote.",
       ]],
       ['Garnir', 'Fendez et garnissez de fromage, servez avec avocat et tomate.', 'Garnissez pendant que les arepas sont chaudes.', [
@@ -2375,7 +2375,7 @@ export const RAW_RECIPES_BATCH2 = [
         "Répartissez la moitié des frites dans 4 assiettes creuses.",
         "Ajoutez du fromage, puis le reste des frites et du fromage.",
         "Vérifiez que la sauce est bien chaude et nappez.",
-        "Servez dans la minute : le fromage ramollit sans disparaître.",
+        "Servez dans la 1 min qui suit : le fromage ramollit sans disparaître.",
       ]],
     ],
     cuisson: {
@@ -2656,7 +2656,7 @@ export const RAW_RECIPES_BATCH2 = [
         "Goûtez le bouillon et ajustez avec un peu d'eau s'il est trop salé.",
         "Répartissez nouilles et bok choy dans de grands bols chauds.",
         "Ajoutez la viande et versez le bouillon brûlant à la louche, en le filtrant de l'anis.",
-        "Parsemez de cébette et servez aussitôt.",
+        "Parsemez de cébette et servez dans la 1 min qui suit.",
       ]],
     ],
     cuisson: {
@@ -2796,7 +2796,7 @@ export const RAW_RECIPES_BATCH2 = [
         "Moulez le riz dans un bol et retournez-le au centre de l'assiette.",
         "Coupez les œufs en deux.",
         "Disposez sambal, œuf, arachides, anchois et concombre autour du riz.",
-        "Servez aussitôt, sambal à part pour les palais sensibles.",
+        "Servez dans la 1 min qui suit, sambal à part pour les palais sensibles.",
       ]],
     ],
     cuisson: {
@@ -2938,7 +2938,7 @@ export const RAW_RECIPES_BATCH2 = [
         "Coupez le concombre en rondelles de 5 mm et ciselez les 20 g de coriandre.",
         "Découpez le poulet en tranches de 1 cm sur une planche propre, différente de celle du cru.",
         "Répartissez riz, poulet et concombre.",
-        "Parsemez de coriandre et servez aussitôt avec la sauce.",
+        "Parsemez de coriandre et servez dans la 1 min qui suit, avec la sauce.",
       ]],
     ],
     cuisson: {
