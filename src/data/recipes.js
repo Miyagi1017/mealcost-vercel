@@ -2,6 +2,8 @@
 // Chaque recette est une fiche vérifiée : histoire, ingrédients authentiques,
 // variantes locales, difficulté, temps et coût indicatif (prix supermarché France, EUR).
 
+import { CUISSON } from './cuisson.js';
+
 export { DIETS } from '../js/format.js';
 
 export const COUNTRIES = {
@@ -1190,6 +1192,7 @@ export const RECIPES = RAW_RECIPES.map((recipe) => {
   const country = COUNTRIES[recipe.countryCode];
   return {
     ...recipe,
+    cuisson: CUISSON[recipe.slug],
     ingredients,
     country: country.name,
     countryRegion: country.region,

@@ -1,4 +1,4 @@
-﻿# MealCost — Encyclopédie culinaire
+# MealCost — Recettes & coût par portion
 
 Site statique de découverte de recettes traditionnelles : histoire, ingrédients authentiques,
 variantes locales, difficulté, temps de préparation et coût réel par personne.
@@ -17,7 +17,8 @@ data-driven : ajouter une recette ne demande aucune nouvelle page HTML.
 
 | URL | Contenu |
 | --- | --- |
-| `/` | Encyclopédie : hero, filtres, catalogue de 24 recettes, crédits photos |
+| `/` | Les 32 recettes en cartes ; le plat choisi ouvre ses ingrédients, son guide de cuisson, ses minuteurs et son dressage |
+| `/minuteur.html?recette=<slug>` | Minuteurs en parallèle, étapes et dressage. Durées dans `src/data/cuisson.js` |
 | `/recette.html?recette=slug` | Fiche recette : histoire, ingrédients ajustables, étapes, variantes, coût par pays |
 | `/panier.html` | Panier optimisé multi-magasins (page historique conservée) |
 
@@ -171,7 +172,7 @@ des recettes persistées ou un cache de prix.
 1. **Suppression du CDN Tailwind** au profit de Tailwind compilé par PostCSS.
 2. **Build Vite multi-pages** : `index.html`, `panier.html`, `recette.html`.
 3. **Images réparées** : remplacement des URLs Google cassées par des photos locales.
-4. **Catalogue encyclopédique** : 24 recettes, 20 pays, recherche, filtres et tri.
+4. **Catalogue encyclopédique** : 32 recettes, 21 pays, recherche, filtres et tri.
 5. **Fiches dynamiques** : histoire, ingrédients authentiques, variantes, étapes, coût par pays.
 6. **Calculateur de portions** de 1 à 12, avec recalcul des quantités et du total.
 7. **Photos Wikimedia Commons** avec attribution auteur/licence/source sur chaque fiche.

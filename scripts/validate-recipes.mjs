@@ -67,6 +67,11 @@ for (const recipe of RECIPES) {
     }
   }
 
+  const timers = recipe.cuisson?.etapes.flat() ?? [];
+  if (recipe.cuisson?.etapes.length !== recipe.steps.length || !timers.length || timers.some(([, , minutes]) => !(minutes > 0))) {
+    errors.push(`${recipe.slug} : minuteurs manquants ou sans rapport avec les étapes`);
+  }
+
   const imagePath = `${root}public${recipe.image}`;
   if (!recipe.image || !existsSync(imagePath)) {
     errors.push(`${label} : image introuvable (${recipe.image})`);

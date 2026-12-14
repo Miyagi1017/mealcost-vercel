@@ -6,9 +6,14 @@ const here = (file) => fileURLToPath(new URL(file, import.meta.url));
 const PAGES = {
   '/index.html': {
     path: '/',
-    title: 'MealCost — Encyclopédie culinaire mondiale',
+    title: 'MealCost — Recettes & coût par portion',
     description:
-      '32 recettes traditionnelles : histoire, ingrédients authentiques, variantes locales et coût réel par personne. Filtrez par régime, pays et budget.',
+      '32 plats du monde avec leur coût par portion, leurs ingrédients, un guide de cuisson et des minuteurs.',
+  },
+  '/minuteur.html': {
+    path: '/minuteur.html',
+    title: 'MealCost — Guide & minuteur de cuisson',
+    description: 'Minuteurs, étapes et conseils de dressage pour 32 recettes du monde.',
   },
   '/panier.html': {
     path: '/panier.html',
@@ -85,6 +90,7 @@ export default defineConfig(({ mode }) => {
       rollupOptions: {
         input: {
           main: here('./index.html'),
+          minuteur: here('./minuteur.html'),
           panier: here('./panier.html'),
           recette: here('./recette.html'),
         },

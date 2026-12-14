@@ -91,7 +91,7 @@ function renderRecipe() {
   root.innerHTML = `
     <div class="max-w-7xl w-full mx-auto px-gutter-lg lg:px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
       <nav class="flex items-center gap-2 font-body text-body-sm text-light-on-surface-variant" aria-label="Fil d'Ariane">
-        <a href="/" class="hover:text-light-primary transition-colors">Encyclopédie</a>
+        <a href="/" class="hover:text-light-primary transition-colors">Accueil</a>
         <span aria-hidden="true">/</span>
         <a href="/?pays=${recipe.countryCode}#recipes" class="hover:text-light-primary transition-colors">${recipe.country}</a>
         <span aria-hidden="true">/</span>

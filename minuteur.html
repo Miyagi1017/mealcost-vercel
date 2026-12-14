@@ -1,0 +1,399 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MealCost — Guide &amp; Minuteur de Cuisson</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    @keyframes dishMotion {
+      0%, 100% { transform: scale(1.03) translate3d(0px, 0px, 0px); }
+      50% { transform: scale(1.10) translate3d(-5px, -4px, 0px); }
+    }
+    .dish-photo-motion { animation: dishMotion 11s ease-in-out infinite; will-change: transform; }
+    @media (prefers-reduced-motion: reduce) { .dish-photo-motion { animation: none; } }
+  </style>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Persistent Kawaii Berry Sidebar -->
+    <aside class="w-full lg:w-64 lg:fixed lg:inset-y-0 lg:left-0 bg-sidebar-bg text-sidebar-text flex flex-col p-gutter-md lg:p-gutter-lg z-20 shrink-0">
+      <!-- Brand -->
+      <div class="flex items-center gap-gutter-sm pb-gutter-lg">
+        <div class="w-10 h-10 rounded-md bg-mint-accent text-light-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">eco</span>
+        </div>
+        <div>
+          <div class="font-headline text-headline-md text-light-on-primary leading-none tracking-tight">
+            meal<span class="text-mint-accent">cost</span>
+          </div>
+          <span class="font-label text-label-sm uppercase tracking-wider text-sidebar-muted" data-design-text-token="label-sm">RECETTES &amp; COÛTS</span>
+        </div>
+      </div>
+
+      <!-- Workspace Pill -->
+      <div class="hidden lg:flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-sidebar-surface border border-sidebar-border mb-gutter-lg">
+        <div class="w-8 h-8 rounded-full bg-mint-accent text-light-primary flex items-center justify-center font-headline text-title-sm shrink-0">
+          MC
+        </div>
+        <div class="min-w-0 flex-1">
+          <p class="font-title text-title-sm text-light-on-primary truncate" data-design-text-token="title-sm">Carnet de cuisine</p>
+          <p class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Coût par portion</p>
+        </div>
+        <span class="material-symbols-outlined text-title-lg text-sidebar-muted" aria-hidden="true">chevron_right</span>
+      </div>
+
+      <!-- Navigation -->
+      <div class="hidden lg:block font-label text-label-sm uppercase tracking-wider text-sidebar-muted px-gutter-sm pb-gutter-sm" data-design-text-token="label-sm">
+        MENU PRINCIPAL
+      </div>
+      <nav aria-label="Navigation principale" class="flex lg:flex-col gap-gutter-xs overflow-x-auto lg:overflow-visible">
+        <a href="/" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Accueil</span>
+        </a>
+        <a href="#timer" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded bg-sidebar-surface text-mint-accent whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">timer</span>
+          <span class="font-label text-label-lg flex-1" data-design-text-token="label-lg">Minuteur cuisson</span>
+          <span id="sidebar-active-timers-badge" role="status" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-mint-accent font-mono text-mono-sm tabular-nums">
+            <span data-design-text-token="mono-sm">0</span>
+          </span>
+        </a>
+        <a href="/panier.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_basket</span>
+          <span class="font-label text-label-lg flex-1">Liste de courses</span>
+          <span data-basket-count hidden class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-mint-accent font-mono text-mono-sm tabular-nums"></span>
+        </a>
+      </nav>
+
+      <!-- Sidebar Footer -->
+      <div class="hidden lg:block mt-auto pt-gutter-lg">
+        <div class="rounded-md bg-sidebar-surface border border-sidebar-border p-gutter-md mb-gutter-md">
+          <div class="w-8 h-8 rounded bg-light-primary-container text-mint-accent flex items-center justify-center mb-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">alarm_on</span>
+          </div>
+          <p class="font-title text-title-sm text-light-on-primary mb-gutter-xs" data-design-text-token="title-sm">Cuissons synchronisées.</p>
+          <p class="font-body text-body-sm text-sidebar-muted mb-gutter-md text-pretty" data-design-text-token="body-sm">
+            Lancez plusieurs éléments en parallèle pour tout servir chaud ensemble.
+          </p>
+          <button type="button" onclick="startAllTimers()" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-mint-accent text-light-primary font-label text-label-sm hover:bg-light-on-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">Tout lancer</span>
+            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">play_arrow</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm pt-gutter-md border-t border-sidebar-border">
+          <div class="w-8 h-8 rounded-full bg-mint-accent text-light-primary flex items-center justify-center font-title text-title-sm shrink-0">
+            C
+          </div>
+          <div class="min-w-0 flex-1">
+            <p class="font-title text-title-sm text-light-on-primary" data-design-text-token="title-sm">Camille Laurent</p>
+            <p class="font-body text-body-sm text-sidebar-muted" data-design-text-token="body-sm">32 recettes</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 lg:ml-64 flex flex-col min-w-0">
+      <!-- Contextual Detail Topbar -->
+      <header class="sticky top-0 z-10 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg lg:px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <a id="back-link" href="/" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-mint-soft transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_back</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Recette détaillée</span>
+          </a>
+          <span class="font-body text-body-sm text-light-on-surface-variant" aria-hidden="true">/</span>
+          <span class="font-title text-title-sm text-light-on-surface" id="topbar-dish-title" data-design-text-token="title-sm">Ramen Miso &amp; Œuf Mollet</span>
+        </div>
+
+        <!-- Global Timer Status Pills -->
+        <div class="flex items-center gap-gutter-sm">
+          <span id="topbar-running-pill" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">
+            <span class="w-2 h-2 rounded-full bg-light-outline" id="topbar-running-dot"></span>
+            <span id="topbar-running-label" data-design-text-token="label-sm">En attente</span>
+          </span>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-savings-green font-mono text-mono-sm tabular-nums">
+            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">schedule</span>
+            <span id="topbar-total-time" data-design-text-token="mono-sm">18 min total</span>
+          </span>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main data-api-root class="flex-1 p-gutter-lg lg:p-page-margin max-w-6xl w-full mx-auto space-y-gutter-lg">
+        <!-- Page Title + Dish Selector -->
+        <section class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div>
+            <p class="font-label text-label-sm uppercase tracking-wider text-light-primary mb-gutter-xs" data-design-text-token="label-sm">
+              GUIDE ÉTAPE PAR ÉTAPE · MINUTEUR · DRESSAGE
+            </p>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Guide de cuisson &amp; dressage
+            </h1>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs text-pretty" data-design-text-token="body-md">
+              Suivez chaque étape avec son minuteur dédié et terminez par un dressage soigné.
+            </p>
+          </div>
+
+          <!-- Dish Selector Pills -->
+          <label class="w-full md:w-80 shrink-0 font-label text-label-sm text-light-on-surface-variant">
+            Choisir un plat
+            <select id="dish-select" class="mt-gutter-xs w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2.5 font-body text-body-sm text-light-on-surface"></select>
+          </label>
+        </section>
+
+        <!-- Primary Workspace Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <!-- Left 8 cols: Main Countdown + Parallel Element Timers -->
+          <div class="lg:col-span-8 space-y-gutter-lg">
+            <!-- Focused Primary Timer Card -->
+            <section aria-label="Minuteur principal" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm mb-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span id="main-step-badge" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-mono text-mono-sm" data-design-text-token="mono-sm">
+                    Élément 1/5
+                  </span>
+                  <span id="main-heat-badge" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-amber-bg text-amber-text font-label text-label-sm" data-design-text-token="label-sm">
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">thermostat</span>
+                    <span id="main-heat-text">Feu moyen</span>
+                  </span>
+                </div>
+                <span id="main-status-pill" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">
+                  Prêt à démarrer
+                </span>
+              </div>
+
+              <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg py-gutter-sm">
+                <div class="min-w-0 flex-1">
+                  <h2 id="main-timer-title" class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                    Bouillon dashi &amp; miso
+                  </h2>
+                  <p id="main-timer-subtitle" class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs text-pretty" data-design-text-token="body-md">
+                    Frémissement doux sans ébullition pour préserver les arômes du miso blanc.
+                  </p>
+                </div>
+
+                <!-- Large Tabular Countdown -->
+                <div class="shrink-0 flex flex-col md:items-end">
+                  <div id="main-countdown-display" class="font-mono text-[56px] leading-none font-semibold tracking-tight text-light-on-surface tabular-nums">
+                    04:00
+                  </div>
+                  <span id="main-original-duration" class="font-mono text-mono-sm text-light-on-surface-variant mt-gutter-xs tabular-nums" data-design-text-token="mono-sm">
+                    Durée prévue : 04:00
+                  </span>
+                </div>
+              </div>
+
+              <!-- Progress Bar -->
+              <div class="mt-gutter-md mb-gutter-lg">
+                <div class="w-full h-3 rounded-full bg-light-surface-container-low overflow-hidden">
+                  <div id="main-progress-bar" class="h-3 rounded-full bg-savings-green transition-[width] duration-state-change" style="width: 0%"></div>
+                </div>
+              </div>
+
+              <!-- Primary Controls -->
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <button type="button" id="main-toggle-btn" onclick="toggleFocusedTimer()" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-lg" id="main-toggle-icon" aria-hidden="true">play_arrow</span>
+                    <span id="main-toggle-label" data-design-text-token="label-lg">Démarrer</span>
+                  </button>
+
+                  <button type="button" onclick="adjustFocusedTimer(60)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-mint-soft transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">add</span>
+                    <span data-design-text-token="label-sm">1 min</span>
+                  </button>
+
+                  <button type="button" onclick="adjustFocusedTimer(-30)" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-mint-soft transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">remove</span>
+                    <span data-design-text-token="label-sm">30 s</span>
+                  </button>
+
+                  <button type="button" onclick="resetFocusedTimer()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm hover:bg-mint-soft hover:text-light-on-surface transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">restart_alt</span>
+                    <span data-design-text-token="label-sm">Réinitialiser</span>
+                  </button>
+                </div>
+
+                <button type="button" onclick="completeFocusedTimer()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-mint-soft text-savings-green font-label text-label-sm hover:bg-mint-accent transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-sm" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="label-sm">Marquer terminé</span>
+                </button>
+              </div>
+            </section>
+
+            <!-- Parallel Element Timers List -->
+            <section aria-label="Minuteurs par élément" class="space-y-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                    Minuteurs par élément
+                  </h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    Cliquez sur un élément pour l’afficher en grand ou lancez-les en parallèle.
+                  </p>
+                </div>
+
+                <div class="flex items-center gap-gutter-xs">
+                  <button type="button" onclick="pauseAllTimers()" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-mint-soft transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">pause</span>
+                    <span data-design-text-token="label-sm">Tout en pause</span>
+                  </button>
+                  <button type="button" onclick="resetAllTimers()" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm hover:bg-mint-soft transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">refresh</span>
+                    <span data-design-text-token="label-sm">Tout réinitialiser</span>
+                  </button>
+                </div>
+              </div>
+
+              <div id="element-timers-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <!-- Populated by JS -->
+              </div>
+            </section>
+
+            <!-- Step-by-Step Cooking Guide -->
+            <section aria-label="Guide de préparation étape par étape" class="space-y-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                    Guide étape par étape
+                  </h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    Instructions détaillées synchronisées avec le minuteur de chaque élément.
+                  </p>
+                </div>
+                <span id="steps-progress-pill" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-savings-green font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">
+                  0/5 étapes
+                </span>
+              </div>
+
+              <div id="step-by-step-guide" class="space-y-gutter-sm">
+                <!-- Populated by JS -->
+              </div>
+            </section>
+
+            <!-- Ingredient Timer Management -->
+            <section aria-label="Gestion des minuteurs par ingrédient" class="space-y-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                    Gestion des minuteurs par ingrédient
+                  </h2>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    Ajustez la durée de cuisson de chaque ingrédient (±30 s) ou ajoutez un minuteur personnalisé.
+                  </p>
+                </div>
+                <span id="ingredients-timer-count" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">
+                  5 ingrédients
+                </span>
+              </div>
+
+              <!-- Add Custom Ingredient Timer Form -->
+              <form onsubmit="event.preventDefault(); addCustomIngredientTimer();" class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex flex-col sm:flex-row items-stretch sm:items-end gap-gutter-sm">
+                <div class="flex-1 min-w-0">
+                  <label for="custom-ing-name" class="block font-label text-label-sm text-light-on-surface-variant mb-gutter-xs">Ingrédient à surveiller</label>
+                  <input id="custom-ing-name" type="text" placeholder="Ex : Gyoza vapeur, Tofu grillé..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-body text-body-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </div>
+                <div class="w-full sm:w-28 shrink-0">
+                  <label for="custom-ing-mins" class="block font-label text-label-sm text-light-on-surface-variant mb-gutter-xs">Minutes</label>
+                  <input id="custom-ing-mins" type="number" min="1" max="120" value="3" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-mono text-mono-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </div>
+                <button type="submit" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-md bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change shrink-0 h-9">
+                  <span class="material-symbols-outlined text-title-sm" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-sm">Ajouter</span>
+                </button>
+              </form>
+
+              <div id="ingredient-timers-list" class="space-y-gutter-xs">
+                <!-- Populated by JS -->
+              </div>
+            </section>
+          </div>
+
+          <!-- Right 4 cols: Dish Preview & Chef Tip -->
+          <aside class="lg:col-span-4 space-y-gutter-lg">
+            <!-- Dish Visual Card -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+              <div class="relative h-52 overflow-hidden bg-light-surface-container-low">
+                <img id="dish-photo" alt="" class="w-full h-full object-cover dish-photo-motion">
+                <div class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/95 border border-light-outline-variant text-light-on-surface font-mono text-mono-sm tabular-nums">
+                  <span id="dish-cost-badge" data-design-text-token="mono-sm">3,10 € / portion</span>
+                </div>
+                <div class="absolute bottom-3 right-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-sidebar-bg/90 text-mint-accent font-mono text-mono-sm tabular-nums">
+                  <span class="material-symbols-outlined text-title-sm" aria-hidden="true">timer</span>
+                  <span id="dish-completed-count" data-design-text-token="mono-sm">0/5 terminés</span>
+                </div>
+              </div>
+
+              <div class="p-gutter-md space-y-gutter-md">
+                <div>
+                  <p class="font-label text-label-sm uppercase tracking-wider text-light-primary mb-gutter-xs" data-design-text-token="label-sm">
+                    ASTUCE CUISSON
+                  </p>
+                  <p id="main-chef-tip" class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                    Délayez la pâte miso hors du feu à la fin pour préserver ses probiotiques et sa douceur.
+                  </p>
+                </div>
+
+                <div class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                  <div class="min-w-0">
+                    <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Élément suivant</p>
+                    <p id="next-element-name" class="font-title text-title-sm text-light-on-surface truncate" data-design-text-token="title-sm">Œufs mollets</p>
+                  </div>
+                  <button type="button" onclick="focusNextElement()" class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-mint-soft text-light-primary font-label text-label-sm hover:bg-mint-accent transition-colors duration-state-change">
+                    <span data-design-text-token="label-sm">Suivant</span>
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dish Sequence Summary -->
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md space-y-gutter-sm">
+              <div class="flex items-center justify-between">
+                <h3 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Ordre recommandé</h3>
+                <span class="font-mono text-mono-sm text-savings-green" data-design-text-token="mono-sm">Service chaud</span>
+              </div>
+              <ol id="sequence-list" class="space-y-gutter-xs text-body-sm text-light-on-surface-variant">
+                <!-- Populated by JS -->
+              </ol>
+            </div>
+
+            <!-- Plating Advice Card -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md space-y-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">restaurant</span>
+                  <h3 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Conseils de dressage</h3>
+                </div>
+                <span id="plating-vessel-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-savings-green font-label text-label-sm" data-design-text-token="label-sm">
+                  Bol préchauffé
+                </span>
+              </div>
+
+              <ol id="plating-tips-list" class="space-y-gutter-sm text-body-sm text-light-on-surface">
+                <!-- Populated by JS -->
+              </ol>
+
+              <div class="rounded-md bg-amber-bg p-gutter-sm flex items-start gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-sm text-amber-text shrink-0 mt-0.5" aria-hidden="true">auto_awesome</span>
+                <p id="plating-finish-note" class="font-body text-body-sm text-amber-text text-pretty" data-design-text-token="body-sm">
+                  Servez aussitôt avec une paire de baguettes et une cuillère à ramen.
+                </p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script type="module" src="/src/js/minuteur.js"></script>
+</body></html>
