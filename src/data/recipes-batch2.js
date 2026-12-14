@@ -2281,10 +2281,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Cajun', 'Sans tomate, roux plus foncé.'],
     ],
     steps: [
-      ['Roux', "Faites cuire farine et huile 20 min à feu doux en remuant jusqu'à un roux brun.", 'Le roux doit être couleur chocolat, pas brûlé.'],
-      ['Légumes', 'Ajoutez oignons, céleri, poivrons et ail, faites suer 5 min.', 'Le mélange s’appelle la sainte trinité.'],
-      ['Mijoter', "Ajoutez poulet, andouille, gombo, tomates et 1,5 l d'eau. Laissez mijoter 40 min.", 'Écumez la mousse en surface.'],
-      ['Servir', 'Servez sur le riz.', 'Ajoutez de la cébette et du piment à table.'],
+      ['Roux', "Faites cuire farine et huile 20 min à feu doux en remuant jusqu'à un roux brun.", 'Le roux doit être couleur chocolat, pas brûlé.', [
+        "Versez les 80 ml d'huile dans une grande marmite à fond épais, à feu doux.",
+        "Ajoutez les 60 g de farine et fouettez pour supprimer les grumeaux.",
+        "Remuez sans vous arrêter pendant 20 min avec une cuillère en bois, en raclant tout le fond.",
+        "La couleur passe de beige à brun chocolat au lait puis noir, avec une odeur de noisette.",
+        "Attention : le roux colle et brûle la peau. S'il sent le brûlé ou montre des points noirs, recommencez.",
+      ]],
+      ['Légumes', 'Ajoutez oignons, céleri, poivrons et ail, faites suer 5 min.', 'Le mélange s’appelle la sainte trinité.', [
+        "Coupez avant le roux les 2 oignons, les 2 branches de céleri et les 2 poivrons en dés de 5 mm, et hachez les 4 gousses d'ail.",
+        "Ajoutez les oignons, le céleri et les poivrons dans le roux, en vous tenant à distance de la vapeur.",
+        "Remuez pour enrober et montez à feu moyen.",
+        "Ajoutez l'ail en dernier.",
+        "Faites suer 5 min : les légumes deviennent souples et brillants.",
+      ]],
+      ['Mijoter', "Ajoutez poulet, andouille, gombo, tomates et 1,5 l d'eau. Laissez mijoter 40 min.", 'Écumez la mousse en surface.', [
+        "Coupez les 800 g de poulet en morceaux de 4 cm et les 300 g d'andouille en rondelles de 1 cm, puis les 300 g de gombo en rondelles et les 300 g de tomates en dés.",
+        "Versez 1,5 l d'eau chaude peu à peu en fouettant pour dissoudre le roux.",
+        "Ajoutez poulet, andouille, gombo et tomates, puis salez peu.",
+        "Portez à frémissement et laissez mijoter 40 min à feu doux, en écumant et en remuant le fond.",
+        "Le gumbo nappe la cuillère et le poulet n'est plus rose (74 °C à cœur).",
+      ]],
+      ['Servir', 'Servez sur le riz.', 'Ajoutez de la cébette et du piment à table.', [
+        "Rincez les 300 g de riz.",
+        "Cuisez-le avec l'eau indiquée sur le paquet, couvert, 12 min à feu doux.",
+        "Aérez-le à la fourchette.",
+        "Goûtez le gumbo et ajustez sel et poivre.",
+        "Mettez un dôme de riz dans chaque bol et versez le gumbo autour.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2325,10 +2349,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Québec', 'Sauce barbecue et cheddar en grains.'],
     ],
     steps: [
-      ['Frites', 'Coupez et rincez les pommes de terre, faites une première friture 6 min à 150 °C.', 'Séchez-les soigneusement.'],
-      ['Sauce', 'Faites un roux avec beurre et farine, ajoutez bouillon, ketchup et vinaigre, laissez épaissir 5 min.', 'La sauce doit être lisse.'],
-      ['Deuxième friture', 'Faites frire 3 min à 180 °C.', 'Les frites doivent être dorées.'],
-      ['Dresser', 'Disposez frites et fromage, nappez de sauce chaude.', 'Servez aussitôt, la sauce doit faire fondre le fromage.'],
+      ['Frites', 'Coupez et rincez les pommes de terre, faites une première friture 6 min à 150 °C.', 'Séchez-les soigneusement.', [
+        "Coupez les 1000 g de pommes de terre en bâtonnets de 1 cm de côté.",
+        "Rincez à l'eau froide jusqu'à ce qu'elle soit claire, puis séchez très soigneusement.",
+        "Chauffez les 1000 ml d'huile à 150 °C dans une grande casserole remplie au tiers au maximum.",
+        "Faites frire 6 min par petites quantités : tendres mais pâles.",
+        "Égouttez et étalez sur un plateau.",
+      ]],
+      ['Sauce', 'Faites un roux avec beurre et farine, ajoutez bouillon, ketchup et vinaigre, laissez épaissir 5 min.', 'La sauce doit être lisse.', [
+        "Faites fondre les 40 g de beurre dans une casserole à feu doux.",
+        "Ajoutez les 40 g de farine et remuez 1 à 2 min, jusqu'à une couleur blonde.",
+        "Versez les 400 ml de bouillon peu à peu en fouettant.",
+        "Ajoutez les 30 g de ketchup et les 10 ml de vinaigre.",
+        "Laissez épaissir 5 min à feu doux : lisse, elle nappe la cuillère. Gardez au chaud.",
+      ]],
+      ['Deuxième friture', 'Faites frire 3 min à 180 °C.', 'Les frites doivent être dorées.', [
+        "Montez l'huile à 180 °C et vérifiez au thermomètre.",
+        "Replongez les frites par petites quantités, loin de vous.",
+        "Faites frire 3 min.",
+        "Retirez quand elles sont dorées et croustillantes.",
+        "Égouttez sur papier absorbant et salez. Ne laissez jamais l'huile sans surveillance.",
+      ]],
+      ['Dresser', 'Disposez frites et fromage, nappez de sauce chaude.', 'Servez aussitôt, la sauce doit faire fondre le fromage.', [
+        "Sortez les 300 g de fromage en grains à l'avance pour qu'il soit à température ambiante, sans dépasser une heure.",
+        "Répartissez la moitié des frites dans 4 assiettes creuses.",
+        "Ajoutez du fromage, puis le reste des frites et du fromage.",
+        "Vérifiez que la sauce est bien chaude et nappez.",
+        "Servez dans la minute : le fromage ramollit sans disparaître.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2371,10 +2419,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Tasmanie', 'Agneau et une pointe de romarin.'],
     ],
     steps: [
-      ['Pâte', "Sabléz farine et beurre, ajoutez 80 ml d'eau froide, formez deux pâtons et réservez 30 min.", 'Ne travaillez pas trop la pâte.'],
-      ['Farce', 'Faites revenir oignons, carottes et bœuf 10 min, ajoutez concentré, Worcestershire, thym et bouillon, laissez réduire 15 min.', 'La farce doit être presque sèche.'],
-      ['Montage', 'Garnissez un moule de pâte, ajoutez la farce, couvrez et soudez.', 'Pincez bien les bords.'],
-      ['Cuire', "Dorez à l'œuf et cuisez 35 min à 190 °C.", 'Laissez tiédir avant de démouler.'],
+      ['Pâte', "Sabléz farine et beurre, ajoutez 80 ml d'eau froide, formez deux pâtons et réservez 30 min.", 'Ne travaillez pas trop la pâte.', [
+        "Mettez les 350 g de farine et une pincée de sel dans un saladier avec les 150 g de beurre froid en dés.",
+        "Sablez du bout des doigts jusqu'à une texture sableuse.",
+        "Ajoutez 80 ml d'eau froide et rassemblez sans pétrir.",
+        "Formez deux pâtons, l'un plus gros pour le fond.",
+        "Filmez et réservez 30 min au frais.",
+      ]],
+      ['Farce', 'Faites revenir oignons, carottes et bœuf 10 min, ajoutez concentré, Worcestershire, thym et bouillon, laissez réduire 15 min.', 'La farce doit être presque sèche.', [
+        "Coupez les 2 oignons et les 2 carottes en dés de 5 mm.",
+        "Faites revenir avec les 700 g de bœuf à feu moyen 10 min, en émiettant, jusqu'à disparition du rose.",
+        "Ajoutez les 50 g de concentré, les 20 ml de Worcestershire, les 5 g de thym et les 300 ml de bouillon.",
+        "Laissez réduire 15 min à feu doux : la farce est presque sèche.",
+        "Étalez-la sur un plat pour qu'elle refroidisse avant le montage.",
+      ]],
+      ['Montage', 'Garnissez un moule de pâte, ajoutez la farce, couvrez et soudez.', 'Pincez bien les bords.', [
+        "Étalez le gros pâton à 3 mm et foncez le moule beurré en laissant dépasser 1 cm.",
+        "Versez la farce froide et tassez.",
+        "Étalez le second pâton et posez-le dessus.",
+        "Humidifiez les bords, pincez-les bien pour souder et coupez l'excédent.",
+        "Faites deux entailles au centre pour la vapeur ; comptez 10 min de montage.",
+      ]],
+      ['Cuire', "Dorez à l'œuf et cuisez 35 min à 190 °C.", 'Laissez tiédir avant de démouler.', [
+        "Préchauffez le four à 190 °C.",
+        "Battez l'œuf et badigeonnez le dessus.",
+        "Enfournez 35 min, moule posé sur une plaque.",
+        "La croûte est dorée et ferme, le jus bouillonne aux entailles.",
+        "Sortez avec des gants et laissez tiédir 10 min avant de démouler.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2416,10 +2488,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Australie', 'Fraises et fruits rouges uniquement.'],
     ],
     steps: [
-      ['Meringue', 'Montez les blancs en neige, ajoutez le sucre en trois fois, puis la fécule et le vinaigre.', 'Les blancs doivent former un bec d’oiseau.'],
-      ['Cuire', 'Étalez sur une plaque et cuisez 1 h 15 à 120 °C, puis laissez refroidir dans le four.', 'Ne ouvrez pas le four pendant la cuisson.'],
-      ['Crème', 'Montez la crème avec le sucre glace.', 'La crème doit être ferme mais lisse.'],
-      ['Dresser', 'Garnissez de crème et de fruits.', 'Ajoutez les fruits au dernier moment.'],
+      ['Meringue', 'Montez les blancs en neige, ajoutez le sucre en trois fois, puis la fécule et le vinaigre.', 'Les blancs doivent former un bec d’oiseau.', [
+        "Vérifiez que le saladier est parfaitement propre et sec, sans trace de gras.",
+        "Fouettez les 6 blancs à vitesse moyenne jusqu'à une mousse ferme.",
+        "Ajoutez les 300 g de sucre en trois fois en fouettant bien entre chaque.",
+        "Incorporez les 20 g de fécule et les 10 ml de vinaigre ; comptez environ 8 min en tout.",
+        "La meringue est brillante, lisse et forme un bec qui tient.",
+      ]],
+      ['Cuire', 'Étalez sur une plaque et cuisez 1 h 15 à 120 °C, puis laissez refroidir dans le four.', 'Ne ouvrez pas le four pendant la cuisson.', [
+        "Préchauffez le four à 120 °C et dessinez un cercle d'environ 22 cm sur du papier cuisson.",
+        "Étalez la meringue dedans en creusant légèrement le centre.",
+        "Enfournez 1 h 15 (75 min) sans ouvrir la porte.",
+        "La coque est sèche, crème pâle, et sonne légèrement creux.",
+        "Éteignez le four et laissez 30 min minimum dedans, porte fermée.",
+      ]],
+      ['Crème', 'Montez la crème avec le sucre glace.', 'La crème doit être ferme mais lisse.', [
+        "Placez les 400 ml de crème entière, le bol et le fouet au froid avant de commencer.",
+        "Versez la crème dans le bol froid et fouettez à vitesse moyenne.",
+        "Ajoutez les 30 g de sucre glace.",
+        "Fouettez environ 5 min jusqu'à des pics souples et lisses.",
+        "Arrêtez avant qu'elle ne devienne granuleuse, puis gardez au frais.",
+      ]],
+      ['Dresser', 'Garnissez de crème et de fruits.', 'Ajoutez les fruits au dernier moment.', [
+        "Équeutez les 300 g de fraises et coupez-les en quartiers.",
+        "Pelez les 2 kiwis et coupez-les en rondelles de 5 mm.",
+        "Ouvrez les 2 fruits de la passion et prélevez la pulpe.",
+        "Posez la meringue sur le plat et étalez la crème au creux.",
+        "Disposez les fruits (5 min) et servez sans attendre.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2463,10 +2559,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Végétarienne', 'Champignons à la place du porc.'],
     ],
     steps: [
-      ['Blanchir le tofu', "Coupez le tofu en cubes et blanchissez-le 2 min dans l'eau salée.", 'Le blanchiment raffermit le tofu.'],
-      ['Sauce', 'Faites revenir porc, ail, gingembre et doubanjiang 4 min.', 'Le doubanjiang doit fondre dans l’huile.'],
-      ['Mijoter', "Ajoutez 200 ml d'eau, le soja et le tofu, laissez frémir 5 min. Liez à la fécule.", 'Remuez la poêle plutôt que le tofu.'],
-      ['Finir', 'Parsemez de poivre du Sichuan grillé et de cébette, servez avec le riz.', 'Grillez le poivre à sec avant de le moudre.'],
+      ['Blanchir le tofu', "Coupez le tofu en cubes et blanchissez-le 2 min dans l'eau salée.", 'Le blanchiment raffermit le tofu.', [
+        "Égouttez les 500 g de tofu soyeux et coupez-le délicatement en cubes de 2 cm.",
+        "Portez une casserole d'eau salée à frémissement.",
+        "Glissez les cubes avec une écumoire.",
+        "Laissez 2 min sans remuer, sans ébullition.",
+        "Retirez-les et égouttez : ils sont un peu plus fermes.",
+      ]],
+      ['Sauce', 'Faites revenir porc, ail, gingembre et doubanjiang 4 min.', 'Le doubanjiang doit fondre dans l’huile.', [
+        "Hachez finement les 3 gousses d'ail et les 15 g de gingembre.",
+        "Chauffez les 40 ml d'huile à feu moyen dans un wok.",
+        "Ajoutez les 150 g de porc et émiettez-le.",
+        "Quand il perd son rose, ajoutez ail, gingembre et les 30 g de doubanjiang.",
+        "Comptez 4 min au total : l'huile devient rouge et parfumée.",
+      ]],
+      ['Mijoter', "Ajoutez 200 ml d'eau, le soja et le tofu, laissez frémir 5 min. Liez à la fécule.", 'Remuez la poêle plutôt que le tofu.', [
+        "Versez 200 ml d'eau et les 20 ml de soja, puis portez à frémissement.",
+        "Glissez le tofu et laissez 5 min à feu doux, en remuant la poêle.",
+        "Délayez les 10 g de fécule dans un peu d'eau froide.",
+        "Versez en deux fois en poussant doucement avec le dos d'une spatule.",
+        "La sauce nappe et brille.",
+      ]],
+      ['Finir', 'Parsemez de poivre du Sichuan grillé et de cébette, servez avec le riz.', 'Grillez le poivre à sec avant de le moudre.', [
+        "Lancez les 300 g de riz avant le mapo : cuisez 12 min à feu doux, couvert, avec l'eau du paquet.",
+        "Grillez les 4 g de poivre du Sichuan à sec, 1 à 2 min à feu doux, jusqu'à ce qu'il embaume.",
+        "Écrasez-le au mortier.",
+        "Ciselez les 2 cébettes en rondelles de 3 mm.",
+        "Parsemez poivre et cébette et servez avec le riz.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2510,10 +2630,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Sichuan', 'Plus de piment et de poivre du Sichuan.'],
     ],
     steps: [
-      ['Blanchir le bœuf', 'Blanchissez le bœuf 5 min, rincez et réservez.', 'Le blanchiment retire les impuretés.'],
-      ['Bouillon', "Faites revenir oignons, gingembre, ail et doubanjiang, ajoutez bœuf, soja, anis étoilé, sucre et 2 l d'eau. Mijotez 2 h.", 'Le bouillon doit réduire sans être salé.'],
-      ['Nouilles', 'Cuisez les nouilles et le bok choy 3 min.', 'Gardez les nouilles fermes.'],
-      ['Dresser', 'Servez bouillon, nouilles, bœuf, cébette.', 'Ajoutez les nouilles au dernier moment.'],
+      ['Blanchir le bœuf', 'Blanchissez le bœuf 5 min, rincez et réservez.', 'Le blanchiment retire les impuretés.', [
+        "Coupez les 1000 g de jarret en cubes de 4 cm.",
+        "Portez une grande casserole d'eau à ébullition.",
+        "Plongez-y le bœuf et comptez 5 min.",
+        "Égouttez-le et rincez l'écume à l'eau chaude.",
+        "Lavez la casserole, l'évier et vos mains.",
+      ]],
+      ['Bouillon', "Faites revenir oignons, gingembre, ail et doubanjiang, ajoutez bœuf, soja, anis étoilé, sucre et 2 l d'eau. Mijotez 2 h.", 'Le bouillon doit réduire sans être salé.', [
+        "Coupez les 2 oignons en quartiers, tranchez les 30 g de gingembre en lamelles de 3 mm et écrasez les 5 gousses d'ail.",
+        "Faites-les revenir dans un filet d'huile à feu moyen avec les 30 g de doubanjiang jusqu'à ce que le parfum monte.",
+        "Ajoutez le bœuf, les 80 ml de soja, les 3 anis étoilés, les 20 g de sucre et 2 l d'eau.",
+        "Portez à ébullition, écumez, couvrez à demi.",
+        "Mijotez 2 h (120 min) à feu doux : la viande est fondante.",
+      ]],
+      ['Nouilles', 'Cuisez les nouilles et le bok choy 3 min.', 'Gardez les nouilles fermes.', [
+        "Coupez les 300 g de bok choy en deux et rincez-les bien.",
+        "Portez une grande casserole d'eau à ébullition.",
+        "Plongez les 400 g de nouilles et remuez pour les séparer.",
+        "Ajoutez le bok choy et cuisez 3 min.",
+        "Les nouilles sont fermes, le bok choy vert vif ; égouttez.",
+      ]],
+      ['Dresser', 'Servez bouillon, nouilles, bœuf, cébette.', 'Ajoutez les nouilles au dernier moment.', [
+        "Ciselez les 2 cébettes.",
+        "Goûtez le bouillon et ajustez avec un peu d'eau s'il est trop salé.",
+        "Répartissez nouilles et bok choy dans de grands bols chauds.",
+        "Ajoutez la viande et versez le bouillon brûlant à la louche, en le filtrant de l'anis.",
+        "Parsemez de cébette et servez aussitôt.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2556,10 +2700,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Batangas', 'Porc et vinaigre plus fort.'],
     ],
     steps: [
-      ['Mariner', "Mélangez poulet, soja, ail écrasé, laurier et poivre. Repos 30 min.", 'Le vinaigre s’ajoute après la marinade.'],
-      ['Mijoter', "Ajoutez le vinaigre et 100 ml d'eau, faites frémir 25 min.", 'Ne remuez pas avant que le vinaigre ait bouilli.'],
-      ['Dorer', "Retirez le poulet, faites-le dorer à l'huile 5 min, faites réduire la sauce avec le sucre.", 'La sauce doit devenir sirupeuse.'],
-      ['Servir', 'Servez avec le riz et les pommes de terre cuites.', 'Arrosez de sauce au moment de servir.'],
+      ['Mariner', "Mélangez poulet, soja, ail écrasé, laurier et poivre. Repos 30 min.", 'Le vinaigre s’ajoute après la marinade.', [
+        "Coupez les 1000 g de poulet en morceaux, sur une planche réservée à la viande.",
+        "Écrasez les 8 gousses d'ail avec le plat du couteau.",
+        "Dans une marmite, mélangez le poulet avec les 60 ml de soja, l'ail, les 3 feuilles de laurier et les 5 g de poivre.",
+        "Couvrez et laissez 30 min au réfrigérateur.",
+        "Lavez mains et ustensiles après la volaille crue.",
+      ]],
+      ['Mijoter', "Ajoutez le vinaigre et 100 ml d'eau, faites frémir 25 min.", 'Ne remuez pas avant que le vinaigre ait bouilli.', [
+        "Versez les 100 ml de vinaigre de coco et 100 ml d'eau.",
+        "Portez à frémissement sans remuer.",
+        "Couvrez à demi et laissez frémir 25 min, en retournant les morceaux après la première ébullition.",
+        "Le poulet est cuit quand le jus est clair et le cœur sans rose (74 °C).",
+      ]],
+      ['Dorer', "Retirez le poulet, faites-le dorer à l'huile 5 min, faites réduire la sauce avec le sucre.", 'La sauce doit devenir sirupeuse.', [
+        "Sortez le poulet et épongez-le.",
+        "Chauffez les 30 ml d'huile à feu moyen et dorez-le 5 min en le retournant ; attention aux projections.",
+        "Pendant ce temps, retirez le laurier et ajoutez les 10 g de sucre à la sauce.",
+        "Faites réduire 5 min à feu doux, jusqu'à une texture sirupeuse.",
+        "Remettez le poulet pour l'enrober.",
+      ]],
+      ['Servir', 'Servez avec le riz et les pommes de terre cuites.', 'Arrosez de sauce au moment de servir.', [
+        "Coupez les 300 g de pommes de terre en dés de 3 cm et cuisez-les dans l'eau salée, environ 15 min, jusqu'à tendreté.",
+        "Rincez les 300 g de riz.",
+        "Cuisez-le couvert, 12 min à feu doux, avec l'eau indiquée sur le paquet.",
+        "Répartissez riz, pommes de terre et poulet.",
+        "Arrosez de sauce au moment de servir.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2603,10 +2770,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Malacca', 'Sambal plus sucrée, avec poulet frit.'],
     ],
     steps: [
-      ['Riz coco', 'Cuisez le riz avec le lait de coco, le pandan et 500 ml d’eau.', 'Le riz doit être parfumé et non collant.'],
-      ['Sambal', 'Mixez piment, échalotes, ail et tamarin, faites revenir 8 min.', 'La sambal doit être rouge foncé.'],
-      ['Garnitures', 'Faites griller arachides et anchois 3 min, cuisez les œufs 8 min.', 'Les anchois doivent être croustillants.'],
-      ['Dresser', 'Servez riz, sambal, œuf, arachides, anchois et concombre.', 'Disposez chaque garniture autour du riz.'],
+      ['Riz coco', 'Cuisez le riz avec le lait de coco, le pandan et 500 ml d’eau.', 'Le riz doit être parfumé et non collant.', [
+        "Rincez les 400 g de riz jusqu'à ce que l'eau soit presque claire.",
+        "Nouez la feuille de pandan.",
+        "Mettez riz, 200 ml de lait de coco, pandan, 500 ml d'eau et du sel dans la casserole.",
+        "Portez à frémissement en remuant une fois.",
+        "Couvrez et cuisez 15 min à feu doux sans soulever le couvercle, puis retirez la feuille.",
+      ]],
+      ['Sambal', 'Mixez piment, échalotes, ail et tamarin, faites revenir 8 min.', 'La sambal doit être rouge foncé.', [
+        "Faites tremper les 20 g de tamarin dans un peu d'eau chaude et filtrez le jus.",
+        "Épluchez les 4 échalotes et les 3 gousses d'ail, et équeutez les 3 piments sans toucher vos yeux.",
+        "Mixez-les avec le jus de tamarin jusqu'à une pâte.",
+        "Faites revenir dans un peu d'huile 8 min à feu moyen en remuant.",
+        "La sambal est rouge foncé et l'huile remonte ; salez au goût.",
+      ]],
+      ['Garnitures', 'Faites griller arachides et anchois 3 min, cuisez les œufs 8 min.', 'Les anchois doivent être croustillants.', [
+        "Portez de l'eau à ébullition, ajoutez les 4 œufs à la cuillère et cuisez 8 min.",
+        "Refroidissez-les à l'eau froide et écalez-les.",
+        "Rincez les 50 g d'anchois et séchez-les bien.",
+        "Faites griller les 100 g d'arachides et les anchois 3 min à feu moyen en remuant.",
+        "Les arachides sont dorées et les anchois croustillants.",
+      ]],
+      ['Dresser', 'Servez riz, sambal, œuf, arachides, anchois et concombre.', 'Disposez chaque garniture autour du riz.', [
+        "Coupez le concombre en rondelles de 5 mm.",
+        "Moulez le riz dans un bol et retournez-le au centre de l'assiette.",
+        "Coupez les œufs en deux.",
+        "Disposez sambal, œuf, arachides, anchois et concombre autour du riz.",
+        "Servez aussitôt, sambal à part pour les palais sensibles.",
+      ]],
     ],
     cuisson: {
       etapes: [
