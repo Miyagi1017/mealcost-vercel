@@ -163,7 +163,7 @@ const RAW_RECIPES = [
     name: 'Ramen Miso & Œuf Mollet',
     countryCode: 'JP',
     region: 'Sapporo, Hokkaidō',
-    image: '/images/recipes/ramen-miso-oeuf-mollet.jpg',
+    image: 'https://images.unsplash.com/photo-1591814468924-caf88d1232e1?w=1000&q=75&fit=max&auto=format',
     description: 'Bouillon miso blanc, nouilles udon, œuf mariné, cébette et nori.',
     history:
       "Le ramen arrive au Japon avec les immigrants chinois à la fin du XIXe siècle. Le miso ramen naît à Sapporo dans les années 1950, quand le chef Morito Omiya ajoute du miso au bouillon. Il devient l'un des trois grands styles de ramen avec le shoyu et le shio.",

@@ -292,7 +292,7 @@ const init = async () => {
     ? `<p class="font-body text-[11px] text-light-on-surface-variant">
         Photo : <a href="${credit.descriptionUrl}" target="_blank" rel="noopener noreferrer" class="underline decoration-light-outline-variant hover:text-light-primary">${escapeHtml(credit.artist || 'Wikimedia Commons')}</a>
         · <a href="${credit.licenseUrl}" target="_blank" rel="noopener noreferrer" class="underline decoration-light-outline-variant hover:text-light-primary">${escapeHtml(credit.license)}</a>
-        · Wikimedia Commons
+        · ${/unsplash/i.test(credit.license) ? 'Unsplash' : 'Wikimedia Commons'}
       </p>`
     : '';
 

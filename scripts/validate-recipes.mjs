@@ -90,7 +90,7 @@ for (const recipe of RECIPES) {
   }
 
   const imagePath = `${root}public${recipe.image}`;
-  if (!recipe.image || (!/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(recipe.image) && !existsSync(imagePath))) {
+  if (!recipe.image || (!/^https:\/\/((upload|thumb)\.wikimedia\.org|images\.unsplash\.com)\//.test(recipe.image) && !existsSync(imagePath))) {
     errors.push(`${label} : image introuvable (${recipe.image})`);
   }
   if (!creditSlugs.has(recipe.slug)) {

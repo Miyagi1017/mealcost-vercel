@@ -1,13 +1,17 @@
-// Ajoute les recettes de l'API aux 3 plats déjà écrits dans minuteur.html.
+// Remplit la page avec les recettes de l'API : mêmes prix, temps et étapes que les fiches.
 /* global DISHES, selectDish */
-import { ADDED, BUILT_IN } from './api.js';
+import { BUILT_IN, RECIPES } from './api.js';
 import { formatEuro, formatTime } from './format.js';
 import { cookingSteps } from './minuteurs.js';
 
-for (const recipe of ADDED) {
+const ADDED = RECIPES.filter((recipe) => !BUILT_IN[recipe.slug]);
+
+for (const recipe of RECIPES) {
   const [vessel, steps, finishNote] = recipe.cuisson.dressage;
-  DISHES[recipe.slug] = {
-    id: recipe.slug,
+  const key = BUILT_IN[recipe.slug] ?? recipe.slug;
+  DISHES[key] = {
+    id: key,
+    slug: recipe.slug,
     title: recipe.name,
     photo: recipe.image,
     cost: `${formatEuro(recipe.costPerServing)} / portion`,
@@ -36,4 +40,4 @@ more.addEventListener('change', () => selectDish(more.value));
 
 const requested = new URLSearchParams(window.location.search).get('recette');
 const id = BUILT_IN[requested] ?? requested;
-if (id && Object.hasOwn(DISHES, id)) selectDish(id);
+selectDish(id && Object.hasOwn(DISHES, id) ? id : 'ramen');

@@ -71,19 +71,19 @@ const RULES = [
     'pantry',
     /\b(lait de coco|bouillon|dashi|concentre de tomate|tomates? concassees?|huile|vinaigre|farine|riz|nouilles?|pates?|rigatoni|semoule|sucre|miel|nori|algue|tofu|kimchi|farofa|tapioca|fecule|levure|bicarbonate|vanille|chocolat|cacao|confiture|conserve|noix|amandes?|pignons?|cacahuetes?|raisins? secs?|dattes?|pruneaux?|abricots? secs?|sesame|mirin|miso|tahini|pois chiches|haricots? (blancs?|noirs?|rouges?)|lentilles?)\b/,
   ],
-  ['dairy', /\b(lait|beurre|creme|fromage|parmesan|mozzarella|feta|yaourt|yogourt|oeufs?|pecorino|ricotta|mascarpone|ghee|kefalotyri|gruyere)\b/],
+  ['dairy', /\b(lait|beurre|creme|fromage|parmesan|mozzarella|feta|yaourt|yogourt|oeufs?|pecorino|ricotta|mascarpone|ghee|kajmak|kefalotyri|gruyere)\b/],
   [
     'fish',
-    /\b(poissons?|cabillaud|saumon|crevettes?|thon|anchois|morue|maquereau|sardines?|calmar|poulpe|fruits? de mer|truite|dorade|sole|merlan|colin|haddock|rouget|crabe|homard|langoustine|moules?|huitre|palourde|corvina|bonite)\b/,
+    /\b(poissons?|cabillaud|saumon|crevettes?|thon|anchois|morue|maquereau|sardines?|calmar|calamars?|encre de seiche|poulpe|fruits? de mer|truite|dorade|sole|merlan|colin|haddock|rouget|crabe|homard|langoustine|moules?|huitre|palourde|corvina|bonite)\b/,
   ],
   [
     'meat',
-    /\b(boeuf|porc|poulet|agneau|veau|canard|dinde|lapin|lardons?|lard|jambon|saucisses?|merguez|chorizo|bacon|viande|steak|cote|epaule|gigot|cuisses?|poitrine|foie|gesiers?|saucisson|mortadelle|pepperoni|echine|bavette|paleron|joue|os de boeuf)\b/,
+    /\b(boeuf|porc|poulet|agneau|veau|canard|dinde|lapin|lardons?|lard|andouille|jambon|saucisses?|merguez|chorizo|bacon|viande|steak|cote|epaule|gigot|cuisses?|poitrine|foie|gesiers?|saucisson|mortadelle|pepperoni|echine|bavette|paleron|joue|os de boeuf)\b/,
   ],
   ['bakery', /\b(pain|baguette|brioche|tortillas?|pita|naan|bagel|buns?|injera)\b/],
   [
     'produce',
-    /\b(cresson|carottes?|oignons?|ail|champignons?|aubergines?|courgettes?|poivrons?|piments?|tomates?|pommes? de terre|patates? douces?|chou|salade|laitue|epinards?|citrons?|citron vert|avocats?|concombres?|poireaux?|haricots? verts?|petits pois|mais|gingembre|echalotes?|celeri|fenouil|brocoli|chou fleur|navets?|betterave|potiron|courge|olives?|capres?|cornichons?|oseille|menthe|persil|coriandre|basilic|thym|romarin|laurier|aneth|ciboulette|cebettes?|pak choi|pousses? de soja|bananes?|mangue|ananas|oranges?|pommes?|poires?|fraises?|crudites|herbes?|bouquet garni)\b/,
+    /\b(cresson|radis|betteraves?|panais|gombo|bok choy|plantain|kiwi|fruit de la passion|citronnelle|galanga|combava|carottes?|oignons?|ail|champignons?|aubergines?|courgettes?|poivrons?|piments?|tomates?|pommes? de terre|patates? douces?|chou|salade|laitue|epinards?|citrons?|citron vert|avocats?|concombres?|poireaux?|haricots? verts?|petits pois|mais|gingembre|echalotes?|celeri|fenouil|brocoli|chou fleur|navets?|betterave|potiron|courge|olives?|capres?|cornichons?|oseille|menthe|persil|coriandre|basilic|thym|romarin|laurier|aneth|ciboulette|cebettes?|pak choi|pousses? de soja|bananes?|mangue|ananas|oranges?|pommes?|poires?|fraises?|crudites|herbes?|bouquet garni)\b/,
   ],
 ];
 

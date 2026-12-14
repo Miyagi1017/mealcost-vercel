@@ -13,7 +13,7 @@ const loadCatalogue = async () => {
   }
 };
 
-// Plats déjà présents dans les pages, avec leurs propres textes et prix.
+// Plats qui ont un bouton dans minuteur.html, avec l'identifiant de ce bouton.
 export const BUILT_IN = {
   'ramen-miso-oeuf-mollet': 'ramen',
   'pates-pesto-pignons': 'pesto',
@@ -22,11 +22,4 @@ export const BUILT_IN = {
 
 const { recipes, stores } = await loadCatalogue();
 
-export const ADDED = recipes
-  .filter((recipe) => !BUILT_IN[recipe.slug])
-  .sort((a, b) => a.name.localeCompare(b.name, 'fr'));
-
-export const bestPrice = (ingredient) =>
-  stores
-    .map((store) => ({ store: store.name, price: ingredient.prices[store.id] }))
-    .reduce((best, item) => (item.price < best.price ? item : best));
+export const RECIPES = [...recipes].sort((a, b) => a.name.localeCompare(b.name, 'fr'));

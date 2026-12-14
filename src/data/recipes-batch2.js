@@ -705,7 +705,7 @@ export const RAW_RECIPES_BATCH2 = [
     name: 'Sarmale',
     countryCode: 'RO',
     region: 'Transylvanie',
-    image: '/images/recipes/sarmale.jpg',
+    image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sarmale_din_zona_Apuseni.jpg/960px-Sarmale_din_zona_Apuseni.jpg',
     description: 'Chou farci au porc et au riz, mijoté, servi avec polenta et crème.',
     history:
       "Les sarmale sont des feuilles de chou farcies de viande et de riz, mijotées longuement dans une sauce tomate. Elles seraient arrivées en Roumanie par l'Empire ottoman, où l'on roulait déjà des feuilles de vigne. Chaque région a sa version, au porc en Transylvanie, à l'agneau en Moldavie. On les sert avec de la mămăligă, la polenta roumaine.",
@@ -3312,7 +3312,7 @@ export const RAW_RECIPES_BATCH2 = [
     name: 'Khachapuri Adjaruli',
     countryCode: 'GE',
     region: 'Adjarie',
-    image: '/images/recipes/khachapuri.jpg',
+    image: 'https://images.unsplash.com/photo-1790498943034-4bc40b444032?w=1000&q=75&fit=max&auto=format',
     description: 'Pain en forme de bateau, fromage fondu, œuf et beurre.',
     history:
       "Le khachapuri est la spécialité fromagère de Géorgie, déclinée en plusieurs formes selon les régions. Celui d'Adjarie, en forme de bateau, est garni de fromage, d'un œuf et de beurre. La légende y voit un hommage aux bateaux des marins de la mer Noire. On le sert brûlant, en mélangeant l'œuf et le fromage à table.",

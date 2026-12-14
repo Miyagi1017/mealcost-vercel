@@ -1,5 +1,6 @@
 import { fileURLToPath } from 'node:url';
 import { defineConfig, loadEnv } from 'vite';
+import { RECIPES } from './src/data/recipes.js';
 
 const here = (file) => fileURLToPath(new URL(file, import.meta.url));
 
@@ -46,6 +47,19 @@ function siteMetaPlugin(env) {
 
   return {
     name: 'mealcost-site-meta',
+    generateBundle() {
+      const paths = ['/', '/minuteur.html', ...RECIPES.map(({ slug }) => `/recette.html?recette=${slug}`)];
+      this.emitFile({
+        type: 'asset',
+        fileName: 'sitemap.xml',
+        source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((path) => `  <url><loc>${escapeHtml(siteUrl + path)}</loc></url>`).join('\n')}\n</urlset>\n`,
+      });
+      this.emitFile({
+        type: 'asset',
+        fileName: 'robots.txt',
+        source: indexable ? `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n` : 'User-agent: *\nDisallow: /\n',
+      });
+    },
     transformIndexHtml(html, ctx) {
       const page = PAGES[ctx.path] ?? PAGES['/index.html'];
       const canonical = `${siteUrl}${page.path}`;

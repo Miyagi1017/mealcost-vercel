@@ -116,88 +116,7 @@
           </div>
           <p id="favorites-empty" hidden class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg font-body text-body-md text-light-on-surface-variant">Aucun favori pour l’instant. Touchez le cœur d’un plat pour le retrouver ici.</p>
           <p id="favorites-status" class="sr-only" aria-live="polite"></p>
-          <div id="dish-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
-            <!-- Recipe 1 -->
-            <div role="link" tabindex="0" id="dish-card-0" onclick="location.href=&#39;/recette.html?recette=ramen-miso-oeuf-mollet&#39;" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();this.click()}" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="dish-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green cursor-pointer transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
-              <div class="relative h-44 overflow-hidden bg-sidebar-bg">
-                <img src="/images/ramen-miso.jpg" alt="Ramen Miso et Œuf Mollet" class="dish-photo-motion w-full h-full object-cover">
-                <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Japon · 35 min</span>
-                <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-sidebar-bg text-mint-accent font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">4 portions</span>
-              </div>
-              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
-                <div class="flex flex-col gap-gutter-xs">
-                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Ramen Miso &amp; Œuf Mollet</h3>
-                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                    Bouillon miso blanc, nouilles udon, œuf mariné, cébette et huile de sésame.
-                  </p>
-                </div>
-                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-baseline justify-between">
-                  <div>
-                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Coût total</span>
-                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">12,40 €</span>
-                  </div>
-                  <div class="text-right">
-                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Par portion</span>
-                    <span class="font-headline text-headline-md text-savings-green tabular-nums" data-design-text-token="headline-md">3,10 €</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Recipe 2 -->
-            <div role="link" tabindex="0" id="dish-card-1" onclick="location.href=&#39;/recette.html?recette=pates-pesto-pignons&#39;" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();this.click()}" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="dish-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green cursor-pointer transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
-              <div class="relative h-44 overflow-hidden bg-sidebar-bg">
-                <img src="/images/pates-pesto.jpg" alt="Pâtes au Pesto et Pignons" class="dish-photo-motion w-full h-full object-cover" style="animation-delay: -3.5s;">
-                <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Italie · 20 min</span>
-                <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-sidebar-bg text-mint-accent font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">2 portions</span>
-              </div>
-              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
-                <div class="flex flex-col gap-gutter-xs">
-                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pâtes au Pesto &amp; Pignons</h3>
-                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                    Rigatoni al dente, basilic frais mixé, parmesan affiné, ail et pignons grillés.
-                  </p>
-                </div>
-                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-baseline justify-between">
-                  <div>
-                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Coût total</span>
-                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">4,90 €</span>
-                  </div>
-                  <div class="text-right">
-                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Par portion</span>
-                    <span class="font-headline text-headline-md text-savings-green tabular-nums" data-design-text-token="headline-md">2,45 €</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Recipe 3 -->
-            <div role="link" tabindex="0" id="dish-card-2" onclick="location.href=&#39;/recette.html?recette=curry-vert-thai-poulet&#39;" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();this.click()}" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="dish-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green cursor-pointer transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
-              <div class="relative h-44 overflow-hidden bg-sidebar-bg">
-                <img src="/images/curry-thai.jpg" alt="Curry Vert Thaï au Poulet" class="dish-photo-motion w-full h-full object-cover" style="animation-delay: -7s;">
-                <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-amber-bg text-amber-text font-label text-label-sm" data-design-text-token="label-sm">Thaïlande · 30 min</span>
-                <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-sidebar-bg text-mint-accent font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">4 portions</span>
-              </div>
-              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
-                <div class="flex flex-col gap-gutter-xs">
-                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Curry Vert Thaï au Poulet</h3>
-                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                    Filet de poulet, lait de coco, pâte de curry vert, gingembre et riz jasmin parfumé.
-                  </p>
-                </div>
-                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-baseline justify-between">
-                  <div>
-                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Coût total</span>
-                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">11,40 €</span>
-                  </div>
-                  <div class="text-right">
-                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Par portion</span>
-                    <span class="font-headline text-headline-md text-savings-green tabular-nums" data-design-text-token="headline-md">2,85 €</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <div id="dish-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch"></div>
           <script>
             // Les plats sont mélangés dès que le catalogue arrive : on évite de les voir bouger.
             (function () {
@@ -206,11 +125,11 @@
               setTimeout(() => grid.classList.remove('invisible'), 4000);
             })();
           </script>
-          <p data-api-error hidden role="alert" class="rounded-md bg-amber-bg px-gutter-md py-gutter-sm font-body text-body-sm text-amber-text">Les autres recettes n’ont pas pu être chargées. Rechargez la page pour réessayer.</p>
+          <p data-api-error hidden role="alert" class="rounded-md bg-amber-bg px-gutter-md py-gutter-sm font-body text-body-sm text-amber-text">Les recettes n’ont pas pu être chargées. Rechargez la page pour réessayer.</p>
         </section>
 
         <details class="font-body text-body-sm text-light-on-surface-variant">
-          <summary class="cursor-pointer">Crédits photos — Wikimedia Commons</summary>
+          <summary class="cursor-pointer">Crédits photos — Wikimedia Commons et Unsplash</summary>
           <div id="credits-list" class="mt-gutter-sm grid grid-cols-1 md:grid-cols-2 gap-x-gutter-lg gap-y-gutter-xs"></div>
         </details>
       </main>

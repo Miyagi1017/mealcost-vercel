@@ -1,14 +1,14 @@
-// Ajoute les recettes de l'API aux 3 plats déjà écrits dans index.html.
-import { ADDED, BUILT_IN } from './api.js';
+// Affiche tous les plats de l'API.
+import { RECIPES } from './api.js';
 import { formatEuro, formatTime } from './format.js';
 import credits from '../data/image-credits.json';
 
-const builtInCount = Object.keys(BUILT_IN).length;
-const cardClass = document.getElementById('dish-card-1').className;
+const cardClass =
+  'dish-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green cursor-pointer transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
 
 // Les anciens liens /?recette=<slug> ouvrent la fiche complète.
 const requested = new URLSearchParams(window.location.search).get('recette');
-if (requested && [...Object.keys(BUILT_IN), ...ADDED.map((recipe) => recipe.slug)].includes(requested)) {
+if (requested && RECIPES.some((recipe) => recipe.slug === requested)) {
   window.location.replace(`/recette.html?recette=${encodeURIComponent(requested)}`);
 }
 
@@ -38,7 +38,7 @@ const cardHtml = (recipe, idx) => `
   </div>`;
 
 const grid = document.getElementById('dish-grid');
-grid.insertAdjacentHTML('beforeend', ADDED.map((recipe, i) => cardHtml(recipe, builtInCount + i)).join(''));
+grid.insertAdjacentHTML('beforeend', RECIPES.map(cardHtml).join(''));
 
 // Le navigateur peut interdire le stockage (navigation privée) : la page marche alors sans mémoire.
 const read = (storage, key) => {
@@ -59,7 +59,7 @@ const save = (storage, key, value) => {
 
 const FAVORITES = 'mealcost-favoris';
 const ORDER = 'mealcost-ordre';
-const slugs = [...Object.keys(BUILT_IN), ...ADDED.map((recipe) => recipe.slug)];
+const slugs = RECIPES.map((recipe) => recipe.slug);
 const favorites = new Set(read('localStorage', FAVORITES).filter((slug) => slugs.includes(slug)));
 
 // Le cœur est à côté de la carte, pas dedans : toucher le cœur n'ouvre pas la fiche.
@@ -136,7 +136,7 @@ showFavorites.addEventListener('click', () => {
 });
 render();
 
-const added = new Map(ADDED.map((recipe) => [recipe.slug, recipe.name]));
+const added = new Map(RECIPES.map((recipe) => [recipe.slug, recipe.name]));
 document.getElementById('credits-list').innerHTML = credits
   .filter((credit) => added.has(credit.slug))
   .map(

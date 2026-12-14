@@ -3152,14 +3152,14 @@
    "key": "Radis|pcs",
    "name": "Radis",
    "unit": "pcs",
-   "category": "Épicerie",
+   "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
     "lidl": 0.06,
     "leclerc": 0.07,
     "intermarche": 0.07,
     "carrefour": 0.08,
-    "tang-freres": 0.05,
+    "tang-freres": 0.06,
     "paris-store": 0.06
    }
   },
@@ -3242,15 +3242,15 @@
    "key": "Betteraves|g",
    "name": "Betteraves",
    "unit": "g",
-   "category": "Épicerie",
+   "category": "Fruits & légumes",
    "pack": 500,
    "prices": {
-    "lidl": 0.85,
+    "lidl": 0.82,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.03,
-    "tang-freres": 0.72,
-    "paris-store": 0.75
+    "carrefour": 1.04,
+    "tang-freres": 0.78,
+    "paris-store": 0.8
    }
   },
   {
@@ -3287,15 +3287,15 @@
    "key": "Panais|pcs",
    "name": "Panais",
    "unit": "pcs",
-   "category": "Épicerie",
+   "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.68,
+    "lidl": 0.66,
     "leclerc": 0.74,
     "intermarche": 0.78,
-    "carrefour": 0.82,
-    "tang-freres": 0.58,
-    "paris-store": 0.6
+    "carrefour": 0.83,
+    "tang-freres": 0.62,
+    "paris-store": 0.64
    }
   },
   {
@@ -3452,15 +3452,15 @@
    "key": "Kajmak|g",
    "name": "Kajmak",
    "unit": "g",
-   "category": "Épicerie",
+   "category": "Crémerie",
    "pack": 200,
    "prices": {
     "lidl": 2.49,
-    "leclerc": 2.73,
+    "leclerc": 2.76,
     "intermarche": 2.87,
     "carrefour": 3.02,
-    "tang-freres": 2.11,
-    "paris-store": 2.2
+    "tang-freres": 3.23,
+    "paris-store": 3.29
    }
   },
   {
@@ -3482,30 +3482,30 @@
    "key": "Calamars|g",
    "name": "Calamars",
    "unit": "g",
-   "category": "Épicerie",
+   "category": "Poissonnerie",
    "pack": 1000,
    "prices": {
-    "lidl": 9.92,
-    "leclerc": 10.85,
-    "intermarche": 11.43,
-    "carrefour": 12.02,
-    "tang-freres": 8.4,
-    "paris-store": 8.75
+    "lidl": 11.32,
+    "leclerc": 11.2,
+    "intermarche": 11.67,
+    "carrefour": 12.13,
+    "tang-freres": 10.97,
+    "paris-store": 11.2
    }
   },
   {
    "key": "Encre de seiche|sachets",
    "name": "Encre de seiche",
    "unit": "sachets",
-   "category": "Épicerie",
+   "category": "Poissonnerie",
    "pack": 1,
    "prices": {
-    "lidl": 0.51,
-    "leclerc": 0.56,
-    "intermarche": 0.59,
+    "lidl": 0.58,
+    "leclerc": 0.58,
+    "intermarche": 0.6,
     "carrefour": 0.62,
-    "tang-freres": 0.43,
-    "paris-store": 0.45
+    "tang-freres": 0.56,
+    "paris-store": 0.58
    }
   },
   {
@@ -3872,15 +3872,15 @@
    "key": "Gombo|g",
    "name": "Gombo",
    "unit": "g",
-   "category": "Épicerie",
+   "category": "Fruits & légumes",
    "pack": 500,
    "prices": {
-    "lidl": 2.55,
+    "lidl": 2.46,
     "leclerc": 2.79,
     "intermarche": 2.94,
-    "carrefour": 3.09,
-    "tang-freres": 2.16,
-    "paris-store": 2.25
+    "carrefour": 3.12,
+    "tang-freres": 2.34,
+    "paris-store": 2.4
    }
   },
   {
@@ -3992,15 +3992,15 @@
    "key": "Plantain|pcs",
    "name": "Plantain",
    "unit": "pcs",
-   "category": "Épicerie",
+   "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.43,
+    "lidl": 0.41,
     "leclerc": 0.47,
     "intermarche": 0.49,
     "carrefour": 0.52,
-    "tang-freres": 0.36,
-    "paris-store": 0.38
+    "tang-freres": 0.39,
+    "paris-store": 0.4
    }
   },
   {
@@ -4142,15 +4142,15 @@
    "key": "Andouille|g",
    "name": "Andouille",
    "unit": "g",
-   "category": "Épicerie",
+   "category": "Boucherie",
    "pack": 500,
    "prices": {
-    "lidl": 6.38,
-    "leclerc": 6.98,
-    "intermarche": 7.35,
-    "carrefour": 7.73,
-    "tang-freres": 5.4,
-    "paris-store": 5.63
+    "lidl": 7.05,
+    "leclerc": 6.75,
+    "intermarche": 7.28,
+    "carrefour": 7.95,
+    "tang-freres": 7.65,
+    "paris-store": 7.8
    }
   },
   {
@@ -4292,30 +4292,30 @@
    "key": "Kiwi|pcs",
    "name": "Kiwi",
    "unit": "pcs",
-   "category": "Épicerie",
+   "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.43,
+    "lidl": 0.41,
     "leclerc": 0.47,
     "intermarche": 0.49,
     "carrefour": 0.52,
-    "tang-freres": 0.36,
-    "paris-store": 0.38
+    "tang-freres": 0.39,
+    "paris-store": 0.4
    }
   },
   {
    "key": "Fruit de la passion|pcs",
    "name": "Fruit de la passion",
    "unit": "pcs",
-   "category": "Épicerie",
+   "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.34,
+    "lidl": 0.33,
     "leclerc": 0.37,
     "intermarche": 0.39,
-    "carrefour": 0.41,
-    "tang-freres": 0.29,
-    "paris-store": 0.3
+    "carrefour": 0.42,
+    "tang-freres": 0.31,
+    "paris-store": 0.32
    }
   },
   {
@@ -4442,15 +4442,15 @@
    "key": "Bok choy|g",
    "name": "Bok choy",
    "unit": "g",
-   "category": "Épicerie",
+   "category": "Fruits & légumes",
    "pack": 500,
    "prices": {
-    "lidl": 2.13,
+    "lidl": 2.05,
     "leclerc": 2.33,
     "intermarche": 2.45,
-    "carrefour": 2.58,
-    "tang-freres": 1.8,
-    "paris-store": 1.88
+    "carrefour": 2.6,
+    "tang-freres": 1.95,
+    "paris-store": 2
    }
   },
   {
@@ -4562,30 +4562,30 @@
    "key": "Citronnelle|pcs",
    "name": "Citronnelle",
    "unit": "pcs",
-   "category": "Épicerie",
+   "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.26,
+    "lidl": 0.25,
     "leclerc": 0.28,
     "intermarche": 0.29,
     "carrefour": 0.31,
-    "tang-freres": 0.22,
-    "paris-store": 0.22
+    "tang-freres": 0.23,
+    "paris-store": 0.24
    }
   },
   {
    "key": "Galanga|g",
    "name": "Galanga",
    "unit": "g",
-   "category": "Épicerie",
+   "category": "Fruits & légumes",
    "pack": 50,
    "prices": {
-    "lidl": 0.57,
+    "lidl": 0.55,
     "leclerc": 0.62,
     "intermarche": 0.65,
     "carrefour": 0.69,
-    "tang-freres": 0.48,
-    "paris-store": 0.5
+    "tang-freres": 0.52,
+    "paris-store": 0.53
    }
   },
   {
@@ -4607,14 +4607,14 @@
    "key": "Feuilles de combava|pcs",
    "name": "Feuilles de combava",
    "unit": "pcs",
-   "category": "Épicerie",
+   "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.09,
+    "lidl": 0.08,
     "leclerc": 0.09,
     "intermarche": 0.1,
     "carrefour": 0.1,
-    "tang-freres": 0.07,
+    "tang-freres": 0.08,
     "paris-store": 0.08
    }
   },
@@ -5492,7 +5492,7 @@
    "name": "Ramen Miso & Œuf Mollet",
    "countryCode": "JP",
    "region": "Sapporo, Hokkaidō",
-   "image": "/images/recipes/ramen-miso-oeuf-mollet.jpg",
+   "image": "https://images.unsplash.com/photo-1591814468924-caf88d1232e1?w=1000&q=75&fit=max&auto=format",
    "description": "Bouillon miso blanc, nouilles udon, œuf mariné, cébette et nori.",
    "history": "Le ramen arrive au Japon avec les immigrants chinois à la fin du XIXe siècle. Le miso ramen naît à Sapporo dans les années 1950, quand le chef Morito Omiya ajoute du miso au bouillon. Il devient l'un des trois grands styles de ramen avec le shoyu et le shio.",
    "difficulty": "Facile",
@@ -12804,7 +12804,7 @@
    "name": "Sarmale",
    "countryCode": "RO",
    "region": "Transylvanie",
-   "image": "/images/recipes/sarmale.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sarmale_din_zona_Apuseni.jpg/960px-Sarmale_din_zona_Apuseni.jpg",
    "description": "Chou farci au porc et au riz, mijoté, servi avec polenta et crème.",
    "history": "Les sarmale sont des feuilles de chou farcies de viande et de riz, mijotées longuement dans une sauce tomate. Elles seraient arrivées en Roumanie par l'Empire ottoman, où l'on roulait déjà des feuilles de vigne. Chaque région a sa version, au porc en Transylvanie, à l'agneau en Moldavie. On les sert avec de la mămăligă, la polenta roumaine.",
    "difficulty": "Intermédiaire",
@@ -19685,7 +19685,7 @@
    "name": "Khachapuri Adjaruli",
    "countryCode": "GE",
    "region": "Adjarie",
-   "image": "/images/recipes/khachapuri.jpg",
+   "image": "https://images.unsplash.com/photo-1790498943034-4bc40b444032?w=1000&q=75&fit=max&auto=format",
    "description": "Pain en forme de bateau, fromage fondu, œuf et beurre.",
    "history": "Le khachapuri est la spécialité fromagère de Géorgie, déclinée en plusieurs formes selon les régions. Celui d'Adjarie, en forme de bateau, est garni de fromage, d'un œuf et de beurre. La légende y voit un hommage aux bateaux des marins de la mer Noire. On le sert brûlant, en mélangeant l'œuf et le fromage à table.",
    "difficulty": "Intermédiaire",
