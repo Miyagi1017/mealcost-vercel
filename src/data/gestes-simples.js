@@ -12,7 +12,7 @@ export const TECHNIQUES = [
 
   // Couper
   ['oignon', /(emincez|hachez|coupez|ciselez)[^.;]*(oignon|echalote)/, "Couper un oignon", "Coupez-le en deux de haut en bas et retirez la peau. Posez la face plate sur la planche : il ne roule plus. Pour des tranches, coupez de fines lamelles. Pour des dés, faites des traits dans un sens, puis dans l'autre. Gardez le bout des doigts replié vers l'intérieur. Ça pique les yeux ? C'est normal, ouvrez une fenêtre."],
-  ['piment', /(equeutez|epepinez|hachez|fendez|coupez|emincez|retirez)[^.;]*piment/, "Préparer un piment", "Coupez la queue, fendez-le en deux et grattez les graines avec une petite cuillère : ce sont elles et la partie blanche qui piquent le plus. Mettez des gants si possible, et ne touchez ni vos yeux ni votre nez avant de vous être lavé les mains."],
+  ['piment', /(equeutez|epepinez|hachez|fendez|coupez|emincez|ouvrez)[^.;]*piment/, "Préparer un piment", "Coupez la queue, fendez-le en deux et grattez les graines avec une petite cuillère : ce sont elles et la partie blanche qui piquent le plus. Mettez des gants si possible, et ne touchez ni vos yeux ni votre nez avant de vous être lavé les mains."],
   ['ail', /(hachez|pelez|ecrasez|rapez|epluchez)[^.;]*\b(ail|gousses)\b/, "Préparer l'ail", "Posez la gousse sur la planche et appuyez fort dessus avec le plat du couteau : la peau se décolle toute seule. Retirez le petit germe vert au milieu s'il y en a un, puis coupez en tout petits morceaux."],
   ['gingembre', /(pelez|rapez|hachez|tranchez|epluchez)[^.;]*(gingembre|galanga)/, "Préparer le gingembre", "Grattez la peau avec le bord d'une petite cuillère, c'est plus facile qu'au couteau. Râpez-le ensuite, ou coupez-le en fines tranches puis en petits bâtonnets."],
   ['poivron', /(coupez|epepinez|emincez|lavez)[^.;]*poivron/, "Couper un poivron", "Coupez le poivron en deux, retirez la queue, les graines et les parties blanches. Posez-le côté peau contre la planche, puis coupez des bandes. Pour des dés, recoupez les bandes."],
@@ -38,8 +38,8 @@ export const TECHNIQUES = [
   ['petrir', /petrissez/, "Pétrir", "Poussez la pâte loin de vous avec la paume, repliez-la vers vous, tournez-la d'un quart de tour, et recommencez. Au début elle colle, c'est normal. Elle est prête quand elle est lisse, souple, et revient quand on appuie dessus."],
   ['repos-pate', /lever 1 h|couvrez d'un (torchon|linge)(?! et du couvercle)|filmez et (laissez|reservez)/, "Laisser reposer la pâte", "La pâte a besoin de se détendre, sinon elle se rétracte quand on l'étale. Couvrez-la pour qu'elle ne sèche pas. Avec de la levure, elle gonfle : laissez-la dans un endroit tiède, sans courant d'air."],
   ['etaler', /(etalez|abaissez)[^.]*(pate|disque|chacun|rouleau)/, "Étaler la pâte", "Mettez un peu de farine sur la table et sur le rouleau. Partez du centre et poussez vers les bords. Tournez la pâte d'un quart de tour à chaque passage pour qu'elle reste ronde et ne colle pas."],
-  ['plisser', /\b(plissez|pincez|refermez|souder?|rabattez)\b/, "Fermer la pâte", "N'en mettez pas trop : une petite cuillère de farce suffit. Mouillez le bord avec un doigt, rapprochez les côtés, puis pincez fort. S'il reste un trou, la farce sortira à la cuisson."],
-  ['boulettes', /(formez|faconnez|roulez|divisez)[^.]*(boul|boudin)/, "Donner la forme", "Mouillez vos mains à l'eau froide : la farce ne collera pas. Faites des morceaux de la même taille et ne serrez pas trop fort."],
+  ['plisser', /\b(plissez|pincez|refermez(?!,)|souder?|rabattez)\b/, "Fermer la pâte", "N'en mettez pas trop : une petite cuillère de farce suffit. Mouillez le bord avec un doigt, rapprochez les côtés, puis pincez fort. S'il reste un trou, la farce sortira à la cuisson."],
+  ['boulettes', /^(?!.*(beurrees|graissees|huilez|feuilletee)).*(formez|faconnez|roulez|divisez)[^.]*(boul|boudin)/, "Donner la forme", "Mouillez vos mains à l'eau froide : la farce ne collera pas. Faites des morceaux de la même taille et ne serrez pas trop fort."],
   ['mariner', /\b(mariner|marinez|entaillez)\b/, "Mariner", "La marinade est une sauce qui donne du goût avant la cuisson. Frottez-en bien tous les côtés, couvrez et mettez au réfrigérateur, jamais sur la table. N'utilisez pas la marinade crue comme sauce : elle a touché la viande."],
   ['monter', /pics souples|mousse ferme|bec qui tient|fouettez[^.]*(creme entiere|blancs)|creme dans le bol froid/, "Monter au fouet", "Le saladier doit être propre et sec. Fouettez pour faire entrer de l'air : le liquide devient une mousse. C'est prêt quand, en levant le fouet, une petite pointe se forme et tient. Arrêtez-vous là : trop fouettée, la crème devient du beurre."],
   ['fouetter', /fouett|battez/, "Fouetter", "Tournez vite le fouet en faisant de petits cercles, jusqu'à ce que le mélange soit lisse et sans boules. Posez le saladier sur un torchon pour qu'il ne glisse pas."],
@@ -49,6 +49,16 @@ export const TECHNIQUES = [
   ['incorporer', /incorporez/, "Incorporer", "Ajouter un ingrédient en mélangeant doucement, du bas vers le haut, pour garder un mélange léger."],
   ['casser-oeuf', /cassez[^.]*(oeuf|tasse|bol)/, "Casser un œuf", "Tapez l'œuf sur une surface plate, pas sur le bord du bol. Ouvrez-le avec les pouces au-dessus d'une petite tasse : si un bout de coquille tombe, vous le retirez facilement avec une cuillère."],
   ['ecaler', /ecalez/, "Retirer la coquille", "Passez l'œuf sous l'eau froide, tapez-le partout, puis retirez la coquille en commençant par le gros bout, là où il y a une poche d'air."],
+
+  // Desserts
+  ['separer', /separez les blancs/, "Séparer le blanc du jaune", "Cassez l'œuf au-dessus d'un bol et faites passer le jaune d'une moitié de coquille à l'autre : le blanc tombe dans le bol. Pas une goutte de jaune dans les blancs, sinon ils ne monteront pas. Faites-le au-dessus d'une tasse, un œuf à la fois."],
+  ['sirop', /g de sucre[^.]*ml d'eau|laissez (fremir|bouillir)[^.]*sans remuer/, "Faire un sirop sans se brûler", "Le sucre bouillant est plus chaud que l'eau bouillante et il colle à la peau : restez avec un adulte, ne le touchez pas et ne le goûtez pas. Ne remuez pas, sinon le sucre redevient des grains."],
+  ['tamiser', /passoire fine[^.]*(,|avant)/, "Tamiser", "Versez la poudre dans une passoire fine et tapotez le bord avec la main. Elle tombe en pluie, sans boules."],
+  ['pommes', /epluchez[^.]*de pommes(?! de terre)/, "Préparer les pommes", "Coupez la pomme en quatre, posez chaque quart à plat et retirez le cœur en biais avec un petit couteau. Le jus de citron empêche les morceaux de brunir."],
+  ['mangue', /coupez[^.]*mangue/, "Couper une mangue", "Le noyau est plat, au milieu. Tenez la mangue debout et coupez une grosse tranche de chaque côté du noyau. Passez ensuite une cuillère entre la peau et la chair. Elle glisse : tenez-la avec un torchon."],
+  ['louche-crepe', /tournez aussitot la poele/, "Étaler la pâte à crêpe", "Levez la poêle du feu, versez la pâte au milieu, puis penchez la poêle en rond avec le poignet. Faites vite : la pâte prend en quelques secondes."],
+  ['decoller', /la pate glisse d'un bloc|voit le fond/, "Savoir quand c'est cuit", "Tracez un trait au fond avec la spatule. Si vous voyez le fond 2 ou 3 secondes avant que la pâte revienne, c'est prêt."],
+  ['rouler-beurre', /mains (beurrees|graissees)/, "Rouler des boules lisses", "Étalez une noisette de beurre sur vos paumes : la pâte ne collera plus. Roulez sans appuyer, en faisant de petits cercles."],
 
   // Cuire
   ['prechauffer', /(prechauffez|allumez)[^.]*(four|gril)/, "Préchauffer le four", "Allumez le four 10 à 15 minutes avant, pour qu'il soit déjà chaud quand vous mettez le plat. Le voyant s'éteint en général quand la bonne température est atteinte."],
@@ -69,7 +79,7 @@ export const TECHNIQUES = [
   ['ebullition', /portez[^.]*(a ebullition|eau[^.]*salee)|(plongez|cuisez|cuire|faites bouillir)[^.]*(eau bouillante|bouillir)/, "Faire bouillir l'eau", "Remplissez la casserole aux deux tiers et mettez un couvercle : l'eau chauffe plus vite. Elle bout quand de grosses bulles montent sans s'arrêter. Plongez les aliments doucement avec une cuillère pour ne pas être éclaboussé."],
   ['riz-couvert', /l'eau indiquee|quantite d'eau|sans soulever le couvercle|\briz\b[^.]*couvert/, "Cuire le riz à couvert", "Le riz cuit grâce à la vapeur enfermée. Ne soulevez pas le couvercle et ne remuez pas, sinon il devient collant. À la fin, l'eau a disparu et de petits trous se voient à la surface."],
   ['vapeur', /a la vapeur|panier vapeur/, "Cuire à la vapeur", "L'eau bout en dessous, mais ne doit pas toucher les aliments. Laissez un espace entre chaque morceau. Ouvrez toujours le couvercle du côté opposé à votre visage : la vapeur brûle plus que l'eau."],
-  ['egoutter', /egouttez(?! les \d)/, "Égoutter", "Posez une passoire dans l'évier et versez lentement, en vous tenant en arrière à cause de la vapeur. Demandez de l'aide si la casserole est lourde."],
+  ['egoutter', /egouttez(?! les \d)/, "Égoutter", "Posez une passoire dans l'évier et versez lentement. Si c'est chaud, tenez-vous en arrière : la vapeur brûle. Demandez de l'aide si la casserole est lourde."],
   ['coeur', /\b(74|70|63) ?°?c|blanc(he)? a coeur|(est|soit|doit etre|et|farce) cuite? a coeur|pres de l'os|sans rose|plus (du tout |aucune trace )?rose|disparition du rose/, "Vérifier la cuisson", "Coupez le plus gros morceau en son milieu. Le poulet et la viande hachée ne doivent plus être roses et le jus doit être clair. Avec un thermomètre de cuisine, piquez au centre. Un doute ? Cuisez 5 minutes de plus."],
   ['couteau-test', /couteau[^.]*(traverse|entre )|lame d'un couteau|(defaire|coupe|detache|tendres?)[^.]*(a|sous) la (fourchette|cuillere|pointe)/, "Tester si c'est tendre", "Piquez le plus gros morceau avec la pointe d'un couteau. Si elle entre comme dans du beurre, c'est cuit. Si vous devez forcer, attendez encore quelques minutes."],
   ['reposer', /laissez(-la|-le|-les)? (reposer|tiedir|refroidir)(?! le jus)/, "Laisser reposer", "Ne touchez plus à rien pendant ce temps. Le jus se répartit dans la viande, une pâte devient plus souple, un plat sorti du four se tient mieux. Et vous ne vous brûlez pas."],
@@ -84,7 +94,8 @@ export const TECHNIQUES = [
   ['parsemer', /(parsemez|saupoudrez)/, "Parsemer", "Laisser tomber l'ingrédient en pluie, d'un peu haut, pour qu'il se répartisse partout."],
   ['reserver', /reservez/, "Réserver", "En cuisine, cela veut dire mettre de côté pour plus tard. Utilisez une assiette propre, jamais celle de la viande crue."],
   ['dresser', /(servez|disposez|repartissez)/, "Servir", "Coupez tous les feux avant de passer à table. Commencez par l'accompagnement, puis la viande ou les légumes, et la sauce en dernier. Essuyez le bord de l'assiette avec du papier."],
-  ['couvrir', /\bcouvrez(?!-l)(?! (de|d'|avec les|les|le|la|largement|chaque)\b)/, "Couvrir", "Mettre un couvercle garde la chaleur et l'eau. Pour regarder dedans, soulevez-le en l'ouvrant loin de votre visage."],
+  ['froid', /^(?!sortez).*(refrigerateur|au frais)/, "Mettre au froid", "Couvrez avec un film ou une assiette, pour que l'aliment ne sèche pas et ne prenne pas d'odeur. Posez-le bien à plat. Le réfrigérateur doit être à 4 °C environ."],
+  ['couvrir', /\bcouvrez(?!-l)(?! (de|d'|avec (les|une)|les|le|la|largement|chaque)\b)(?!.*(refrigerateur|au frais))/, "Couvrir", "Mettre un couvercle garde la chaleur et l'eau. Pour regarder dedans, soulevez-le en l'ouvrant loin de votre visage."],
 ];
 
 // Ce que veulent dire les réglages du feu. Les chiffres valent pour une plaque graduée de 1 à 9.
@@ -111,7 +122,7 @@ export const TOOLS = [
   ['Un économe', /epluchez|pelez/],
   ['Une râpe', /rape/],
   ['Une cocotte ou une grande marmite', /cocotte|marmite|faitout/],
-  ['Une casserole', /casserole|ebullition|eau bouillante/],
+  ['Une casserole', /casserole|^(?!.*(cocotte|marmite|faitout)).*(ebullition|eau bouillante)/s],
   ['Une poêle', /poele/],
   ['Une grande poêle ou une sauteuse', /^(?!.*(poele|casserole|cocotte|marmite|faitout|\bwok|grillez|\bgril\b(?! du four)|barbecue)).*\bfeu (doux|moyen|vif)/s],
   ['Un wok ou une grande poêle', /\bwok/],
@@ -123,7 +134,7 @@ export const TOOLS = [
   ['Un rouleau à pâtisserie', /au rouleau|rouleau a patisserie|etalez (chac|chaque part|la pate)|abaissez/],
   ['Un panier vapeur', /panier vapeur|a la vapeur/],
   ['Un plat qui va au four', /enfournez|au four|du four/],
-  ['Une plaque de four et du papier cuisson', /papier cuisson/],
+  ['Du papier cuisson', /papier cuisson/],
   ['Des gants de cuisine', /enfournez|gants|maniques|du four/],
   ['Du papier absorbant', /epongez|absorbant/],
   ['Un thermomètre de cuisine (pratique)', /thermometre|\b(63|70|74) °c|huile[^.]*1[4-8]0 °c/],

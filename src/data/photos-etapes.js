@@ -1,5 +1,40 @@
 // Photos d'illustration des étapes. Elles montrent le geste, pas forcément le plat exact.
 export const STEP_PHOTOS = {
+  "crepe": {
+    "src": "https://images.unsplash.com/photo-1630441508966-431c08536d1b",
+    "label": "Cuire la pâte dans une poêle chaude",
+    "artist": "Brian Wangenheim",
+    "page": "https://unsplash.com/photos/brown-and-black-pastry-on-black-pan-nHdn0VNJKQo",
+    "source": "Unsplash"
+  },
+  "pomme": {
+    "src": "https://images.unsplash.com/photo-1579247289081-dc2a9832539c",
+    "label": "Couper les pommes",
+    "artist": "Louis Hansel",
+    "page": "https://unsplash.com/photos/sliced-apple-bPMyJzKhCyA",
+    "source": "Unsplash"
+  },
+  "mangue": {
+    "src": "https://images.unsplash.com/photo-1635716279493-d1e30afc25a0",
+    "label": "Mangue coupée",
+    "artist": "Desirae Hayes-Vitor",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-plate-of-fruit-on-a-table-vxtBBfMTMZ0",
+    "source": "Unsplash"
+  },
+  "pate": {
+    "src": "https://images.unsplash.com/photo-1608019527897-238a401a7b7c",
+    "label": "Mélanger la pâte dans un saladier",
+    "artist": "Sincerely Media",
+    "page": "https://unsplash.com/photos/person-holding-clear-glass-bowl-with-brown-liquid-R-J5t4aHj3I",
+    "source": "Unsplash"
+  },
+  "chocolat": {
+    "src": "https://images.unsplash.com/photo-1551578657-a7e74acb0135",
+    "label": "Pâte au chocolat bien lisse",
+    "artist": "Kaffee Meister",
+    "page": "https://unsplash.com/photos/brown-chocolate-XhWntGj2N98",
+    "source": "Unsplash"
+  },
   "oignon": {
     "src": "https://images.unsplash.com/photo-1690944250252-71a40fa6fccf",
     "label": "Émincer l'oignon",

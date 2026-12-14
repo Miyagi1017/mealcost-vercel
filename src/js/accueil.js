@@ -99,19 +99,22 @@ grid.append(...order.map((slug) => items.get(slug).item));
 grid.classList.remove('invisible');
 
 const showAll = document.getElementById('show-all');
+const showDesserts = document.getElementById('show-desserts');
 const showFavorites = document.getElementById('show-favorites');
 const status = document.getElementById('favorites-status');
-let onlyFavorites = false;
+const desserts = new Set(RECIPES.filter((recipe) => recipe.type === 'dessert').map((recipe) => recipe.slug));
+let view = 'tout';
 
 const render = () => {
   items.forEach(({ item, heart }, slug) => {
     heart.setAttribute('aria-pressed', String(favorites.has(slug)));
-    item.hidden = onlyFavorites && !favorites.has(slug);
+    item.hidden = (view === 'favoris' && !favorites.has(slug)) || (view === 'desserts' && !desserts.has(slug));
   });
   document.getElementById('favorites-count').textContent = String(favorites.size);
-  document.getElementById('favorites-empty').hidden = !onlyFavorites || favorites.size > 0;
-  showAll.setAttribute('aria-pressed', String(!onlyFavorites));
-  showFavorites.setAttribute('aria-pressed', String(onlyFavorites));
+  document.getElementById('favorites-empty').hidden = view !== 'favoris' || favorites.size > 0;
+  showAll.setAttribute('aria-pressed', String(view === 'tout'));
+  showDesserts.setAttribute('aria-pressed', String(view === 'desserts'));
+  showFavorites.setAttribute('aria-pressed', String(view === 'favoris'));
 };
 
 grid.addEventListener('click', (event) => {
@@ -124,14 +127,18 @@ grid.addEventListener('click', (event) => {
   save('localStorage', FAVORITES, [...favorites]);
   render();
   status.textContent = `${items.get(slug).name} ${added ? 'ajouté aux' : 'retiré des'} favoris.`;
-  if (onlyFavorites) showFavorites.focus();
+  if (view === 'favoris') showFavorites.focus();
 });
 showAll.addEventListener('click', () => {
-  onlyFavorites = false;
+  view = 'tout';
+  render();
+});
+showDesserts.addEventListener('click', () => {
+  view = 'desserts';
   render();
 });
 showFavorites.addEventListener('click', () => {
-  onlyFavorites = true;
+  view = 'favoris';
   render();
 });
 render();

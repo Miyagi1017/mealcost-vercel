@@ -83,7 +83,7 @@ const RULES = [
   ['bakery', /\b(pain|baguette|brioche|tortillas?|pita|naan|bagel|buns?|injera)\b/],
   [
     'produce',
-    /\b(cresson|radis|betteraves?|panais|gombo|bok choy|plantain|kiwi|fruit de la passion|citronnelle|galanga|combava|carottes?|oignons?|ail|champignons?|aubergines?|courgettes?|poivrons?|piments?|tomates?|pommes? de terre|patates? douces?|chou|salade|laitue|epinards?|citrons?|citron vert|avocats?|concombres?|poireaux?|haricots? verts?|petits pois|mais|gingembre|echalotes?|celeri|fenouil|brocoli|chou fleur|navets?|betterave|potiron|courge|olives?|capres?|cornichons?|oseille|menthe|persil|coriandre|basilic|thym|romarin|laurier|aneth|ciboulette|cebettes?|pak choi|pousses? de soja|bananes?|mangue|ananas|oranges?|pommes?|poires?|fraises?|crudites|herbes?|bouquet garni)\b/,
+    /\b(cresson|radis|betteraves?|panais|gombo|bok choy|plantain|kiwi|fruit de la passion|citronnelle|galanga|combava|carottes?|oignons?|ail|champignons?|aubergines?|courgettes?|poivrons?|piments?|tomates?|pommes? de terre|patates? douces?|chou|salade|laitue|epinards?|citrons?|citron vert|avocats?|concombres?|poireaux?|haricots? verts?|petits pois|mais|gingembre|echalotes?|celeri|fenouil|brocoli|chou fleur|navets?|betterave|potiron|courge|olives?|capres?|cornichons?|oseille|menthe|persil|coriandre|basilic|thym|romarin|laurier|aneth|ciboulette|cebettes?|pak choi|pousses? de soja|bananes?|mangues?|ananas|oranges?|pommes?|poires?|fraises?|crudites|herbes?|bouquet garni)\b/,
   ],
 ];
 

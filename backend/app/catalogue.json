@@ -125,12 +125,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 0.71,
-    "leclerc": 0.78,
-    "intermarche": 0.82,
-    "carrefour": 0.86,
-    "tang-freres": 0.6,
-    "paris-store": 0.63
+    "lidl": 0.69,
+    "leclerc": 0.75,
+    "intermarche": 0.79,
+    "carrefour": 0.83,
+    "tang-freres": 0.58,
+    "paris-store": 0.61
    }
   },
   {
@@ -153,14 +153,14 @@
    "name": "Beurre",
    "unit": "g",
    "category": "Crémerie",
-   "pack": 200,
+   "pack": 250,
    "prices": {
-    "lidl": 1.86,
-    "leclerc": 2.06,
-    "intermarche": 2.15,
-    "carrefour": 2.26,
-    "tang-freres": 2.41,
-    "paris-store": 2.46
+    "lidl": 2.39,
+    "leclerc": 2.64,
+    "intermarche": 2.75,
+    "carrefour": 2.89,
+    "tang-freres": 3.09,
+    "paris-store": 3.15
    }
   },
   {
@@ -365,12 +365,12 @@
    "category": "Fruits & légumes",
    "pack": 10,
    "prices": {
-    "lidl": 0.57,
-    "leclerc": 0.64,
-    "intermarche": 0.68,
-    "carrefour": 0.72,
-    "tang-freres": 0.54,
-    "paris-store": 0.55
+    "lidl": 0.59,
+    "leclerc": 0.67,
+    "intermarche": 0.7,
+    "carrefour": 0.75,
+    "tang-freres": 0.56,
+    "paris-store": 0.57
    }
   },
   {
@@ -425,12 +425,12 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 3.95,
-    "leclerc": 4.33,
-    "intermarche": 4.56,
-    "carrefour": 4.79,
-    "tang-freres": 3.35,
-    "paris-store": 3.49
+    "lidl": 4.03,
+    "leclerc": 4.41,
+    "intermarche": 4.65,
+    "carrefour": 4.89,
+    "tang-freres": 3.42,
+    "paris-store": 3.56
    }
   },
   {
@@ -651,10 +651,10 @@
    "pack": 100,
    "prices": {
     "lidl": 0.81,
-    "leclerc": 0.88,
+    "leclerc": 0.89,
     "intermarche": 0.93,
     "carrefour": 0.98,
-    "tang-freres": 0.68,
+    "tang-freres": 0.69,
     "paris-store": 0.71
    }
   },
@@ -815,12 +815,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.8,
-    "leclerc": 0.91,
-    "intermarche": 0.96,
-    "carrefour": 1.01,
-    "tang-freres": 0.76,
-    "paris-store": 0.78
+    "lidl": 0.78,
+    "leclerc": 0.88,
+    "intermarche": 0.93,
+    "carrefour": 0.99,
+    "tang-freres": 0.74,
+    "paris-store": 0.76
    }
   },
   {
@@ -905,12 +905,12 @@
    "category": "Poissonnerie",
    "pack": 1000,
    "prices": {
-    "lidl": 11.64,
-    "leclerc": 11.52,
-    "intermarche": 12,
-    "carrefour": 12.48,
-    "tang-freres": 11.28,
-    "paris-store": 11.52
+    "lidl": 14.55,
+    "leclerc": 14.4,
+    "intermarche": 15,
+    "carrefour": 15.6,
+    "tang-freres": 14.1,
+    "paris-store": 14.4
    }
   },
   {
@@ -920,12 +920,12 @@
    "category": "Fruits & légumes",
    "pack": 1000,
    "prices": {
-    "lidl": 1.24,
-    "leclerc": 1.41,
-    "intermarche": 1.49,
-    "carrefour": 1.58,
-    "tang-freres": 1.18,
-    "paris-store": 1.21
+    "lidl": 1.25,
+    "leclerc": 1.42,
+    "intermarche": 1.5,
+    "carrefour": 1.59,
+    "tang-freres": 1.19,
+    "paris-store": 1.22
    }
   },
   {
@@ -965,12 +965,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.32,
-    "leclerc": 0.36,
-    "intermarche": 0.38,
-    "carrefour": 0.41,
-    "tang-freres": 0.3,
-    "paris-store": 0.31
+    "lidl": 0.34,
+    "leclerc": 0.39,
+    "intermarche": 0.41,
+    "carrefour": 0.43,
+    "tang-freres": 0.32,
+    "paris-store": 0.33
    }
   },
   {
@@ -1175,12 +1175,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.03,
-    "leclerc": 1.13,
-    "intermarche": 1.19,
-    "carrefour": 1.25,
-    "tang-freres": 0.87,
-    "paris-store": 0.91
+    "lidl": 1.04,
+    "leclerc": 1.14,
+    "intermarche": 1.2,
+    "carrefour": 1.27,
+    "tang-freres": 0.88,
+    "paris-store": 0.92
    }
   },
   {
@@ -1235,12 +1235,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.28,
-    "intermarche": 0.29,
-    "carrefour": 0.31,
-    "tang-freres": 0.23,
-    "paris-store": 0.24
+    "lidl": 0.29,
+    "leclerc": 0.33,
+    "intermarche": 0.34,
+    "carrefour": 0.36,
+    "tang-freres": 0.27,
+    "paris-store": 0.28
    }
   },
   {
@@ -1265,12 +1265,12 @@
    "category": "Épicerie",
    "pack": 200,
    "prices": {
-    "lidl": 1.15,
-    "leclerc": 1.26,
-    "intermarche": 1.33,
-    "carrefour": 1.39,
-    "tang-freres": 0.97,
-    "paris-store": 1.01
+    "lidl": 1.16,
+    "leclerc": 1.27,
+    "intermarche": 1.34,
+    "carrefour": 1.41,
+    "tang-freres": 0.98,
+    "paris-store": 1.02
    }
   },
   {
@@ -1325,12 +1325,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.28,
-    "intermarche": 0.29,
-    "carrefour": 0.31,
-    "tang-freres": 0.23,
-    "paris-store": 0.24
+    "lidl": 0.27,
+    "leclerc": 0.31,
+    "intermarche": 0.33,
+    "carrefour": 0.35,
+    "tang-freres": 0.26,
+    "paris-store": 0.27
    }
   },
   {
@@ -1400,12 +1400,12 @@
    "category": "Crémerie",
    "pack": 6,
    "prices": {
-    "lidl": 2.68,
-    "leclerc": 2.96,
-    "intermarche": 3.09,
-    "carrefour": 3.24,
-    "tang-freres": 3.47,
-    "paris-store": 3.53
+    "lidl": 2.28,
+    "leclerc": 2.52,
+    "intermarche": 2.63,
+    "carrefour": 2.76,
+    "tang-freres": 2.95,
+    "paris-store": 3
    }
   },
   {
@@ -1490,12 +1490,12 @@
    "category": "Épices & condiments",
    "pack": 1,
    "prices": {
-    "lidl": 0.21,
-    "leclerc": 0.22,
-    "intermarche": 0.23,
-    "carrefour": 0.24,
-    "tang-freres": 0.17,
-    "paris-store": 0.18
+    "lidl": 0.23,
+    "leclerc": 0.25,
+    "intermarche": 0.25,
+    "carrefour": 0.27,
+    "tang-freres": 0.19,
+    "paris-store": 0.2
    }
   },
   {
@@ -1625,12 +1625,12 @@
    "category": "Crémerie",
    "pack": 6,
    "prices": {
-    "lidl": 2.55,
-    "leclerc": 2.82,
-    "intermarche": 2.94,
-    "carrefour": 3.09,
-    "tang-freres": 3.3,
-    "paris-store": 3.36
+    "lidl": 2.38,
+    "leclerc": 2.63,
+    "intermarche": 2.74,
+    "carrefour": 2.88,
+    "tang-freres": 3.08,
+    "paris-store": 3.14
    }
   },
   {
@@ -1743,14 +1743,14 @@
    "name": "Épaule d'agneau",
    "unit": "g",
    "category": "Boucherie",
-   "pack": 500,
+   "pack": 1000,
    "prices": {
-    "lidl": 4.7,
-    "leclerc": 4.5,
-    "intermarche": 4.85,
-    "carrefour": 5.3,
-    "tang-freres": 5.1,
-    "paris-store": 5.2
+    "lidl": 12.53,
+    "leclerc": 12,
+    "intermarche": 12.93,
+    "carrefour": 14.13,
+    "tang-freres": 13.6,
+    "paris-store": 13.87
    }
   },
   {
@@ -1790,12 +1790,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.37,
-    "leclerc": 0.42,
-    "intermarche": 0.44,
-    "carrefour": 0.47,
-    "tang-freres": 0.35,
-    "paris-store": 0.36
+    "lidl": 0.41,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52,
+    "tang-freres": 0.39,
+    "paris-store": 0.4
    }
   },
   {
@@ -1913,9 +1913,9 @@
     "lidl": 1.32,
     "leclerc": 1.44,
     "intermarche": 1.52,
-    "carrefour": 1.6,
-    "tang-freres": 1.12,
-    "paris-store": 1.17
+    "carrefour": 1.59,
+    "tang-freres": 1.11,
+    "paris-store": 1.16
    }
   },
   {
@@ -2094,7 +2094,7 @@
     "leclerc": 0.06,
     "intermarche": 0.06,
     "carrefour": 0.06,
-    "tang-freres": 0.04,
+    "tang-freres": 0.05,
     "paris-store": 0.05
    }
   },
@@ -2180,12 +2180,12 @@
    "category": "Crémerie",
    "pack": 200,
    "prices": {
-    "lidl": 2.38,
-    "leclerc": 2.63,
-    "intermarche": 2.74,
-    "carrefour": 2.88,
-    "tang-freres": 3.08,
-    "paris-store": 3.14
+    "lidl": 2.31,
+    "leclerc": 2.56,
+    "intermarche": 2.67,
+    "carrefour": 2.8,
+    "tang-freres": 2.99,
+    "paris-store": 3.05
    }
   },
   {
@@ -2418,14 +2418,14 @@
    "name": "Huile neutre",
    "unit": "ml",
    "category": "Épicerie",
-   "pack": 200,
+   "pack": 1000,
    "prices": {
-    "lidl": 0.68,
-    "leclerc": 0.74,
-    "intermarche": 0.78,
-    "carrefour": 0.82,
-    "tang-freres": 0.57,
-    "paris-store": 0.6
+    "lidl": 3.39,
+    "leclerc": 3.71,
+    "intermarche": 3.91,
+    "carrefour": 4.11,
+    "tang-freres": 2.87,
+    "paris-store": 2.99
    }
   },
   {
@@ -2600,7 +2600,7 @@
    "category": "Épices & condiments",
    "pack": 5,
    "prices": {
-    "lidl": 0.18,
+    "lidl": 0.17,
     "leclerc": 0.19,
     "intermarche": 0.19,
     "carrefour": 0.21,
@@ -2630,12 +2630,12 @@
    "category": "Épicerie",
    "pack": 250,
    "prices": {
-    "lidl": 0.94,
-    "leclerc": 1.02,
-    "intermarche": 1.08,
-    "carrefour": 1.13,
-    "tang-freres": 0.79,
-    "paris-store": 0.83
+    "lidl": 0.9,
+    "leclerc": 0.98,
+    "intermarche": 1.03,
+    "carrefour": 1.09,
+    "tang-freres": 0.76,
+    "paris-store": 0.79
    }
   },
   {
@@ -2660,7 +2660,7 @@
    "category": "Épices & condiments",
    "pack": 10,
    "prices": {
-    "lidl": 0.34,
+    "lidl": 0.33,
     "leclerc": 0.36,
     "intermarche": 0.37,
     "carrefour": 0.4,
@@ -2673,14 +2673,14 @@
    "name": "Riz gluant",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 200,
+   "pack": 250,
    "prices": {
-    "lidl": 0.85,
-    "leclerc": 0.93,
-    "intermarche": 0.98,
-    "carrefour": 1.03,
-    "tang-freres": 0.72,
-    "paris-store": 0.75
+    "lidl": 0.93,
+    "leclerc": 1.02,
+    "intermarche": 1.07,
+    "carrefour": 1.13,
+    "tang-freres": 0.79,
+    "paris-store": 0.82
    }
   },
   {
@@ -3125,12 +3125,12 @@
    "category": "Épices & condiments",
    "pack": 100,
    "prices": {
-    "lidl": 0.88,
-    "leclerc": 0.95,
-    "intermarche": 0.97,
-    "carrefour": 1.04,
-    "tang-freres": 0.74,
-    "paris-store": 0.77
+    "lidl": 0.73,
+    "leclerc": 0.79,
+    "intermarche": 0.81,
+    "carrefour": 0.87,
+    "tang-freres": 0.62,
+    "paris-store": 0.64
    }
   },
   {
@@ -3170,12 +3170,12 @@
    "category": "Fruits & légumes",
    "pack": 10,
    "prices": {
-    "lidl": 0.33,
-    "leclerc": 0.37,
-    "intermarche": 0.39,
-    "carrefour": 0.42,
-    "tang-freres": 0.31,
-    "paris-store": 0.32
+    "lidl": 0.36,
+    "leclerc": 0.4,
+    "intermarche": 0.42,
+    "carrefour": 0.45,
+    "tang-freres": 0.34,
+    "paris-store": 0.35
    }
   },
   {
@@ -3350,12 +3350,12 @@
    "category": "Épices & condiments",
    "pack": 10,
    "prices": {
-    "lidl": 0.29,
-    "leclerc": 0.31,
-    "intermarche": 0.32,
-    "carrefour": 0.34,
-    "tang-freres": 0.24,
-    "paris-store": 0.25
+    "lidl": 0.31,
+    "leclerc": 0.33,
+    "intermarche": 0.34,
+    "carrefour": 0.36,
+    "tang-freres": 0.26,
+    "paris-store": 0.27
    }
   },
   {
@@ -3755,12 +3755,12 @@
    "category": "Épices & condiments",
    "pack": 5,
    "prices": {
-    "lidl": 0.34,
-    "leclerc": 0.37,
-    "intermarche": 0.37,
-    "carrefour": 0.4,
-    "tang-freres": 0.28,
-    "paris-store": 0.3
+    "lidl": 0.39,
+    "leclerc": 0.42,
+    "intermarche": 0.42,
+    "carrefour": 0.46,
+    "tang-freres": 0.32,
+    "paris-store": 0.34
    }
   },
   {
@@ -4040,12 +4040,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 1.23,
-    "leclerc": 1.4,
-    "intermarche": 1.47,
-    "carrefour": 1.56,
-    "tang-freres": 1.17,
-    "paris-store": 1.2
+    "lidl": 1.15,
+    "leclerc": 1.3,
+    "intermarche": 1.37,
+    "carrefour": 1.46,
+    "tang-freres": 1.09,
+    "paris-store": 1.12
    }
   },
   {
@@ -4235,12 +4235,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 0.72,
-    "leclerc": 0.79,
-    "intermarche": 0.83,
-    "carrefour": 0.87,
-    "tang-freres": 0.61,
-    "paris-store": 0.64
+    "lidl": 1.16,
+    "leclerc": 1.27,
+    "intermarche": 1.34,
+    "carrefour": 1.41,
+    "tang-freres": 0.98,
+    "paris-store": 1.03
    }
   },
   {
@@ -4535,12 +4535,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.41,
-    "leclerc": 0.47,
-    "intermarche": 0.49,
-    "carrefour": 0.52,
-    "tang-freres": 0.39,
-    "paris-store": 0.4
+    "lidl": 0.52,
+    "leclerc": 0.59,
+    "intermarche": 0.62,
+    "carrefour": 0.66,
+    "tang-freres": 0.49,
+    "paris-store": 0.51
    }
   },
   {
@@ -4775,12 +4775,12 @@
    "category": "Crémerie",
    "pack": 100,
    "prices": {
-    "lidl": 1.27,
-    "leclerc": 1.41,
-    "intermarche": 1.47,
-    "carrefour": 1.55,
-    "tang-freres": 1.65,
-    "paris-store": 1.68
+    "lidl": 1.39,
+    "leclerc": 1.54,
+    "intermarche": 1.61,
+    "carrefour": 1.69,
+    "tang-freres": 1.8,
+    "paris-store": 1.84
    }
   },
   {
@@ -5045,12 +5045,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.16,
-    "leclerc": 0.19,
-    "intermarche": 0.2,
-    "carrefour": 0.21,
-    "tang-freres": 0.16,
-    "paris-store": 0.16
+    "lidl": 0.15,
+    "leclerc": 0.17,
+    "intermarche": 0.18,
+    "carrefour": 0.19,
+    "tang-freres": 0.14,
+    "paris-store": 0.14
    }
   },
   {
@@ -5105,12 +5105,12 @@
    "category": "Épices & condiments",
    "pack": 20,
    "prices": {
-    "lidl": 0.73,
-    "leclerc": 0.79,
-    "intermarche": 0.81,
-    "carrefour": 0.87,
-    "tang-freres": 0.62,
-    "paris-store": 0.64
+    "lidl": 0.72,
+    "leclerc": 0.78,
+    "intermarche": 0.79,
+    "carrefour": 0.85,
+    "tang-freres": 0.61,
+    "paris-store": 0.63
    }
   },
   {
@@ -5238,14 +5238,14 @@
    "name": "Haricots rouges cuits",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 250,
+   "pack": 500,
    "prices": {
-    "lidl": 0.85,
-    "leclerc": 0.93,
-    "intermarche": 0.98,
-    "carrefour": 1.03,
-    "tang-freres": 0.72,
-    "paris-store": 0.75
+    "lidl": 1.57,
+    "leclerc": 1.72,
+    "intermarche": 1.81,
+    "carrefour": 1.9,
+    "tang-freres": 1.33,
+    "paris-store": 1.38
    }
   },
   {
@@ -5255,12 +5255,12 @@
    "category": "Crémerie",
    "pack": 250,
    "prices": {
-    "lidl": 1.87,
-    "leclerc": 2.07,
-    "intermarche": 2.16,
-    "carrefour": 2.27,
-    "tang-freres": 2.42,
-    "paris-store": 2.46
+    "lidl": 2.04,
+    "leclerc": 2.26,
+    "intermarche": 2.35,
+    "carrefour": 2.47,
+    "tang-freres": 2.64,
+    "paris-store": 2.69
    }
   },
   {
@@ -5291,6 +5291,441 @@
     "carrefour": 0.31,
     "tang-freres": 0.22,
     "paris-store": 0.23
+   }
+  },
+  {
+   "key": "Beurre de cacahuètes|g",
+   "name": "Beurre de cacahuètes",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
+   }
+  },
+  {
+   "key": "Pains burger (buns)|pcs",
+   "name": "Pains burger (buns)",
+   "unit": "pcs",
+   "category": "Boulangerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.34,
+    "leclerc": 0.38,
+    "intermarche": 0.4,
+    "carrefour": 0.41,
+    "tang-freres": 0.42,
+    "paris-store": 0.43
+   }
+  },
+  {
+   "key": "Jambon blanc|tranches",
+   "name": "Jambon blanc",
+   "unit": "tranches",
+   "category": "Boucherie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.38,
+    "leclerc": 0.36,
+    "intermarche": 0.39,
+    "carrefour": 0.42,
+    "tang-freres": 0.41,
+    "paris-store": 0.42
+   }
+  },
+  {
+   "key": "Laitue|feuilles",
+   "name": "Laitue",
+   "unit": "feuilles",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.08,
+    "leclerc": 0.09,
+    "intermarche": 0.1,
+    "carrefour": 0.1,
+    "tang-freres": 0.08,
+    "paris-store": 0.08
+   }
+  },
+  {
+   "key": "Levure de boulanger sèche|g",
+   "name": "Levure de boulanger sèche",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.26,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31,
+    "tang-freres": 0.22,
+    "paris-store": 0.22
+   }
+  },
+  {
+   "key": "Pois chiches cuits|g",
+   "name": "Pois chiches cuits",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.45,
+    "leclerc": 1.58,
+    "intermarche": 1.67,
+    "carrefour": 1.75,
+    "tang-freres": 1.22,
+    "paris-store": 1.28
+   }
+  },
+  {
+   "key": "Choucroute crue|g",
+   "name": "Choucroute crue",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.7,
+    "leclerc": 1.86,
+    "intermarche": 1.96,
+    "carrefour": 2.06,
+    "tang-freres": 1.44,
+    "paris-store": 1.5
+   }
+  },
+  {
+   "key": "Pain lavash (ou galettes rougag)|g",
+   "name": "Pain lavash (ou galettes rougag)",
+   "unit": "g",
+   "category": "Boulangerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.94,
+    "leclerc": 3.36,
+    "intermarche": 3.47,
+    "carrefour": 3.57,
+    "tang-freres": 3.71,
+    "paris-store": 3.78
+   }
+  },
+  {
+   "key": "Ras el hanout|g",
+   "name": "Ras el hanout",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 10,
+   "prices": {
+    "lidl": 0.44,
+    "leclerc": 0.48,
+    "intermarche": 0.49,
+    "carrefour": 0.52,
+    "tang-freres": 0.37,
+    "paris-store": 0.39
+   }
+  },
+  {
+   "key": "Mascarpone|g",
+   "name": "Mascarpone",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 3.4,
+    "leclerc": 3.76,
+    "intermarche": 3.92,
+    "carrefour": 4.12,
+    "tang-freres": 4.4,
+    "paris-store": 4.48
+   }
+  },
+  {
+   "key": "Biscuits à la cuillère|g",
+   "name": "Biscuits à la cuillère",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 250,
+   "prices": {
+    "lidl": 1.53,
+    "leclerc": 1.67,
+    "intermarche": 1.76,
+    "carrefour": 1.85,
+    "tang-freres": 1.3,
+    "paris-store": 1.35
+   }
+  },
+  {
+   "key": "Café fort|ml",
+   "name": "Café fort",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
+   }
+  },
+  {
+   "key": "Cacao en poudre|g",
+   "name": "Cacao en poudre",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
+   }
+  },
+  {
+   "key": "Pâte filo|g",
+   "name": "Pâte filo",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.76,
+    "leclerc": 3.02,
+    "intermarche": 3.19,
+    "carrefour": 3.35,
+    "tang-freres": 2.34,
+    "paris-store": 2.44
+   }
+  },
+  {
+   "key": "Pistaches décortiquées non salées|g",
+   "name": "Pistaches décortiquées non salées",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 250,
+   "prices": {
+    "lidl": 6.38,
+    "leclerc": 6.98,
+    "intermarche": 7.35,
+    "carrefour": 7.73,
+    "tang-freres": 5.4,
+    "paris-store": 5.63
+   }
+  },
+  {
+   "key": "Pâte feuilletée|g",
+   "name": "Pâte feuilletée",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 250,
+   "prices": {
+    "lidl": 1.27,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.55,
+    "tang-freres": 1.08,
+    "paris-store": 1.13
+   }
+  },
+  {
+   "key": "Jaunes d'œufs|pcs",
+   "name": "Jaunes d'œufs",
+   "unit": "pcs",
+   "category": "Crémerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.26,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31,
+    "tang-freres": 0.33,
+    "paris-store": 0.34
+   }
+  },
+  {
+   "key": "Miel|g",
+   "name": "Miel",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.21,
+    "leclerc": 0.23,
+    "intermarche": 0.25,
+    "carrefour": 0.26,
+    "tang-freres": 0.18,
+    "paris-store": 0.19
+   }
+  },
+  {
+   "key": "Levure chimique|g",
+   "name": "Levure chimique",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 10,
+   "prices": {
+    "lidl": 0.17,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21,
+    "tang-freres": 0.14,
+    "paris-store": 0.15
+   }
+  },
+  {
+   "key": "Pâte de haricots rouges sucrée (anko)|g",
+   "name": "Pâte de haricots rouges sucrée (anko)",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 250,
+   "prices": {
+    "lidl": 2.3,
+    "leclerc": 2.52,
+    "intermarche": 2.65,
+    "carrefour": 2.79,
+    "tang-freres": 1.95,
+    "paris-store": 2.03
+   }
+  },
+  {
+   "key": "Mangues|pcs",
+   "name": "Mangues",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 1.48,
+    "leclerc": 1.67,
+    "intermarche": 1.76,
+    "carrefour": 1.87,
+    "tang-freres": 1.4,
+    "paris-store": 1.44
+   }
+  },
+  {
+   "key": "Graines de sésame|g",
+   "name": "Graines de sésame",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 10,
+   "prices": {
+    "lidl": 0.13,
+    "leclerc": 0.14,
+    "intermarche": 0.15,
+    "carrefour": 0.15,
+    "tang-freres": 0.11,
+    "paris-store": 0.11
+   }
+  },
+  {
+   "key": "Lait concentré sucré|g",
+   "name": "Lait concentré sucré",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.55,
+    "leclerc": 2.79,
+    "intermarche": 2.94,
+    "carrefour": 3.09,
+    "tang-freres": 2.16,
+    "paris-store": 2.25
+   }
+  },
+  {
+   "key": "Vermicelles de chocolat|g",
+   "name": "Vermicelles de chocolat",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 1.19,
+    "leclerc": 1.3,
+    "intermarche": 1.37,
+    "carrefour": 1.44,
+    "tang-freres": 1.01,
+    "paris-store": 1.05
+   }
+  },
+  {
+   "key": "Lait en poudre|g",
+   "name": "Lait en poudre",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 2.04,
+    "leclerc": 2.26,
+    "intermarche": 2.35,
+    "carrefour": 2.47,
+    "tang-freres": 2.64,
+    "paris-store": 2.69
+   }
+  },
+  {
+   "key": "Lait concentré non sucré|ml",
+   "name": "Lait concentré non sucré",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.7,
+    "leclerc": 1.86,
+    "intermarche": 1.96,
+    "carrefour": 2.06,
+    "tang-freres": 1.44,
+    "paris-store": 1.5
+   }
+  },
+  {
+   "key": "Crème entière|ml",
+   "name": "Crème entière",
+   "unit": "ml",
+   "category": "Crémerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.98,
+    "leclerc": 3.29,
+    "intermarche": 3.43,
+    "carrefour": 3.61,
+    "tang-freres": 3.85,
+    "paris-store": 3.92
+   }
+  },
+  {
+   "key": "Cannelle en poudre|g",
+   "name": "Cannelle en poudre",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.22,
+    "leclerc": 0.24,
+    "intermarche": 0.24,
+    "carrefour": 0.26,
+    "tang-freres": 0.18,
+    "paris-store": 0.19
+   }
+  },
+  {
+   "key": "Pommes|g",
+   "name": "Pommes",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 1000,
+   "prices": {
+    "lidl": 2.05,
+    "leclerc": 2.33,
+    "intermarche": 2.45,
+    "carrefour": 2.6,
+    "tang-freres": 1.95,
+    "paris-store": 2
    }
   }
  ],
@@ -17413,6 +17848,7 @@
   },
   {
    "slug": "pavlova",
+   "type": "dessert",
    "name": "Pavlova",
    "countryCode": "NZ",
    "region": "Auckland",
@@ -23460,6 +23896,3433 @@
      "product": "Œufs|pcs",
      "name": "Œufs",
      "qty": 4,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "llapingachos",
+   "name": "Llapingachos",
+   "countryCode": "EC",
+   "region": "Ambato",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Llapingachos.jpg/960px-Llapingachos.jpg",
+   "description": "Galettes de pommes de terre au cœur de fromage fondant, sauce aux cacahuètes.",
+   "history": "Les llapingachos viennent des Andes équatoriennes, autour d'Ambato, où la pomme de terre est cultivée depuis des millénaires. On les mange au marché, avec un œuf, de l'avocat, de la betterave et une sauce aux cacahuètes.",
+   "difficulty": "Facile",
+   "prep": 30,
+   "cook": 40,
+   "servings": 4,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Ambato",
+     "Servis avec du chorizo grillé, un œuf et de la betterave."
+    ],
+    [
+     "Côte équatorienne",
+     "À base de banane plantain verte à la place de la pomme de terre."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire la purée",
+     "Cuisez les pommes de terre, puis écrasez-les en purée sèche, sans lait.",
+     "Une purée sèche tient en galette ; une purée humide se casse dans la poêle.",
+     [
+      "Épluchez les 1000 g de pommes de terre et coupez-les en morceaux de 4 cm.",
+      "Couvrez-les d'eau froide salée, portez à ébullition et cuisez 20 min, jusqu'à ce qu'un couteau les traverse.",
+      "Égouttez-les bien, remettez-les dans la casserole chaude et secouez 1 min pour faire partir l'eau.",
+      "Écrasez-les en purée lisse et laissez tiédir 10 min."
+     ]
+    ],
+    [
+     "Former les galettes",
+     "Parfumez la purée à l'oignon et au paprika, puis enfermez le fromage au centre.",
+     "Passez 10 min au frais : les galettes se tiennent mieux.",
+     [
+      "Hachez finement l'oignon et faites-le revenir 5 min à feu moyen avec 10 ml d'huile et les 4 g de paprika.",
+      "Mélangez la moitié de cet oignon à la purée, salez, et gardez le reste pour la sauce.",
+      "Coupez les 150 g de mozzarella en petits dés et épongez-les.",
+      "Formez 8 boules de purée, creusez-les, mettez du fromage dedans, refermez et aplatissez à 2 cm d'épaisseur.",
+      "Posez les galettes sur une assiette et gardez-les 10 min au frais."
+     ]
+    ],
+    [
+     "Faire la sauce aux cacahuètes",
+     "Délayez le beurre de cacahuètes dans le lait avec l'oignon rouge de paprika.",
+     "Trop épaisse ? Ajoutez une cuillère de lait.",
+     [
+      "Mettez dans une petite casserole le reste d'oignon, les 80 g de beurre de cacahuètes et les 150 ml de lait.",
+      "Chauffez 5 min à feu doux en remuant au fouet, jusqu'à une sauce lisse, puis salez."
+     ]
+    ],
+    [
+     "Dorer et servir",
+     "Dorez les galettes, cuisez les œufs et servez avec l'avocat.",
+     "Ne retournez chaque galette qu'une seule fois.",
+     [
+      "Chauffez 30 ml d'huile dans une poêle antiadhésive à feu moyen.",
+      "Dorez les galettes 4 min sur la première face, sans y toucher.",
+      "Retournez-les avec une spatule large et dorez 4 min de plus.",
+      "Dans le reste de l'huile, cuisez les 4 œufs au plat 3 min.",
+      "Servez deux galettes par personne avec un œuf, des tranches d'avocat et la sauce."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pommes de terre",
+       "eau bouillante",
+       20
+      ],
+      [
+       "Purée à tiédir",
+       "hors du feu",
+       10
+      ]
+     ],
+     [
+      [
+       "Oignon au paprika",
+       "feu moyen",
+       5
+      ],
+      [
+       "Repos des galettes",
+       "au frais",
+       10
+      ]
+     ],
+     [
+      [
+       "Sauce",
+       "feu doux",
+       5
+      ]
+     ],
+     [
+      [
+       "1re face des galettes",
+       "feu moyen",
+       4
+      ],
+      [
+       "2e face",
+       "feu moyen",
+       4
+      ],
+      [
+       "Œufs au plat",
+       "feu moyen",
+       3
+      ]
+     ]
+    ],
+    "dressage": [
+     "Grande assiette plate",
+     [
+      "Posez deux galettes au centre.",
+      "Ajoutez l'œuf à côté et l'avocat en éventail.",
+      "Versez la sauce en ruban."
+     ],
+     "Quelques dés de betterave apportent de la couleur."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;2:2.0;3:2.0;5:3.0;6:3.0;1:4.0,4.1;7:4.2",
+   "photosEtapes": "patate boulettes casserole plat",
+   "country": "Équateur",
+   "countryRegion": "Amérique latine",
+   "totalMin": 70,
+   "ingredients": [
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Mozzarella|g",
+     "name": "Mozzarella",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Paprika|g",
+     "name": "Paprika",
+     "qty": 4,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 50,
+     "unit": "ml"
+    },
+    {
+     "product": "Beurre de cacahuètes|g",
+     "name": "Beurre de cacahuètes",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Lait|ml",
+     "name": "Lait",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Avocat|pcs",
+     "name": "Avocat",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "chivito",
+   "name": "Chivito",
+   "countryCode": "UY",
+   "region": "Punta del Este",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Chivito_al_pan_uruguayo.jpg/960px-Chivito_al_pan_uruguayo.jpg",
+   "description": "Le grand sandwich uruguayen : bœuf grillé, jambon, œuf, fromage fondu et crudités.",
+   "history": "En 1944, à Punta del Este, une cliente aurait demandé du chevreau, « chivito ». Le restaurateur Antonio Carbonaro n'en avait pas : il lui servit un sandwich au bœuf et au jambon. Le nom est resté, et c'est aujourd'hui le plat national.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 15,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Au pan",
+     "Dans un pain rond, avec des frites à côté."
+    ],
+    [
+     "Al plato",
+     "Sans pain : toute la garniture sur une assiette, avec une salade russe."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer la garniture",
+     "Aplatissez la viande et coupez tous les légumes avant d'allumer le feu.",
+     "La cuisson va très vite : tout doit être prêt avant.",
+     [
+      "Coupez les 500 g de bœuf en 4 tranches fines, mettez-les entre deux feuilles de papier cuisson et aplatissez-les au rouleau à 5 mm.",
+      "Lavez la planche, le couteau et vos mains après la viande crue.",
+      "Lavez et séchez la laitue, puis coupez les 2 tomates en rondelles.",
+      "Coupez les 120 g de mozzarella en tranches et épongez-les."
+     ]
+    ],
+    [
+     "Griller les pains",
+     "Ouvrez les pains et dorez la mie à sec.",
+     "Une mie grillée ne se détrempe pas.",
+     [
+      "Ouvrez les 4 pains en deux avec un couteau à dents.",
+      "Posez-les côté mie dans une poêle sèche et grillez-les 2 min à feu moyen.",
+      "Tartinez les 60 g de mayonnaise sur la mie."
+     ]
+    ],
+    [
+     "Cuire la viande et le fromage",
+     "Saisissez le bœuf, puis faites fondre le jambon et la mozzarella dessus.",
+     "Le couvercle aide le fromage à fondre sans trop cuire la viande.",
+     [
+      "Salez la viande et chauffez la moitié des 20 ml d'huile à feu vif dans une grande poêle.",
+      "Saisissez les tranches 2 min sur la première face.",
+      "Retournez-les, posez dessus le jambon et la mozzarella, couvrez et cuisez 2 min à feu moyen.",
+      "Posez la viande sur une assiette propre."
+     ]
+    ],
+    [
+     "Cuire les œufs et monter",
+     "Faites les œufs au plat et montez les sandwichs.",
+     "Plantez un pique en bois au milieu pour que tout tienne.",
+     [
+      "Chauffez le reste de l'huile à feu moyen et cuisez les 4 œufs 3 min.",
+      "Posez sur chaque pain la laitue, la tomate, la viande au fromage, puis l'œuf.",
+      "Refermez, appuyez doucement et servez aussitôt."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Pains",
+       "feu moyen",
+       2
+      ]
+     ],
+     [
+      [
+       "1re face du bœuf",
+       "feu vif",
+       2
+      ],
+      [
+       "2e face et fromage",
+       "feu moyen, couvert",
+       2
+      ]
+     ],
+     [
+      [
+       "Œufs au plat",
+       "feu moyen",
+       3
+      ]
+     ]
+    ],
+    "dressage": [
+     "Planche ou grande assiette",
+     [
+      "Coupez le sandwich en deux.",
+      "Montrez la tranche pour voir les couches.",
+      "Ajoutez les frites ou une salade à côté."
+     ],
+     "Quelques olives et un peu de poivron grillé, comme à Montevideo."
+    ]
+   },
+   "cuissonIngredients": "1:2.0;0:3.0,3.1;2:3.1;3:3.1;4:4.0",
+   "photosEtapes": "couper plat steak oeufpoele",
+   "country": "Uruguay",
+   "countryRegion": "Amérique latine",
+   "totalMin": 35,
+   "ingredients": [
+    {
+     "product": "Bœuf (bavette)|g",
+     "name": "Bœuf (bavette)",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Pains burger (buns)|pcs",
+     "name": "Pains burger (buns)",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Jambon blanc|tranches",
+     "name": "Jambon blanc",
+     "qty": 4,
+     "unit": "tranches"
+    },
+    {
+     "product": "Mozzarella|g",
+     "name": "Mozzarella",
+     "qty": 120,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Laitue|feuilles",
+     "name": "Laitue",
+     "qty": 4,
+     "unit": "feuilles"
+    },
+    {
+     "product": "Mayonnaise|g",
+     "name": "Mayonnaise",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 20,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "rolex-ouganda",
+   "name": "Rolex ougandais",
+   "countryCode": "UG",
+   "region": "Kampala",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Fried_eggs_for_making_a_rolex.jpg/960px-Fried_eggs_for_making_a_rolex.jpg",
+   "description": "Omelette aux légumes roulée dans un chapati maison tout chaud.",
+   "history": "Rien à voir avec la montre : « rolex » vient de « rolled eggs », des œufs roulés. Ce repas de rue est né dans les années 1990 près de l'université de Makerere, pour nourrir vite et pas cher les étudiants.",
+   "difficulty": "Facile",
+   "prep": 35,
+   "cook": 30,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Kampala",
+     "Avec du chou cru râpé et des rondelles de tomate."
+    ],
+    [
+     "Version copieuse",
+     "Deux chapatis pour une seule omelette, avec de l'avocat."
+    ]
+   ],
+   "steps": [
+    [
+     "Pétrir la pâte",
+     "Mélangez farine, sel, eau et un peu d'huile, puis pétrissez.",
+     "La pâte doit être un peu souple : trop dure, elle se déchire.",
+     [
+      "Mettez les 300 g de farine et la moitié des 6 g de sel dans un saladier.",
+      "Ajoutez 20 ml des 60 ml d'huile, puis 170 ml d'eau tiède peu à peu en mélangeant.",
+      "Pétrissez 8 min, jusqu'à une pâte lisse et souple.",
+      "Couvrez d'un torchon et laissez reposer 20 min."
+     ]
+    ],
+    [
+     "Préparer la garniture",
+     "Coupez les légumes très petit pour qu'ils cuisent avec l'œuf.",
+     "De gros morceaux cassent l'omelette quand on la roule.",
+     [
+      "Hachez finement l'oignon.",
+      "Râpez les 100 g de chou et coupez les 2 tomates en petits dés.",
+      "Cassez les 8 œufs dans un saladier, battez-les à la fourchette, puis ajoutez les légumes et le reste du sel."
+     ]
+    ],
+    [
+     "Cuire les chapatis",
+     "Étalez quatre disques et cuisez-les dans une poêle chaude.",
+     "Gardez-les dans un torchon : ils restent souples.",
+     [
+      "Divisez la pâte en 4 boules et étalez chacune en disque de 22 cm.",
+      "Chauffez une poêle à feu moyen avec un peu d'huile.",
+      "Cuisez chaque chapati 2 min sur la première face, jusqu'à voir des taches dorées.",
+      "Retournez-le et cuisez 2 min de plus, puis enveloppez-le dans un torchon propre."
+     ]
+    ],
+    [
+     "Cuire l'omelette et rouler",
+     "Cuisez une omelette fine, collez-y un chapati et roulez.",
+     "Posez le chapati quand l'œuf est encore un peu humide : il colle tout seul.",
+     [
+      "Huilez la poêle, versez un quart des œufs et étalez-les à la taille du chapati.",
+      "Cuisez 2 min à feu moyen, posez le chapati dessus et appuyez.",
+      "Retournez l'ensemble et laissez 1 min : l'œuf doit être bien pris.",
+      "Roulez bien serré et recommencez pour les trois autres."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pétrissage",
+       "à la main",
+       8
+      ],
+      [
+       "Repos de la pâte",
+       "sous un torchon",
+       20
+      ]
+     ],
+     [],
+     [
+      [
+       "1re face du chapati",
+       "feu moyen",
+       2
+      ],
+      [
+       "2e face du chapati",
+       "feu moyen",
+       2
+      ]
+     ],
+     [
+      [
+       "Omelette",
+       "feu moyen",
+       2
+      ],
+      [
+       "Omelette et chapati",
+       "feu moyen",
+       1
+      ]
+     ]
+    ],
+    "dressage": [
+     "Papier ou petite assiette",
+     [
+      "Enveloppez le bas du rouleau dans du papier.",
+      "Coupez-le en biais pour montrer l'œuf et les légumes."
+     ],
+     "Servez avec une sauce pimentée à part."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,3.0,3.1;2:4.0,4.1;3:4.0;4:4.0;5:4.0",
+   "photosEtapes": "petrir oignon galette plat",
+   "country": "Ouganda",
+   "countryRegion": "Afrique",
+   "totalMin": 65,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 8,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Chou|g",
+     "name": "Chou",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 6,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "plokkfiskur",
+   "name": "Plokkfiskur",
+   "countryCode": "IS",
+   "region": "Reykjavik",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Plokkfiskur.jpg/960px-Plokkfiskur.jpg",
+   "description": "Gratin islandais de cabillaud et de pommes de terre, sauce au lait et fromage doré.",
+   "history": "Plokkfiskur veut dire « poisson effeuillé ». Les familles islandaises le préparaient pour finir les restes de poisson et de pommes de terre. On le mange toujours avec du pain de seigle noir et du beurre.",
+   "difficulty": "Facile",
+   "prep": 25,
+   "cook": 50,
+   "servings": 4,
+   "diets": [
+    "poisson"
+   ],
+   "variants": [
+    [
+     "Maison",
+     "Sans fromage, mélangé dans la casserole et bien poivré."
+    ],
+    [
+     "Restaurant",
+     "Gratiné au four, avec une sauce béarnaise."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire les pommes de terre",
+     "Cuisez les pommes de terre à l'eau salée, puis coupez-les en dés.",
+     "Des dés de la même taille cuisent en même temps.",
+     [
+      "Épluchez les 600 g de pommes de terre et coupez-les en dés de 2 cm.",
+      "Plongez-les dans l'eau bouillante salée et cuisez 12 min, jusqu'à ce qu'un couteau les traverse.",
+      "Égouttez-les et réservez."
+     ]
+    ],
+    [
+     "Pocher le poisson",
+     "Cuisez le cabillaud doucement dans le lait, puis effeuillez-le.",
+     "Gardez ce lait : il donne tout son goût à la sauce.",
+     [
+      "Vérifiez que les 600 g de cabillaud n'ont plus d'arêtes, en passant le doigt dessus.",
+      "Chauffez les 400 ml de lait à feu doux dans une casserole, jusqu'aux premières petites bulles.",
+      "Posez le poisson dedans et pochez-le 8 min, sans bouillir : il devient blanc et se détache en feuilles.",
+      "Sortez-le avec une écumoire, émiettez-le en gros morceaux et gardez le lait."
+     ]
+    ],
+    [
+     "Faire la sauce",
+     "Faites fondre l'oignon, ajoutez la farine, puis le lait du poisson.",
+     "Versez le lait petit à petit pour éviter les grumeaux.",
+     [
+      "Hachez l'oignon et faites-le fondre 5 min à feu doux dans les 60 g de beurre.",
+      "Ajoutez les 40 g de farine et remuez 1 min.",
+      "Versez le lait chaud peu à peu en fouettant, puis laissez épaissir 4 min à feu doux.",
+      "Salez légèrement et poivrez bien."
+     ]
+    ],
+    [
+     "Gratiner",
+     "Mélangez, couvrez de fromage et passez au four.",
+     "Laissez reposer 5 min : c'est brûlant au centre.",
+     [
+      "Préchauffez le four à 200 °C.",
+      "Mélangez doucement la sauce, le poisson et les pommes de terre, puis versez dans un plat qui va au four.",
+      "Parsemez des 100 g de gruyère et enfournez 15 min, jusqu'à un dessus doré.",
+      "Sortez le plat avec des gants et laissez reposer 5 min.",
+      "Ciselez les 10 g de ciboulette, parsemez et servez avec du pain de seigle."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pommes de terre",
+       "eau bouillante",
+       12
+      ]
+     ],
+     [
+      [
+       "Cabillaud dans le lait",
+       "frémissement",
+       8
+      ]
+     ],
+     [
+      [
+       "Oignon",
+       "feu doux",
+       5
+      ],
+      [
+       "Farine",
+       "feu doux",
+       1
+      ],
+      [
+       "Sauce",
+       "feu doux",
+       4
+      ]
+     ],
+     [
+      [
+       "Gratin",
+       "four à 200 °C",
+       15
+      ],
+      [
+       "Repos du plat",
+       "hors du four",
+       5
+      ]
+     ]
+    ],
+    "dressage": [
+     "Petit plat individuel ou assiette creuse",
+     [
+      "Servez une belle part avec sa croûte dorée.",
+      "Parsemez de ciboulette."
+     ],
+     "Le pain de seigle beurré se sert à part."
+    ]
+   },
+   "cuissonIngredients": "1:1.0,4.0;0:2.0,4.0;5:2.0,3.2;2:3.0;3:3.0;4:3.1;6:4.0",
+   "photosEtapes": "patate poisson casserole plat",
+   "country": "Islande",
+   "countryRegion": "Europe",
+   "totalMin": 75,
+   "ingredients": [
+    {
+     "product": "Cabillaud|g",
+     "name": "Cabillaud",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Lait|ml",
+     "name": "Lait",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "product": "Gruyère râpé|g",
+     "name": "Gruyère râpé",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Ciboulette|g",
+     "name": "Ciboulette",
+     "qty": 10,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "bhuna-khichuri",
+   "name": "Bhuna khichuri",
+   "countryCode": "BD",
+   "region": "Dacca",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bhuna_Khichuri_with_Chicken%2C_Vegetables%2C_Chili%2C_and_Lemon.jpg/960px-Bhuna_Khichuri_with_Chicken%2C_Vegetables%2C_Chili%2C_and_Lemon.jpg",
+   "description": "Riz et lentilles grillés aux épices, cuits ensemble : le plat des jours de pluie.",
+   "history": "Au Bangladesh, dès que la pluie tombe, on prépare du khichuri. « Bhuna » veut dire que le riz et les lentilles sont d'abord grillés avec les épices. C'est ce qui donne des grains séparés et un goût de noisette.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 40,
+   "servings": 4,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Dacca",
+     "Servi avec un curry de bœuf et des oignons crus."
+    ],
+    [
+     "Version douce",
+     "Plus d'eau, pour un plat crémeux comme une bouillie, donné aux malades."
+    ]
+   ],
+   "steps": [
+    [
+     "Griller et rincer",
+     "Grillez les lentilles à sec, puis rincez-les avec le riz.",
+     "Quand ça sent la noisette, c'est prêt.",
+     [
+      "Versez les 200 g de lentilles dans une poêle sèche et grillez-les 4 min à feu doux en remuant sans arrêt.",
+      "Mettez-les dans un saladier avec les 300 g de riz, rincez 3 fois à l'eau froide et égouttez bien."
+     ]
+    ],
+    [
+     "Faire la base",
+     "Faites dorer les oignons dans le ghee avec l'ail, le gingembre et les épices.",
+     "Si les épices collent, ajoutez une cuillère d'eau.",
+     [
+      "Émincez les 2 oignons, hachez les 3 gousses d'ail et râpez les 20 g de gingembre.",
+      "Faites fondre les 50 g de ghee dans une cocotte à feu moyen et dorez les oignons 8 min.",
+      "Ajoutez l'ail, le gingembre, le bâton de cannelle, les 4 g de cumin et les 4 g de curcuma, puis remuez 1 min."
+     ]
+    ],
+    [
+     "Enrober les grains",
+     "Ajoutez le riz et les lentilles et remuez pour les enrober.",
+     "Cette étape s'appelle « bhuna » : elle empêche les grains de coller.",
+     [
+      "Versez le riz et les lentilles égouttés dans la cocotte.",
+      "Remuez 4 min à feu moyen, doucement, pour ne pas casser les grains.",
+      "Ajoutez 900 ml d'eau chaude, les 2 piments entiers et une petite cuillère de sel."
+     ]
+    ],
+    [
+     "Cuire à couvert et servir",
+     "Laissez cuire doucement sans ouvrir, puis laissez reposer.",
+     "Laissez les piments entiers : ils parfument sans trop piquer.",
+     [
+      "Portez à ébullition, couvrez et cuisez 15 min à feu très doux sans soulever le couvercle.",
+      "Coupez le feu et laissez reposer 5 min à couvert.",
+      "Retirez la cannelle et les piments, puis égrenez à la fourchette.",
+      "Servez bien chaud avec des rondelles de concombre ou un œuf."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Lentilles",
+       "à sec, feu doux",
+       4
+      ]
+     ],
+     [
+      [
+       "Oignons",
+       "feu moyen",
+       8
+      ],
+      [
+       "Épices",
+       "feu moyen",
+       1
+      ]
+     ],
+     [
+      [
+       "Riz et lentilles",
+       "feu moyen",
+       4
+      ]
+     ],
+     [
+      [
+       "Cuisson couverte",
+       "feu très doux",
+       15
+      ],
+      [
+       "Repos",
+       "hors du feu",
+       5
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse",
+     [
+      "Faites un dôme de khichuri.",
+      "Posez le concombre et un quartier de citron à côté."
+     ],
+     "Quelques oignons frits sur le dessus ajoutent du croquant."
+    ]
+   },
+   "cuissonIngredients": "1:1.0,3.0,4.0;2:2.0;5:2.0;3:2.1;4:2.1;6:2.1;7:2.1;8:2.1;0:3.0,4.0;9:4.0",
+   "photosEtapes": "epices suer riz plat",
+   "country": "Bangladesh",
+   "countryRegion": "Asie",
+   "totalMin": 60,
+   "ingredients": [
+    {
+     "product": "Riz basmati|g",
+     "name": "Riz basmati",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Lentilles corail|g",
+     "name": "Lentilles corail",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Ghee|g",
+     "name": "Ghee",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Curcuma|g",
+     "name": "Curcuma",
+     "qty": 4,
+     "unit": "g"
+    },
+    {
+     "product": "Cumin|g",
+     "name": "Cumin",
+     "qty": 4,
+     "unit": "g"
+    },
+    {
+     "product": "Cannelle|bâton",
+     "name": "Cannelle",
+     "qty": 1,
+     "unit": "bâton"
+    },
+    {
+     "product": "Piments verts|pcs",
+     "name": "Piments verts",
+     "qty": 2,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "sopa-paraguaya",
+   "name": "Sopa paraguaya",
+   "countryCode": "PY",
+   "region": "Asunción",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Sopa_paraguaya_%28servida_en_tabla_de_madera%29.jpg/960px-Sopa_paraguaya_%28servida_en_tabla_de_madera%29.jpg",
+   "description": "Malgré son nom, pas une soupe : un gâteau salé de maïs, d'oignons et de fromage.",
+   "history": "On raconte que le cuisinier du président Carlos Antonio López mit trop de farine de maïs dans sa soupe au lait. Au lieu de la jeter, il la passa au four. Le président adora, et la « soupe paraguayenne » se coupe au couteau depuis.",
+   "difficulty": "Facile",
+   "prep": 25,
+   "cook": 60,
+   "servings": 6,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Asunción",
+     "Au queso Paraguay, un fromage frais un peu acide."
+    ],
+    [
+     "Chipa guasú",
+     "Avec des grains de maïs frais mixés à la place de la farine."
+    ]
+   ],
+   "steps": [
+    [
+     "Fondre les oignons",
+     "Cuisez les oignons dans le beurre avec un peu d'eau.",
+     "Les oignons doivent être très mous : ils gardent le gâteau moelleux.",
+     [
+      "Émincez finement les 2 oignons.",
+      "Faites fondre les 80 g de beurre dans une casserole à feu doux.",
+      "Ajoutez les oignons et 100 ml d'eau, puis cuisez 12 min en remuant, jusqu'à ce qu'ils soient fondants.",
+      "Laissez tiédir 10 min : trop chauds, ils cuiraient les œufs."
+     ]
+    ],
+    [
+     "Mélanger la pâte",
+     "Battez les œufs, puis ajoutez le lait, les oignons, la farine et le fromage.",
+     "La pâte est liquide, comme une pâte à crêpes épaisse : c'est normal.",
+     [
+      "Cassez les 4 œufs dans un grand saladier et fouettez-les 2 min, jusqu'à une mousse claire.",
+      "Ajoutez les 400 ml de lait, les 6 g de sel et les oignons avec leur beurre.",
+      "Versez les 350 g de farine de maïs en pluie en mélangeant.",
+      "Coupez les 250 g de mozzarella en petits dés, épongez-les et incorporez-les."
+     ]
+    ],
+    [
+     "Cuire au four",
+     "Versez dans un plat beurré et enfournez.",
+     "Le gâteau est cuit quand la lame d'un couteau ressort propre.",
+     [
+      "Préchauffez le four à 180 °C et beurrez un plat de 20 × 30 cm.",
+      "Versez la pâte et lissez le dessus.",
+      "Enfournez 40 min à 180 °C : le dessus est doré et le centre ne tremble plus."
+     ]
+    ],
+    [
+     "Reposer et couper",
+     "Laissez tiédir avant de couper en carrés.",
+     "Coupée trop chaude, elle s'émiette.",
+     [
+      "Sortez le plat avec des gants et laissez reposer 10 min.",
+      "Coupez en 12 carrés avec un couteau à dents.",
+      "Servez tiède, avec une salade ou une viande grillée."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Oignons",
+       "feu doux",
+       12
+      ],
+      [
+       "Oignons à tiédir",
+       "hors du feu",
+       10
+      ]
+     ],
+     [
+      [
+       "Œufs battus",
+       "au fouet",
+       2
+      ]
+     ],
+     [
+      [
+       "Gâteau de maïs",
+       "four à 180 °C",
+       40
+      ]
+     ],
+     [
+      [
+       "Repos du gâteau",
+       "hors du four",
+       10
+      ]
+     ]
+    ],
+    "dressage": [
+     "Planche en bois",
+     [
+      "Empilez les carrés.",
+      "Montrez une face coupée pour voir le fromage."
+     ],
+     "Se mange aussi froide, en pique-nique."
+    ]
+   },
+   "cuissonIngredients": "1:1.0,3.0;2:1.0;4:2.0,3.0;0:3.0;3:3.0;5:3.0",
+   "photosEtapes": "suer pate four plat",
+   "country": "Paraguay",
+   "countryRegion": "Amérique latine",
+   "totalMin": 85,
+   "ingredients": [
+    {
+     "product": "Farine de maïs|g",
+     "name": "Farine de maïs",
+     "qty": 350,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Lait|ml",
+     "name": "Lait",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Mozzarella|g",
+     "name": "Mozzarella",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 6,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "doubles",
+   "name": "Doubles",
+   "countryCode": "TT",
+   "region": "Princes Town",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/FOOD_Doubles_2.jpg/960px-FOOD_Doubles_2.jpg",
+   "description": "Deux petits pains frits au curcuma garnis de pois chiches au curry.",
+   "history": "Dans les années 1930, la famille Deen vendait à Princes Town du pain frit garni de pois chiches. Les clients demandaient toujours de « doubler » le pain : le nom était trouvé. C'est le petit-déjeuner préféré de Trinidad.",
+   "difficulty": "Intermédiaire",
+   "prep": 35,
+   "cook": 40,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Trinidad",
+     "Avec une sauce au tamarin et du piment, selon l'envie : « slight pepper »."
+    ],
+    [
+     "Triples",
+     "Trois pains au lieu de deux, pour les grosses faims."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire la pâte",
+     "Mélangez farine, curcuma, levure et eau, puis laissez lever 1 h.",
+     "La pâte est collante : c'est ce qui rend les pains moelleux.",
+     [
+      "Mélangez les 300 g de farine, les 5 g de levure, la moitié des 4 g de curcuma et une petite cuillère de sel.",
+      "Versez 200 ml d'eau tiède peu à peu, en mélangeant à la main jusqu'à une pâte souple.",
+      "Couvrez et laissez lever 1 h (60 min) au tiède : elle double de volume."
+     ]
+    ],
+    [
+     "Cuire les pois chiches",
+     "Faites revenir l'oignon et les épices, puis mijotez les pois chiches.",
+     "Écrasez-en quelques-uns : la sauce devient épaisse toute seule.",
+     [
+      "Hachez l'oignon et les 3 gousses d'ail.",
+      "Faites revenir l'oignon 5 min à feu moyen dans 20 ml d'huile.",
+      "Ajoutez l'ail, les 10 g de curry, les 4 g de cumin et le reste du curcuma, puis remuez 1 min.",
+      "Ajoutez les 500 g de pois chiches et 300 ml d'eau, et mijotez 15 min à feu doux.",
+      "Écrasez un quart des pois chiches contre le bord, mélangez et salez."
+     ]
+    ],
+    [
+     "Frire les pains",
+     "Formez des petits disques très fins et faites-les frire quelques secondes.",
+     "Faites cette étape avec un adulte.",
+     [
+      "Huilez vos mains et divisez la pâte en 16 boules.",
+      "Laissez-les reposer 10 min, puis aplatissez-les en disques de 10 cm sur une assiette huilée.",
+      "Chauffez le reste des 500 ml d'huile à 180 °C dans une casserole remplie au tiers au maximum.",
+      "Faites frire chaque pain environ 1 min en tout, en le retournant dès qu'il gonfle.",
+      "Égouttez-les sur du papier absorbant et gardez-les dans un torchon."
+     ]
+    ],
+    [
+     "Garnir et servir",
+     "Superposez deux pains, garnissez et servez aussitôt.",
+     "Se mange avec les doigts, plié dans du papier.",
+     [
+      "Coupez le concombre en petits dés ou râpez-le.",
+      "Faites se chevaucher deux pains sur un papier.",
+      "Ajoutez deux cuillères de pois chiches chauds et un peu de concombre.",
+      "Servez tout de suite, deux doubles par personne."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Levée",
+       "tiède",
+       60
+      ]
+     ],
+     [
+      [
+       "Oignon",
+       "feu moyen",
+       5
+      ],
+      [
+       "Épices",
+       "feu moyen",
+       1
+      ],
+      [
+       "Pois chiches",
+       "feu doux",
+       15
+      ]
+     ],
+     [
+      [
+       "Repos des boules",
+       "sous un torchon",
+       10
+      ],
+      [
+       "Friture d'un pain",
+       "huile à 180 °C",
+       1
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Carré de papier",
+     [
+      "Posez les deux pains en se chevauchant.",
+      "Mettez les pois chiches au milieu.",
+      "Finissez par le concombre."
+     ],
+     "Une cuillère de sauce au tamarin apporte l'acidité."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,3.0,3.1;1:1.0;2:1.0,2.1;4:2.0;5:2.1;6:2.1;7:2.1;3:2.2;8:3.1",
+   "photosEtapes": "petrir poischiches friture plat",
+   "country": "Trinité-et-Tobago",
+   "countryRegion": "Caraïbes",
+   "totalMin": 75,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Levure de boulanger sèche|g",
+     "name": "Levure de boulanger sèche",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Curcuma|g",
+     "name": "Curcuma",
+     "qty": 4,
+     "unit": "g"
+    },
+    {
+     "product": "Pois chiches cuits|g",
+     "name": "Pois chiches cuits",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Curry en poudre|g",
+     "name": "Curry en poudre",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Cumin|g",
+     "name": "Cumin",
+     "qty": 4,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "product": "Concombre|pcs",
+     "name": "Concombre",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "kedjenou",
+   "name": "Kedjenou de poulet",
+   "countryCode": "CI",
+   "region": "Pays baoulé",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Kedjenou_poulet_sauce_claire.JPG/960px-Kedjenou_poulet_sauce_claire.JPG",
+   "description": "Poulet et légumes cuits dans leur jus, en cocotte fermée que l'on secoue.",
+   "history": "« Kedjenou » veut dire « secouer » en baoulé. Les chasseurs enfermaient viande et légumes dans un canari, un pot de terre scellé avec une feuille de bananier, et le posaient sur les braises. On ne l'ouvre pas : on le secoue.",
+   "difficulty": "Facile",
+   "prep": 25,
+   "cook": 60,
+   "servings": 4,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Côte d'Ivoire",
+     "Servi avec de l'attiéké, une semoule de manioc."
+    ],
+    [
+     "De brousse",
+     "À la pintade, plus ferme : comptez 30 min de plus."
+    ]
+   ],
+   "steps": [
+    [
+     "Couper les légumes",
+     "Coupez tous les légumes en morceaux réguliers.",
+     "Ne mettez pas d'eau : les légumes vont en rendre beaucoup.",
+     [
+      "Coupez les 2 aubergines en cubes de 3 cm.",
+      "Coupez les 4 tomates en quartiers et émincez les 2 oignons.",
+      "Hachez les 3 gousses d'ail et râpez les 15 g de gingembre."
+     ]
+    ],
+    [
+     "Remplir la cocotte",
+     "Mélangez le poulet, les légumes et les épices dans une cocotte lourde.",
+     "Le piment entier parfume sans trop piquer ; s'il éclate, il pique beaucoup.",
+     [
+      "Mettez les 1200 g de poulet dans la cocotte avec l'ail, le gingembre, du sel et du poivre, et mélangez à la main.",
+      "Lavez-vous les mains et la planche après le poulet cru.",
+      "Ajoutez tous les légumes, le thym, le laurier et le piment entier.",
+      "Posez une feuille de papier cuisson sur les aliments, puis le couvercle bien fermé."
+     ]
+    ],
+    [
+     "Cuire en secouant",
+     "Cuisez à feu doux sans ouvrir, en secouant la cocotte.",
+     "Tenez le couvercle et les deux poignées avec des gants épais.",
+     [
+      "Posez la cocotte sur feu moyen pendant 5 min, pour lancer la cuisson.",
+      "Baissez à feu doux et cuisez 50 min sans ouvrir.",
+      "Toutes les 10 minutes, secouez la cocotte fermée pour que rien n'attache.",
+      "Ouvrez loin de votre visage et vérifiez près de l'os : jus clair et 74 °C à cœur."
+     ]
+    ],
+    [
+     "Cuire le riz et servir",
+     "Pendant la fin de la cuisson, faites le riz, puis servez.",
+     "Le jus est clair et parfumé : versez-le sur le riz.",
+     [
+      "Rincez les 300 g de riz.",
+      "Cuisez-le à couvert 12 min à feu doux, avec l'eau indiquée sur le paquet.",
+      "Retirez le thym, le laurier et le piment de la cocotte.",
+      "Servez le poulet et les légumes avec leur jus et le riz."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [],
+     [
+      [
+       "Départ de cuisson",
+       "feu moyen, couvert",
+       5
+      ],
+      [
+       "Kedjenou",
+       "feu doux, couvert",
+       50
+      ]
+     ],
+     [
+      [
+       "Riz",
+       "feu doux, couvert",
+       12
+      ]
+     ]
+    ],
+    "dressage": [
+     "Cocotte au centre de la table",
+     [
+      "Apportez la cocotte fermée.",
+      "Ouvrez-la devant les invités.",
+      "Servez le riz à part."
+     ],
+     "Quelques rondelles d'oignon cru pour le croquant."
+    ]
+   },
+   "cuissonIngredients": "0:3.0,3.1;1:3.1;2:3.1;3:3.1;4:3.1;5:3.1;6:3.1;7:3.1;8:4.0",
+   "photosEtapes": "aubergine poulet mijoter plat",
+   "country": "Côte d’Ivoire",
+   "countryRegion": "Afrique",
+   "totalMin": 85,
+   "ingredients": [
+    {
+     "product": "Poulet (pilons et cuisses)|g",
+     "name": "Poulet (pilons et cuisses)",
+     "qty": 1200,
+     "unit": "g"
+    },
+    {
+     "product": "Aubergines|pcs",
+     "name": "Aubergines",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Piment|pcs",
+     "name": "Piment",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Thym et laurier|pcs",
+     "name": "Thym et laurier",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Riz blanc|g",
+     "name": "Riz blanc",
+     "qty": 300,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "jota",
+   "name": "Jota",
+   "countryCode": "SI",
+   "region": "Karst et littoral",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/%22Jota%22_soup_%2843974060924%29.jpg/960px-%22Jota%22_soup_%2843974060924%29.jpg",
+   "description": "Soupe épaisse de haricots, pommes de terre et choucroute, au lard fumé.",
+   "history": "La jota réchauffe les hivers du Karst, balayé par un vent glacé, la burja. Elle se partage entre la Slovénie, Trieste et l'Istrie croate. Comme beaucoup de soupes paysannes, elle est meilleure le lendemain.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 60,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Karst",
+     "Avec de la choucroute, plus acide."
+    ],
+    [
+     "Vallée de la Vipava",
+     "Avec des navets aigres à la place du chou."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire la choucroute",
+     "Rincez la choucroute, puis cuisez-la avec le laurier.",
+     "Goûtez-la crue : si elle est très acide, rincez-la deux fois.",
+     [
+      "Rincez les 500 g de choucroute à l'eau froide et pressez-la.",
+      "Mettez-la dans une casserole avec le thym, le laurier et 600 ml d'eau.",
+      "Couvrez la casserole et cuisez 30 min à feu doux."
+     ]
+    ],
+    [
+     "Cuire les pommes de terre",
+     "Dans une grande marmite, cuisez les pommes de terre et écrasez-en la moitié.",
+     "Les pommes de terre écrasées épaississent la soupe.",
+     [
+      "Épluchez les 500 g de pommes de terre et coupez-les en dés de 2 cm.",
+      "Couvrez-les de 1 l d'eau, portez à ébullition et cuisez 15 min.",
+      "Écrasez la moitié des pommes de terre dans la marmite, sans jeter l'eau."
+     ]
+    ],
+    [
+     "Dorer le lard",
+     "Dorez le lard, l'oignon et l'ail, puis ajoutez la farine et le paprika.",
+     "Retirez du feu avant d'ajouter le paprika : il brûle vite et devient amer.",
+     [
+      "Coupez les 200 g de lard en petits dés, hachez l'oignon et les 3 gousses d'ail.",
+      "Dorez le lard 5 min à feu moyen dans une poêle, sans huile.",
+      "Ajoutez l'oignon et l'ail, et faites revenir 5 min.",
+      "Ajoutez les 20 g de farine et remuez 1 min, puis, hors du feu, les 5 g de paprika."
+     ]
+    ],
+    [
+     "Réunir et mijoter",
+     "Réunissez tout dans la marmite avec les haricots et laissez mijoter.",
+     "Goûtez avant de saler : le lard et la choucroute sont déjà salés.",
+     [
+      "Versez dans la marmite la choucroute avec son eau, les 400 g de haricots et le contenu de la poêle.",
+      "Mélangez et mijotez 15 min à feu doux, en remuant le fond.",
+      "Retirez le thym et le laurier, goûtez et ajustez.",
+      "Servez très chaud avec du pain."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Choucroute",
+       "feu doux, couvert",
+       30
+      ]
+     ],
+     [
+      [
+       "Pommes de terre",
+       "eau bouillante",
+       15
+      ]
+     ],
+     [
+      [
+       "Lard",
+       "feu moyen",
+       5
+      ],
+      [
+       "Oignon et ail",
+       "feu moyen",
+       5
+      ],
+      [
+       "Farine",
+       "feu moyen",
+       1
+      ]
+     ],
+     [
+      [
+       "Soupe réunie",
+       "feu doux",
+       15
+      ]
+     ]
+    ],
+    "dressage": [
+     "Bol en terre ou assiette creuse",
+     [
+      "Servez une soupe bien épaisse.",
+      "Posez quelques dés de lard sur le dessus.",
+      "Ajoutez un peu de persil."
+     ],
+     "Réchauffée le lendemain, elle est encore meilleure."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,4.0;8:1.0;2:2.0,4.0;3:3.0;4:3.1;5:3.1;6:3.2;1:4.0",
+   "photosEtapes": "chou patate lard plat",
+   "country": "Slovénie",
+   "countryRegion": "Europe",
+   "totalMin": 80,
+   "ingredients": [
+    {
+     "product": "Choucroute crue|g",
+     "name": "Choucroute crue",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Haricots rouges cuits|g",
+     "name": "Haricots rouges cuits",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Lard fumé|g",
+     "name": "Lard fumé",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Paprika|g",
+     "name": "Paprika",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Thym et laurier|pcs",
+     "name": "Thym et laurier",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "chakhchoukha",
+   "name": "Chakhchoukha",
+   "countryCode": "DZ",
+   "region": "Biskra et les Aurès",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Chakhchoukha.jpg/960px-Chakhchoukha.jpg",
+   "description": "Morceaux de galette fine imbibés d'une sauce rouge à l'agneau et aux pois chiches.",
+   "history": "Dans les Aurès, les bergers emportaient des galettes sèches et les déchiraient dans la sauce. Le nom vient d'un mot qui veut dire « émietter ». À Biskra, on la prépare pour les mariages et les grandes fêtes.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 95,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Biskra",
+     "Sauce rouge bien pimentée et galette très fine."
+    ],
+    [
+     "Constantine",
+     "Petits carrés de pâte, sauce blanche à la cannelle."
+    ]
+   ],
+   "steps": [
+    [
+     "Dorer la viande",
+     "Coupez l'agneau, puis dorez-le dans l'huile.",
+     "Faites-le en deux fois : trop de viande d'un coup ne dore pas.",
+     [
+      "Coupez les 1000 g d'agneau en morceaux de 5 cm et épongez-les.",
+      "Chauffez les 40 ml d'huile dans une grande cocotte à feu vif.",
+      "Dorez la viande 8 min en la retournant, puis réservez-la.",
+      "Lavez la planche, le couteau et vos mains."
+     ]
+    ],
+    [
+     "Faire la sauce",
+     "Faites fondre les oignons, puis ajoutez l'ail, les épices et la tomate.",
+     "La sauce doit être un peu liquide : la galette va en boire beaucoup.",
+     [
+      "Hachez les 2 oignons et les 4 gousses d'ail.",
+      "Faites revenir les oignons 6 min à feu moyen dans la cocotte.",
+      "Ajoutez l'ail, les 10 g de ras el hanout, les 5 g de paprika et les 80 g de concentré, puis remuez 2 min.",
+      "Remettez la viande et versez 1,5 l d'eau chaude."
+     ]
+    ],
+    [
+     "Mijoter",
+     "Laissez mijoter la viande, puis ajoutez pois chiches et courgettes.",
+     "La viande est prête quand elle se détache à la fourchette.",
+     [
+      "Salez, portez à ébullition, couvrez et laissez mijoter 55 min à feu doux.",
+      "Coupez les 2 courgettes en gros bâtons et ajoutez-les avec les 400 g de pois chiches.",
+      "Poursuivez 20 min à feu doux : la viande doit se défaire à la fourchette."
+     ]
+    ],
+    [
+     "Imbiber la galette",
+     "Déchirez les galettes, arrosez-les de sauce et servez.",
+     "Arrosez peu à peu : la galette doit être molle, pas noyée.",
+     [
+      "Déchirez les 500 g de pain lavash en morceaux de 3 cm dans un très grand plat.",
+      "Versez quelques louches de sauce chaude, mélangez et laissez 3 min pour que le pain boive.",
+      "Ajoutez un peu de sauce si le pain est encore sec.",
+      "Posez la viande, les pois chiches et les courgettes dessus, puis les 20 g de coriandre ciselée."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Agneau",
+       "feu vif",
+       8
+      ]
+     ],
+     [
+      [
+       "Oignons",
+       "feu moyen",
+       6
+      ],
+      [
+       "Ail, épices et tomate",
+       "feu moyen",
+       2
+      ]
+     ],
+     [
+      [
+       "Mijotage",
+       "feu doux, couvert",
+       55
+      ],
+      [
+       "Courgettes et pois chiches",
+       "feu doux",
+       20
+      ]
+     ],
+     [
+      [
+       "Galettes imbibées",
+       "hors du feu",
+       3
+      ]
+     ]
+    ],
+    "dressage": [
+     "Grand plat rond à partager",
+     [
+      "Étalez la galette imbibée.",
+      "Placez la viande au centre.",
+      "Disposez les légumes autour."
+     ],
+     "Servez le reste de sauce dans un bol à part."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,3.0,3.1;9:1.0;3:2.0;4:2.1;5:2.1;7:2.1;8:2.1;2:3.1;6:3.1;1:4.0",
+   "photosEtapes": "viande epices mijoter plat",
+   "country": "Algérie",
+   "countryRegion": "Afrique du Nord",
+   "totalMin": 125,
+   "ingredients": [
+    {
+     "product": "Épaule d'agneau|g",
+     "name": "Épaule d'agneau",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Pain lavash (ou galettes rougag)|g",
+     "name": "Pain lavash (ou galettes rougag)",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Pois chiches cuits|g",
+     "name": "Pois chiches cuits",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 4,
+     "unit": "gousses"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Courgettes|pcs",
+     "name": "Courgettes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ras el hanout|g",
+     "name": "Ras el hanout",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Paprika|g",
+     "name": "Paprika",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Coriandre fraîche|g",
+     "name": "Coriandre fraîche",
+     "qty": 20,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "tiramisu",
+   "name": "Tiramisu",
+   "type": "dessert",
+   "countryCode": "IT",
+   "region": "Vénétie",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Classic_Italian_Tiramisu-3_%2829989504485%29.jpg/960px-Classic_Italian_Tiramisu-3_%2829989504485%29.jpg",
+   "description": "Biscuits au café, crème au mascarpone et cacao, à préparer 4 h à l'avance.",
+   "history": "« Tirami su » veut dire « remonte-moi ». Ce dessert récent serait né vers 1970 au restaurant Le Beccherie, à Trévise. Le café et le sucre expliquent son nom, et son succès a fait le tour du monde.",
+   "difficulty": "Facile",
+   "prep": 30,
+   "cook": 5,
+   "servings": 6,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Trévise",
+     "La recette d'origine : sans alcool et sans crème."
+    ],
+    [
+     "Aux fraises",
+     "Jus de fraise à la place du café, pour les enfants."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer le café",
+     "Faites le café et laissez-le refroidir.",
+     "Pour les enfants, prenez du décaféiné ou du chocolat au lait froid.",
+     [
+      "Préparez les 300 ml de café fort et versez-les dans une assiette creuse.",
+      "Laissez refroidir 15 min : trop chaud, il ferait fondre les biscuits."
+     ]
+    ],
+    [
+     "Chauffer les jaunes",
+     "Fouettez les jaunes et le sucre au-dessus d'une casserole d'eau chaude.",
+     "Chauffer les jaunes rend la crème plus sûre et plus légère.",
+     [
+      "Séparez les blancs et les jaunes des 4 œufs dans deux saladiers propres.",
+      "Posez le saladier des jaunes sur une casserole d'eau frémissante, sans qu'il touche l'eau.",
+      "Ajoutez les 100 g de sucre et fouettez 5 min, jusqu'à une crème pâle et épaisse, chaude au toucher.",
+      "Retirez du feu et laissez tiédir 5 min."
+     ]
+    ],
+    [
+     "Faire la crème",
+     "Mélangez les jaunes et le mascarpone, puis ajoutez les blancs en neige.",
+     "Les blancs restent crus : utilisez des œufs très frais. Pour un jeune enfant, une femme enceinte ou une personne âgée, remplacez-les par 200 ml de crème fouettée.",
+     [
+      "Ajoutez les 500 g de mascarpone aux jaunes et mélangez jusqu'à une crème lisse.",
+      "Fouettez les 4 blancs 4 min avec une pincée de sel, jusqu'à une mousse ferme.",
+      "Incorporez les blancs à la crème en trois fois, en soulevant avec une spatule."
+     ]
+    ],
+    [
+     "Monter et refroidir",
+     "Alternez biscuits au café et crème, puis gardez au frais.",
+     "Trempez chaque biscuit une seconde par face, pas plus.",
+     [
+      "Trempez la moitié des 250 g de biscuits très vite dans le café et rangez-les dans un plat.",
+      "Étalez la moitié de la crème, puis refaites une couche de biscuits et une couche de crème.",
+      "Couvrez et laissez 4 h (240 min) au réfrigérateur.",
+      "Saupoudrez les 20 g de cacao avec une passoire fine juste avant de servir.",
+      "Gardez le reste au froid et mangez-le dans les 24 heures."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Café",
+       "à l'air",
+       15
+      ]
+     ],
+     [
+      [
+       "Jaunes et sucre",
+       "eau frémissante",
+       5
+      ],
+      [
+       "Crème de jaunes",
+       "hors du feu",
+       5
+      ]
+     ],
+     [
+      [
+       "Blancs en neige",
+       "au fouet",
+       4
+      ]
+     ],
+     [
+      [
+       "Prise au froid",
+       "réfrigérateur",
+       240
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette plate ou verre",
+     [
+      "Coupez une part bien nette avec un couteau mouillé.",
+      "Remettez un peu de cacao.",
+      "Ajoutez un grain de café."
+     ],
+     "Dans un verre, pas besoin de découper."
+    ]
+   },
+   "cuissonIngredients": "4:1.0;1:2.0,2.1,3.0;2:2.0,2.1;0:4.0;3:4.0",
+   "photosEtapes": "casserole fouet creme plat",
+   "country": "Italie",
+   "countryRegion": "Europe",
+   "totalMin": 35,
+   "ingredients": [
+    {
+     "product": "Mascarpone|g",
+     "name": "Mascarpone",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Biscuits à la cuillère|g",
+     "name": "Biscuits à la cuillère",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Café fort|ml",
+     "name": "Café fort",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "product": "Cacao en poudre|g",
+     "name": "Cacao en poudre",
+     "qty": 20,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "crepes",
+   "name": "Crêpes sucrées",
+   "type": "dessert",
+   "countryCode": "FR",
+   "region": "Bretagne",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Crepes_dsc07085.jpg/960px-Crepes_dsc07085.jpg",
+   "description": "Crêpes fines et dorées au beurre, à garnir de sucre, de citron ou de confiture.",
+   "history": "En Bretagne, les crêpes de froment sont le goûter de toujours. On les fait partout en France le 2 février, à la Chandeleur. La tradition dit de les faire sauter avec une pièce dans l'autre main, pour avoir de l'argent toute l'année.",
+   "difficulty": "Facile",
+   "prep": 45,
+   "cook": 30,
+   "servings": 5,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Bretagne",
+     "Au beurre salé et au sucre, pliées en quatre."
+    ],
+    [
+     "Suzette",
+     "Réchauffées dans un beurre à l'orange."
+    ]
+   ],
+   "steps": [
+    [
+     "Mélanger la pâte",
+     "Mélangez la farine et les œufs, puis versez le lait peu à peu.",
+     "Des grumeaux ? Passez la pâte dans une passoire fine.",
+     [
+      "Mettez les 250 g de farine, la moitié des 60 g de sucre et la pincée de sel dans un grand saladier.",
+      "Faites un creux au milieu et cassez-y les 4 œufs.",
+      "Mélangez au fouet en partant du centre, en prenant la farine petit à petit.",
+      "Versez les 500 ml de lait peu à peu en fouettant, jusqu'à une pâte lisse."
+     ]
+    ],
+    [
+     "Ajouter le beurre et reposer",
+     "Ajoutez le beurre fondu, puis laissez reposer la pâte.",
+     "La pâte doit couler comme de la crème liquide. Trop épaisse ? Ajoutez un peu de lait.",
+     [
+      "Faites fondre les 50 g de beurre 2 min à feu doux dans une petite casserole.",
+      "Versez-en les trois quarts dans la pâte en fouettant, et gardez le reste pour la poêle.",
+      "Couvrez et laissez reposer 30 min."
+     ]
+    ],
+    [
+     "Cuire les crêpes",
+     "Versez une petite louche, tournez la poêle et cuisez des deux côtés.",
+     "La première crêpe est souvent ratée : c'est normal, la poêle se règle.",
+     [
+      "Chauffez une poêle antiadhésive de 24 cm à feu moyen et essuyez-la avec un papier trempé dans le beurre fondu.",
+      "Versez une petite louche de pâte et tournez aussitôt la poêle pour couvrir tout le fond.",
+      "Cuisez 1 min 30 sur la première face : les bords se décollent et dorent.",
+      "Retournez la crêpe avec une spatule et cuisez 1 min sur l'autre face.",
+      "Recommencez pour environ 10 crêpes, en beurrant la poêle entre chaque."
+     ]
+    ],
+    [
+     "Garnir et servir",
+     "Gardez les crêpes au chaud, sucrez et pliez.",
+     "Empilées sous une assiette, elles restent souples.",
+     [
+      "Empilez les crêpes sur une assiette et couvrez-les d'une autre assiette.",
+      "Saupoudrez chaque crêpe d'un peu du sucre restant.",
+      "Pliez-la en quatre ou roulez-la, et servez tiède."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Beurre",
+       "feu doux",
+       2
+      ],
+      [
+       "Repos de la pâte",
+       "repos",
+       30
+      ]
+     ],
+     [
+      [
+       "1re face",
+       "feu moyen",
+       1.5
+      ],
+      [
+       "2e face",
+       "feu moyen",
+       1
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Assiette plate",
+     [
+      "Pliez deux crêpes en quatre.",
+      "Faites-les se chevaucher.",
+      "Finissez par un peu de sucre et de citron."
+     ],
+     "Mettez les garnitures au centre de la table : chacun choisit."
+    ]
+   },
+   "cuissonIngredients": "3:2.0;0:2.1,3.0,3.1;1:2.1,3.0,3.1;2:2.1,3.0,3.1",
+   "photosEtapes": "pate fouet crepe plat",
+   "country": "France",
+   "countryRegion": "Europe",
+   "totalMin": 75,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Lait|ml",
+     "name": "Lait",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 1,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "baklava",
+   "name": "Baklava aux pistaches",
+   "type": "dessert",
+   "countryCode": "TR",
+   "region": "Gaziantep",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/2018-04-28_Turkish_baklava_in_Australian_turkish_cafe.jpg/960px-2018-04-28_Turkish_baklava_in_Australian_turkish_cafe.jpg",
+   "description": "Feuilles de pâte croustillantes, pistaches et sirop au citron. Repos de 4 h.",
+   "history": "Au palais de Topkapi, les janissaires recevaient des plateaux de baklava pendant le ramadan. Gaziantep, capitale de la pistache, en est restée la ville de référence. Son baklava a été le premier produit turc protégé par l'Union européenne.",
+   "difficulty": "Intermédiaire",
+   "prep": 45,
+   "cook": 50,
+   "servings": 12,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Gaziantep",
+     "Uniquement à la pistache, avec du beurre clarifié."
+    ],
+    [
+     "Mer Noire",
+     "Aux noisettes, plus abordable."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer le sirop",
+     "Faites bouillir l'eau, le sucre et le citron, puis laissez refroidir.",
+     "Sirop froid sur gâteau chaud : c'est le secret du croustillant.",
+     [
+      "Pressez le citron.",
+      "Mettez les 300 g de sucre et 250 ml d'eau dans une casserole et portez à ébullition.",
+      "Laissez frémir 10 min à feu doux, sans remuer, puis ajoutez une cuillère de jus de citron.",
+      "Laissez refroidir complètement. Attention, le sirop chaud brûle beaucoup."
+     ]
+    ],
+    [
+     "Préparer les pistaches et le beurre",
+     "Hachez les pistaches et faites fondre le beurre.",
+     "Gardez des petits morceaux : une poudre fine devient pâteuse.",
+     [
+      "Mixez les 250 g de pistaches par petites impulsions, jusqu'à des morceaux gros comme des grains de riz.",
+      "Mettez-en 2 cuillères de côté pour la décoration.",
+      "Faites fondre les 200 g de beurre 3 min à feu doux."
+     ]
+    ],
+    [
+     "Monter les couches",
+     "Empilez les feuilles beurrées, avec les pistaches au milieu.",
+     "Couvrez les feuilles en attente d'un torchon humide : elles sèchent en 2 minutes.",
+     [
+      "Préchauffez le four à 180 °C et beurrez un plat d'environ 20 × 30 cm.",
+      "Coupez les 400 g de feuilles de filo à la taille du plat.",
+      "Posez la moitié des feuilles une par une, en passant du beurre fondu au pinceau sur chacune.",
+      "Étalez les pistaches, puis posez le reste des feuilles, toujours en les beurrant.",
+      "Coupez en 24 losanges avec un couteau bien aiguisé, jusqu'au fond, avant de cuire."
+     ]
+    ],
+    [
+     "Cuire et arroser",
+     "Enfournez, puis versez le sirop froid sur le baklava brûlant.",
+     "Vous devez entendre un « pschitt » quand le sirop touche le gâteau.",
+     [
+      "Enfournez 35 min à 180 °C, jusqu'à un beau doré partout.",
+      "Sortez le plat avec des gants et versez aussitôt le sirop froid, lentement, dans les coupures.",
+      "Parsemez des pistaches mises de côté.",
+      "Laissez reposer 4 h (240 min) à température ambiante, sans couvrir, avant de servir."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Sirop",
+       "frémissement",
+       10
+      ]
+     ],
+     [
+      [
+       "Beurre",
+       "feu doux",
+       3
+      ]
+     ],
+     [],
+     [
+      [
+       "Baklava",
+       "four à 180 °C",
+       35
+      ],
+      [
+       "Repos au sirop",
+       "à l'air",
+       240
+      ]
+     ]
+    ],
+    "dressage": [
+     "Petite assiette",
+     [
+      "Posez deux losanges par personne.",
+      "Ajoutez une pincée de pistaches."
+     ],
+     "Se garde 5 jours dans une boîte, hors du réfrigérateur."
+    ]
+   },
+   "cuissonIngredients": "3:1.0,4.1;4:1.0;2:2.0,4.0;0:4.0;1:4.0",
+   "photosEtapes": "casserole noix four plat",
+   "country": "Turquie",
+   "countryRegion": "Moyen-Orient",
+   "totalMin": 95,
+   "ingredients": [
+    {
+     "product": "Pâte filo|g",
+     "name": "Pâte filo",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Pistaches décortiquées non salées|g",
+     "name": "Pistaches décortiquées non salées",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Citron|pcs",
+     "name": "Citron",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "pasteis-de-nata",
+   "name": "Pastéis de nata",
+   "type": "dessert",
+   "countryCode": "PT",
+   "region": "Lisbonne",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Pastel_de_nata_septembre_2015.jpg/960px-Pastel_de_nata_septembre_2015.jpg",
+   "description": "Tartelettes feuilletées à la crème aux œufs, tachetées de brun par un four très chaud.",
+   "history": "Les moines de Belém utilisaient le blanc d'œuf pour amidonner leurs habits. Avec les jaunes, ils faisaient des gâteaux. En 1837, la recette fut vendue à une pâtisserie voisine, qui la garde encore secrète.",
+   "difficulty": "Intermédiaire",
+   "prep": 45,
+   "cook": 35,
+   "servings": 6,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Belém",
+     "Servis tièdes, avec cannelle et sucre glace à saupoudrer soi-même."
+    ],
+    [
+     "Macao",
+     "Plus lisses et plus sucrés, sans taches brunes."
+    ]
+   ],
+   "steps": [
+    [
+     "Former les tartelettes",
+     "Roulez la pâte en boudin, coupez des tranches et étalez-les dans les moules.",
+     "Mouillez vos pouces à l'eau froide pour pousser la pâte sans la déchirer.",
+     [
+      "Roulez les 250 g de pâte feuilletée bien serrée en boudin, puis coupez 12 tranches.",
+      "Posez chaque tranche à plat dans un moule à muffins beurré.",
+      "Poussez la pâte avec les pouces, du centre vers les bords, jusqu'en haut du moule.",
+      "Gardez le moule 15 min au frais."
+     ]
+    ],
+    [
+     "Faire le sirop",
+     "Faites bouillir le sucre, l'eau, la cannelle et le citron.",
+     "Le sirop est brûlant : restez devant et n'y touchez pas.",
+     [
+      "Prélevez 2 bandes de zeste de citron avec un économe.",
+      "Mettez les 180 g de sucre, 90 ml d'eau, la cannelle et le zeste dans une petite casserole.",
+      "Portez à ébullition et laissez bouillir 3 min sans remuer, puis retirez du feu."
+     ]
+    ],
+    [
+     "Cuire la crème",
+     "Épaississez le lait et la farine, puis ajoutez le sirop et les jaunes.",
+     "Attendez avant d'ajouter les jaunes : trop chaud, ils deviennent des œufs brouillés.",
+     [
+      "Délayez les 30 g de farine dans un peu des 300 ml de lait froid, puis ajoutez le reste du lait.",
+      "Chauffez 5 min à feu moyen en fouettant sans arrêt, jusqu'à ce que le lait épaississe.",
+      "Retirez du feu, versez le sirop en filet en fouettant, sans la cannelle ni le zeste.",
+      "Laissez tiédir 10 min, puis ajoutez les 5 jaunes en fouettant."
+     ]
+    ],
+    [
+     "Cuire très chaud",
+     "Remplissez les moules et cuisez à four très chaud.",
+     "Les taches brunes sont voulues : c'est le sucre qui caramélise.",
+     [
+      "Préchauffez le four à 240 °C au moins 15 min à l'avance.",
+      "Remplissez chaque moule aux trois quarts.",
+      "Enfournez 14 min à 240 °C, en haut du four, jusqu'à voir des taches brunes.",
+      "Sortez avec des gants et laissez tiédir 10 min avant de démouler.",
+      "Servez tiède, avec un peu de cannelle en poudre."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pâte",
+       "au frais",
+       15
+      ]
+     ],
+     [
+      [
+       "Sirop",
+       "gros bouillons",
+       3
+      ]
+     ],
+     [
+      [
+       "Lait et farine",
+       "feu moyen",
+       5
+      ],
+      [
+       "Crème à tiédir",
+       "hors du feu",
+       10
+      ]
+     ],
+     [
+      [
+       "Four à chauffer",
+       "four à 240 °C",
+       15
+      ],
+      [
+       "Tartelettes",
+       "four à 240 °C",
+       14
+      ],
+      [
+       "Repos avant démoulage",
+       "hors du four",
+       10
+      ]
+     ]
+    ],
+    "dressage": [
+     "Petite assiette",
+     [
+      "Posez deux tartelettes.",
+      "Saupoudrez de cannelle au dernier moment."
+     ],
+     "Le feuilletage ramollit vite : mangez-les le jour même."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,4.1;3:2.0;5:2.0;6:2.0;1:3.0;4:3.0;2:4.1",
+   "photosEtapes": "rouler casserole fouet plat",
+   "country": "Portugal",
+   "countryRegion": "Europe",
+   "totalMin": 80,
+   "ingredients": [
+    {
+     "product": "Pâte feuilletée|g",
+     "name": "Pâte feuilletée",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Lait entier|ml",
+     "name": "Lait entier",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "product": "Jaunes d'œufs|pcs",
+     "name": "Jaunes d'œufs",
+     "qty": 5,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 180,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Cannelle|bâton",
+     "name": "Cannelle",
+     "qty": 1,
+     "unit": "bâton"
+    },
+    {
+     "product": "Citron|pcs",
+     "name": "Citron",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "dorayaki",
+   "name": "Dorayaki",
+   "type": "dessert",
+   "countryCode": "JP",
+   "region": "Tokyo",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Dorayaki_001_%283%29.jpg/960px-Dorayaki_001_%283%29.jpg",
+   "description": "Deux petites crêpes épaisses au miel, garnies de pâte de haricots rouges sucrée.",
+   "history": "« Dora » veut dire « gong » : on raconte qu'un samouraï oublia le sien chez un paysan, qui s'en servit pour cuire ces gâteaux. C'est surtout le goûter adoré de Doraemon, le chat robot des mangas.",
+   "difficulty": "Facile",
+   "prep": 30,
+   "cook": 20,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Tokyo",
+     "Anko avec des morceaux de haricots."
+    ],
+    [
+     "Version enfant",
+     "Pâte à tartiner au chocolat ou crème et fraises."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer la pâte",
+     "Fouettez les œufs, le sucre et le miel, puis ajoutez la farine.",
+     "Ne mélangez pas trop après la farine : la pâte deviendrait élastique.",
+     [
+      "Cassez les 3 œufs dans un saladier, ajoutez les 90 g de sucre et les 20 g de miel.",
+      "Fouettez 3 min, jusqu'à un mélange clair et mousseux.",
+      "Ajoutez les 160 g de farine et les 5 g de levure à travers une passoire fine, et mélangez juste assez.",
+      "Couvrez et laissez reposer 15 min."
+     ]
+    ],
+    [
+     "Régler la pâte",
+     "Ajoutez un peu d'eau pour que la pâte coule en ruban.",
+     "Trop liquide, les crêpes s'étalent ; trop épaisse, elles sont bombées.",
+     [
+      "Ajoutez 40 ml d'eau, cuillère par cuillère, en mélangeant.",
+      "Soulevez le fouet : la pâte doit couler lentement, sans s'arrêter."
+     ]
+    ],
+    [
+     "Cuire les crêpes",
+     "Cuisez 8 petites crêpes rondes dans une poêle à peine huilée.",
+     "Pour une couleur bien unie, essuyez presque toute l'huile.",
+     [
+      "Chauffez une poêle antiadhésive à feu doux et passez un papier à peine huilé.",
+      "Versez 3 cuillères de pâte d'assez haut, au même endroit, pour faire un rond de 9 cm.",
+      "Cuisez 2 min : des bulles apparaissent et éclatent à la surface.",
+      "Retournez et cuisez 1 min de plus.",
+      "Posez les crêpes sous un torchon humide et continuez, pour 8 crêpes en tout."
+     ]
+    ],
+    [
+     "Garnir",
+     "Mettez la pâte de haricots entre deux crêpes et pressez les bords.",
+     "Enveloppés dans un film 10 min, ils deviennent encore plus moelleux.",
+     [
+      "Posez un quart des 240 g d'anko au centre d'une crêpe, un peu bombé.",
+      "Couvrez avec une deuxième crêpe, côté doré dehors.",
+      "Pincez les bords tout autour et servez."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Œufs, sucre et miel",
+       "au fouet",
+       3
+      ],
+      [
+       "Repos de la pâte",
+       "repos",
+       15
+      ]
+     ],
+     [],
+     [
+      [
+       "1re face",
+       "feu doux",
+       2
+      ],
+      [
+       "2e face",
+       "feu doux",
+       1
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Petite assiette",
+     [
+      "Coupez un dorayaki en deux pour montrer la garniture.",
+      "Appuyez-le contre un dorayaki entier."
+     ],
+     "Servez avec un thé vert ou un verre de lait."
+    ]
+   },
+   "cuissonIngredients": "1:1.0,3.0,3.1;2:1.0;3:1.0;0:1.1,3.0,3.1;4:1.1;5:3.0",
+   "photosEtapes": "fouet pate crepe plat",
+   "country": "Japon",
+   "countryRegion": "Asie",
+   "totalMin": 50,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 160,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 90,
+     "unit": "g"
+    },
+    {
+     "product": "Miel|g",
+     "name": "Miel",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Levure chimique|g",
+     "name": "Levure chimique",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 10,
+     "unit": "ml"
+    },
+    {
+     "product": "Pâte de haricots rouges sucrée (anko)|g",
+     "name": "Pâte de haricots rouges sucrée (anko)",
+     "qty": 240,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "mango-sticky-rice",
+   "name": "Riz gluant à la mangue",
+   "type": "dessert",
+   "countryCode": "TH",
+   "region": "Bangkok",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mango_sticy_rice_%283859549574%29.jpg/960px-Mango_sticy_rice_%283859549574%29.jpg",
+   "description": "Riz gluant tiède au lait de coco sucré, avec une mangue bien mûre. Trempage de 4 h.",
+   "history": "Le khao niao mamuang se mange surtout d'avril à juin, quand les mangues thaïlandaises sont les plus douces. On le trouve sur tous les marchés de Bangkok, emballé dans une feuille de bananier.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 45,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Bangkok",
+     "Avec des haricots mungo jaunes croustillants sur le dessus."
+    ],
+    [
+     "Au durian",
+     "Le durian remplace la mangue, pour les courageux."
+    ]
+   ],
+   "steps": [
+    [
+     "Tremper le riz",
+     "Rincez le riz gluant, puis laissez-le tremper.",
+     "Le riz gluant est obligatoire : un riz normal ne collera pas.",
+     [
+      "Rincez les 250 g de riz jusqu'à ce que l'eau soit presque claire.",
+      "Couvrez d'eau froide et laissez tremper 4 h (240 min).",
+      "Égouttez-le dans une passoire fine."
+     ]
+    ],
+    [
+     "Cuire à la vapeur",
+     "Cuisez le riz à la vapeur dans un linge propre.",
+     "Pas de panier vapeur ? Une passoire en métal posée sur la casserole convient.",
+     [
+      "Portez de l'eau à ébullition sous un panier vapeur garni d'un linge propre et humide.",
+      "Étalez le riz dessus, repliez le linge et fermez le couvercle.",
+      "Cuisez 25 min à la vapeur : les grains sont tendres, brillants et collants."
+     ]
+    ],
+    [
+     "Parfumer au coco",
+     "Chauffez le lait de coco sucré et versez-en une grande partie sur le riz.",
+     "Ne faites pas bouillir le lait de coco : il se séparerait.",
+     [
+      "Chauffez les 400 ml de lait de coco, les 80 g de sucre et les 3 g de sel 4 min à feu doux, sans bouillir.",
+      "Mettez le riz chaud dans un saladier et versez les trois quarts du lait de coco.",
+      "Mélangez, couvrez et laissez reposer 15 min : le riz boit tout."
+     ]
+    ],
+    [
+     "Couper la mangue et servir",
+     "Coupez la mangue et servez avec le riz tiède.",
+     "Une mangue mûre sent bon près de la queue et cède un peu sous le doigt.",
+     [
+      "Grillez les 10 g de sésame 2 min à feu doux dans une poêle sèche.",
+      "Coupez les 2 mangues de chaque côté du noyau plat, retirez la peau et faites des tranches.",
+      "Servez un dôme de riz avec la mangue, le reste de lait de coco et le sésame."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Trempage du riz",
+       "eau froide",
+       240
+      ]
+     ],
+     [
+      [
+       "Riz gluant",
+       "vapeur",
+       25
+      ]
+     ],
+     [
+      [
+       "Lait de coco",
+       "feu doux",
+       4
+      ],
+      [
+       "Riz au coco",
+       "repos",
+       15
+      ]
+     ],
+     [
+      [
+       "Sésame",
+       "à sec, feu doux",
+       2
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette plate ou feuille de bananier",
+     [
+      "Moulez le riz dans un bol et retournez-le.",
+      "Posez la mangue en éventail.",
+      "Versez le lait de coco restant."
+     ],
+     "Servez tiède : au réfrigérateur, le riz durcit."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0,3.1;1:3.0,3.1;3:3.0;4:3.0;5:4.0",
+   "photosEtapes": "riz vapeur mangue plat",
+   "country": "Thaïlande",
+   "countryRegion": "Asie",
+   "totalMin": 65,
+   "ingredients": [
+    {
+     "product": "Riz gluant|g",
+     "name": "Riz gluant",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Lait de coco|ml",
+     "name": "Lait de coco",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "product": "Mangues|pcs",
+     "name": "Mangues",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Graines de sésame|g",
+     "name": "Graines de sésame",
+     "qty": 10,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "brigadeiros",
+   "name": "Brigadeiros",
+   "type": "dessert",
+   "countryCode": "BR",
+   "region": "Rio de Janeiro",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Brigadeiro.jpg/960px-Brigadeiro.jpg",
+   "description": "Bouchées fondantes au lait concentré et au cacao, roulées dans le chocolat.",
+   "history": "En 1945, à Rio, des femmes vendaient ces bonbons pour aider la campagne du brigadier Eduardo Gomes. Il perdit l'élection, mais son grade donna son nom au gâteau. Aucun anniversaire brésilien ne se fait sans brigadeiros.",
+   "difficulty": "Facile",
+   "prep": 30,
+   "cook": 12,
+   "servings": 6,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Beijinho",
+     "À la noix de coco, sans cacao, avec un clou de girofle."
+    ],
+    [
+     "De colher",
+     "Pas roulé : mangé à la cuillère dans un petit verre."
+    ]
+   ],
+   "steps": [
+    [
+     "Mélanger à froid",
+     "Mélangez le lait concentré et le cacao hors du feu.",
+     "Mélanger à froid évite les grumeaux de cacao.",
+     [
+      "Versez les 400 g de lait concentré dans une casserole à fond épais.",
+      "Ajoutez les 30 g de cacao à travers une passoire fine, et la pincée de sel.",
+      "Mélangez au fouet jusqu'à une couleur bien unie, puis ajoutez les 30 g de beurre."
+     ]
+    ],
+    [
+     "Cuire en remuant",
+     "Cuisez à feu doux sans arrêter de remuer, jusqu'à ce que la pâte se décolle.",
+     "Cette pâte est comme du caramel : très chaude et collante. Ne goûtez pas maintenant !",
+     [
+      "Chauffez à feu doux et remuez avec une spatule, en touchant bien le fond et les coins.",
+      "Cuisez environ 10 min : la pâte épaissit et brille.",
+      "Penchez la casserole : si la pâte glisse d'un bloc et qu'on voit le fond, c'est prêt."
+     ]
+    ],
+    [
+     "Refroidir",
+     "Versez dans une assiette beurrée et laissez refroidir.",
+     "Trop molle pour être roulée ? Encore 20 min au frais.",
+     [
+      "Beurrez une assiette et versez la pâte dessus sans gratter le fond de la casserole.",
+      "Couvrez et laissez 1 h (60 min) au réfrigérateur, jusqu'à ce qu'elle soit ferme."
+     ]
+    ],
+    [
+     "Rouler les boules",
+     "Beurrez vos mains, formez des boules et roulez-les dans les vermicelles.",
+     "Lavez et beurrez vos mains de nouveau dès que ça colle.",
+     [
+      "Versez les 100 g de vermicelles dans une assiette creuse.",
+      "Prenez une petite cuillère de pâte et roulez-la en boule entre vos mains beurrées.",
+      "Passez chaque boule dans les vermicelles, pour environ 24 pièces.",
+      "Posez-les dans de petites caissettes en papier."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Pâte au cacao",
+       "feu doux",
+       10
+      ]
+     ],
+     [
+      [
+       "Refroidissement",
+       "réfrigérateur",
+       60
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Caissettes en papier",
+     [
+      "Rangez les brigadeiros en rond sur un plateau.",
+      "Serrez-les bien."
+     ],
+     "Se gardent 4 jours au frais ; sortez-les 15 min avant de servir."
+    ]
+   },
+   "cuissonIngredients": "0:2.0,3.0;1:2.0,3.0;2:2.0,3.0;4:2.0",
+   "photosEtapes": "chocolat casserole chocolat plat",
+   "country": "Brésil",
+   "countryRegion": "Amérique latine",
+   "totalMin": 42,
+   "ingredients": [
+    {
+     "product": "Lait concentré sucré|g",
+     "name": "Lait concentré sucré",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Cacao en poudre|g",
+     "name": "Cacao en poudre",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Vermicelles de chocolat|g",
+     "name": "Vermicelles de chocolat",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 1,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "gulab-jamun",
+   "name": "Gulab jamun",
+   "type": "dessert",
+   "countryCode": "IN",
+   "region": "Inde du Nord",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Two_Gulab_Jamun_in_a_plate_01.jpg/960px-Two_Gulab_Jamun_in_a_plate_01.jpg",
+   "description": "Boules de lait frites, gonflées de sirop à la cardamome. Repos de 2 h.",
+   "history": "« Gulab » veut dire « eau de rose » en persan, et « jamun » est un fruit indien de la même taille. Ce dessert serait né à la cour des Moghols. On l'offre aux mariages et à Diwali, la fête des lumières.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 35,
+   "servings": 6,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Bengale",
+     "Pantua, au fromage frais, plus foncé."
+    ],
+    [
+     "Kala jamun",
+     "Frit plus longtemps, presque noir, avec une peau plus épaisse."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire le sirop",
+     "Faites bouillir l'eau, le sucre et la cardamome.",
+     "Gardez le sirop tiède : froid, il n'entre pas dans les boules.",
+     [
+      "Écrasez la cardamome avec le plat du couteau.",
+      "Mettez les 300 g de sucre, 350 ml d'eau et la cardamome dans une casserole.",
+      "Portez à ébullition, puis laissez frémir 6 min à feu doux : le sirop colle un peu aux doigts, une fois tiède.",
+      "Coupez le feu et couvrez la casserole."
+     ]
+    ],
+    [
+     "Former les boules",
+     "Mélangez la pâte sans la pétrir et roulez des boules bien lisses.",
+     "Une boule fissurée se casse dans l'huile : roulez-la de nouveau.",
+     [
+      "Mélangez les 150 g de lait en poudre, les 50 g de farine et les 3 g de levure.",
+      "Ajoutez les 20 g de ghee fondu et mélangez avec les doigts.",
+      "Versez les 70 ml de lait peu à peu et rassemblez en pâte molle, sans pétrir.",
+      "Laissez reposer 5 min, puis roulez 18 petites boules lisses avec des mains graissées."
+     ]
+    ],
+    [
+     "Frire doucement",
+     "Faites frire les boules dans une huile pas trop chaude.",
+     "À faire avec un adulte. Trop chaude, l'huile brunit dehors et laisse le cœur cru.",
+     [
+      "Chauffez les 750 ml d'huile à 140 °C dans une casserole remplie au tiers au maximum.",
+      "Glissez 6 boules avec une écumoire, loin de vous : elles coulent, puis remontent.",
+      "Faites frire 6 min en les tournant doucement, jusqu'à un brun doré bien uni.",
+      "Égouttez-les 1 min sur du papier absorbant et recommencez avec le reste."
+     ]
+    ],
+    [
+     "Imbiber de sirop",
+     "Plongez les boules chaudes dans le sirop et attendez.",
+     "Elles doublent presque de taille : prenez un grand plat.",
+     [
+      "Réchauffez le sirop 2 min à feu doux s'il a refroidi.",
+      "Plongez les boules tièdes dedans, sans les serrer.",
+      "Laissez-les boire le sirop 2 h (120 min), en les tournant une fois.",
+      "Servez tiède, avec quelques pistaches si vous en avez."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Sirop",
+       "frémissement",
+       6
+      ]
+     ],
+     [
+      [
+       "Repos de la pâte",
+       "repos",
+       5
+      ]
+     ],
+     [
+      [
+       "Boules",
+       "huile à 140 °C",
+       6
+      ],
+      [
+       "Égouttage",
+       "à l'air",
+       1
+      ]
+     ],
+     [
+      [
+       "Sirop à réchauffer",
+       "feu doux",
+       2
+      ],
+      [
+       "Boules dans le sirop",
+       "à l'air",
+       120
+      ]
+     ]
+    ],
+    "dressage": [
+     "Petite coupe",
+     [
+      "Posez trois boules par personne.",
+      "Versez deux cuillères de sirop.",
+      "Ajoutez une pincée de pistaches."
+     ],
+     "Une boule de glace à la vanille équilibre le sucre."
+    ]
+   },
+   "cuissonIngredients": "5:1.0,4.0;6:1.0;0:2.0,3.0;1:2.0,3.0;2:2.0;3:2.0,3.0;4:2.0;7:3.0",
+   "photosEtapes": "casserole boulettes friture plat",
+   "country": "Inde",
+   "countryRegion": "Asie",
+   "totalMin": 65,
+   "ingredients": [
+    {
+     "product": "Lait en poudre|g",
+     "name": "Lait en poudre",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Levure chimique|g",
+     "name": "Levure chimique",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Ghee|g",
+     "name": "Ghee",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Lait|ml",
+     "name": "Lait",
+     "qty": 70,
+     "unit": "ml"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Cardamome|g",
+     "name": "Cardamome",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 750,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "tres-leches",
+   "name": "Pastel de tres leches",
+   "type": "dessert",
+   "countryCode": "MX",
+   "region": "Sinaloa",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tres_Leches_Cake_%284%29.jpg/960px-Tres_Leches_Cake_%284%29.jpg",
+   "description": "Génoise légère imbibée de trois laits, crème fouettée et cannelle. Repos de 4 h.",
+   "history": "Ce gâteau s'est répandu au milieu du XXe siècle, quand les recettes imprimées sur les boîtes de lait concentré voyageaient dans toute l'Amérique latine. Le Mexique et le Nicaragua s'en disputent encore l'invention.",
+   "difficulty": "Intermédiaire",
+   "prep": 35,
+   "cook": 45,
+   "servings": 8,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Mexique",
+     "Avec des fraises et de la crème fouettée."
+    ],
+    [
+     "Nicaragua",
+     "Couvert d'une meringue à la place de la crème."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire la génoise",
+     "Montez les blancs en neige, ajoutez le sucre, les jaunes, puis la farine.",
+     "L'air des blancs fait gonfler le gâteau : mélangez doucement.",
+     [
+      "Préchauffez le four à 180 °C, beurrez et farinez un moule de 20 × 30 cm.",
+      "Séparez les blancs et les jaunes des 5 œufs.",
+      "Fouettez les 5 blancs 5 min, en ajoutant 150 g des 180 g de sucre en trois fois, jusqu'à une mousse ferme.",
+      "Ajoutez les jaunes un par un en fouettant.",
+      "Incorporez les 150 g de farine et les 8 g de levure en soulevant avec une spatule."
+     ]
+    ],
+    [
+     "Cuire et piquer",
+     "Cuisez la génoise, puis piquez-la partout à la fourchette.",
+     "Les petits trous laissent entrer le lait jusqu'au fond.",
+     [
+      "Versez la pâte dans le moule et enfournez 25 min à 180 °C.",
+      "Plantez la lame d'un couteau au centre : elle doit ressortir sèche.",
+      "Sortez avec des gants et laissez refroidir 20 min dans le moule.",
+      "Piquez tout le gâteau à la fourchette, tous les centimètres."
+     ]
+    ],
+    [
+     "Verser les trois laits",
+     "Mélangez les trois laits et versez-les lentement sur le gâteau.",
+     "Cela semble trop liquide ? C'est normal, le gâteau boit tout.",
+     [
+      "Mélangez les 300 g de lait concentré sucré, les 300 ml de lait concentré non sucré et les 150 ml de lait entier.",
+      "Versez lentement sur tout le gâteau, surtout sur les bords.",
+      "Couvrez et laissez 4 h (240 min) au réfrigérateur."
+     ]
+    ],
+    [
+     "Couvrir de crème",
+     "Fouettez la crème bien froide, étalez-la et saupoudrez de cannelle.",
+     "Mettez le saladier et le fouet 10 min au froid avant de commencer.",
+     [
+      "Fouettez les 300 ml de crème entière très froide 4 min avec le reste du sucre, jusqu'à des pics souples.",
+      "Étalez la crème sur le gâteau froid.",
+      "Saupoudrez les 2 g de cannelle et coupez en 8 parts.",
+      "Gardez au réfrigérateur et mangez dans les 2 jours."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Blancs en neige",
+       "au fouet",
+       5
+      ]
+     ],
+     [
+      [
+       "Génoise",
+       "four à 180 °C",
+       25
+      ],
+      [
+       "Refroidissement",
+       "hors du four",
+       20
+      ]
+     ],
+     [
+      [
+       "Repos aux trois laits",
+       "réfrigérateur",
+       240
+      ]
+     ],
+     [
+      [
+       "Crème fouettée",
+       "au fouet",
+       4
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse",
+     [
+      "Posez une part avec un peu du lait du fond.",
+      "Ajoutez une fraise coupée en deux."
+     ],
+     "Servez très froid."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0;1:1.0,2.0,4.0;2:2.0;3:2.0;4:3.0;5:3.0;6:3.0;7:4.0",
+   "photosEtapes": "fouet four pate creme",
+   "country": "Mexique",
+   "countryRegion": "Amérique latine",
+   "totalMin": 80,
+   "ingredients": [
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 5,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 180,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Levure chimique|g",
+     "name": "Levure chimique",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "product": "Lait concentré sucré|g",
+     "name": "Lait concentré sucré",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Lait concentré non sucré|ml",
+     "name": "Lait concentré non sucré",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "product": "Lait entier|ml",
+     "name": "Lait entier",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "product": "Crème entière|ml",
+     "name": "Crème entière",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "product": "Cannelle en poudre|g",
+     "name": "Cannelle en poudre",
+     "qty": 2,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "apple-pie",
+   "name": "Apple pie",
+   "type": "dessert",
+   "countryCode": "US",
+   "region": "Nouvelle-Angleterre",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Apple_pie_7.jpg/960px-Apple_pie_7.jpg",
+   "description": "Tourte aux pommes et à la cannelle, croûte au beurre tressée et dorée.",
+   "history": "Les colons anglais et néerlandais apportèrent la tourte aux pommes, puis plantèrent des vergers entiers. Au XXe siècle, elle devint un symbole : on dit « aussi américain que la tarte aux pommes ».",
+   "difficulty": "Intermédiaire",
+   "prep": 50,
+   "cook": 60,
+   "servings": 8,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Vermont",
+     "Servie avec une tranche de cheddar."
+    ],
+    [
+     "À la mode",
+     "Avec une boule de glace à la vanille."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire la pâte",
+     "Frottez la farine et le beurre froid, ajoutez l'eau, puis laissez reposer.",
+     "Le beurre doit rester froid : des petits morceaux visibles rendent la croûte feuilletée.",
+     [
+      "Coupez en dés 200 g des 220 g de beurre, bien froid.",
+      "Sablez du bout des doigts avec les 350 g de farine et une pincée de sel, jusqu'à de gros grains.",
+      "Ajoutez 80 ml d'eau glacée peu à peu et rassemblez en deux boules, sans pétrir.",
+      "Filmez et laissez reposer 30 min au frais."
+     ]
+    ],
+    [
+     "Préparer les pommes",
+     "Coupez les pommes et mélangez-les avec sucre, fécule, cannelle et citron.",
+     "Mélangez deux sortes : des acides qui tiennent et des douces qui fondent.",
+     [
+      "Épluchez les 1200 g de pommes, coupez-les en quartiers et retirez le cœur.",
+      "Coupez des tranches de 5 mm, toutes de la même épaisseur.",
+      "Pressez le citron et mélangez les pommes avec le jus, les 120 g de sucre, les 20 g de fécule et les 5 g de cannelle.",
+      "Laissez 10 min, puis égouttez le jus qui est sorti."
+     ]
+    ],
+    [
+     "Monter la tourte",
+     "Étalez la pâte, garnissez le moule et tressez des bandes sur le dessus.",
+     "La tresse paraît difficile ? Posez un disque entier et faites 4 fentes pour la vapeur.",
+     [
+      "Préchauffez le four à 200 °C.",
+      "Étalez la pâte d'une boule sur 3 mm et posez-la dans un moule de 24 cm.",
+      "Versez les pommes et ajoutez les 20 g de beurre restants en petits morceaux.",
+      "Étalez la deuxième boule, coupez 10 bandes et croisez-les sur les pommes.",
+      "Pincez les bords et badigeonnez la pâte avec l'œuf battu."
+     ]
+    ],
+    [
+     "Cuire et refroidir",
+     "Cuisez jusqu'à ce que le jus fasse des bulles, puis laissez refroidir.",
+     "Si le dessus brunit trop vite, posez une feuille d'aluminium.",
+     [
+      "Enfournez 20 min à 200 °C, moule posé sur une plaque.",
+      "Baissez le four à 180 °C et cuisez encore 40 min : la croûte est brune et le jus bouillonne.",
+      "Sortez avec des gants et laissez refroidir 2 h (120 min) : le jus devient épais.",
+      "Coupez en 8 parts et servez tiède ou froid."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Repos de la pâte",
+       "au frais",
+       30
+      ]
+     ],
+     [
+      [
+       "Pommes au sucre",
+       "repos",
+       10
+      ]
+     ],
+     [],
+     [
+      [
+       "Début de cuisson",
+       "four à 200 °C",
+       20
+      ],
+      [
+       "Fin de cuisson",
+       "four à 180 °C",
+       40
+      ],
+      [
+       "Refroidissement",
+       "hors du four",
+       120
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette à dessert",
+     [
+      "Coupez une part avec un couteau à dents.",
+      "Montrez les couches de pommes.",
+      "Ajoutez une boule de glace."
+     ],
+     "Réchauffée 5 min au four, la croûte redevient croustillante."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,4.0,4.1;1:1.0,4.0,4.1;2:2.0,4.0,4.1;3:2.0;4:2.0;5:2.0;6:2.0;7:4.0",
+   "photosEtapes": "petrir pomme abaisse plat",
+   "country": "États-Unis",
+   "countryRegion": "Amérique du Nord",
+   "totalMin": 110,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 350,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 220,
+     "unit": "g"
+    },
+    {
+     "product": "Pommes|g",
+     "name": "Pommes",
+     "qty": 1200,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 120,
+     "unit": "g"
+    },
+    {
+     "product": "Fécule de maïs|g",
+     "name": "Fécule de maïs",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Cannelle en poudre|g",
+     "name": "Cannelle en poudre",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Citron|pcs",
+     "name": "Citron",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Œuf|pcs",
+     "name": "Œuf",
+     "qty": 1,
      "unit": "pcs"
     }
    ]

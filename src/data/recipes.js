@@ -5,6 +5,7 @@
 import { CUISSON } from './cuisson.js';
 import { RAW_RECIPES_BATCH2 } from './recipes-batch2.js';
 import { RAW_RECIPES_BATCH3 } from './recipes-batch3.js';
+import { RAW_RECIPES_BATCH4 } from './recipes-batch4.js';
 
 export { DIETS } from '../js/format.js';
 
@@ -94,6 +95,16 @@ export const COUNTRIES = {
   MZ: { name: 'Mozambique', region: 'Afrique' },
   SV: { name: 'Salvador', region: 'Amérique latine' },
   CR: { name: 'Costa Rica', region: 'Amérique latine' },
+  EC: { name: 'Équateur', region: 'Amérique latine' },
+  UY: { name: 'Uruguay', region: 'Amérique latine' },
+  UG: { name: 'Ouganda', region: 'Afrique' },
+  IS: { name: 'Islande', region: 'Europe' },
+  BD: { name: 'Bangladesh', region: 'Asie' },
+  PY: { name: 'Paraguay', region: 'Amérique latine' },
+  TT: { name: 'Trinité-et-Tobago', region: 'Caraïbes' },
+  CI: { name: 'Côte d’Ivoire', region: 'Afrique' },
+  SI: { name: 'Slovénie', region: 'Europe' },
+  DZ: { name: 'Algérie', region: 'Afrique du Nord' },
 };
 
 const RAW_RECIPES = [
@@ -2042,7 +2053,7 @@ const RAW_RECIPES = [
   },
 ];
 
-export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3].map((recipe) => {
+export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4].map((recipe) => {
   const ingredients = recipe.ingredients.map(([name, qty, unit, cost]) => ({ name, qty, unit, cost }));
   const totalCost = ingredients.reduce((sum, item) => sum + item.cost, 0);
   const country = COUNTRIES[recipe.countryCode];

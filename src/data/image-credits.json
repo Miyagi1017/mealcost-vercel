@@ -998,5 +998,205 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Gallo_Pinto.jpg",
     "artist": "Gmasmcal"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Llapingachos.jpg",
+    "title": "Llapingachos",
+    "source": "https://commons.wikimedia.org/wiki/File:Llapingachos.jpg",
+    "slug": "llapingachos",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Llapingachos.jpg",
+    "artist": "DFRod"
+  },
+  {
+    "license": "CC BY-SA 2.0",
+    "file": "Chivito al pan uruguayo.jpg",
+    "title": "Chivito al pan uruguayo",
+    "source": "https://commons.wikimedia.org/wiki/File:Chivito_al_pan_uruguayo.jpg",
+    "slug": "chivito",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chivito_al_pan_uruguayo.jpg",
+    "artist": "https://www.flickr.com/photos/mattrubens/"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Fried eggs for making a rolex.jpg",
+    "title": "Fried eggs for making a rolex",
+    "source": "https://commons.wikimedia.org/wiki/File:Fried_eggs_for_making_a_rolex.jpg",
+    "slug": "rolex-ouganda",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Fried_eggs_for_making_a_rolex.jpg",
+    "artist": "Ssemmanda will"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Plokkfiskur.jpg",
+    "title": "Plokkfiskur",
+    "source": "https://commons.wikimedia.org/wiki/File:Plokkfiskur.jpg",
+    "slug": "plokkfiskur",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Plokkfiskur.jpg",
+    "artist": "Jasnaah"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Bhuna Khichuri with Chicken, Vegetables, Chili, and Lemon.jpg",
+    "title": "Bhuna Khichuri with Chicken, Vegetables, Chili, and Lemon",
+    "source": "https://commons.wikimedia.org/wiki/File:Bhuna_Khichuri_with_Chicken,_Vegetables,_Chili,_and_Lemon.jpg",
+    "slug": "bhuna-khichuri",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bhuna_Khichuri_with_Chicken,_Vegetables,_Chili,_and_Lemon.jpg",
+    "artist": "ANKAN"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Sopa paraguaya (servida en tabla de madera).jpg",
+    "title": "Sopa paraguaya (servida en tabla de madera)",
+    "source": "https://commons.wikimedia.org/wiki/File:Sopa_paraguaya_(servida_en_tabla_de_madera).jpg",
+    "slug": "sopa-paraguaya",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Sopa_paraguaya_(servida_en_tabla_de_madera).jpg",
+    "artist": "Horacio Cambeiro"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "FOOD Doubles 2.jpg",
+    "title": "FOOD Doubles 2",
+    "source": "https://commons.wikimedia.org/wiki/File:FOOD_Doubles_2.jpg",
+    "slug": "doubles",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:FOOD_Doubles_2.jpg",
+    "artist": "Grueslayer"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Kedjenou poulet sauce claire.JPG",
+    "title": "Kedjenou poulet sauce claire",
+    "source": "https://commons.wikimedia.org/wiki/File:Kedjenou_poulet_sauce_claire.JPG",
+    "slug": "kedjenou",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kedjenou_poulet_sauce_claire.JPG",
+    "artist": "African Hope"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "\"Jota\" soup (43974060924).jpg",
+    "title": "\"Jota\" soup (43974060924)",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Jota%22_soup_(43974060924).jpg",
+    "slug": "jota",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%22Jota%22_soup_(43974060924).jpg",
+    "artist": "Jernej Furman from Maribor, Slovenia"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Chakhchoukha.jpg",
+    "title": "Chakhchoukha",
+    "source": "https://commons.wikimedia.org/wiki/File:Chakhchoukha.jpg",
+    "slug": "chakhchoukha",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chakhchoukha.jpg",
+    "artist": "Slothtysloth"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Classic Italian Tiramisu-3 (29989504485).jpg",
+    "title": "Classic Italian Tiramisu-3 (29989504485)",
+    "source": "https://commons.wikimedia.org/wiki/File:Classic_Italian_Tiramisu-3_(29989504485).jpg",
+    "slug": "tiramisu",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Classic_Italian_Tiramisu-3_(29989504485).jpg",
+    "artist": "Sharon Chen from Austin, United States"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Crepes dsc07085.jpg",
+    "title": "Crepes dsc07085",
+    "source": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg",
+    "slug": "crepes",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg",
+    "artist": "David Monniaux"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "2018-04-28 Turkish baklava in Australian turkish cafe.jpg",
+    "title": "2018-04-28 Turkish baklava in Australian turkish cafe",
+    "source": "https://commons.wikimedia.org/wiki/File:2018-04-28_Turkish_baklava_in_Australian_turkish_cafe.jpg",
+    "slug": "baklava",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2018-04-28_Turkish_baklava_in_Australian_turkish_cafe.jpg",
+    "artist": "Maksym Kozlenko"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Pastel de nata septembre 2015.jpg",
+    "title": "Pastel de nata septembre 2015",
+    "source": "https://commons.wikimedia.org/wiki/File:Pastel_de_nata_septembre_2015.jpg",
+    "slug": "pasteis-de-nata",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pastel_de_nata_septembre_2015.jpg",
+    "artist": "Photo Claude TRUONG-NGOC"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Dorayaki 001 (3).jpg",
+    "title": "Dorayaki 001 (3)",
+    "source": "https://commons.wikimedia.org/wiki/File:Dorayaki_001_(3).jpg",
+    "slug": "dorayaki",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Dorayaki_001_(3).jpg",
+    "artist": "Ocdp"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Mango sticy rice (3859549574).jpg",
+    "title": "Mango sticy rice (3859549574)",
+    "source": "https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_(3859549574).jpg",
+    "slug": "mango-sticky-rice",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_(3859549574).jpg",
+    "artist": "Dennis Wong from Hong Kong, Hong Kong"
+  },
+  {
+    "license": "CC BY-SA 2.0",
+    "file": "Brigadeiro.jpg",
+    "title": "Brigadeiro",
+    "source": "https://commons.wikimedia.org/wiki/File:Brigadeiro.jpg",
+    "slug": "brigadeiros",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Brigadeiro.jpg",
+    "artist": "User Mayra (Maych) on Flickr"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Two Gulab Jamun in a plate 01.jpg",
+    "title": "Two Gulab Jamun in a plate 01",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_Gulab_Jamun_in_a_plate_01.jpg",
+    "slug": "gulab-jamun",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Two_Gulab_Jamun_in_a_plate_01.jpg",
+    "artist": "Suyash.dwivedi"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Tres Leches Cake (4).jpg",
+    "title": "Tres Leches Cake (4)",
+    "source": "https://commons.wikimedia.org/wiki/File:Tres_Leches_Cake_(4).jpg",
+    "slug": "tres-leches",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tres_Leches_Cake_(4).jpg",
+    "artist": "Hungry Dudes"
+  },
+  {
+    "license": "CC BY 4.0",
+    "file": "Apple pie 7.jpg",
+    "title": "Apple pie 7",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_pie_7.jpg",
+    "slug": "apple-pie",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Apple_pie_7.jpg",
+    "artist": "Shisma"
   }
 ]

@@ -2460,6 +2460,7 @@ export const RAW_RECIPES_BATCH2 = [
   },
   {
     slug: 'pavlova',
+    type: "dessert",
     name: 'Pavlova',
     countryCode: 'NZ',
     region: 'Auckland',
