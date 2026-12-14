@@ -1720,10 +1720,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Afrique du Sud', 'Agneau et curry plus relevé.'],
     ],
     steps: [
-      ['Suer les oignons', 'Faites revenir les oignons 5 min, ajoutez le curry et le curcuma.', 'Les épices doivent griller sans brûler.'],
-      ['Farce', 'Ajoutez la viande, le pain trempé, le chutney et les raisins. Mélangez 5 min.', 'Le pain garde la farce moelleuse.'],
-      ['Appareil', 'Versez la farce dans un plat, battez les œufs avec le lait et versez dessus.', 'Ne mélangez pas : l’appareil reste en surface.'],
-      ['Cuire', 'Ajoutez les feuilles de laurier et cuisez 40 min à 180 °C. Servez avec le riz.', 'Plantez les feuilles debout dans la farce.'],
+      ['Suer les oignons', 'Faites revenir les oignons 5 min, ajoutez le curry et le curcuma.', 'Les épices doivent griller sans brûler.', [
+        "Préchauffez le four à 180 °C et émincez les 2 oignons en dés de 5 mm.",
+        "Chauffez un filet d'huile ou une noix de beurre dans une grande poêle à feu moyen.",
+        "Faites revenir les oignons en remuant, jusqu'à transparence.",
+        "Ajoutez les 8 g de curry et les 4 g de curcuma.",
+        "Comptez 5 min au total : les épices embaument sans noircir.",
+      ]],
+      ['Farce', 'Ajoutez la viande, le pain trempé, le chutney et les raisins. Mélangez 5 min.', 'Le pain garde la farce moelleuse.', [
+        "Faites tremper les 100 g de pain de mie dans une partie des 300 ml de lait, puis pressez-le en gardant le lait.",
+        "Ajoutez les 700 g de bœuf aux oignons et émiettez-le à la spatule.",
+        "Incorporez le pain, les 60 g de chutney et les 50 g de raisins, puis salez.",
+        "Cuisez 5 min à feu moyen en mélangeant, jusqu'à disparition des zones crues en surface.",
+        "Lavez vos mains et les ustensiles ayant touché la viande crue.",
+      ]],
+      ['Appareil', 'Versez la farce dans un plat, battez les œufs avec le lait et versez dessus.', 'Ne mélangez pas : l’appareil reste en surface.', [
+        "Étalez la farce dans un plat à four et tassez la surface au dos d'une cuillère.",
+        "Battez les 3 œufs avec tout le lait restant.",
+        "Salez et poivrez.",
+        "Versez doucement sur la farce, sans mélanger ; comptez 2 min.",
+      ]],
+      ['Cuire', 'Ajoutez les feuilles de laurier et cuisez 40 min à 180 °C. Servez avec le riz.', 'Plantez les feuilles debout dans la farce.', [
+        "Piquez les 2 feuilles de laurier debout dans la surface.",
+        "Enfournez 40 min à 180 °C.",
+        "Le dessus est pris et doré ; la lame d'un couteau ressort propre et la viande est brûlante au centre.",
+        "Pendant ce temps, cuisez les 300 g de riz selon le paquet.",
+        "Sortez le plat avec des gants, retirez le laurier et servez avec le riz.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1766,10 +1789,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Tucumán', 'Raisins secs et olives, farce plus sucrée.'],
     ],
     steps: [
-      ['Pâte', "Sabléz farine et beurre, ajoutez 100 ml d'eau et formez une pâte. Repos 30 min.", 'La pâte doit être souple et non collante.'],
-      ['Farce', 'Faites revenir oignons et bœuf 8 min, ajoutez cumin, paprika, olives et raisins.', 'Laissez refroidir avant de garnir.'],
-      ['Façonner', 'Étalez la pâte, découpez 12 disques, garnissez et soudez en chausson.', 'Humidifiez le bord pour souder.'],
-      ['Cuire', "Dorez à l'œuf et cuisez 20 min à 200 °C.", 'Badigeonnez deux fois pour une dorure brillante.'],
+      ['Pâte', "Sabléz farine et beurre, ajoutez 100 ml d'eau et formez une pâte. Repos 30 min.", 'La pâte doit être souple et non collante.', [
+        "Mettez les 400 g de farine et une pincée de sel dans un saladier avec les 100 g de beurre froid en dés de 1 cm.",
+        "Sablez du bout des doigts jusqu'à une texture de sable grossier.",
+        "Versez 100 ml d'eau et rassemblez.",
+        "Pétrissez 2 à 3 min, jusqu'à une boule souple et non collante.",
+        "Filmez et laissez reposer 30 min au frais.",
+      ]],
+      ['Farce', 'Faites revenir oignons et bœuf 8 min, ajoutez cumin, paprika, olives et raisins.', 'Laissez refroidir avant de garnir.', [
+        "Hachez les 2 oignons en dés de 5 mm et les 60 g d'olives.",
+        "Faites revenir les oignons dans un filet des 60 ml d'huile à feu moyen.",
+        "Ajoutez les 400 g de bœuf, les 4 g de cumin et les 5 g de paprika.",
+        "Cuisez 8 min au total en émiettant : plus de rose.",
+        "Ajoutez olives et 30 g de raisins, puis étalez sur une assiette et laissez refroidir.",
+      ]],
+      ['Façonner', 'Étalez la pâte, découpez 12 disques, garnissez et soudez en chausson.', 'Humidifiez le bord pour souder.', [
+        "Étalez la pâte sur 3 mm d'épaisseur.",
+        "Découpez 12 disques d'environ 12 cm, en rassemblant les chutes.",
+        "Posez une cuillère de farce froide au centre de chacun.",
+        "Humidifiez le bord, repliez et pressez à la fourchette.",
+        "Comptez environ 20 min ; si vous garnissez d'œuf dur, c'est le moment d'en ajouter un quartier.",
+      ]],
+      ['Cuire', "Dorez à l'œuf et cuisez 20 min à 200 °C.", 'Badigeonnez deux fois pour une dorure brillante.', [
+        "Préchauffez le four à 200 °C et garnissez une plaque de papier cuisson.",
+        "Posez les chaussons espacés de 3 cm.",
+        "Battez 1 œuf et badigeonnez-les, attendez 2 min, puis badigeonnez une seconde fois.",
+        "Cuisez 20 min à 200 °C.",
+        "La pâte est bien dorée et ferme dessous ; laissez tiédir, la farce reste brûlante.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1813,10 +1860,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Nord', 'Uniquement maïs et fromage, version végétarienne.'],
     ],
     steps: [
-      ['Farce', "Faites revenir oignons, bœuf et poulet 10 min, ajoutez olives et raisins.", 'Émiettez le poulet.'],
-      ['Purée de maïs', 'Mixez le maïs avec le lait, faites épaissir 5 min avec le beurre et la farine.', 'Gardez quelques grains entiers.'],
-      ['Montage', "Alternez farce, tranches d'œuf et purée de maïs dans un plat.", 'Terminez par la purée.'],
-      ['Cuire', 'Enfournez 30 min à 180 °C et servez avec du basilic.', 'Le dessus doit être doré.'],
+      ['Farce', "Faites revenir oignons, bœuf et poulet 10 min, ajoutez olives et raisins.", 'Émiettez le poulet.', [
+        "Émincez les 2 oignons en dés de 5 mm et coupez les 300 g de poulet en dés de 1 cm sur une planche à part.",
+        "Faites revenir les oignons à feu moyen dans un peu du beurre.",
+        "Ajoutez les 400 g de bœuf et le poulet.",
+        "Cuisez 10 min en remuant : viandes sans rose, poulet blanc à cœur.",
+        "Ajoutez les 80 g d'olives et les 40 g de raisins, puis émiettez les morceaux de poulet.",
+      ]],
+      ['Purée de maïs', 'Mixez le maïs avec le lait, faites épaissir 5 min avec le beurre et la farine.', 'Gardez quelques grains entiers.', [
+        "Mixez les 600 g de maïs avec les 200 ml de lait, en gardant quelques grains entiers.",
+        "Faites fondre le reste des 40 g de beurre dans une casserole.",
+        "Ajoutez les 40 g de farine et remuez 1 min.",
+        "Versez la purée de maïs et les 10 g de basilic haché (gardez quelques feuilles).",
+        "Faites épaissir 5 min à feu doux en remuant sans arrêt.",
+      ]],
+      ['Montage', "Alternez farce, tranches d'œuf et purée de maïs dans un plat.", 'Terminez par la purée.', [
+        "Préchauffez le four à 180 °C.",
+        "Faites durcir les 2 œufs 10 min à l'eau bouillante, refroidissez-les et coupez-les en tranches de 5 mm.",
+        "Étalez la farce au fond d'un plat à four.",
+        "Posez les tranches d'œuf dessus.",
+        "Couvrez de purée de maïs jusqu'aux bords et lissez ; comptez 5 min de montage.",
+      ]],
+      ['Cuire', 'Enfournez 30 min à 180 °C et servez avec du basilic.', 'Le dessus doit être doré.', [
+        "Posez le plat sur une plaque pour recueillir les débordements.",
+        "Enfournez 30 min à 180 °C.",
+        "Le dessus est doré et les bords bouillonnent.",
+        "Sortez avec des gants et laissez reposer quelques minutes.",
+        "Servez à la cuillère avec les feuilles de basilic réservées.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1860,10 +1931,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Bogotá', 'Poulet à la place du bœuf et du chorizo.'],
     ],
     steps: [
-      ['Haricots', 'Cuisez les haricots 40 min avec oignon et tomate.', 'Ils doivent être tendres sans se défaire.'],
-      ['Riz et plantain', 'Cuisez le riz et faites dorer le plantain 4 min par face.', 'Le plantain doit être mûr.'],
-      ['Viandes', 'Grillez le chorizo et le bœuf, cuisez les arepas et les œufs.', 'Servez chaque élément séparément.'],
-      ['Dresser', "Répartissez tout dans un grand plat avec l'avocat.", 'Le plateau doit être généreux.'],
+      ['Haricots', 'Cuisez les haricots 40 min avec oignon et tomate.', 'Ils doivent être tendres sans se défaire.', [
+        "Mettez les 300 g de haricots, trempés une nuit, dans une casserole et couvrez d'eau.",
+        "Faites bouillir franchement 10 min, indispensable pour les haricots rouges.",
+        "Ajoutez un oignon haché et la moitié des 200 g de tomates en dés.",
+        "Laissez frémir 40 min en ajoutant de l'eau si besoin.",
+        "Ils sont tendres et entiers ; prolongez si le cœur reste ferme, puis salez.",
+      ]],
+      ['Riz et plantain', 'Cuisez le riz et faites dorer le plantain 4 min par face.', 'Le plantain doit être mûr.', [
+        "Rincez les 300 g de riz et cuisez-le selon le paquet, couvert, à feu doux.",
+        "Pelez les 2 plantains mûrs et taillez-les en tranches en biais de 1 cm.",
+        "Chauffez une partie des 40 ml d'huile à feu moyen.",
+        "Dorez le plantain 4 min par face, 8 min au total.",
+        "Égouttez sur papier absorbant.",
+      ]],
+      ['Viandes', 'Grillez le chorizo et le bœuf, cuisez les arepas et les œufs.', 'Servez chaque élément séparément.', [
+        "Émincez l'autre oignon et le reste des tomates, puis faites-les fondre avec les 300 g de bœuf.",
+        "Grillez bœuf et chorizo à feu vif 8 min, jusqu'à disparition du rose.",
+        "Lavez les ustensiles ayant touché la viande crue.",
+        "Cassez les 4 œufs dans la poêle huilée et cuisez 4 min à feu moyen, blanc pris.",
+        "Gardez chaque élément à part et au chaud.",
+      ]],
+      ['Dresser', "Répartissez tout dans un grand plat avec l'avocat.", 'Le plateau doit être généreux.', [
+        "Dorez les 4 arepas 6 min à feu moyen, en les retournant à mi-cuisson.",
+        "Tranchez l'avocat juste avant de servir, sans couper dans la paume.",
+        "Répartissez riz et haricots dans 4 grandes assiettes.",
+        "Ajoutez viande, chorizo, plantain et arepa.",
+        "Posez l'œuf sur le riz et l'avocat sur le côté.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1904,10 +1999,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Andes', 'Fromage frais plus salé et avocat.'],
     ],
     steps: [
-      ['Pâte', "Mélangez farine, eau tiède salée et beurre jusqu'à une pâte souple.", 'La pâte ne doit pas coller aux mains.'],
-      ['Façonner', 'Formez 8 disques de 8 cm et laissez reposer 5 min.', 'Lissez les bords avec les doigts mouillés.'],
-      ['Cuire', 'Cuisez à sec 5 min par face sur une plancha.', 'Les arepas doivent gonfler légèrement.'],
-      ['Garnir', 'Fendez et garnissez de fromage, servez avec avocat et tomate.', 'Garnissez pendant que les arepas sont chaudes.'],
+      ['Pâte', "Mélangez farine, eau tiède salée et beurre jusqu'à une pâte souple.", 'La pâte ne doit pas coller aux mains.', [
+        "Versez 400 ml d'eau tiède avec les 5 g de sel dans un saladier.",
+        "Ajoutez en pluie les 300 g de farine de maïs précuite.",
+        "Incorporez les 30 g de beurre fondu.",
+        "Pétrissez 2 à 3 min, puis laissez reposer 5 min.",
+        "La pâte est prête quand elle ne colle plus ; ajoutez une cuillère d'eau si elle se fendille.",
+      ]],
+      ['Façonner', 'Formez 8 disques de 8 cm et laissez reposer 5 min.', 'Lissez les bords avec les doigts mouillés.', [
+        "Divisez la pâte en 8 boules égales.",
+        "Mouillez vos paumes.",
+        "Aplatissez chaque boule en disque de 8 cm, d'environ 1,5 cm d'épaisseur.",
+        "Lissez les fissures du bord avec les doigts.",
+        "Laissez reposer 5 min.",
+      ]],
+      ['Cuire', 'Cuisez à sec 5 min par face sur une plancha.', 'Les arepas doivent gonfler légèrement.', [
+        "Chauffez la plancha à feu moyen et frottez-la d'un voile des 20 ml d'huile.",
+        "Posez les disques sans les serrer.",
+        "Cuisez 5 min sans les déplacer.",
+        "Retournez et cuisez 5 min de plus.",
+        "Ils sont dorés, gonflés, et sonnent creux quand on les tapote.",
+      ]],
+      ['Garnir', 'Fendez et garnissez de fromage, servez avec avocat et tomate.', 'Garnissez pendant que les arepas sont chaudes.', [
+        "Fendez chaque arepa au couteau sur le côté, sur une planche (pas dans la main).",
+        "Glissez une part des 200 g de fromage blanc à l'intérieur.",
+        "Replacez 2 min à feu doux pour tiédir le fromage.",
+        "Coupez l'avocat et les 200 g de tomates en tranches de 5 mm.",
+        "Servez aussitôt avec l'avocat et la tomate.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1951,10 +2070,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Santiago', 'Porc effiloché, plus fumé.'],
     ],
     steps: [
-      ['Mijoter le bœuf', "Faites dorer le bœuf, ajoutez oignons, ail, poivrons et tomates. Versez le vin et 500 ml d'eau, couvrez et mijotez 2 h.", 'La viande doit se détacher à la fourchette.'],
-      ['Effilocher', 'Retirez la viande et effilochez-la à la fourchette.', 'Laissez-la tiédir un peu.'],
-      ['Réduire la sauce', 'Ajoutez cumin, origan, concentré et olives, faites réduire 15 min, puis remettez la viande.', 'La sauce doit enrober la viande.'],
-      ['Servir', 'Servez avec le riz.', 'Ajoutez un peu de jus de citron vert.'],
+      ['Mijoter le bœuf', "Faites dorer le bœuf, ajoutez oignons, ail, poivrons et tomates. Versez le vin et 500 ml d'eau, couvrez et mijotez 2 h.", 'La viande doit se détacher à la fourchette.', [
+        "Épongez les 1000 g de bœuf, coupez-le en 3 ou 4 morceaux et dorez-les à feu vif dans une cocotte huilée, sur toutes les faces.",
+        "Émincez les 2 oignons et les 2 poivrons en lanières de 5 mm, hachez les 4 gousses d'ail.",
+        "Ajoutez-les autour de la viande avec les 400 g de tomates en dés.",
+        "Versez les 100 ml de vin blanc, grattez le fond, puis ajoutez 500 ml d'eau et salez.",
+        "Couvrez et mijotez 2 h (120 min) à feu doux : la viande se détache à la fourchette.",
+      ]],
+      ['Effilocher', 'Retirez la viande et effilochez-la à la fourchette.', 'Laissez-la tiédir un peu.', [
+        "Sortez la viande avec une écumoire sur un grand plat.",
+        "Laissez-la tiédir quelques minutes pour ne pas vous brûler.",
+        "Tirez les fibres avec deux fourchettes pendant environ 5 min.",
+        "Retirez les gros morceaux de gras.",
+        "Obtenez des filaments de 4 à 5 cm.",
+      ]],
+      ['Réduire la sauce', 'Ajoutez cumin, origan, concentré et olives, faites réduire 15 min, puis remettez la viande.', 'La sauce doit enrober la viande.', [
+        "Dans la cocotte, ajoutez les 4 g de cumin, les 3 g d'origan, les 50 g de concentré et les 60 g d'olives.",
+        "Laissez réduire à découvert 15 min à feu doux en remuant.",
+        "La sauce épaissit et nappe la cuillère.",
+        "Remettez la viande effilochée.",
+        "Mélangez pour l'enrober et goûtez avant de saler.",
+      ]],
+      ['Servir', 'Servez avec le riz.', 'Ajoutez un peu de jus de citron vert.', [
+        "Rincez les 300 g de riz.",
+        "Mettez-le dans une casserole avec l'eau indiquée sur le paquet et du sel.",
+        "Portez à ébullition, couvrez et cuisez 12 min à feu doux.",
+        "Laissez reposer couvert quelques minutes, puis aérez.",
+        "Servez la viande en sauce à côté du riz, avec un peu de citron vert si vous en avez.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1998,10 +2141,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Portland', 'Plus de bois de piment pour un goût fumé.'],
     ],
     steps: [
-      ['Marinade', 'Mixez piment, ail, gingembre, oignon, thym, allspice, soja et citron vert. Enduisez le poulet et marinez 4 h.', 'Portez des gants pour manipuler le piment.'],
-      ['Cuire', 'Faites griller le poulet 15 min à feu moyen en le retournant.', 'Arrosez de marinade en cours de cuisson.'],
-      ['Repos', 'Laissez reposer 5 min sous une feuille de papier aluminium.', 'Le repos garde le jus.'],
-      ['Servir', 'Servez avec le riz et du citron vert.', 'Ajoutez un peu de piment frais pour les amateurs.'],
+      ['Marinade', 'Mixez piment, ail, gingembre, oignon, thym, allspice, soja et citron vert. Enduisez le poulet et marinez 4 h.', 'Portez des gants pour manipuler le piment.', [
+        "Enfilez des gants et coupez les 2 piments scotch bonnet ; retirez les graines pour moins de force. Ne touchez pas vos yeux.",
+        "Mixez-les avec les 4 gousses d'ail, les 20 g de gingembre et les 2 oignons en morceaux.",
+        "Ajoutez les 15 g de thym effeuillé, les 8 g d'allspice, les 40 ml de soja, le jus d'un citron vert et les 40 ml d'huile.",
+        "Entaillez les 1200 g de poulet sur 1 cm et frottez-le de cette pâte.",
+        "Couvrez et marinez 4 h (240 min) au réfrigérateur ; lavez tout ce qui a touché le poulet cru.",
+      ]],
+      ['Cuire', 'Faites griller le poulet 15 min à feu moyen en le retournant.', 'Arrosez de marinade en cours de cuisson.', [
+        "Chauffez le gril à feu moyen et huilez la grille.",
+        "Posez le poulet avec une pince.",
+        "Grillez 15 min en le retournant toutes les 4 à 5 min.",
+        "Arrosez de marinade seulement pendant la première moitié, pour qu'elle cuise bien.",
+        "Vérifiez à cœur : 74 °C, jus clair. Les gros morceaux avec os demandent plus de temps : prolongez à feu doux.",
+      ]],
+      ['Repos', 'Laissez reposer 5 min sous une feuille de papier aluminium.', 'Le repos garde le jus.', [
+        "Posez le poulet sur un plat propre.",
+        "Couvrez-le sans serrer d'une feuille d'aluminium.",
+        "Laissez reposer 5 min.",
+        "Le jus se répartit et la chair reste moelleuse.",
+      ]],
+      ['Servir', 'Servez avec le riz et du citron vert.', 'Ajoutez un peu de piment frais pour les amateurs.', [
+        "Cuisez les 300 g de riz avec l'eau indiquée sur le paquet, couvert, 12 min à feu doux.",
+        "Aérez-le à la fourchette.",
+        "Coupez le second citron vert en quartiers.",
+        "Servez le poulet sur le riz avec le citron.",
+        "Proposez du piment frais à part.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2044,10 +2210,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Cap-Haïtien', 'Porc rôti au four, moins gras.'],
     ],
     steps: [
-      ['Mariner', 'Faites mariner le porc 4 h avec citron, orange, ail, piment et thym.', 'Le jus d’agrume attendrit la viande.'],
-      ['Cuire', "Couvrez d'eau et faites frémir 40 min, puis égouttez.", 'Gardez le bouillon pour un riz.'],
-      ['Frire', "Faites frire le porc 5 min à 180 °C jusqu'à coloration.", 'Séchez bien avant de frire.'],
-      ['Pikliz', 'Mélangez chou, carottes, vinaigre et piment, servez avec le griot.', 'Préparez le pikliz la veille.'],
+      ['Mariner', 'Faites mariner le porc 4 h avec citron, orange, ail, piment et thym.', 'Le jus d’agrume attendrit la viande.', [
+        "Coupez les 1000 g de porc en cubes de 4 cm.",
+        "Pressez les 3 citrons et l'orange, hachez les 5 gousses d'ail.",
+        "Mélangez avec la moitié du piment haché (avec des gants) et les 10 g de thym, puis salez.",
+        "Enrobez la viande dans un récipient non métallique.",
+        "Couvrez et laissez 4 h (240 min) au réfrigérateur.",
+      ]],
+      ['Cuire', "Couvrez d'eau et faites frémir 40 min, puis égouttez.", 'Gardez le bouillon pour un riz.', [
+        "Mettez la viande et sa marinade dans une marmite.",
+        "Couvrez d'eau et portez à ébullition à feu moyen-vif, en écumant.",
+        "Baissez et laissez frémir 40 min.",
+        "La viande est tendre et cuite à cœur.",
+        "Égouttez en gardant le bouillon pour un riz.",
+      ]],
+      ['Frire', "Faites frire le porc 5 min à 180 °C jusqu'à coloration.", 'Séchez bien avant de frire.', [
+        "Séchez très bien les cubes avec du papier absorbant.",
+        "Chauffez les 1000 ml d'huile à 180 °C dans une casserole remplie au tiers au maximum.",
+        "Descendez quelques cubes à l'écumoire, loin de vous : ça éclabousse.",
+        "Faites frire 5 min jusqu'à une croûte brun doré.",
+        "Égouttez sur papier absorbant et salez.",
+      ]],
+      ['Pikliz', 'Mélangez chou, carottes, vinaigre et piment, servez avec le griot.', 'Préparez le pikliz la veille.', [
+        "Émincez les 300 g de chou en lanières de 3 mm et râpez les 2 carottes.",
+        "Hachez le reste du piment.",
+        "Mélangez avec les 60 ml de vinaigre et du sel.",
+        "Placez au moins 15 min au frais (idéalement préparé la veille).",
+        "Servez le griot bien chaud avec le pikliz bien froid.",
+      ]],
     ],
     cuisson: {
       etapes: [
