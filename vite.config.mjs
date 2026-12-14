@@ -6,21 +6,15 @@ const here = (file) => fileURLToPath(new URL(file, import.meta.url));
 const PAGES = {
   '/index.html': {
     path: '/',
-    title: 'MealCost — Encyclopédie culinaire mondiale',
+    title: 'MealCost — Accueil · Recettes',
     description:
-      '24 recettes traditionnelles vérifiées : histoire, ingrédients authentiques, variantes locales et coût réel par personne. Filtrez par régime, pays et budget.',
+      'Vos recettes en photo avec leur coût total, leur prix par portion et un guide de cuisson.',
   },
-  '/panier.html': {
-    path: '/panier.html',
-    title: 'MealCost — Panier Optimisé',
+  '/minuteur.html': {
+    path: '/minuteur.html',
+    title: 'MealCost — Guide & Minuteur de Cuisson',
     description:
-      'Comparez les prix multi-magasins et obtenez le panier de courses le plus avantageux.',
-  },
-  '/recette.html': {
-    path: '/recette.html',
-    title: 'MealCost — Fiche recette',
-    description:
-      'Histoire, ingrédients authentiques, variantes locales et coût par personne d’une recette traditionnelle.',
+      'Suivez chaque étape de cuisson avec un minuteur par élément et des conseils de dressage.',
   },
 };
 
@@ -83,8 +77,7 @@ export default defineConfig(({ mode }) => {
       rollupOptions: {
         input: {
           main: here('./index.html'),
-          panier: here('./panier.html'),
-          recette: here('./recette.html'),
+          minuteur: here('./minuteur.html'),
         },
       },
     },
