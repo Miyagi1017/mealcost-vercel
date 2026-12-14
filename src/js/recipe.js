@@ -36,8 +36,14 @@ const dietBadge = (key) => {
   return `<span class="inline-flex items-center rounded-full border px-gutter-sm py-gutter-xs font-label text-label-sm ${dietTone[diet.tone] ?? dietTone.green}">${diet.label}</span>`;
 };
 
-const formatCountdown = (seconds) =>
-  `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
+const twoDigits = (value) => String(value).padStart(2, '0');
+
+// mm:ss, ou h:mm:ss à partir d'une heure (marinades, mijotages).
+const formatCountdown = (seconds) => {
+  const hours = Math.floor(seconds / 3600);
+  const rest = `${twoDigits(Math.floor((seconds % 3600) / 60))}:${twoDigits(seconds % 60)}`;
+  return hours ? `${hours}:${rest}` : rest;
+};
 
 // Le son doit être préparé pendant un clic, sinon le navigateur le bloque à la fin du minuteur.
 let audio;
@@ -334,6 +340,7 @@ const init = async () => {
               <h2 id="steps-title" class="font-headline text-headline-md text-light-on-surface">Étapes de préparation</h2>
               <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${formatTime(recipe.totalMin)} au total</span>
             </div>
+            <p id="steps-servings" class="font-body text-body-sm text-light-on-surface-variant"></p>
             ${recipe.steps
               .map(
                 ([stepTitle, text, tip, substeps], stepIndex) => `
@@ -343,7 +350,7 @@ const init = async () => {
                 <p class="mt-1 font-body text-body-md text-light-on-surface-variant">${escapeHtml(text)}</p>
                 ${
                   Array.isArray(substeps) && substeps.length
-                    ? `<ol class="mt-gutter-sm list-decimal pl-5 font-body text-body-md text-light-on-surface-variant">${substeps.map((substep) => `<li>${escapeHtml(substep)}</li>`).join('')}</ol>`
+                    ? `<ol class="mt-gutter-sm list-decimal pl-5 space-y-2 font-body text-body-md text-light-on-surface-variant">${substeps.map((substep) => `<li>${escapeHtml(substep)}</li>`).join('')}</ol>`
                     : ''
                 }
                 ${timedSteps[stepIndex].elements.map(stepTimer).join('')}
@@ -580,6 +587,10 @@ const init = async () => {
       .join('');
 
     document.getElementById('servings-label').textContent = String(servings);
+    document.getElementById('steps-servings').textContent =
+      servings === recipe.servings
+        ? `Quantités et temps donnés pour ${recipe.servings} portions.`
+        : `Les quantités citées ci-dessous sont pour ${recipe.servings} portions. Pour ${servings}, suivez la liste des ingrédients et surveillez la cuisson.`;
     document.getElementById('servings-copy').textContent = `${servings} portion${servings > 1 ? 's' : ''}`;
     document.getElementById('total-cost').textContent = formatEuro(total);
     document.getElementById('per-serving').textContent = formatEuro(total / servings);
