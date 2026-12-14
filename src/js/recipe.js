@@ -334,10 +334,6 @@ const init = async () => {
           <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Temps total</p>
           <p class="mt-1 font-headline text-headline-md text-light-on-surface tabular-nums">${formatTime(recipe.totalMin)}</p>
           <p class="font-body text-[11px] text-light-on-surface-variant">${recipe.prep} min préparation · ${recipe.cook} min cuisson</p>
-          <a href="${timerHref}" class="mt-1 inline-flex items-center gap-1 font-label text-label-sm text-light-primary underline hover:text-savings-green">
-            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">timer</span>
-            Ouvrir le minuteur
-          </a>
         </div>
         <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
           <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Difficulté</p>
@@ -372,7 +368,13 @@ const init = async () => {
           <section aria-labelledby="steps-title" class="flex flex-col gap-gutter-sm">
             <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
               <h2 id="steps-title" class="font-headline text-headline-md text-light-on-surface">Étapes de préparation</h2>
-              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${formatTime(recipe.totalMin)} au total</span>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${formatTime(recipe.totalMin)} au total</span>
+                <a href="${timerHref}" class="inline-flex min-h-11 items-center gap-gutter-xs rounded bg-light-primary-container px-gutter-md font-label text-label-lg text-white hover:bg-light-primary transition-colors">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">timer</span>
+                  Ouvrir le minuteur
+                </a>
+              </div>
             </div>
             <p id="steps-servings" class="font-body text-body-sm text-light-on-surface-variant"></p>
             ${recipe.steps
