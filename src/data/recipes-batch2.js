@@ -1156,10 +1156,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Jérusalem', 'Zaatar, plus de cumin et piment.'],
     ],
     steps: [
-      ['Suer les légumes', "Faites revenir oignons et poivrons 8 min dans l'huile d'olive.", 'Les poivrons doivent ramollir.'],
-      ['Sauce tomate', 'Ajoutez ail, cumin, paprika et harissa, puis les tomates concassées. Laissez compoter 12 min.', 'La sauce doit épaissir avant les œufs.'],
-      ['Pocher les œufs', 'Creusez des puits et cassez un œuf dans chacun. Couvrez et cuisez 6 min.', 'Le blanc doit être pris, le jaune coulant.'],
-      ['Servir', 'Parsemez de feta et de persil, servez avec du pain.', 'Servez directement dans la poêle.'],
+      ['Suer les légumes', "Faites revenir oignons et poivrons 8 min dans l'huile d'olive.", 'Les poivrons doivent ramollir.', [
+        "Émincez les 2 oignons et les 2 poivrons en lanières de 5 mm, graines retirées.",
+        "Chauffez une partie des 40 ml d'huile d'olive dans une grande poêle à feu moyen.",
+        "Ajoutez les oignons et les poivrons avec une pincée de sel.",
+        "Faites revenir 8 min en remuant : les légumes sont souples et légèrement dorés.",
+      ]],
+      ['Sauce tomate', 'Ajoutez ail, cumin, paprika et harissa, puis les tomates concassées. Laissez compoter 12 min.', 'La sauce doit épaissir avant les œufs.', [
+        "Hachez les 4 gousses d'ail et concassez les 800 g de tomates en morceaux de 2 cm.",
+        "Ajoutez le reste d'huile, l'ail, les 4 g de cumin, les 5 g de paprika et les 20 g de harissa ; remuez 30 secondes.",
+        "Versez les tomates et mélangez.",
+        "Laissez compoter 12 min à feu doux, sans couvrir.",
+        "La sauce est prête quand une trace de cuillère reste ouverte au fond.",
+      ]],
+      ['Pocher les œufs', 'Creusez des puits et cassez un œuf dans chacun. Couvrez et cuisez 6 min.', 'Le blanc doit être pris, le jaune coulant.', [
+        "Creusez 6 puits dans la sauce avec le dos d'une cuillère.",
+        "Cassez chaque œuf d'abord dans une tasse, puis glissez-le dans un puits.",
+        "Salez les blancs, couvrez.",
+        "Cuisez 6 min à feu doux.",
+        "Retirez quand le blanc est pris et le jaune encore coulant ; pour des personnes fragiles, cuisez le jaune jusqu'à fermeté.",
+      ]],
+      ['Servir', 'Parsemez de feta et de persil, servez avec du pain.', 'Servez directement dans la poêle.', [
+        "Hors du feu, laissez reposer 2 min.",
+        "Émiettez les 100 g de feta entre les œufs.",
+        "Ciselez les 20 g de persil et parsemez.",
+        "Posez la poêle chaude sur un dessous-de-plat, manche tourné vers l'intérieur.",
+        "Servez directement avec du pain.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1202,10 +1225,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Alep', 'Plus d’oignon et de menthe séchée, cuisson au four.'],
     ],
     steps: [
-      ['Tremper le boulgour', "Couvrez le boulgour d'eau tiède 20 min, puis pressez-le.", 'Il doit être tendre mais encore humide.'],
-      ['Préparer la farce', "Faites revenir la moitié du bœuf avec l'oignon, les pignons, la cannelle et le quatre-épices 8 min.", 'La farce doit refroidir avant le façonnage.'],
-      ['Façonner', 'Mixez le reste du bœuf avec le boulgour, la menthe et du sel. Formez des coques, garnissez de farce et fermez en pointe.', 'Mouillez vos mains pour lisser la coque.'],
-      ['Frire', 'Faites frire les kibbeh 4 min à 180 °C, égouttez et servez avec yaourt et citron.', 'Friez par petites quantités.'],
+      ['Tremper le boulgour', "Couvrez le boulgour d'eau tiède 20 min, puis pressez-le.", 'Il doit être tendre mais encore humide.', [
+        "Versez les 250 g de boulgour fin dans un saladier.",
+        "Couvrez d'eau tiède de 1 cm au-dessus.",
+        "Laissez gonfler 20 min.",
+        "Pressez-le par poignées : il doit être tendre, humide mais sans eau qui coule.",
+      ]],
+      ['Préparer la farce', "Faites revenir la moitié du bœuf avec l'oignon, les pignons, la cannelle et le quatre-épices 8 min.", 'La farce doit refroidir avant le façonnage.', [
+        "Hachez les 2 oignons en dés de 3 mm.",
+        "Faites revenir à feu moyen la moitié des 400 g de bœuf avec l'oignon, en émiettant la viande.",
+        "Ajoutez les 50 g de pignons, les 3 g de cannelle et les 4 g de quatre-épices, puis salez.",
+        "Cuisez 8 min au total : plus aucune trace rose et le jus est évaporé.",
+        "Étalez sur une assiette, laissez refroidir et gardez au frais.",
+      ]],
+      ['Façonner', 'Mixez le reste du bœuf avec le boulgour, la menthe et du sel. Formez des coques, garnissez de farce et fermez en pointe.', 'Mouillez vos mains pour lisser la coque.', [
+        "Mixez le reste du bœuf cru avec le boulgour, les 3 g de menthe et du sel jusqu'à une pâte lisse ; comptez 15 min pour tout le façonnage.",
+        "Mouillez vos mains et prenez une boule de la taille d'un œuf.",
+        "Creusez-la avec l'index en une coque d'environ 5 mm d'épaisseur.",
+        "Garnissez d'une cuillère de farce froide, refermez et pincez les bouts en pointe.",
+        "Lissez les fissures, réservez au frais et lavez-vous les mains.",
+      ]],
+      ['Frire', 'Faites frire les kibbeh 4 min à 180 °C, égouttez et servez avec yaourt et citron.', 'Friez par petites quantités.', [
+        "Chauffez les 1000 ml d'huile à 180 °C dans une casserole remplie au tiers au maximum.",
+        "Plongez quelques kibbeh à l'écumoire, loin de vous.",
+        "Faites frire 4 min en les retournant, jusqu'à un brun foncé ; la coque doit être cuite à cœur.",
+        "Égouttez sur papier absorbant et laissez revenir l'huile à 180 °C entre deux tournées.",
+        "Servez avec les 200 g de yaourt et le citron en quartiers.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1249,10 +1295,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Amman', 'Yaourt frais à la place du jameed, plus doux.'],
     ],
     steps: [
-      ["Cuire l'agneau", "Couvrez l'agneau d'eau avec l'oignon et la cardamome, faites frémir 1 h 30.", 'Écumez pour garder un bouillon clair.'],
-      ['Préparer la sauce jameed', 'Faites dissoudre le jameed dans 500 ml de bouillon chaud, filtrez et faites chauffer doucement avec le curcuma sans bouillir.', 'Le jameed ne doit jamais bouillir, il trancherait.'],
-      ['Cuire le riz', 'Cuisez le riz au beurre avec le curcuma et un peu de bouillon.', 'Le riz doit rester grainé.'],
-      ['Dresser', "Disposez le pain shrak, le riz, l'agneau et la sauce. Parsemez d'amandes et de pignons grillés.", 'Grillez les amandes à sec, sans les brûler.'],
+      ["Cuire l'agneau", "Couvrez l'agneau d'eau avec l'oignon et la cardamome, faites frémir 1 h 30.", 'Écumez pour garder un bouillon clair.', [
+        "Coupez les 1200 g d'agneau en gros morceaux et épluchez l'oignon.",
+        "Placez-les dans une marmite, couvrez d'eau et ajoutez les 4 g de cardamome.",
+        "Portez à ébullition à feu moyen-vif et écumez.",
+        "Baissez et laissez frémir 1 h 30 (90 min) en écumant de temps en temps.",
+        "La viande est prête quand elle se détache de l'os ou cède sous la fourchette ; gardez le bouillon.",
+      ]],
+      ['Préparer la sauce jameed', 'Faites dissoudre le jameed dans 500 ml de bouillon chaud, filtrez et faites chauffer doucement avec le curcuma sans bouillir.', 'Le jameed ne doit jamais bouillir, il trancherait.', [
+        "Cassez les 300 g de jameed en petits morceaux.",
+        "Faites-le dissoudre dans 500 ml de bouillon chaud en fouettant.",
+        "Filtrez à la passoire fine pour retirer les grains.",
+        "Ajoutez une partie des 5 g de curcuma.",
+        "Chauffez à feu doux 10 min en remuant toujours dans le même sens, sans laisser bouillir.",
+      ]],
+      ['Cuire le riz', 'Cuisez le riz au beurre avec le curcuma et un peu de bouillon.', 'Le riz doit rester grainé.', [
+        "Rincez les 500 g de riz basmati et égouttez-le.",
+        "Faites fondre une partie des 50 g de beurre et enrobez le riz avec le reste du curcuma.",
+        "Ajoutez du bouillon à la hauteur indiquée sur le paquet, salez.",
+        "Portez à ébullition, couvrez et cuisez 15 min à feu doux.",
+        "Aérez à la fourchette : les grains restent séparés.",
+      ]],
+      ['Dresser', "Disposez le pain shrak, le riz, l'agneau et la sauce. Parsemez d'amandes et de pignons grillés.", 'Grillez les amandes à sec, sans les brûler.', [
+        "Dans une petite poêle avec le reste du beurre, dorez les 80 g d'amandes et les 40 g de pignons 3 min à feu moyen, en remuant sans cesse.",
+        "Versez-les aussitôt sur une assiette pour qu'ils ne brûlent pas.",
+        "Ouvrez les 2 pains shrak sur un grand plat et humectez-les de sauce.",
+        "Étalez le riz, posez l'agneau et nappez de sauce au jameed.",
+        "Parsemez d'amandes, de pignons et des 20 g de persil ciselé ; servez le reste de sauce à part.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1296,10 +1366,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Alexandrie', 'Plus de pâtes et une sauce plus douce.'],
     ],
     steps: [
-      ['Cuire riz et lentilles', 'Cuisez le riz et les lentilles séparément, puis mélangez-les.', 'Les lentilles doivent rester fermes.'],
-      ['Cuire les pâtes', 'Cuisez les macaronis al dente et les pois chiches.', 'Égouttez sans rincer les pâtes.'],
-      ['Sauce tomate', 'Faites revenir ail et cumin, ajoutez tomates, vinaigre et harissa. Laissez réduire 15 min.', 'Le vinaigre équilibre le sucre des tomates.'],
-      ['Frire les oignons', 'Faites frire les oignons en lamelles 8 min, dressez en couches avec la sauce.', 'Réservez quelques oignons pour le dessus.'],
+      ['Cuire riz et lentilles', 'Cuisez le riz et les lentilles séparément, puis mélangez-les.', 'Les lentilles doivent rester fermes.', [
+        "Rincez les 200 g de lentilles et les 200 g de riz séparément.",
+        "Mettez les lentilles dans une casserole avec trois fois leur volume d'eau et faites frémir 20 min.",
+        "Cuisez le riz dans une autre casserole : portez à ébullition, couvrez et laissez 12 min à feu doux.",
+        "Égouttez les lentilles : elles sont tendres mais entières.",
+        "Mélangez-les délicatement au riz et salez.",
+      ]],
+      ['Cuire les pâtes', 'Cuisez les macaronis al dente et les pois chiches.', 'Égouttez sans rincer les pâtes.', [
+        "Portez une grande casserole d'eau salée à ébullition.",
+        "Versez les 150 g de macaronis et cuisez 8 min en remuant au début.",
+        "Goûtez : la pâte doit rester ferme sous la dent.",
+        "Réchauffez les 150 g de pois chiches, déjà cuits, quelques minutes dans de l'eau chaude.",
+        "Égouttez le tout sans rincer les pâtes, avec précaution à cause de la vapeur.",
+      ]],
+      ['Sauce tomate', 'Faites revenir ail et cumin, ajoutez tomates, vinaigre et harissa. Laissez réduire 15 min.', 'Le vinaigre équilibre le sucre des tomates.', [
+        "Hachez les 4 gousses d'ail et concassez les 500 g de tomates en dés de 1 cm.",
+        "Faites revenir l'ail avec les 5 g de cumin et les 5 g de coriandre dans un filet d'huile, 30 secondes à feu doux.",
+        "Ajoutez les tomates, les 30 ml de vinaigre et de la harissa au goût.",
+        "Laissez réduire 15 min à feu doux en remuant.",
+        "La sauce est épaisse et brillante ; salez.",
+      ]],
+      ['Frire les oignons', 'Faites frire les oignons en lamelles 8 min, dressez en couches avec la sauce.', 'Réservez quelques oignons pour le dessus.', [
+        "Émincez les 3 oignons en lamelles de 2 mm et séchez-les bien.",
+        "Chauffez les 200 ml d'huile à 170 °C dans une poêle profonde.",
+        "Faites frire les oignons en plusieurs fois, 8 min en remuant, jusqu'à un brun doré.",
+        "Égouttez sur papier absorbant : ils deviennent croustillants en refroidissant.",
+        "Dressez en couches riz-lentilles, pâtes, pois chiches et sauce, puis terminez par les oignons.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1343,10 +1437,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Sfax', 'Au poisson et aux pommes de terre, sans merguez.'],
     ],
     steps: [
-      ["Suer les poivrons", "Faites revenir l'oignon, l'ail et le poivron 6 min dans l'huile d'olive.", 'Le poivron doit ramollir.'],
-      ['Sauce tomate', 'Ajoutez les tomates, la harissa et le cumin. Laissez compoter 8 min.', 'Écrasez les tomates à la cuillère.'],
-      ['Merguez', 'Ajoutez les merguez en tronçons et faites-les dorer 5 min.', 'Piquez-les à peine.'],
-      ['Œufs', 'Cassez les œufs sur la sauce, couvrez et cuisez 5 min. Parsemez de persil et servez avec du pain.', 'Couvrez pour cuire le blanc sans durcir le jaune.'],
+      ["Suer les poivrons", "Faites revenir l'oignon, l'ail et le poivron 6 min dans l'huile d'olive.", 'Le poivron doit ramollir.', [
+        "Émincez l'oignon en dés de 5 mm, hachez les 3 gousses d'ail et coupez le poivron en lanières.",
+        "Chauffez les 30 ml d'huile d'olive à feu moyen dans une grande poêle.",
+        "Ajoutez oignon et poivron, remuez.",
+        "Ajoutez l'ail après quelques minutes pour qu'il ne brûle pas.",
+        "Comptez 6 min au total : le poivron est souple.",
+      ]],
+      ['Sauce tomate', 'Ajoutez les tomates, la harissa et le cumin. Laissez compoter 8 min.', 'Écrasez les tomates à la cuillère.', [
+        "Coupez les 400 g de tomates en dés de 1 cm.",
+        "Versez-les dans la poêle avec les 30 g de harissa et les 3 g de cumin.",
+        "Laissez compoter 8 min à feu doux.",
+        "Écrasez les morceaux à la cuillère.",
+        "La sauce est légèrement épaisse.",
+      ]],
+      ['Merguez', 'Ajoutez les merguez en tronçons et faites-les dorer 5 min.', 'Piquez-les à peine.', [
+        "Coupez les 200 g de merguez en tronçons de 3 cm.",
+        "Lavez la planche et le couteau après la viande crue.",
+        "Ajoutez les tronçons dans la poêle à feu moyen.",
+        "Laissez dorer 5 min en les retournant.",
+        "Vérifiez qu'un tronçon coupé n'est plus rose au centre.",
+      ]],
+      ['Œufs', 'Cassez les œufs sur la sauce, couvrez et cuisez 5 min. Parsemez de persil et servez avec du pain.', 'Couvrez pour cuire le blanc sans durcir le jaune.', [
+        "Creusez 4 puits dans la sauce.",
+        "Cassez chaque œuf dans une tasse puis versez-le dans un puits.",
+        "Couvrez et cuisez 5 min à feu doux.",
+        "Retirez quand le blanc est pris et le jaune encore souple.",
+        "Ciselez les 15 g de persil, parsemez et servez avec le pain.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1390,10 +1508,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Alger', 'Plus de légumes et une harissa plus douce.'],
     ],
     steps: [
-      ["Dorer l'agneau", "Faites dorer l'agneau avec les oignons 8 min.", 'Colorez la viande pour donner du goût au bouillon.'],
-      ['Légumes', "Ajoutez tomates, carottes, concentré et harissa, puis 1,5 l d'eau. Laissez frémir 30 min.", 'Le bouillon doit réduire légèrement.'],
-      ['Frik', 'Ajoutez le frik rincé et les pois chiches, cuisez 20 min.', 'Le frik épaissit la soupe.'],
-      ['Finir', 'Rectifiez, ajoutez coriandre et citron. Servez.', 'Servez avec du pain et des dattes.'],
+      ["Dorer l'agneau", "Faites dorer l'agneau avec les oignons 8 min.", 'Colorez la viande pour donner du goût au bouillon.', [
+        "Coupez les 400 g d'agneau en cubes de 2 cm et les 2 oignons en dés de 5 mm.",
+        "Chauffez les 30 ml d'huile dans une marmite à feu moyen.",
+        "Ajoutez viande et oignons.",
+        "Faites dorer 8 min en remuant, jusqu'à une viande brune de tous côtés.",
+        "Grattez les sucs au fond avec la cuillère.",
+      ]],
+      ['Légumes', "Ajoutez tomates, carottes, concentré et harissa, puis 1,5 l d'eau. Laissez frémir 30 min.", 'Le bouillon doit réduire légèrement.', [
+        "Coupez les 300 g de tomates en dés de 1 cm et les 2 carottes en dés de 1 cm.",
+        "Ajoutez-les avec les 50 g de concentré et les 15 g de harissa.",
+        "Remuez 1 min, puis versez 1,5 l d'eau et salez.",
+        "Portez à ébullition, baissez et laissez frémir 30 min.",
+        "Le bouillon réduit un peu et la viande s'attendrit.",
+      ]],
+      ['Frik', 'Ajoutez le frik rincé et les pois chiches, cuisez 20 min.', 'Le frik épaissit la soupe.', [
+        "Rincez les 150 g de frik dans une passoire et retirez les petits cailloux.",
+        "Versez-le en pluie dans la soupe.",
+        "Ajoutez les 150 g de pois chiches cuits.",
+        "Cuisez 20 min à frémissement en remuant souvent pour que rien n'attache.",
+        "Le frik est tendre et la soupe épaissie ; ajoutez un peu d'eau chaude si elle est trop dense.",
+      ]],
+      ['Finir', 'Rectifiez, ajoutez coriandre et citron. Servez.', 'Servez avec du pain et des dattes.', [
+        "Goûtez et ajustez sel et harissa.",
+        "Ciselez les 20 g de coriandre.",
+        "Coupez le feu, pressez une partie du citron et remuez environ 1 min.",
+        "Versez dans des bols et parsemez de coriandre.",
+        "Servez avec du pain, des dattes et le reste du citron.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1436,10 +1578,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Nord Ghana', 'Servi avec du fufu de manioc.'],
     ],
     steps: [
-      ['Dorer le poulet', "Faites dorer le poulet avec oignon, ail et gingembre 8 min.", 'Colorez la peau pour plus de goût.'],
-      ['Sauce arachide', 'Ajoutez tomates, piment et pâte d’arachide délayée dans le bouillon. Laissez frémir 30 min.', 'Délayez l’arachide avant de l’ajouter.'],
-      ['Gombo', 'Ajoutez le gombo émincé pour les 10 dernières minutes.', 'Le gombo ne doit pas trop cuire.'],
-      ['Servir', 'Servez avec le riz ou du fufu.', 'Ajustez le piment selon les convives.'],
+      ['Dorer le poulet', "Faites dorer le poulet avec oignon, ail et gingembre 8 min.", 'Colorez la peau pour plus de goût.', [
+        "Coupez les 800 g de poulet en morceaux et épongez-les.",
+        "Émincez les 2 oignons en dés de 5 mm, hachez les 3 gousses d'ail et les 20 g de gingembre.",
+        "Chauffez un peu d'huile dans une marmite à feu moyen.",
+        "Faites dorer le poulet avec oignon, ail et gingembre 8 min en retournant les morceaux.",
+        "Lavez mains, planche et couteau après la volaille crue.",
+      ]],
+      ['Sauce arachide', 'Ajoutez tomates, piment et pâte d’arachide délayée dans le bouillon. Laissez frémir 30 min.', 'Délayez l’arachide avant de l’ajouter.', [
+        "Délayez les 200 g de pâte d'arachide dans une louche des 1000 ml de bouillon tiède, jusqu'à une crème lisse.",
+        "Coupez les 400 g de tomates en dés et hachez le piment (sans toucher vos yeux).",
+        "Ajoutez tomates, piment, crème d'arachide et le reste du bouillon sur le poulet.",
+        "Portez à frémissement, puis laissez 30 min à feu doux.",
+        "Remuez souvent au fond : l'arachide attache vite.",
+      ]],
+      ['Gombo', 'Ajoutez le gombo émincé pour les 10 dernières minutes.', 'Le gombo ne doit pas trop cuire.', [
+        "Lavez les 200 g de gombo et retirez les queues.",
+        "Coupez-le en rondelles de 1 cm.",
+        "Ajoutez-le quand il reste 10 min de cuisson.",
+        "Cuisez à feu doux : il est tendre mais garde sa forme.",
+        "Vérifiez le poulet : jus clair, plus de rose près de l'os (74 °C à cœur).",
+      ]],
+      ['Servir', 'Servez avec le riz ou du fufu.', 'Ajustez le piment selon les convives.', [
+        "Rincez les 300 g de riz.",
+        "Mettez-le dans une casserole avec l'eau indiquée sur le paquet et du sel.",
+        "Portez à ébullition, couvrez et cuisez 12 min à feu doux.",
+        "Goûtez la sauce et ajustez le piment et le sel.",
+        "Servez le riz (ou du fufu) avec la soupe bien chaude.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1482,10 +1648,35 @@ export const RAW_RECIPES_BATCH2 = [
       ['Côte', 'Chèvre grillée, plus ferme et plus parfumée.'],
     ],
     steps: [
-      ['Mariner', "Mélangez ail, gingembre, jus de citron et huile, enduisez la viande et réservez 1 h.", 'La marinade doit pénétrer la viande.'],
-      ['Griller', 'Faites griller la viande 20 min à feu vif en la retournant, puis 15 min à feu doux.', 'Laissez la viande reposer avant de la découper.'],
-      ['Kachumbari', 'Mélangez tomates, oignon rouge, coriandre et piment.', 'Coupez finement pour une salade fraîche.'],
-      ['Servir', "Servez avec l'ugali et le kachumbari.", "L'ugali se prépare avec de l'eau bouillante et de la farine de maïs."],
+      ['Mariner', "Mélangez ail, gingembre, jus de citron et huile, enduisez la viande et réservez 1 h.", 'La marinade doit pénétrer la viande.', [
+        "Hachez finement les 3 gousses d'ail et les 15 g de gingembre.",
+        "Pressez les 2 citrons et mélangez le jus avec les 40 ml d'huile, l'ail et le gingembre.",
+        "Entaillez les 1000 g d'agneau de fentes de 1 cm de profondeur.",
+        "Enduisez-le sur toutes les faces dans un plat.",
+        "Couvrez et laissez 1 h (60 min) au réfrigérateur ; jetez la marinade crue restante.",
+      ]],
+      ['Griller', 'Faites griller la viande 20 min à feu vif en la retournant, puis 15 min à feu doux.', 'Laissez la viande reposer avant de la découper.', [
+        "Préparez un gril à feu vif, avec une zone plus douce.",
+        "Posez la viande avec une longue pince.",
+        "Grillez 20 min à feu vif en la retournant toutes les 5 min.",
+        "Passez à feu doux et poursuivez 15 min.",
+        "Vérifiez à cœur : au moins 63 °C pour une viande rosée, plus si vous la voulez à point.",
+        "Laissez reposer avant de trancher.",
+      ]],
+      ['Kachumbari', 'Mélangez tomates, oignon rouge, coriandre et piment.', 'Coupez finement pour une salade fraîche.', [
+        "Coupez les 300 g de tomates en dés de 5 mm.",
+        "Émincez l'oignon rouge très finement.",
+        "Ciselez les 20 g de coriandre et hachez le piment épépiné.",
+        "Mélangez avec du sel, sur une planche propre.",
+        "Placez 5 min au frais.",
+      ]],
+      ['Servir', "Servez avec l'ugali et le kachumbari.", "L'ugali se prépare avec de l'eau bouillante et de la farine de maïs.", [
+        "Portez de l'eau salée à ébullition (suivez la dose du paquet pour les 300 g de farine de maïs).",
+        "Versez la farine en pluie en remuant avec une solide cuillère en bois.",
+        "Baissez à feu moyen et travaillez 10 min, en écrasant les grumeaux contre la paroi.",
+        "L'ugali est prêt quand il forme une boule qui se décolle de la casserole ; attention aux éclaboussures.",
+        "Tranchez la viande et servez avec l'ugali et le kachumbari.",
+      ]],
     ],
     cuisson: {
       etapes: [
