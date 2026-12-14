@@ -3,6 +3,7 @@
 // variantes locales, difficulté, temps et coût indicatif (prix supermarché France, EUR).
 
 import { CUISSON } from './cuisson.js';
+import { RAW_RECIPES_BATCH2 } from './recipes-batch2.js';
 
 export { DIETS } from '../js/format.js';
 
@@ -28,6 +29,50 @@ export const COUNTRIES = {
   PE: { name: 'Pérou', region: 'Amérique latine' },
   SN: { name: 'Sénégal', region: 'Afrique' },
   LA: { name: 'Laos', region: 'Asie' },
+  DE: { name: 'Allemagne', region: 'Europe' },
+  AT: { name: 'Autriche', region: 'Europe' },
+  PT: { name: 'Portugal', region: 'Europe' },
+  NL: { name: 'Pays-Bas', region: 'Europe' },
+  SE: { name: 'Suède', region: 'Europe' },
+  DK: { name: 'Danemark', region: 'Europe' },
+  FI: { name: 'Finlande', region: 'Europe' },
+  UA: { name: 'Ukraine', region: 'Europe' },
+  CZ: { name: 'Tchéquie', region: 'Europe' },
+  RO: { name: 'Roumanie', region: 'Europe' },
+  BG: { name: 'Bulgarie', region: 'Europe' },
+  BA: { name: 'Bosnie-Herzégovine', region: 'Europe' },
+  HR: { name: 'Croatie', region: 'Europe' },
+  GE: { name: 'Géorgie', region: 'Europe' },
+  TR: { name: 'Turquie', region: 'Moyen-Orient' },
+  IR: { name: 'Iran', region: 'Moyen-Orient' },
+  IL: { name: 'Israël', region: 'Moyen-Orient' },
+  JO: { name: 'Jordanie', region: 'Moyen-Orient' },
+  EG: { name: 'Égypte', region: 'Afrique du Nord' },
+  TN: { name: 'Tunisie', region: 'Afrique du Nord' },
+  GH: { name: 'Ghana', region: 'Afrique' },
+  KE: { name: 'Kenya', region: 'Afrique' },
+  ZA: { name: 'Afrique du Sud', region: 'Afrique' },
+  AR: { name: 'Argentine', region: 'Amérique latine' },
+  CL: { name: 'Chili', region: 'Amérique latine' },
+  CO: { name: 'Colombie', region: 'Amérique latine' },
+  VE: { name: 'Venezuela', region: 'Amérique latine' },
+  CU: { name: 'Cuba', region: 'Caraïbes' },
+  JM: { name: 'Jamaïque', region: 'Caraïbes' },
+  HT: { name: 'Haïti', region: 'Caraïbes' },
+  US: { name: 'États-Unis', region: 'Amérique du Nord' },
+  CA: { name: 'Canada', region: 'Amérique du Nord' },
+  AU: { name: 'Australie', region: 'Océanie' },
+  NZ: { name: 'Nouvelle-Zélande', region: 'Océanie' },
+  CN: { name: 'Chine', region: 'Asie' },
+  TW: { name: 'Taïwan', region: 'Asie' },
+  PH: { name: 'Philippines', region: 'Asie' },
+  MY: { name: 'Malaisie', region: 'Asie' },
+  ID: { name: 'Indonésie', region: 'Asie' },
+  SG: { name: 'Singapour', region: 'Asie' },
+  MM: { name: 'Birmanie', region: 'Asie' },
+  KH: { name: 'Cambodge', region: 'Asie' },
+  NP: { name: 'Népal', region: 'Asie' },
+  AF: { name: 'Afghanistan', region: 'Asie' },
 };
 
 const RAW_RECIPES = [
@@ -1186,13 +1231,13 @@ const RAW_RECIPES = [
   },
 ];
 
-export const RECIPES = RAW_RECIPES.map((recipe) => {
+export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2].map((recipe) => {
   const ingredients = recipe.ingredients.map(([name, qty, unit, cost]) => ({ name, qty, unit, cost }));
   const totalCost = ingredients.reduce((sum, item) => sum + item.cost, 0);
   const country = COUNTRIES[recipe.countryCode];
   return {
     ...recipe,
-    cuisson: CUISSON[recipe.slug],
+    cuisson: CUISSON[recipe.slug] ?? recipe.cuisson,
     ingredients,
     country: country.name,
     countryRegion: country.region,

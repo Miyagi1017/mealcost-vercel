@@ -2,16 +2,16 @@
 
 Recettes, coût par portion et minuteur de cuisson. Mise en page exportée depuis Google Stitch.
 
-- `/` : accueil, 32 recettes, coûts, ingrédients et guide de cuisson
+- `/` : accueil, 80 recettes, coûts, ingrédients et guide de cuisson
 - `/recette.html?recette=<slug>` : fiche complète (histoire, variantes, portions ajustables, prix par enseigne)
 - `/minuteur.html` : minuteurs par élément et conseils de dressage
 - `docs/mealcost_design_system.md` : design system
 
-Les pages sont celles de l'export Stitch. Leurs 3 plats sont écrits dans le HTML ; les 29 autres
+Les pages sont celles de l'export Stitch. Leurs 3 plats sont écrits dans le HTML ; les 77 autres
 viennent de l'API FastAPI `/api/catalogue` (`backend/app`, `api/index.py`, lecture seule) et sont
 ajoutés par `src/js/accueil.js` et `src/js/minuteur.js`.
 
-- `src/data/recipes.js` : recettes
+- `src/data/recipes.js`, `src/data/recipes-batch2.js` : recettes
 - `src/data/cuisson.js` : minuteurs et dressage
 - `src/data/stores.js` : 6 enseignes et écarts de prix par rayon (estimations)
 

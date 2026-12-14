@@ -13,7 +13,7 @@ const PAGES = {
   '/minuteur.html': {
     path: '/minuteur.html',
     title: 'MealCost — Guide & minuteur de cuisson',
-    description: 'Minuteurs, étapes et conseils de dressage pour 32 recettes du monde.',
+    description: 'Minuteurs, étapes et conseils de dressage pour 80 recettes du monde.',
   },
   '/recette.html': {
     path: '/recette.html',
