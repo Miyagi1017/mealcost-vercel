@@ -105,11 +105,11 @@ const stepPhoto = (recipe, stepIndex) => {
   const photo = STEP_PHOTOS[key];
   const unsplash = photo?.source === 'Unsplash';
   const sized = (width) => `${photo.src}?w=${width}&h=${Math.round((width * 9) / 16)}&fit=crop&q=70&auto=format`;
-  const src = photo ? (unsplash ? sized(800) : photo.src) : recipe.image;
+  const src = photo ? (unsplash ? sized(480) : photo.src) : recipe.image;
   const label = photo?.label ?? (stepIndex === recipe.steps.length - 1 ? 'Le plat terminé' : `Le plat : ${recipe.name}`);
   return `
-    <figure class="mt-gutter-sm">
-      <img src="${escapeHtml(src)}" ${unsplash ? `srcset="${escapeHtml(`${sized(480)} 480w, ${sized(800)} 800w, ${sized(1200)} 1200w`)}" sizes="(min-width: 1024px) 600px, 85vw"` : ''} alt="${escapeHtml(label)}" width="800" height="450" loading="lazy" decoding="async" onerror="this.closest('figure').remove()" class="aspect-video w-full rounded object-cover bg-light-surface-container-low">
+    <figure class="mt-gutter-sm w-48 shrink-0 sm:mt-0">
+      <img src="${escapeHtml(src)}" ${unsplash ? `srcset="${escapeHtml(`${sized(240)} 240w, ${sized(480)} 480w, ${sized(720)} 720w`)}" sizes="192px"` : ''} alt="${escapeHtml(label)}" width="800" height="450" loading="lazy" decoding="async" onerror="this.closest('figure').remove()" class="aspect-video w-full rounded object-cover bg-light-surface-container-low">
       <figcaption class="mt-gutter-xs font-body text-body-sm text-light-on-surface-variant">${photo ? 'Illustration : ' : ''}${escapeHtml(label)}${photo ? ` · Photo : <a href="${escapeHtml(photo.page)}" target="_blank" rel="noopener noreferrer" class="underline">${escapeHtml(photo.artist)}</a> (${escapeHtml(photo.source)})` : ''}</figcaption>
     </figure>`;
 };
@@ -380,9 +380,13 @@ const init = async () => {
                 ([stepTitle, text, tip, substeps], stepIndex) => `
               <article class="relative rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg pl-14">
                 <span class="absolute left-4 top-4 inline-flex h-7 w-7 items-center justify-center rounded-full bg-light-primary-container font-mono text-mono-sm text-white">${stepIndex + 1}</span>
-                <h3 class="font-title text-title-lg text-light-on-surface">${escapeHtml(stepTitle)}</h3>
-                <p class="mt-1 font-body text-body-md text-light-on-surface-variant">${escapeHtml(text)}</p>
-                ${stepPhoto(recipe, stepIndex)}
+                <div class="sm:flex sm:items-start sm:justify-between sm:gap-gutter-md">
+                  <div class="min-w-0">
+                    <h3 class="font-title text-title-lg text-light-on-surface">${escapeHtml(stepTitle)}</h3>
+                    <p class="mt-1 font-body text-body-md text-light-on-surface-variant">${escapeHtml(text)}</p>
+                  </div>
+                  ${stepPhoto(recipe, stepIndex)}
+                </div>
                 ${gesturesHtml(substeps ?? [], cookings[stepIndex])}
                 ${
                   tip
