@@ -4,6 +4,7 @@
 
 import { CUISSON } from './cuisson.js';
 import { RAW_RECIPES_BATCH2 } from './recipes-batch2.js';
+import { RAW_RECIPES_BATCH3 } from './recipes-batch3.js';
 
 export { DIETS } from '../js/format.js';
 
@@ -73,6 +74,26 @@ export const COUNTRIES = {
   KH: { name: 'Cambodge', region: 'Asie' },
   NP: { name: 'Népal', region: 'Asie' },
   AF: { name: 'Afghanistan', region: 'Asie' },
+  BE: { name: 'Belgique', region: 'Europe' },
+  CH: { name: 'Suisse', region: 'Europe' },
+  IE: { name: 'Irlande', region: 'Europe' },
+  NO: { name: 'Norvège', region: 'Europe' },
+  RU: { name: 'Russie', region: 'Europe' },
+  AL: { name: 'Albanie', region: 'Europe' },
+  RS: { name: 'Serbie', region: 'Europe' },
+  SK: { name: 'Slovaquie', region: 'Europe' },
+  LT: { name: 'Lituanie', region: 'Europe' },
+  UZ: { name: 'Ouzbékistan', region: 'Asie' },
+  KW: { name: 'Koweït', region: 'Moyen-Orient' },
+  PK: { name: 'Pakistan', region: 'Asie' },
+  LK: { name: 'Sri Lanka', region: 'Asie' },
+  MN: { name: 'Mongolie', region: 'Asie' },
+  ML: { name: 'Mali', region: 'Afrique' },
+  CM: { name: 'Cameroun', region: 'Afrique' },
+  MG: { name: 'Madagascar', region: 'Afrique' },
+  MZ: { name: 'Mozambique', region: 'Afrique' },
+  SV: { name: 'Salvador', region: 'Amérique latine' },
+  CR: { name: 'Costa Rica', region: 'Amérique latine' },
 };
 
 const RAW_RECIPES = [
@@ -2021,7 +2042,7 @@ const RAW_RECIPES = [
   },
 ];
 
-export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2].map((recipe) => {
+export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3].map((recipe) => {
   const ingredients = recipe.ingredients.map(([name, qty, unit, cost]) => ({ name, qty, unit, cost }));
   const totalCost = ingredients.reduce((sum, item) => sum + item.cost, 0);
   const country = COUNTRIES[recipe.countryCode];

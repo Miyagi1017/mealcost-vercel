@@ -78,12 +78,12 @@ const RULES = [
   ],
   [
     'meat',
-    /\b(boeuf|porc|poulet|agneau|veau|canard|dinde|lapin|lardons?|jambon|saucisses?|merguez|chorizo|bacon|viande|steak|cote|epaule|gigot|cuisses?|poitrine|foie|gesiers?|saucisson|mortadelle|pepperoni|echine|bavette|paleron|joue|os de boeuf)\b/,
+    /\b(boeuf|porc|poulet|agneau|veau|canard|dinde|lapin|lardons?|lard|jambon|saucisses?|merguez|chorizo|bacon|viande|steak|cote|epaule|gigot|cuisses?|poitrine|foie|gesiers?|saucisson|mortadelle|pepperoni|echine|bavette|paleron|joue|os de boeuf)\b/,
   ],
   ['bakery', /\b(pain|baguette|brioche|tortillas?|pita|naan|bagel|buns?|injera)\b/],
   [
     'produce',
-    /\b(carottes?|oignons?|ail|champignons?|aubergines?|courgettes?|poivrons?|piments?|tomates?|pommes? de terre|patates? douces?|chou|salade|laitue|epinards?|citrons?|citron vert|avocats?|concombres?|poireaux?|haricots? verts?|petits pois|mais|gingembre|echalotes?|celeri|fenouil|brocoli|chou fleur|navets?|betterave|potiron|courge|olives?|capres?|cornichons?|oseille|menthe|persil|coriandre|basilic|thym|romarin|laurier|aneth|ciboulette|cebettes?|pak choi|pousses? de soja|bananes?|mangue|ananas|oranges?|pommes?|poires?|fraises?|crudites|herbes?|bouquet garni)\b/,
+    /\b(cresson|carottes?|oignons?|ail|champignons?|aubergines?|courgettes?|poivrons?|piments?|tomates?|pommes? de terre|patates? douces?|chou|salade|laitue|epinards?|citrons?|citron vert|avocats?|concombres?|poireaux?|haricots? verts?|petits pois|mais|gingembre|echalotes?|celeri|fenouil|brocoli|chou fleur|navets?|betterave|potiron|courge|olives?|capres?|cornichons?|oseille|menthe|persil|coriandre|basilic|thym|romarin|laurier|aneth|ciboulette|cebettes?|pak choi|pousses? de soja|bananes?|mangue|ananas|oranges?|pommes?|poires?|fraises?|crudites|herbes?|bouquet garni)\b/,
   ],
 ];
 

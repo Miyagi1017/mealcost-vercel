@@ -56,7 +56,7 @@ for (const recipe of RECIPES) {
     }
   }
 
-  const photos = RECIPE_STEP_PHOTOS[recipe.slug]?.split(' ') ?? [];
+  const photos = (RECIPE_STEP_PHOTOS[recipe.slug] ?? recipe.photosEtapes)?.split(' ') ?? [];
   if (photos.length !== recipe.steps.length || photos.some((key) => key !== 'plat' && !STEP_PHOTOS[key])) {
     errors.push(`${label} : photos d'étapes manquantes`);
   }
@@ -90,7 +90,7 @@ for (const recipe of RECIPES) {
   }
 
   const imagePath = `${root}public${recipe.image}`;
-  if (!recipe.image || !existsSync(imagePath)) {
+  if (!recipe.image || (!/^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(recipe.image) && !existsSync(imagePath))) {
     errors.push(`${label} : image introuvable (${recipe.image})`);
   }
   if (!creditSlugs.has(recipe.slug)) {

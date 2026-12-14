@@ -33,7 +33,7 @@ const near = (a, b) => Math.abs(a - b) < 0.02;
 // Ingrédients de chaque cuisson : Map « code de phase » → ingrédients.
 const ingredientsByPhase = (recipe) => {
   const phases = new Map();
-  for (const entry of (INGREDIENT_COOKING[recipe.slug] ?? '').split(';').filter(Boolean)) {
+  for (const entry of (INGREDIENT_COOKING[recipe.slug] ?? recipe.cuissonIngredients ?? '').split(';').filter(Boolean)) {
     const cutAt = entry.indexOf(':');
     const ingredient = recipe.ingredients[Number(entry.slice(0, cutAt))];
     for (const code of entry.slice(cutAt + 1).split(',')) phases.set(code, [...(phases.get(code) ?? []), ingredient]);

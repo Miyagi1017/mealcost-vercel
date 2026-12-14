@@ -80,12 +80,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.28,
+    "lidl": 0.24,
+    "leclerc": 0.27,
     "intermarche": 0.29,
-    "carrefour": 0.31,
+    "carrefour": 0.3,
     "tang-freres": 0.23,
-    "paris-store": 0.24
+    "paris-store": 0.23
    }
   },
   {
@@ -108,14 +108,14 @@
    "name": "Champignons de Paris",
    "unit": "g",
    "category": "Fruits & légumes",
-   "pack": 250,
+   "pack": 500,
    "prices": {
-    "lidl": 1.82,
-    "leclerc": 2.06,
-    "intermarche": 2.17,
-    "carrefour": 2.3,
-    "tang-freres": 1.73,
-    "paris-store": 1.77
+    "lidl": 3.6,
+    "leclerc": 4.08,
+    "intermarche": 4.3,
+    "carrefour": 4.56,
+    "tang-freres": 3.42,
+    "paris-store": 3.51
    }
   },
   {
@@ -125,12 +125,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 0.73,
-    "leclerc": 0.8,
-    "intermarche": 0.84,
-    "carrefour": 0.88,
-    "tang-freres": 0.62,
-    "paris-store": 0.64
+    "lidl": 0.71,
+    "leclerc": 0.78,
+    "intermarche": 0.82,
+    "carrefour": 0.86,
+    "tang-freres": 0.6,
+    "paris-store": 0.63
    }
   },
   {
@@ -155,12 +155,12 @@
    "category": "Crémerie",
    "pack": 200,
    "prices": {
-    "lidl": 1.85,
-    "leclerc": 2.04,
-    "intermarche": 2.13,
-    "carrefour": 2.24,
-    "tang-freres": 2.39,
-    "paris-store": 2.43
+    "lidl": 1.86,
+    "leclerc": 2.06,
+    "intermarche": 2.15,
+    "carrefour": 2.26,
+    "tang-freres": 2.41,
+    "paris-store": 2.46
    }
   },
   {
@@ -230,12 +230,12 @@
    "category": "Épices & condiments",
    "pack": 100,
    "prices": {
-    "lidl": 0.99,
-    "leclerc": 1.07,
-    "intermarche": 1.09,
-    "carrefour": 1.17,
-    "tang-freres": 0.83,
-    "paris-store": 0.87
+    "lidl": 0.97,
+    "leclerc": 1.05,
+    "intermarche": 1.07,
+    "carrefour": 1.15,
+    "tang-freres": 0.82,
+    "paris-store": 0.85
    }
   },
   {
@@ -275,7 +275,7 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.18,
+    "lidl": 0.17,
     "leclerc": 0.2,
     "intermarche": 0.21,
     "carrefour": 0.22,
@@ -365,12 +365,12 @@
    "category": "Fruits & légumes",
    "pack": 10,
    "prices": {
-    "lidl": 0.48,
-    "leclerc": 0.55,
-    "intermarche": 0.58,
-    "carrefour": 0.61,
-    "tang-freres": 0.46,
-    "paris-store": 0.47
+    "lidl": 0.57,
+    "leclerc": 0.64,
+    "intermarche": 0.68,
+    "carrefour": 0.72,
+    "tang-freres": 0.54,
+    "paris-store": 0.55
    }
   },
   {
@@ -410,12 +410,12 @@
    "category": "Boucherie",
    "pack": 1000,
    "prices": {
-    "lidl": 7.9,
-    "leclerc": 7.56,
-    "intermarche": 8.15,
-    "carrefour": 8.9,
-    "tang-freres": 8.57,
-    "paris-store": 8.74
+    "lidl": 7.21,
+    "leclerc": 6.9,
+    "intermarche": 7.44,
+    "carrefour": 8.13,
+    "tang-freres": 7.82,
+    "paris-store": 7.97
    }
   },
   {
@@ -425,12 +425,12 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 3.91,
-    "leclerc": 4.28,
-    "intermarche": 4.51,
-    "carrefour": 4.74,
-    "tang-freres": 3.31,
-    "paris-store": 3.45
+    "lidl": 3.95,
+    "leclerc": 4.33,
+    "intermarche": 4.56,
+    "carrefour": 4.79,
+    "tang-freres": 3.35,
+    "paris-store": 3.49
    }
   },
   {
@@ -920,12 +920,12 @@
    "category": "Fruits & légumes",
    "pack": 1000,
    "prices": {
-    "lidl": 1.2,
-    "leclerc": 1.36,
-    "intermarche": 1.44,
-    "carrefour": 1.52,
-    "tang-freres": 1.14,
-    "paris-store": 1.17
+    "lidl": 1.24,
+    "leclerc": 1.41,
+    "intermarche": 1.49,
+    "carrefour": 1.58,
+    "tang-freres": 1.18,
+    "paris-store": 1.21
    }
   },
   {
@@ -1160,12 +1160,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.08,
-    "leclerc": 0.09,
-    "intermarche": 0.1,
-    "carrefour": 0.1,
-    "tang-freres": 0.08,
-    "paris-store": 0.08
+    "lidl": 0.06,
+    "leclerc": 0.07,
+    "intermarche": 0.07,
+    "carrefour": 0.08,
+    "tang-freres": 0.06,
+    "paris-store": 0.06
    }
   },
   {
@@ -1175,12 +1175,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 0.85,
-    "leclerc": 0.93,
-    "intermarche": 0.98,
-    "carrefour": 1.03,
-    "tang-freres": 0.72,
-    "paris-store": 0.75
+    "lidl": 1.03,
+    "leclerc": 1.13,
+    "intermarche": 1.19,
+    "carrefour": 1.25,
+    "tang-freres": 0.87,
+    "paris-store": 0.91
    }
   },
   {
@@ -1218,14 +1218,14 @@
    "name": "Riz long grain",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 500,
+   "pack": 1000,
    "prices": {
-    "lidl": 0.85,
-    "leclerc": 0.93,
-    "intermarche": 0.98,
-    "carrefour": 1.03,
-    "tang-freres": 0.72,
-    "paris-store": 0.75
+    "lidl": 2.04,
+    "leclerc": 2.23,
+    "intermarche": 2.35,
+    "carrefour": 2.47,
+    "tang-freres": 1.73,
+    "paris-store": 1.8
    }
   },
   {
@@ -1265,12 +1265,12 @@
    "category": "Épicerie",
    "pack": 200,
    "prices": {
-    "lidl": 1.16,
-    "leclerc": 1.27,
-    "intermarche": 1.34,
-    "carrefour": 1.41,
-    "tang-freres": 0.98,
-    "paris-store": 1.03
+    "lidl": 1.15,
+    "leclerc": 1.26,
+    "intermarche": 1.33,
+    "carrefour": 1.39,
+    "tang-freres": 0.97,
+    "paris-store": 1.01
    }
   },
   {
@@ -1325,12 +1325,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.16,
-    "leclerc": 0.19,
-    "intermarche": 0.2,
-    "carrefour": 0.21,
-    "tang-freres": 0.16,
-    "paris-store": 0.16
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
    }
   },
   {
@@ -1355,12 +1355,12 @@
    "category": "Crémerie",
    "pack": 100,
    "prices": {
-    "lidl": 1.28,
-    "leclerc": 1.41,
-    "intermarche": 1.47,
-    "carrefour": 1.55,
-    "tang-freres": 1.65,
-    "paris-store": 1.68
+    "lidl": 1.39,
+    "leclerc": 1.54,
+    "intermarche": 1.6,
+    "carrefour": 1.69,
+    "tang-freres": 1.8,
+    "paris-store": 1.83
    }
   },
   {
@@ -1388,7 +1388,7 @@
     "lidl": 0.84,
     "leclerc": 0.95,
     "intermarche": 1,
-    "carrefour": 1.07,
+    "carrefour": 1.06,
     "tang-freres": 0.8,
     "paris-store": 0.82
    }
@@ -1400,12 +1400,12 @@
    "category": "Crémerie",
    "pack": 6,
    "prices": {
-    "lidl": 2.9,
-    "leclerc": 3.21,
-    "intermarche": 3.34,
-    "carrefour": 3.51,
-    "tang-freres": 3.75,
-    "paris-store": 3.82
+    "lidl": 2.68,
+    "leclerc": 2.96,
+    "intermarche": 3.09,
+    "carrefour": 3.24,
+    "tang-freres": 3.47,
+    "paris-store": 3.53
    }
   },
   {
@@ -1490,12 +1490,12 @@
    "category": "Épices & condiments",
    "pack": 1,
    "prices": {
-    "lidl": 0.18,
-    "leclerc": 0.19,
-    "intermarche": 0.19,
-    "carrefour": 0.21,
-    "tang-freres": 0.15,
-    "paris-store": 0.15
+    "lidl": 0.21,
+    "leclerc": 0.22,
+    "intermarche": 0.23,
+    "carrefour": 0.24,
+    "tang-freres": 0.17,
+    "paris-store": 0.18
    }
   },
   {
@@ -1608,14 +1608,14 @@
    "name": "Crème épaisse",
    "unit": "ml",
    "category": "Crémerie",
-   "pack": 200,
+   "pack": 250,
    "prices": {
-    "lidl": 0.77,
-    "leclerc": 0.85,
-    "intermarche": 0.88,
-    "carrefour": 0.93,
-    "tang-freres": 0.99,
-    "paris-store": 1.01
+    "lidl": 1.11,
+    "leclerc": 1.23,
+    "intermarche": 1.28,
+    "carrefour": 1.35,
+    "tang-freres": 1.44,
+    "paris-store": 1.46
    }
   },
   {
@@ -1625,12 +1625,12 @@
    "category": "Crémerie",
    "pack": 6,
    "prices": {
-    "lidl": 2.81,
-    "leclerc": 3.1,
-    "intermarche": 3.23,
-    "carrefour": 3.4,
-    "tang-freres": 3.63,
-    "paris-store": 3.7
+    "lidl": 2.55,
+    "leclerc": 2.82,
+    "intermarche": 2.94,
+    "carrefour": 3.09,
+    "tang-freres": 3.3,
+    "paris-store": 3.36
    }
   },
   {
@@ -1655,12 +1655,12 @@
    "category": "Boucherie",
    "pack": 1000,
    "prices": {
-    "lidl": 10.79,
-    "leclerc": 10.33,
-    "intermarche": 11.13,
-    "carrefour": 12.16,
-    "tang-freres": 11.7,
-    "paris-store": 11.93
+    "lidl": 11.06,
+    "leclerc": 10.59,
+    "intermarche": 11.41,
+    "carrefour": 12.47,
+    "tang-freres": 12,
+    "paris-store": 12.23
    }
   },
   {
@@ -1670,12 +1670,12 @@
    "category": "Épices & condiments",
    "pack": 50,
    "prices": {
-    "lidl": 0.88,
-    "leclerc": 0.95,
-    "intermarche": 0.97,
-    "carrefour": 1.04,
-    "tang-freres": 0.74,
-    "paris-store": 0.77
+    "lidl": 1.1,
+    "leclerc": 1.19,
+    "intermarche": 1.21,
+    "carrefour": 1.3,
+    "tang-freres": 0.93,
+    "paris-store": 0.96
    }
   },
   {
@@ -1685,12 +1685,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.41,
-    "leclerc": 0.47,
-    "intermarche": 0.49,
-    "carrefour": 0.52,
-    "tang-freres": 0.39,
-    "paris-store": 0.4
+    "lidl": 0.57,
+    "leclerc": 0.65,
+    "intermarche": 0.69,
+    "carrefour": 0.73,
+    "tang-freres": 0.55,
+    "paris-store": 0.56
    }
   },
   {
@@ -1700,12 +1700,12 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 1.05,
-    "leclerc": 1.14,
-    "intermarche": 1.21,
-    "carrefour": 1.27,
-    "tang-freres": 0.89,
-    "paris-store": 0.92
+    "lidl": 0.84,
+    "leclerc": 0.92,
+    "intermarche": 0.97,
+    "carrefour": 1.02,
+    "tang-freres": 0.71,
+    "paris-store": 0.74
    }
   },
   {
@@ -1821,10 +1821,10 @@
    "pack": 100,
    "prices": {
     "lidl": 0.69,
-    "leclerc": 0.76,
-    "intermarche": 0.8,
+    "leclerc": 0.75,
+    "intermarche": 0.79,
     "carrefour": 0.84,
-    "tang-freres": 0.59,
+    "tang-freres": 0.58,
     "paris-store": 0.61
    }
   },
@@ -1865,12 +1865,12 @@
    "category": "Crémerie",
    "pack": 200,
    "prices": {
-    "lidl": 0.68,
-    "leclerc": 0.75,
-    "intermarche": 0.78,
-    "carrefour": 0.82,
-    "tang-freres": 0.88,
-    "paris-store": 0.9
+    "lidl": 0.63,
+    "leclerc": 0.69,
+    "intermarche": 0.72,
+    "carrefour": 0.76,
+    "tang-freres": 0.81,
+    "paris-store": 0.83
    }
   },
   {
@@ -1880,12 +1880,12 @@
    "category": "Épices & condiments",
    "pack": 20,
    "prices": {
-    "lidl": 0.47,
-    "leclerc": 0.51,
-    "intermarche": 0.52,
-    "carrefour": 0.55,
-    "tang-freres": 0.39,
-    "paris-store": 0.41
+    "lidl": 0.62,
+    "leclerc": 0.66,
+    "intermarche": 0.68,
+    "carrefour": 0.73,
+    "tang-freres": 0.52,
+    "paris-store": 0.54
    }
   },
   {
@@ -1910,12 +1910,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.26,
-    "leclerc": 1.37,
-    "intermarche": 1.45,
-    "carrefour": 1.52,
-    "tang-freres": 1.06,
-    "paris-store": 1.11
+    "lidl": 1.32,
+    "leclerc": 1.44,
+    "intermarche": 1.52,
+    "carrefour": 1.6,
+    "tang-freres": 1.12,
+    "paris-store": 1.17
    }
   },
   {
@@ -1940,12 +1940,12 @@
    "category": "Poissonnerie",
    "pack": 500,
    "prices": {
-    "lidl": 8.92,
-    "leclerc": 8.83,
-    "intermarche": 9.2,
-    "carrefour": 9.57,
-    "tang-freres": 8.65,
-    "paris-store": 8.83
+    "lidl": 8.86,
+    "leclerc": 8.77,
+    "intermarche": 9.13,
+    "carrefour": 9.5,
+    "tang-freres": 8.59,
+    "paris-store": 8.77
    }
   },
   {
@@ -2088,14 +2088,14 @@
    "name": "Sel",
    "unit": "g",
    "category": "Épices & condiments",
-   "pack": 10,
+   "pack": 20,
    "prices": {
     "lidl": 0.05,
-    "leclerc": 0.05,
-    "intermarche": 0.05,
+    "leclerc": 0.06,
+    "intermarche": 0.06,
     "carrefour": 0.06,
     "tang-freres": 0.04,
-    "paris-store": 0.04
+    "paris-store": 0.05
    }
   },
   {
@@ -2225,12 +2225,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.16,
-    "leclerc": 0.19,
-    "intermarche": 0.2,
-    "carrefour": 0.21,
-    "tang-freres": 0.16,
-    "paris-store": 0.16
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
    }
   },
   {
@@ -2240,12 +2240,12 @@
    "category": "Épices & condiments",
    "pack": 50,
    "prices": {
-    "lidl": 0.44,
-    "leclerc": 0.48,
-    "intermarche": 0.49,
-    "carrefour": 0.52,
-    "tang-freres": 0.37,
-    "paris-store": 0.39
+    "lidl": 0.4,
+    "leclerc": 0.43,
+    "intermarche": 0.44,
+    "carrefour": 0.48,
+    "tang-freres": 0.34,
+    "paris-store": 0.35
    }
   },
   {
@@ -2285,12 +2285,12 @@
    "category": "Fruits & légumes",
    "pack": 500,
    "prices": {
-    "lidl": 0.82,
-    "leclerc": 0.93,
-    "intermarche": 0.98,
-    "carrefour": 1.04,
-    "tang-freres": 0.78,
-    "paris-store": 0.8
+    "lidl": 0.91,
+    "leclerc": 1.04,
+    "intermarche": 1.09,
+    "carrefour": 1.16,
+    "tang-freres": 0.87,
+    "paris-store": 0.89
    }
   },
   {
@@ -2495,12 +2495,12 @@
    "category": "Boucherie",
    "pack": 1000,
    "prices": {
-    "lidl": 11.38,
-    "leclerc": 10.89,
-    "intermarche": 11.74,
-    "carrefour": 12.83,
-    "tang-freres": 12.35,
-    "paris-store": 12.59
+    "lidl": 11.26,
+    "leclerc": 10.78,
+    "intermarche": 11.62,
+    "carrefour": 12.7,
+    "tang-freres": 12.22,
+    "paris-store": 12.46
    }
   },
   {
@@ -2510,12 +2510,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.28,
-    "intermarche": 0.29,
-    "carrefour": 0.31,
-    "tang-freres": 0.23,
-    "paris-store": 0.24
+    "lidl": 0.22,
+    "leclerc": 0.25,
+    "intermarche": 0.26,
+    "carrefour": 0.28,
+    "tang-freres": 0.21,
+    "paris-store": 0.21
    }
   },
   {
@@ -2645,12 +2645,12 @@
    "category": "Fruits & légumes",
    "pack": 1000,
    "prices": {
-    "lidl": 2.46,
-    "leclerc": 2.79,
-    "intermarche": 2.94,
-    "carrefour": 3.12,
-    "tang-freres": 2.34,
-    "paris-store": 2.4
+    "lidl": 2.57,
+    "leclerc": 2.92,
+    "intermarche": 3.08,
+    "carrefour": 3.27,
+    "tang-freres": 2.45,
+    "paris-store": 2.51
    }
   },
   {
@@ -2658,14 +2658,14 @@
    "name": "Cumin",
    "unit": "g",
    "category": "Épices & condiments",
-   "pack": 5,
+   "pack": 10,
    "prices": {
-    "lidl": 0.16,
-    "leclerc": 0.17,
-    "intermarche": 0.17,
-    "carrefour": 0.18,
-    "tang-freres": 0.13,
-    "paris-store": 0.14
+    "lidl": 0.34,
+    "leclerc": 0.36,
+    "intermarche": 0.37,
+    "carrefour": 0.4,
+    "tang-freres": 0.28,
+    "paris-store": 0.29
    }
   },
   {
@@ -2763,14 +2763,14 @@
    "name": "Carottes",
    "unit": "g",
    "category": "Fruits & légumes",
-   "pack": 500,
+   "pack": 1000,
    "prices": {
-    "lidl": 1.09,
-    "leclerc": 1.24,
-    "intermarche": 1.31,
-    "carrefour": 1.39,
-    "tang-freres": 1.04,
-    "paris-store": 1.07
+    "lidl": 1.85,
+    "leclerc": 2.09,
+    "intermarche": 2.21,
+    "carrefour": 2.34,
+    "tang-freres": 1.76,
+    "paris-store": 1.8
    }
   },
   {
@@ -2780,12 +2780,12 @@
    "category": "Fruits & légumes",
    "pack": 50,
    "prices": {
-    "lidl": 1.02,
-    "leclerc": 1.16,
-    "intermarche": 1.22,
-    "carrefour": 1.29,
-    "tang-freres": 0.97,
-    "paris-store": 0.99
+    "lidl": 1.03,
+    "leclerc": 1.17,
+    "intermarche": 1.24,
+    "carrefour": 1.31,
+    "tang-freres": 0.98,
+    "paris-store": 1.01
    }
   },
   {
@@ -2885,12 +2885,12 @@
    "category": "Épices & condiments",
    "pack": 100,
    "prices": {
-    "lidl": 1.21,
-    "leclerc": 1.31,
-    "intermarche": 1.33,
-    "carrefour": 1.43,
-    "tang-freres": 1.02,
-    "paris-store": 1.06
+    "lidl": 1.08,
+    "leclerc": 1.16,
+    "intermarche": 1.19,
+    "carrefour": 1.27,
+    "tang-freres": 0.9,
+    "paris-store": 0.94
    }
   },
   {
@@ -3050,12 +3050,12 @@
    "category": "Épices & condiments",
    "pack": 5,
    "prices": {
-    "lidl": 0.22,
-    "leclerc": 0.24,
-    "intermarche": 0.24,
-    "carrefour": 0.26,
-    "tang-freres": 0.19,
-    "paris-store": 0.19
+    "lidl": 0.29,
+    "leclerc": 0.31,
+    "intermarche": 0.32,
+    "carrefour": 0.34,
+    "tang-freres": 0.24,
+    "paris-store": 0.25
    }
   },
   {
@@ -3170,12 +3170,12 @@
    "category": "Fruits & légumes",
    "pack": 10,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.28,
-    "intermarche": 0.29,
-    "carrefour": 0.31,
-    "tang-freres": 0.23,
-    "paris-store": 0.24
+    "lidl": 0.33,
+    "leclerc": 0.37,
+    "intermarche": 0.39,
+    "carrefour": 0.42,
+    "tang-freres": 0.31,
+    "paris-store": 0.32
    }
   },
   {
@@ -3275,12 +3275,12 @@
    "category": "Épicerie",
    "pack": 100,
    "prices": {
-    "lidl": 0.41,
-    "leclerc": 0.45,
-    "intermarche": 0.47,
-    "carrefour": 0.5,
-    "tang-freres": 0.35,
-    "paris-store": 0.36
+    "lidl": 0.34,
+    "leclerc": 0.37,
+    "intermarche": 0.39,
+    "carrefour": 0.41,
+    "tang-freres": 0.29,
+    "paris-store": 0.3
    }
   },
   {
@@ -3320,12 +3320,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 1.23,
-    "leclerc": 1.4,
-    "intermarche": 1.47,
-    "carrefour": 1.56,
-    "tang-freres": 1.17,
-    "paris-store": 1.2
+    "lidl": 1.6,
+    "leclerc": 1.81,
+    "intermarche": 1.91,
+    "carrefour": 2.03,
+    "tang-freres": 1.52,
+    "paris-store": 1.56
    }
   },
   {
@@ -3348,14 +3348,14 @@
    "name": "Paprika",
    "unit": "g",
    "category": "Épices & condiments",
-   "pack": 5,
+   "pack": 10,
    "prices": {
-    "lidl": 0.13,
-    "leclerc": 0.14,
-    "intermarche": 0.15,
-    "carrefour": 0.16,
-    "tang-freres": 0.11,
-    "paris-store": 0.12
+    "lidl": 0.29,
+    "leclerc": 0.31,
+    "intermarche": 0.32,
+    "carrefour": 0.34,
+    "tang-freres": 0.24,
+    "paris-store": 0.25
    }
   },
   {
@@ -3515,12 +3515,12 @@
    "category": "Boucherie",
    "pack": 1000,
    "prices": {
-    "lidl": 15.04,
-    "leclerc": 14.4,
-    "intermarche": 15.52,
-    "carrefour": 16.96,
-    "tang-freres": 16.32,
-    "paris-store": 16.64
+    "lidl": 13.74,
+    "leclerc": 13.15,
+    "intermarche": 14.18,
+    "carrefour": 15.49,
+    "tang-freres": 14.91,
+    "paris-store": 15.2
    }
   },
   {
@@ -3543,14 +3543,14 @@
    "name": "Yaourt grec",
    "unit": "g",
    "category": "Crémerie",
-   "pack": 500,
+   "pack": 1000,
    "prices": {
-    "lidl": 2.55,
-    "leclerc": 2.82,
-    "intermarche": 2.94,
-    "carrefour": 3.09,
-    "tang-freres": 3.3,
-    "paris-store": 3.36
+    "lidl": 3.92,
+    "leclerc": 4.34,
+    "intermarche": 4.52,
+    "carrefour": 4.75,
+    "tang-freres": 5.08,
+    "paris-store": 5.17
    }
   },
   {
@@ -3755,12 +3755,12 @@
    "category": "Épices & condiments",
    "pack": 5,
    "prices": {
-    "lidl": 0.22,
-    "leclerc": 0.24,
-    "intermarche": 0.24,
-    "carrefour": 0.26,
-    "tang-freres": 0.19,
-    "paris-store": 0.19
+    "lidl": 0.34,
+    "leclerc": 0.37,
+    "intermarche": 0.37,
+    "carrefour": 0.4,
+    "tang-freres": 0.28,
+    "paris-store": 0.3
    }
   },
   {
@@ -3858,14 +3858,14 @@
    "name": "Pâte d'arachide",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 200,
+   "pack": 250,
    "prices": {
-    "lidl": 1.53,
-    "leclerc": 1.67,
-    "intermarche": 1.76,
-    "carrefour": 1.85,
-    "tang-freres": 1.3,
-    "paris-store": 1.35
+    "lidl": 2.03,
+    "leclerc": 2.22,
+    "intermarche": 2.34,
+    "carrefour": 2.46,
+    "tang-freres": 1.72,
+    "paris-store": 1.79
    }
   },
   {
@@ -4811,6 +4811,486 @@
     "carrefour": 5.67,
     "tang-freres": 6.05,
     "paris-store": 6.16
+   }
+  },
+  {
+   "key": "Bière brune|ml",
+   "name": "Bière brune",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 1000,
+   "prices": {
+    "lidl": 4.32,
+    "leclerc": 4.66,
+    "intermarche": 4.75,
+    "carrefour": 5.04,
+    "tang-freres": 5.38,
+    "paris-store": 5.52
+   }
+  },
+  {
+   "key": "Cassonade|g",
+   "name": "Cassonade",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.09,
+    "leclerc": 0.09,
+    "intermarche": 0.1,
+    "carrefour": 0.1,
+    "tang-freres": 0.07,
+    "paris-store": 0.08
+   }
+  },
+  {
+   "key": "Agneau (épaule ou collier)|g",
+   "name": "Agneau (épaule ou collier)",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 13.16,
+    "leclerc": 12.6,
+    "intermarche": 13.58,
+    "carrefour": 14.84,
+    "tang-freres": 14.28,
+    "paris-store": 14.56
+   }
+  },
+  {
+   "key": "Poivre noir en grains|g",
+   "name": "Poivre noir en grains",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.88,
+    "leclerc": 0.95,
+    "intermarche": 0.97,
+    "carrefour": 1.04,
+    "tang-freres": 0.74,
+    "paris-store": 0.77
+   }
+  },
+  {
+   "key": "Bœuf tendre (rumsteck)|g",
+   "name": "Bœuf tendre (rumsteck)",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 20.68,
+    "leclerc": 19.8,
+    "intermarche": 21.34,
+    "carrefour": 23.32,
+    "tang-freres": 22.44,
+    "paris-store": 22.88
+   }
+  },
+  {
+   "key": "Riz rond|g",
+   "name": "Riz rond",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.27,
+    "leclerc": 0.29,
+    "intermarche": 0.31,
+    "carrefour": 0.32,
+    "tang-freres": 0.22,
+    "paris-store": 0.23
+   }
+  },
+  {
+   "key": "Origan séché|g",
+   "name": "Origan séché",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.29,
+    "leclerc": 0.32,
+    "intermarche": 0.34,
+    "carrefour": 0.35,
+    "tang-freres": 0.25,
+    "paris-store": 0.26
+   }
+  },
+  {
+   "key": "Haricots secs|g",
+   "name": "Haricots secs",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.87,
+    "leclerc": 2.05,
+    "intermarche": 2.16,
+    "carrefour": 2.27,
+    "tang-freres": 1.58,
+    "paris-store": 1.65
+   }
+  },
+  {
+   "key": "Lard fumé|g",
+   "name": "Lard fumé",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 250,
+   "prices": {
+    "lidl": 2.82,
+    "leclerc": 2.7,
+    "intermarche": 2.91,
+    "carrefour": 3.18,
+    "tang-freres": 3.06,
+    "paris-store": 3.12
+   }
+  },
+  {
+   "key": "Fromage de brebis frais (bryndza ou feta)|g",
+   "name": "Fromage de brebis frais (bryndza ou feta)",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 250,
+   "prices": {
+    "lidl": 3.4,
+    "leclerc": 3.76,
+    "intermarche": 3.92,
+    "carrefour": 4.12,
+    "tang-freres": 4.4,
+    "paris-store": 4.48
+   }
+  },
+  {
+   "key": "Fécule de pomme de terre|g",
+   "name": "Fécule de pomme de terre",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.43,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52,
+    "tang-freres": 0.36,
+    "paris-store": 0.38
+   }
+  },
+  {
+   "key": "Marjolaine séchée|g",
+   "name": "Marjolaine séchée",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.43,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52,
+    "tang-freres": 0.36,
+    "paris-store": 0.38
+   }
+  },
+  {
+   "key": "Ail (tête entière)|pcs",
+   "name": "Ail (tête entière)",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.57,
+    "leclerc": 0.65,
+    "intermarche": 0.69,
+    "carrefour": 0.73,
+    "tang-freres": 0.55,
+    "paris-store": 0.56
+   }
+  },
+  {
+   "key": "Coriandre en grains|g",
+   "name": "Coriandre en grains",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.21,
+    "leclerc": 0.23,
+    "intermarche": 0.25,
+    "carrefour": 0.26,
+    "tang-freres": 0.2,
+    "paris-store": 0.2
+   }
+  },
+  {
+   "key": "Citrons séchés (loomi)|pcs",
+   "name": "Citrons séchés (loomi)",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.33,
+    "leclerc": 0.37,
+    "intermarche": 0.39,
+    "carrefour": 0.42,
+    "tang-freres": 0.31,
+    "paris-store": 0.32
+   }
+  },
+  {
+   "key": "Piments verts|pcs",
+   "name": "Piments verts",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.16,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21,
+    "tang-freres": 0.16,
+    "paris-store": 0.16
+   }
+  },
+  {
+   "key": "Coriandre moulue|g",
+   "name": "Coriandre moulue",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.16,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21,
+    "tang-freres": 0.16,
+    "paris-store": 0.16
+   }
+  },
+  {
+   "key": "Galettes de blé (roti ou tortillas)|pcs",
+   "name": "Galettes de blé (roti ou tortillas)",
+   "unit": "pcs",
+   "category": "Boulangerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.34,
+    "leclerc": 0.38,
+    "intermarche": 0.4,
+    "carrefour": 0.41,
+    "tang-freres": 0.42,
+    "paris-store": 0.43
+   }
+  },
+  {
+   "key": "Poulet (blanc)|g",
+   "name": "Poulet (blanc)",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 500,
+   "prices": {
+    "lidl": 5.64,
+    "leclerc": 5.4,
+    "intermarche": 5.82,
+    "carrefour": 6.36,
+    "tang-freres": 6.12,
+    "paris-store": 6.24
+   }
+  },
+  {
+   "key": "Curry en poudre|g",
+   "name": "Curry en poudre",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.73,
+    "leclerc": 0.79,
+    "intermarche": 0.81,
+    "carrefour": 0.87,
+    "tang-freres": 0.62,
+    "paris-store": 0.64
+   }
+  },
+  {
+   "key": "Patates douces|g",
+   "name": "Patates douces",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.31,
+    "leclerc": 1.49,
+    "intermarche": 1.57,
+    "carrefour": 1.66,
+    "tang-freres": 1.25,
+    "paris-store": 1.28
+   }
+  },
+  {
+   "key": "Feuilles de ndolé (ou épinards)|g",
+   "name": "Feuilles de ndolé (ou épinards)",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 1000,
+   "prices": {
+    "lidl": 4.92,
+    "leclerc": 5.58,
+    "intermarche": 5.88,
+    "carrefour": 6.24,
+    "tang-freres": 4.68,
+    "paris-store": 4.8
+   }
+  },
+  {
+   "key": "Arachides crues décortiquées|g",
+   "name": "Arachides crues décortiquées",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.98,
+    "leclerc": 3.26,
+    "intermarche": 3.43,
+    "carrefour": 3.61,
+    "tang-freres": 2.52,
+    "paris-store": 2.63
+   }
+  },
+  {
+   "key": "Épinards frais|g",
+   "name": "Épinards frais",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.46,
+    "leclerc": 2.79,
+    "intermarche": 2.94,
+    "carrefour": 3.12,
+    "tang-freres": 2.34,
+    "paris-store": 2.4
+   }
+  },
+  {
+   "key": "Cresson|g",
+   "name": "Cresson",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 200,
+   "prices": {
+    "lidl": 1.31,
+    "leclerc": 1.49,
+    "intermarche": 1.57,
+    "carrefour": 1.66,
+    "tang-freres": 1.25,
+    "paris-store": 1.28
+   }
+  },
+  {
+   "key": "Poulet (pilons et cuisses)|g",
+   "name": "Poulet (pilons et cuisses)",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 6.11,
+    "leclerc": 5.85,
+    "intermarche": 6.31,
+    "carrefour": 6.89,
+    "tang-freres": 6.63,
+    "paris-store": 6.76
+   }
+  },
+  {
+   "key": "Piments rouges|pcs",
+   "name": "Piments rouges",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.16,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21,
+    "tang-freres": 0.16,
+    "paris-store": 0.16
+   }
+  },
+  {
+   "key": "Farine de maïs (masa harina)|g",
+   "name": "Farine de maïs (masa harina)",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.91,
+    "leclerc": 2.09,
+    "intermarche": 2.21,
+    "carrefour": 2.32,
+    "tang-freres": 1.62,
+    "paris-store": 1.69
+   }
+  },
+  {
+   "key": "Haricots rouges cuits|g",
+   "name": "Haricots rouges cuits",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 250,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
+   }
+  },
+  {
+   "key": "Mozzarella|g",
+   "name": "Mozzarella",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 250,
+   "prices": {
+    "lidl": 1.87,
+    "leclerc": 2.07,
+    "intermarche": 2.16,
+    "carrefour": 2.27,
+    "tang-freres": 2.42,
+    "paris-store": 2.46
+   }
+  },
+  {
+   "key": "Haricots noirs cuits|g",
+   "name": "Haricots noirs cuits",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.59,
+    "leclerc": 1.74,
+    "intermarche": 1.84,
+    "carrefour": 1.93,
+    "tang-freres": 1.35,
+    "paris-store": 1.41
+   }
+  },
+  {
+   "key": "Sauce lizano (ou sauce brune végétarienne)|ml",
+   "name": "Sauce lizano (ou sauce brune végétarienne)",
+   "unit": "ml",
+   "category": "Épices & condiments",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.26,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31,
+    "tang-freres": 0.22,
+    "paris-store": 0.23
    }
   }
  ],
@@ -19384,6 +19864,3603 @@
      "name": "Huile neutre",
      "qty": 20,
      "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "carbonade-flamande",
+   "name": "Carbonade flamande",
+   "countryCode": "BE",
+   "region": "Flandre",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Jielbeaumadier_carbonade_flamande_2010.jpg/960px-Jielbeaumadier_carbonade_flamande_2010.jpg",
+   "description": "Bœuf mijoté à la bière brune, oignons fondants et pain d'épices à la moutarde.",
+   "history": "La carbonade est le grand ragoût de Flandre, des deux côtés de la frontière belge. La bière y remplace le vin, et une tartine de pain d'épices couverte de moutarde fond dans la sauce pour la lier. On la sert presque toujours avec des frites.",
+   "difficulty": "Facile",
+   "prep": 25,
+   "cook": 170,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Flandre belge",
+     "Bière brune d'abbaye et pain d'épices à la moutarde, servie avec des frites."
+    ],
+    [
+     "Nord de la France",
+     "Bière ambrée et un peu plus de cassonade pour une sauce plus douce."
+    ]
+   ],
+   "steps": [
+    [
+     "Saisir le bœuf",
+     "Faites dorer les cubes de bœuf au beurre, en plusieurs fois, puis réservez-les.",
+     "Une viande bien sèche dore ; une viande humide bout.",
+     [
+      "Épongez les 1200 g de bœuf avec du papier absorbant et coupez-les en cubes de 4 cm.",
+      "Faites mousser la moitié des 40 g de beurre dans une cocotte à feu vif.",
+      "Posez la viande en une seule couche et dorez-la 10 min en tout, par lots, en retournant chaque cube.",
+      "Réservez la viande dans un plat avec son jus, puis lavez la planche et vos mains."
+     ]
+    ],
+    [
+     "Fondre les oignons",
+     "Dans la même cocotte, faites fondre les oignons, puis ajoutez la cassonade et le vinaigre.",
+     "Grattez bien le fond : les sucs donnent le goût de la sauce.",
+     [
+      "Émincez les 4 oignons en lamelles de 5 mm.",
+      "Ajoutez le reste du beurre et les oignons dans la cocotte, à feu moyen.",
+      "Laissez fondre 12 min en remuant, jusqu'à ce qu'ils soient souples et blonds.",
+      "Ajoutez les 20 g de cassonade et les 20 ml de vinaigre, puis remuez 2 min pour caraméliser légèrement."
+     ]
+    ],
+    [
+     "Mijoter à la bière",
+     "Remettez la viande, versez la bière, posez les tartines de pain d'épices à la moutarde et laissez mijoter.",
+     "Un petit frémissement suffit : à gros bouillons, la viande durcit.",
+     [
+      "Remettez la viande et son jus, puis versez les 750 ml de bière en grattant le fond.",
+      "Ajoutez le thym et le laurier, salez et poivrez.",
+      "Tartinez les 100 g de pain d'épices avec les 30 g de moutarde et posez-les sur la viande, côté moutarde dessous.",
+      "Portez à frémissement, couvrez et laissez mijoter 2 h 15 à feu très doux, en remuant de temps en temps.",
+      "Vérifiez : la viande se coupe à la cuillère et le pain d'épices a fondu dans la sauce."
+     ]
+    ],
+    [
+     "Réduire et servir",
+     "Faites réduire la sauce à découvert, goûtez et servez bien chaud.",
+     "Encore meilleure réchauffée le lendemain.",
+     [
+      "Retirez le thym et le laurier.",
+      "Laissez réduire 10 min à découvert, à feu moyen, jusqu'à ce que la sauce nappe la cuillère.",
+      "Goûtez, puis ajustez le sel, ou une pincée de sucre si la bière est amère.",
+      "Servez avec des frites ou des pommes de terre vapeur."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Bœuf par lots",
+       "feu vif",
+       10
+      ]
+     ],
+     [
+      [
+       "Oignons",
+       "feu moyen",
+       12
+      ],
+      [
+       "Caramélisation",
+       "feu moyen",
+       2
+      ]
+     ],
+     [
+      [
+       "Mijotage",
+       "feu très doux",
+       135
+      ]
+     ],
+     [
+      [
+       "Réduction",
+       "feu moyen",
+       10
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse chaude",
+     [
+      "Déposez la viande au centre avec les oignons.",
+      "Nappez largement de sauce.",
+      "Servez les frites à part pour qu'elles restent croustillantes."
+     ],
+     "Un peu de moutarde à côté relève la sauce."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,3.0,4.0;1:2.0,2.1,3.0;3:3.0;5:2.1",
+   "photosEtapes": "saisir suer mijoter plat",
+   "country": "Belgique",
+   "countryRegion": "Europe",
+   "totalMin": 195,
+   "ingredients": [
+    {
+     "product": "Bœuf à braiser|g",
+     "name": "Bœuf à braiser",
+     "qty": 1200,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Bière brune|ml",
+     "name": "Bière brune",
+     "qty": 750,
+     "unit": "ml"
+    },
+    {
+     "product": "Pain d'épices|g",
+     "name": "Pain d'épices",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Moutarde|g",
+     "name": "Moutarde",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Cassonade|g",
+     "name": "Cassonade",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Vinaigre|ml",
+     "name": "Vinaigre",
+     "qty": 20,
+     "unit": "ml"
+    },
+    {
+     "product": "Thym et laurier|pcs",
+     "name": "Thym et laurier",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "rosti",
+   "name": "Rösti",
+   "countryCode": "CH",
+   "region": "Berne",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Roesti.jpg/500px-Roesti.jpg",
+   "description": "Galette de pommes de terre râpées, croustillante dehors et fondante dedans.",
+   "history": "Les paysans bernois mangeaient le rösti au petit-déjeuner, dans un grand plat commun. Il est devenu si typique de la Suisse alémanique que l'on parle de « Röstigraben », le fossé du rösti, pour désigner la limite avec la Suisse romande.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 45,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Berne",
+     "Avec des dés de lard fumé dorés dans la poêle."
+    ],
+    [
+     "Zurich",
+     "Nature, servi avec un émincé de veau à la crème."
+    ]
+   ],
+   "steps": [
+    [
+     "Précuire les pommes de terre",
+     "Cuisez les pommes de terre entières avec leur peau, en les gardant fermes, puis laissez-les refroidir.",
+     "Cuites la veille et gardées au frais, elles se râpent sans s'écraser.",
+     [
+      "Lavez les 1000 g de pommes de terre sans les éplucher.",
+      "Couvrez-les d'eau froide salée et portez à ébullition.",
+      "Cuisez 15 min à partir de l'ébullition : la lame d'un couteau entre, mais le cœur résiste encore.",
+      "Égouttez et laissez refroidir complètement."
+     ]
+    ],
+    [
+     "Râper et assaisonner",
+     "Épluchez et râpez les pommes de terre à la grosse grille, puis assaisonnez.",
+     "Ne les rincez pas : l'amidon fait tenir la galette.",
+     [
+      "Épluchez les pommes de terre avec un petit couteau.",
+      "Râpez-les à la grosse grille dans un saladier, en protégeant vos doigts.",
+      "Ajoutez les 6 g de sel et la muscade, puis mélangez délicatement à la fourchette."
+     ]
+    ],
+    [
+     "Dorer la première face",
+     "Tassez les pommes de terre dans une poêle avec du beurre et laissez dorer sans y toucher.",
+     "Secouez la poêle : si la galette glisse d'un bloc, elle est prête à tourner.",
+     [
+      "Chauffez l'huile et la moitié des 60 g de beurre à feu moyen dans une poêle de 24 cm.",
+      "Versez les pommes de terre et tassez-les en galette de 2 cm d'épaisseur avec une spatule.",
+      "Laissez dorer 15 min à feu moyen-doux sans remuer.",
+      "Soulevez un bord : le dessous doit être brun doré et croustillant."
+     ]
+    ],
+    [
+     "Retourner et servir",
+     "Retournez la galette à l'aide d'une assiette et dorez l'autre face.",
+     "Retournez au-dessus de l'évier et portez des gants : le beurre est brûlant.",
+     [
+      "Posez une grande assiette sur la poêle, retournez d'un geste ferme, puis remettez le reste du beurre à fondre.",
+      "Glissez la galette dans la poêle et dorez l'autre face 15 min.",
+      "Faites-la glisser sur une planche et parsemez de persil ciselé.",
+      "Coupez en quatre parts et servez aussitôt."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pommes de terre entières",
+       "eau bouillante",
+       15
+      ]
+     ],
+     [],
+     [
+      [
+       "1re face",
+       "feu moyen-doux",
+       15
+      ]
+     ],
+     [
+      [
+       "2e face",
+       "feu moyen-doux",
+       15
+      ]
+     ]
+    ],
+    "dressage": [
+     "Planche en bois",
+     [
+      "Posez le rösti entier sur la planche.",
+      "Coupez-le en quartiers devant les convives.",
+      "Ajoutez le persil au dernier moment."
+     ],
+     "Une salade verte équilibre le beurre."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,3.0,4.0",
+   "photosEtapes": "patate patate galette plat",
+   "country": "Suisse",
+   "countryRegion": "Europe",
+   "totalMin": 65,
+   "ingredients": [
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 20,
+     "unit": "ml"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 6,
+     "unit": "g"
+    },
+    {
+     "product": "Noix de muscade|g",
+     "name": "Noix de muscade",
+     "qty": 1,
+     "unit": "g"
+    },
+    {
+     "product": "Persil|g",
+     "name": "Persil",
+     "qty": 10,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "irish-stew",
+   "name": "Irish Stew au bœuf",
+   "countryCode": "IE",
+   "region": "Dublin",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Irish_Beef_Stew_%2834046928633%29.jpg/960px-Irish_Beef_Stew_%2834046928633%29.jpg",
+   "description": "Ragoût irlandais de bœuf, pommes de terre et carottes dans un bouillon au thym.",
+   "history": "L'Irish stew était à l'origine un plat de mouton, d'oignons et de pommes de terre, cuit dans une marmite suspendue au-dessus du feu. La version au bœuf et aux carottes s'est répandue avec l'émigration irlandaise et se trouve aujourd'hui dans tous les pubs.",
+   "difficulty": "Facile",
+   "prep": 25,
+   "cook": 130,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Tradition rurale",
+     "Collier d'agneau, oignons et pommes de terre seulement, sans carottes."
+    ],
+    [
+     "Dublin",
+     "Une partie du bouillon est remplacée par de la bière stout."
+    ]
+   ],
+   "steps": [
+    [
+     "Saisir la viande",
+     "Farinez les cubes de bœuf et dorez-les dans une cocotte.",
+     "La farine donne la couleur et épaissit le bouillon.",
+     [
+      "Épongez les 1000 g de bœuf et coupez-les en cubes de 3 cm.",
+      "Enrobez-les des 30 g de farine et secouez l'excédent.",
+      "Chauffez les 30 ml d'huile à feu vif dans une cocotte.",
+      "Dorez la viande 8 min en la retournant, en plusieurs fois si besoin, puis réservez-la."
+     ]
+    ],
+    [
+     "Faire suer les légumes",
+     "Faites revenir oignons et céleri dans la même cocotte, puis mouillez.",
+     "Décollez tous les sucs avec un peu de bouillon.",
+     [
+      "Coupez les 2 oignons en quartiers et les 2 branches de céleri en tronçons de 2 cm.",
+      "Baissez à feu moyen et faites suer les oignons et le céleri 5 min.",
+      "Remettez la viande, versez les 1200 ml de bouillon et grattez le fond.",
+      "Ajoutez le thym et le laurier, puis portez à frémissement."
+     ]
+    ],
+    [
+     "Mijoter",
+     "Laissez mijoter la viande seule, puis ajoutez carottes et pommes de terre.",
+     "Les pommes de terre ajoutées à la fin restent entières.",
+     [
+      "Couvrez et laissez mijoter 1 h 15 à feu doux.",
+      "Pendant ce temps, épluchez les 4 carottes et les 1000 g de pommes de terre, puis coupez-les en morceaux de 4 cm.",
+      "Ajoutez les légumes et poursuivez la cuisson 35 min à feu doux, à demi couvert.",
+      "Vérifiez : la viande s'effiloche et un couteau traverse les pommes de terre."
+     ]
+    ],
+    [
+     "Finir et servir",
+     "Rectifiez l'assaisonnement, parsemez de persil et servez dans des bols.",
+     "Écrasez deux morceaux de pomme de terre dans le jus pour l'épaissir.",
+     [
+      "Retirez le thym et le laurier, puis goûtez et salez.",
+      "Laissez reposer 5 min hors du feu.",
+      "Ciselez les 15 g de persil et parsemez-en le ragoût.",
+      "Servez dans des bols chauds avec du pain."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Bœuf",
+       "feu vif",
+       8
+      ]
+     ],
+     [
+      [
+       "Oignons et céleri",
+       "feu moyen",
+       5
+      ]
+     ],
+     [
+      [
+       "Mijotage de la viande",
+       "feu doux",
+       75
+      ],
+      [
+       "Avec les légumes",
+       "feu doux",
+       35
+      ]
+     ],
+     [
+      [
+       "Repos",
+       "hors du feu",
+       5
+      ]
+     ]
+    ],
+    "dressage": [
+     "Bol profond chaud",
+     [
+      "Répartissez d'abord la viande et les légumes.",
+      "Versez le bouillon chaud.",
+      "Terminez par le persil."
+     ],
+     "Servez avec un pain à la levure chimique façon soda bread."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,3.0,3.1;3:2.0,3.0,3.1;4:2.0,3.0,3.1;2:3.1;1:3.1",
+   "photosEtapes": "viande couper mijoter plat",
+   "country": "Irlande",
+   "countryRegion": "Europe",
+   "totalMin": 155,
+   "ingredients": [
+    {
+     "product": "Bœuf à braiser|g",
+     "name": "Bœuf à braiser",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Céleri branche|pcs",
+     "name": "Céleri branche",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Bouillon de bœuf|ml",
+     "name": "Bouillon de bœuf",
+     "qty": 1200,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Thym et laurier|pcs",
+     "name": "Thym et laurier",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Persil|g",
+     "name": "Persil",
+     "qty": 15,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "farikal",
+   "name": "Fårikål",
+   "countryCode": "NO",
+   "region": "Vestlandet",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/F%C3%A5r_i_k%C3%A5l.jpg/960px-F%C3%A5r_i_k%C3%A5l.jpg",
+   "description": "Agneau et chou cuits en couches avec du poivre en grains, plat national norvégien.",
+   "history": "Fårikål veut dire « mouton dans le chou ». Ce plat d'automne, préparé quand les troupeaux descendent des montagnes, a été choisi comme plat national de Norvège. Il a même sa fête, le dernier jeudi de septembre.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 150,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Vestlandet",
+     "Sans farine, avec un bouillon clair."
+    ],
+    [
+     "Oslo",
+     "Un peu de farine entre les couches pour une sauce liée."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer la viande et le chou",
+     "Coupez l'agneau en morceaux et le chou en quartiers en gardant le trognon.",
+     "Le trognon tient les feuilles ensemble pendant la cuisson.",
+     [
+      "Coupez les 1500 g d'agneau en gros morceaux, avec les os.",
+      "Retirez les premières feuilles du chou et coupez-le en quartiers de 4 cm de large sans retirer le trognon.",
+      "Lavez la planche et vos mains après la viande crue."
+     ]
+    ],
+    [
+     "Monter la marmite",
+     "Alternez viande et chou, en commençant par la viande, gras contre le fond.",
+     "Enfermez le poivre dans une boule à thé si vous n'aimez pas le croquer.",
+     [
+      "Couvrez le fond d'une grande marmite avec une couche d'agneau, côté gras dessous.",
+      "Ajoutez une couche de chou, une partie du sel, du poivre en grains et des 30 g de farine.",
+      "Recommencez jusqu'à épuisement, en finissant par le chou.",
+      "Versez 400 ml d'eau le long du bord."
+     ]
+    ],
+    [
+     "Mijoter",
+     "Portez à ébullition puis laissez cuire longtemps à feu doux et à couvert.",
+     "Le chou rend de l'eau : ne remplissez pas trop au départ.",
+     [
+      "Portez à ébullition à feu moyen, puis couvrez et baissez.",
+      "Laissez mijoter 2 h 20 à feu doux sans remuer les couches.",
+      "Vérifiez le niveau à mi-cuisson et ajoutez un peu d'eau si le fond est sec.",
+      "Vérifiez : la viande se détache de l'os et le chou est fondant."
+     ]
+    ],
+    [
+     "Cuire les pommes de terre et servir",
+     "Faites bouillir les pommes de terre et servez le tout très chaud.",
+     "Des assiettes chaudes évitent que la graisse d'agneau fige.",
+     [
+      "Lancez les 1200 g de pommes de terre, épluchées, dans l'eau salée pendant la fin du mijotage.",
+      "Cuisez-les 20 min à l'eau bouillante, jusqu'à ce qu'un couteau les traverse.",
+      "Servez la viande et le chou avec leur jus, et les pommes de terre à côté."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [],
+     [
+      [
+       "Mijotage",
+       "feu doux, couvert",
+       140
+      ]
+     ],
+     [
+      [
+       "Pommes de terre",
+       "eau bouillante",
+       20
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse très chaude",
+     [
+      "Posez un morceau de viande et un quartier de chou.",
+      "Ajoutez les pommes de terre sur le côté.",
+      "Arrosez de jus avec quelques grains de poivre."
+     ],
+     "Servez aussitôt."
+    ]
+   },
+   "cuissonIngredients": "0:3.0;1:3.0;5:4.0",
+   "photosEtapes": "viande chou casserole plat",
+   "country": "Norvège",
+   "countryRegion": "Europe",
+   "totalMin": 170,
+   "ingredients": [
+    {
+     "product": "Agneau (épaule ou collier)|g",
+     "name": "Agneau (épaule ou collier)",
+     "qty": 1500,
+     "unit": "g"
+    },
+    {
+     "product": "Chou blanc|pcs",
+     "name": "Chou blanc",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Poivre noir en grains|g",
+     "name": "Poivre noir en grains",
+     "qty": 12,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 12,
+     "unit": "g"
+    },
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 1200,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "boeuf-stroganov",
+   "name": "Bœuf Stroganov",
+   "countryCode": "RU",
+   "region": "Saint-Pétersbourg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Moscow_%288351271825%29.jpg/960px-Moscow_%288351271825%29.jpg",
+   "description": "Lamelles de bœuf saisies, champignons et sauce à la crème aigre.",
+   "history": "Le plat porte le nom des Stroganov, une grande famille de marchands et de mécènes russes. Une recette écrite paraît dès 1871 dans le livre d'Elena Molokhovets, sans champignons ni oignons : ils ont été ajoutés plus tard.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 25,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Russie",
+     "Servi avec des pommes de terre paille."
+    ],
+    [
+     "États-Unis",
+     "Servi sur de larges pâtes aux œufs."
+    ]
+   ],
+   "steps": [
+    [
+     "Couper et saisir le bœuf",
+     "Taillez le bœuf en lamelles et saisissez-les très vite.",
+     "Petites quantités et poêle très chaude : la viande reste rosée et tendre.",
+     [
+      "Coupez les 600 g de bœuf en lamelles de 1 cm, en travers des fibres, et épongez-les.",
+      "Chauffez la moitié des 40 g de beurre à feu vif jusqu'à ce qu'il mousse.",
+      "Saisissez la viande 3 min en deux fois, en la retournant une seule fois.",
+      "Réservez-la dans une assiette avec son jus, puis lavez la planche et vos mains."
+     ]
+    ],
+    [
+     "Cuire oignons et champignons",
+     "Faites fondre les oignons puis dorer les champignons dans la même poêle.",
+     "Salez les champignons à la fin, sinon ils bouillent dans leur eau.",
+     [
+      "Émincez les 2 oignons finement et les 300 g de champignons en lamelles de 5 mm.",
+      "Faites fondre les oignons 5 min à feu moyen dans le reste du beurre.",
+      "Montez le feu, ajoutez les champignons et dorez-les 7 min, jusqu'à ce que leur eau soit évaporée."
+     ]
+    ],
+    [
+     "Préparer la sauce",
+     "Ajoutez farine, paprika, concentré et bouillon, puis la crème.",
+     "La crème ne doit pas bouillir fort, sinon elle tranche.",
+     [
+      "Saupoudrez les 15 g de farine et les 5 g de paprika, puis remuez 1 min.",
+      "Versez les 200 ml de bouillon, les 20 g de concentré et les 15 g de moutarde en remuant.",
+      "Baissez à feu doux, ajoutez les 250 ml de crème et laissez épaissir 5 min à petits frémissements."
+     ]
+    ],
+    [
+     "Réunir et servir",
+     "Remettez la viande dans la sauce juste pour la réchauffer.",
+     "Plus longtemps, la viande durcit.",
+     [
+      "Remettez la viande et son jus dans la sauce.",
+      "Réchauffez 2 min à feu doux sans faire bouillir.",
+      "Goûtez, salez, poivrez et servez aussitôt avec des pommes de terre ou des pâtes."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Bœuf",
+       "feu vif",
+       3
+      ]
+     ],
+     [
+      [
+       "Oignons",
+       "feu moyen",
+       5
+      ],
+      [
+       "Champignons",
+       "feu vif",
+       7
+      ]
+     ],
+     [
+      [
+       "Farine et paprika",
+       "feu moyen",
+       1
+      ],
+      [
+       "Sauce à la crème",
+       "feu doux",
+       5
+      ]
+     ],
+     [
+      [
+       "Réchauffage",
+       "feu doux",
+       2
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette plate chaude",
+     [
+      "Déposez l'accompagnement sur un côté.",
+      "Nappez la viande de sauce juste à côté.",
+      "Ajoutez une pincée de paprika."
+     ],
+     "Un cornichon en tranches apporte de l'acidité."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,4.0;2:2.0,3.1;1:2.1,3.1;9:3.0;3:3.1",
+   "photosEtapes": "saisir champignons remuer plat",
+   "country": "Russie",
+   "countryRegion": "Europe",
+   "totalMin": 45,
+   "ingredients": [
+    {
+     "product": "Bœuf tendre (rumsteck)|g",
+     "name": "Bœuf tendre (rumsteck)",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Champignons de Paris|g",
+     "name": "Champignons de Paris",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Crème épaisse|ml",
+     "name": "Crème épaisse",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "product": "Bouillon de bœuf|ml",
+     "name": "Bouillon de bœuf",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "product": "Moutarde|g",
+     "name": "Moutarde",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Paprika|g",
+     "name": "Paprika",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 15,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "tave-kosi",
+   "name": "Tavë Kosi",
+   "countryCode": "AL",
+   "region": "Elbasan",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Tav%C3%AB_kosi.jpg/960px-Tav%C3%AB_kosi.jpg",
+   "description": "Agneau et riz cuits au four sous une crème de yaourt et d'œufs dorée.",
+   "history": "Né dans la ville d'Elbasan, le tavë kosi est considéré comme le plat national albanais. « Tavë » désigne le plat en terre cuite et « kos » le yaourt, qui gonfle et dore au four comme un soufflé.",
+   "difficulty": "Intermédiaire",
+   "prep": 25,
+   "cook": 115,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Elbasan",
+     "À l'agneau, dans un plat en terre cuite."
+    ],
+    [
+     "Tirana",
+     "Avec du poulet, plus rapide à cuire."
+    ]
+   ],
+   "steps": [
+    [
+     "Dorer et cuire l'agneau",
+     "Dorez l'agneau au beurre, puis laissez-le mijoter avec l'ail et l'origan.",
+     "Gardez le jus : il cuira le riz.",
+     [
+      "Coupez les 1000 g d'agneau en morceaux de 4 cm et épongez-les.",
+      "Dorez-les 8 min à feu vif dans 20 g de beurre, en les retournant.",
+      "Ajoutez les 3 gousses d'ail hachées, l'origan, du sel et 500 ml d'eau.",
+      "Couvrez et laissez mijoter 60 min à feu doux, jusqu'à ce que la viande soit tendre."
+     ]
+    ],
+    [
+     "Préparer la crème de yaourt",
+     "Faites un roux, laissez-le tiédir, puis fouettez-le avec le yaourt et les œufs.",
+     "Le yaourt doit être à température ambiante pour ne pas trancher.",
+     [
+      "Faites fondre 40 g de beurre à feu doux, ajoutez les 40 g de farine et remuez 2 min sans colorer.",
+      "Laissez tiédir hors du feu.",
+      "Fouettez les 1000 g de yaourt avec le roux, puis ajoutez les 4 œufs un par un.",
+      "Salez légèrement et ajoutez la muscade."
+     ]
+    ],
+    [
+     "Monter le plat",
+     "Répartissez la viande, le riz et un peu de jus dans un plat, puis couvrez de yaourt.",
+     "Le riz doit rester sous la viande, au contact du jus.",
+     [
+      "Préchauffez le four à 190 °C.",
+      "Étalez les 80 g de riz au fond d'un plat haut et versez 250 ml du jus de cuisson.",
+      "Posez les morceaux d'agneau dessus en une couche.",
+      "Versez la crème de yaourt et lissez la surface."
+     ]
+    ],
+    [
+     "Cuire au four et reposer",
+     "Enfournez jusqu'à ce que le dessus soit gonflé et bien doré.",
+     "Le dessus retombe un peu en refroidissant : c'est normal.",
+     [
+      "Enfournez 45 min à 190 °C : la crème est prise et tachée de brun.",
+      "Vérifiez avec un couteau au centre : il ressort sans yaourt liquide.",
+      "Laissez reposer 10 min avant de servir, avec des gants pour sortir le plat."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Agneau à dorer",
+       "feu vif",
+       8
+      ],
+      [
+       "Mijotage",
+       "feu doux",
+       60
+      ]
+     ],
+     [
+      [
+       "Roux",
+       "feu doux",
+       2
+      ]
+     ],
+     [],
+     [
+      [
+       "Cuisson au four",
+       "190 °C",
+       45
+      ],
+      [
+       "Repos",
+       "hors du four",
+       10
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette plate",
+     [
+      "Servez de larges parts à la spatule.",
+      "Gardez le dessus doré bien visible.",
+      "Ajoutez un peu de jus de cuisson autour."
+     ],
+     "Une salade de tomates apporte de la fraîcheur."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,1.1,4.0;6:1.1;5:2.0;1:4.0;2:4.0;3:4.0",
+   "photosEtapes": "viande fouet four plat",
+   "country": "Albanie",
+   "countryRegion": "Europe",
+   "totalMin": 140,
+   "ingredients": [
+    {
+     "product": "Agneau (épaule)|g",
+     "name": "Agneau (épaule)",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Riz rond|g",
+     "name": "Riz rond",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Yaourt grec|g",
+     "name": "Yaourt grec",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Origan séché|g",
+     "name": "Origan séché",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Noix de muscade|g",
+     "name": "Noix de muscade",
+     "qty": 1,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "pasulj",
+   "name": "Pasulj",
+   "countryCode": "RS",
+   "region": "Serbie centrale",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%C5%A0areni_pasulj_obrok_%28pinto_beans%29.jpg/960px-%C5%A0areni_pasulj_obrok_%28pinto_beans%29.jpg",
+   "description": "Haricots mijotés avec lard fumé, carottes et paprika.",
+   "history": "Le pasulj est le plat du quotidien en Serbie : servi dans les cantines, à l'armée et dans les fêtes de village, cuit dans de grands chaudrons. La zaprška, un roux au paprika ajouté à la fin, lui donne sa couleur et son épaisseur.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 125,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Serbie centrale",
+     "Servi en soupe épaisse avec du pain."
+    ],
+    [
+     "Version prebranac",
+     "Les haricots cuits finissent au four avec beaucoup d'oignons, sans viande."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire tremper les haricots",
+     "La veille, couvrez les haricots d'un grand volume d'eau froide.",
+     "Jetez l'eau de trempage : les haricots se digèrent mieux.",
+     [
+      "Triez les 500 g de haricots et retirez les petits cailloux.",
+      "Couvrez-les de 2 l d'eau froide et laissez tremper 12 h au frais.",
+      "Égouttez-les et rincez-les."
+     ]
+    ],
+    [
+     "Démarrer la cuisson",
+     "Faites bouillir franchement les haricots, puis changez l'eau.",
+     "Cette ébullition forte est indispensable pour que les haricots soient sans danger.",
+     [
+      "Mettez les haricots dans une marmite et couvrez largement d'eau froide.",
+      "Faites bouillir 10 min à gros bouillons.",
+      "Égouttez, puis remettez les haricots dans la marmite avec 2 l d'eau chaude."
+     ]
+    ],
+    [
+     "Mijoter",
+     "Ajoutez lard, oignons, carottes, ail et laurier, puis laissez cuire doucement.",
+     "Ne salez qu'à la fin : le lard est déjà salé.",
+     [
+      "Coupez les 250 g de lard en dés de 2 cm, les 2 oignons en dés et les 2 carottes en rondelles.",
+      "Ajoutez-les à la marmite avec les 3 gousses d'ail écrasées et le laurier.",
+      "Laissez mijoter 1 h 30 à feu doux, à demi couvert, en ajoutant de l'eau chaude si besoin.",
+      "Goûtez un haricot : il doit s'écraser facilement sous la langue."
+     ]
+    ],
+    [
+     "Lier au paprika et servir",
+     "Préparez la zaprška, versez-la dans la marmite et laissez épaissir.",
+     "Le paprika brûle vite : retirez la poêle du feu avant de l'ajouter.",
+     [
+      "Chauffez les 40 ml d'huile à feu moyen, ajoutez les 20 g de farine et remuez 2 min jusqu'à une couleur blonde.",
+      "Hors du feu, ajoutez les 10 g de paprika et mélangez aussitôt.",
+      "Versez dans la marmite en remuant et laissez épaissir 15 min à feu doux.",
+      "Retirez le laurier, goûtez, salez et servez avec du pain."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Trempage",
+       "au frais",
+       720
+      ]
+     ],
+     [
+      [
+       "Ébullition",
+       "gros bouillons",
+       10
+      ]
+     ],
+     [
+      [
+       "Mijotage",
+       "feu doux",
+       90
+      ]
+     ],
+     [
+      [
+       "Roux",
+       "feu moyen",
+       2
+      ],
+      [
+       "Épaississement",
+       "feu doux",
+       15
+      ]
+     ]
+    ],
+    "dressage": [
+     "Bol en terre cuite",
+     [
+      "Remplissez le bol aux trois quarts.",
+      "Répartissez les dés de lard sur le dessus.",
+      "Servez une tranche de pain à côté."
+     ],
+     "Quelques rondelles d'oignon cru pour ceux qui aiment."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0,3.0,4.1;1:3.0,4.1;2:3.0,4.1;3:3.0,4.1;4:3.0;7:4.0",
+   "photosEtapes": "plat casserole mijoter plat",
+   "country": "Serbie",
+   "countryRegion": "Europe",
+   "totalMin": 145,
+   "ingredients": [
+    {
+     "product": "Haricots secs|g",
+     "name": "Haricots secs",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Lard fumé|g",
+     "name": "Lard fumé",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Laurier|feuilles",
+     "name": "Laurier",
+     "qty": 2,
+     "unit": "feuilles"
+    },
+    {
+     "product": "Paprika doux|g",
+     "name": "Paprika doux",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 40,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "halusky",
+   "name": "Bryndzové halušky",
+   "countryCode": "SK",
+   "region": "Orava",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Bryndzov%C3%A9_halu%C5%A1ky_so_slaninou.jpg/960px-Bryndzov%C3%A9_halu%C5%A1ky_so_slaninou.jpg",
+   "description": "Petits gnocchis de pomme de terre râpée, fromage de brebis et lard croustillant.",
+   "history": "Plat des bergers des montagnes slovaques, il associe les halušky à la bryndza, un fromage frais de brebis au goût salé. Un championnat du meilleur plat de halušky se tient encore dans le village de Turecká.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 20,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Orava",
+     "Avec de la bryndza et le gras de cuisson du lard."
+    ],
+    [
+     "Strapačky",
+     "Le fromage est remplacé par du chou fermenté revenu à la poêle."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer la pâte",
+     "Râpez finement les pommes de terre crues et mélangez-les à la farine et à l'œuf.",
+     "Travaillez vite : la pomme de terre râpée noircit et rend de l'eau.",
+     [
+      "Épluchez les 700 g de pommes de terre et râpez-les à la petite grille, en protégeant vos doigts.",
+      "Égouttez l'excès d'eau dans une passoire sans trop presser.",
+      "Mélangez avec les 300 g de farine, l'œuf et les 8 g de sel.",
+      "La pâte doit être épaisse et collante ; ajoutez un peu de farine si elle coule."
+     ]
+    ],
+    [
+     "Dorer le lard",
+     "Faites fondre doucement le lard jusqu'à ce qu'il soit croustillant.",
+     "Gardez le gras fondu : il assaisonne le plat.",
+     [
+      "Coupez les 200 g de lard en dés de 1 cm.",
+      "Mettez-les dans une poêle froide et dorez-les 8 min à feu moyen en remuant.",
+      "Retirez les dés croustillants et gardez le gras dans la poêle."
+     ]
+    ],
+    [
+     "Pocher les halušky",
+     "Faites tomber de petits morceaux de pâte dans l'eau bouillante.",
+     "Sans passoire à spätzle, poussez la pâte d'une planche avec un couteau.",
+     [
+      "Portez une grande casserole d'eau salée à ébullition.",
+      "Poussez la pâte à travers une passoire à gros trous, au-dessus de l'eau, en plusieurs fois.",
+      "Quand les halušky remontent, comptez encore 3 min de cuisson.",
+      "Sortez-les avec une écumoire et égouttez-les bien."
+     ]
+    ],
+    [
+     "Mélanger et servir",
+     "Enrobez les halušky chauds de fromage, puis ajoutez le lard.",
+     "Une cuillère d'eau de cuisson rend la sauce plus crémeuse.",
+     [
+      "Écrasez les 250 g de fromage avec 3 cuillères d'eau de cuisson chaude.",
+      "Mélangez aussitôt avec les halušky chauds et un peu de gras de lard.",
+      "Répartissez le lard croustillant et la ciboulette, puis servez immédiatement."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Lard",
+       "feu moyen",
+       8
+      ]
+     ],
+     [
+      [
+       "Halušky, une fois remontés",
+       "eau bouillante",
+       3
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Assiette creuse chaude",
+     [
+      "Formez un dôme de halušky au fromage.",
+      "Versez le lard au centre.",
+      "Parsemez de ciboulette."
+     ],
+     "À manger sans attendre : le fromage fige en refroidissant."
+    ]
+   },
+   "cuissonIngredients": "4:2.0;0:3.0;1:3.0",
+   "photosEtapes": "patate lard casserole plat",
+   "country": "Slovaquie",
+   "countryRegion": "Europe",
+   "totalMin": 50,
+   "ingredients": [
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 700,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Œuf|pcs",
+     "name": "Œuf",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Fromage de brebis frais (bryndza ou feta)|g",
+     "name": "Fromage de brebis frais (bryndza ou feta)",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Lard fumé|g",
+     "name": "Lard fumé",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "product": "Ciboulette|g",
+     "name": "Ciboulette",
+     "qty": 10,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "cepelinai",
+   "name": "Cepelinai",
+   "countryCode": "LT",
+   "region": "Samogitie",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Cepelinai_2%2C_Vilnius%2C_Lithuania_-_Diliff.jpg/960px-Cepelinai_2%2C_Vilnius%2C_Lithuania_-_Diliff.jpg",
+   "description": "Grosses quenelles de pommes de terre farcies au porc, sauce crème et lard.",
+   "history": "Leur forme allongée rappelle les dirigeables Zeppelin qui survolaient la Lituanie pendant la Première Guerre mondiale, d'où leur nom. Ces quenelles géantes sont aujourd'hui le plat national lituanien.",
+   "difficulty": "Avancé",
+   "prep": 60,
+   "cook": 60,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Samogitie",
+     "Farce de viande et sauce au lard."
+    ],
+    [
+     "Version végétarienne",
+     "Farce de fromage blanc et de menthe."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer la farce",
+     "Mélangez le porc, un oignon, l'ail et la marjolaine, puis gardez au frais.",
+     "Ne goûtez jamais la farce crue : cuisez-en une noisette pour vérifier le sel.",
+     [
+      "Hachez finement 1 oignon et les 2 gousses d'ail.",
+      "Mélangez-les à la main avec les 400 g de porc, la marjolaine et la moitié du sel.",
+      "Formez 8 boudins ovales, posez-les sur une assiette et gardez-les au frais.",
+      "Lavez soigneusement vos mains et les ustensiles."
+     ]
+    ],
+    [
+     "Préparer la pâte de pommes de terre",
+     "Cuisez un quart des pommes de terre, râpez le reste cru, puis réunissez les deux.",
+     "Plus la pomme de terre crue est essorée, mieux la pâte tient.",
+     [
+      "Épluchez les 1800 g de pommes de terre et coupez-en 450 g en morceaux.",
+      "Cuisez ces morceaux 20 min à l'eau bouillante, puis écrasez-les en purée.",
+      "Râpez finement le reste cru et essorez-le très fort dans un torchon, au-dessus d'un saladier.",
+      "Laissez reposer le jus, jetez l'eau et gardez l'amidon blanc du fond.",
+      "Mélangez râpé, purée, amidon, 40 g de fécule et le reste du sel jusqu'à une pâte qui se façonne."
+     ]
+    ],
+    [
+     "Façonner et pocher",
+     "Enfermez la farce dans la pâte et pochez les quenelles dans une eau frémissante.",
+     "Une eau à gros bouillons casse les quenelles.",
+     [
+      "Aplatissez une poignée de pâte dans la paume, posez un boudin de farce et refermez en ovale bien lisse.",
+      "Délayez 20 g de fécule dans un peu d'eau froide et versez-la dans une grande marmite d'eau salée frémissante.",
+      "Plongez les quenelles une à une et pochez-les 30 min à frémissement, en les décollant du fond.",
+      "Vérifiez en coupant une quenelle : la farce doit être cuite à cœur, sans rose (70 °C)."
+     ]
+    ],
+    [
+     "Préparer la sauce et servir",
+     "Dorez le lard et l'oignon, puis ajoutez la crème.",
+     "Versez la sauce au dernier moment pour garder le lard croustillant.",
+     [
+      "Coupez les 150 g de lard et le second oignon en petits dés.",
+      "Dorez-les 8 min à feu moyen dans une poêle sans matière grasse.",
+      "Ajoutez les 200 ml de crème et réchauffez 2 min à feu doux.",
+      "Sortez les quenelles à l'écumoire et nappez-les de sauce."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Pommes de terre à écraser",
+       "eau bouillante",
+       20
+      ]
+     ],
+     [
+      [
+       "Quenelles",
+       "frémissement",
+       30
+      ]
+     ],
+     [
+      [
+       "Lard et oignon",
+       "feu moyen",
+       8
+      ],
+      [
+       "Crème",
+       "feu doux",
+       2
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse chaude",
+     [
+      "Posez deux quenelles par personne.",
+      "Nappez le dessus de sauce.",
+      "Ajoutez un peu de lard croustillant."
+     ],
+     "Servez brûlant."
+    ]
+   },
+   "cuissonIngredients": "0:2.0,3.0;1:3.0;4:4.0;2:3.0,4.0;5:4.1",
+   "photosEtapes": "hache patate casserole plat",
+   "country": "Lituanie",
+   "countryRegion": "Europe",
+   "totalMin": 120,
+   "ingredients": [
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 1800,
+     "unit": "g"
+    },
+    {
+     "product": "Porc haché|g",
+     "name": "Porc haché",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Fécule de pomme de terre|g",
+     "name": "Fécule de pomme de terre",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Lard fumé|g",
+     "name": "Lard fumé",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Crème épaisse|ml",
+     "name": "Crème épaisse",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Marjolaine séchée|g",
+     "name": "Marjolaine séchée",
+     "qty": 2,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 10,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "plov-ouzbek",
+   "name": "Plov ouzbek",
+   "countryCode": "UZ",
+   "region": "Tachkent",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Urazmat-Plov.jpg/960px-Urazmat-Plov.jpg",
+   "description": "Riz cuit dans le jus d'agneau, carottes, oignons, cumin et ail entier.",
+   "history": "Le plov se prépare dans un kazan, un grand chaudron en fonte, pour les mariages comme pour les repas du jeudi. Chaque ville ouzbèke a le sien, et le savoir-faire est inscrit par l'Unesco au patrimoine culturel immatériel.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 100,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Tachkent",
+     "Avec des pois chiches et des raisins secs."
+    ],
+    [
+     "Samarcande",
+     "Les couches ne sont jamais mélangées : le riz reste blanc sur le dessus."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer le riz et les légumes",
+     "Rincez et faites tremper le riz, puis taillez les carottes en bâtonnets.",
+     "Des bâtonnets, pas de râpé : les carottes doivent rester entières.",
+     [
+      "Rincez les 600 g de riz jusqu'à ce que l'eau soit claire, puis laissez-le tremper 30 min dans l'eau tiède salée.",
+      "Coupez les 600 g de carottes en bâtonnets de 5 mm sur 5 cm.",
+      "Émincez les 3 oignons et retirez les peaux extérieures de la tête d'ail sans séparer les gousses."
+     ]
+    ],
+    [
+     "Dorer la viande et les oignons",
+     "Dorez l'agneau dans l'huile très chaude, puis ajoutez les oignons.",
+     "La couleur des oignons donne celle du plov.",
+     [
+      "Coupez les 800 g d'agneau en cubes de 4 cm et épongez-les.",
+      "Chauffez les 120 ml d'huile à feu vif dans une cocotte en fonte, sans la faire fumer.",
+      "Dorez la viande 8 min sur toutes ses faces.",
+      "Ajoutez les oignons et laissez-les brunir 7 min en remuant."
+     ]
+    ],
+    [
+     "Cuire le zirvak",
+     "Ajoutez carottes, épices et eau, puis laissez mijoter : c'est la base du plat.",
+     "Le jus doit être trop salé à ce stade, car le riz absorbe le sel.",
+     [
+      "Posez les carottes sur la viande et laissez-les s'assouplir 5 min sans remuer.",
+      "Ajoutez les 8 g de cumin, la coriandre, les 12 g de sel et 1 l d'eau chaude.",
+      "Enfoncez la tête d'ail entière au centre.",
+      "Laissez mijoter 45 min à feu doux, à découvert, jusqu'à ce que la viande soit tendre."
+     ]
+    ],
+    [
+     "Cuire le riz à l'étouffée",
+     "Étalez le riz sur la viande sans mélanger, faites absorber l'eau, puis couvrez.",
+     "Ne mélangez qu'au moment de servir.",
+     [
+      "Égouttez le riz, étalez-le en couche régulière et parsemez les 50 g de raisins.",
+      "Versez de l'eau bouillante jusqu'à 1 cm au-dessus du riz et laissez absorber 10 min à feu vif.",
+      "Percez quelques trous avec le manche d'une cuillère pour laisser sortir la vapeur.",
+      "Couvrez d'un torchon et du couvercle, puis cuisez 25 min à feu très doux.",
+      "Servez le riz en dôme, la viande et l'ail sur le dessus."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Trempage du riz",
+       "eau tiède",
+       30
+      ]
+     ],
+     [
+      [
+       "Agneau",
+       "feu vif",
+       8
+      ],
+      [
+       "Oignons",
+       "feu vif",
+       7
+      ]
+     ],
+     [
+      [
+       "Carottes",
+       "feu moyen",
+       5
+      ],
+      [
+       "Zirvak",
+       "feu doux",
+       45
+      ]
+     ],
+     [
+      [
+       "Absorption",
+       "feu vif",
+       10
+      ],
+      [
+       "Riz à l'étouffée",
+       "feu très doux",
+       25
+      ]
+     ]
+    ],
+    "dressage": [
+     "Grand plat de service",
+     [
+      "Formez un dôme de riz et de carottes.",
+      "Coupez la viande et posez-la dessus.",
+      "Placez la tête d'ail au sommet."
+     ],
+     "Chacun presse une gousse d'ail confite sur son riz."
+    ]
+   },
+   "cuissonIngredients": "1:1.0,4.0,4.1;0:2.0,3.1,4.1;3:2.1,3.1,4.1;2:3.0,3.1,4.1;5:3.1,4.1;8:4.0,4.1",
+   "photosEtapes": "riz viande couper plat",
+   "country": "Ouzbékistan",
+   "countryRegion": "Asie",
+   "totalMin": 130,
+   "ingredients": [
+    {
+     "product": "Agneau (épaule)|g",
+     "name": "Agneau (épaule)",
+     "qty": 800,
+     "unit": "g"
+    },
+    {
+     "product": "Riz long grain|g",
+     "name": "Riz long grain",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Carottes|g",
+     "name": "Carottes",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "product": "Ail (tête entière)|pcs",
+     "name": "Ail (tête entière)",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Cumin|g",
+     "name": "Cumin",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "product": "Coriandre en grains|g",
+     "name": "Coriandre en grains",
+     "qty": 4,
+     "unit": "g"
+    },
+    {
+     "product": "Raisins secs|g",
+     "name": "Raisins secs",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 12,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "machboos",
+   "name": "Machboos au poulet",
+   "countryCode": "KW",
+   "region": "Golfe",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Machboos_%28cropped%29.JPG/960px-Machboos_%28cropped%29.JPG",
+   "description": "Riz basmati parfumé au citron séché, poulet et épices du Golfe.",
+   "history": "Le machboos se partage dans un grand plat commun dans tout le Golfe, du Koweït à Bahreïn. Le loomi, un citron vert bouilli puis séché au soleil, lui donne un goût acide et légèrement fumé.",
+   "difficulty": "Intermédiaire",
+   "prep": 25,
+   "cook": 80,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Koweït",
+     "Servi avec une sauce tomate à l'ail, le daqoos."
+    ],
+    [
+     "Bahreïn",
+     "Avec du poisson ou des crevettes à la place du poulet."
+    ]
+   ],
+   "steps": [
+    [
+     "Parfumer les oignons",
+     "Faites brunir les oignons, puis ajoutez l'ail et les épices.",
+     "Percez les citrons séchés, sinon ils flottent sans rien parfumer.",
+     [
+      "Émincez les 3 oignons et hachez les 4 gousses d'ail.",
+      "Faites brunir les oignons 10 min à feu moyen dans les 50 g de beurre clarifié.",
+      "Ajoutez l'ail, la cannelle, la cardamome, le curcuma et le cumin, puis remuez 1 min.",
+      "Percez les 2 citrons séchés avec la pointe d'un couteau et ajoutez-les."
+     ]
+    ],
+    [
+     "Cuire le poulet",
+     "Enrobez le poulet d'épices, ajoutez tomates et eau, puis laissez mijoter.",
+     "Gardez tout le bouillon : il cuit le riz.",
+     [
+      "Ajoutez les 1200 g de poulet et dorez-le 6 min en le retournant.",
+      "Ajoutez les 300 g de tomates en dés, du sel et 1 l d'eau.",
+      "Couvrez et laissez mijoter 35 min à feu doux.",
+      "Vérifiez près de l'os : jus clair et 74 °C à cœur."
+     ]
+    ],
+    [
+     "Cuire le riz dans le bouillon",
+     "Retirez le poulet et cuisez le riz dans son bouillon.",
+     "Mesurez le bouillon : il en faut une fois et demie le volume du riz.",
+     [
+      "Pendant la cuisson du poulet, rincez les 500 g de riz et laissez-le tremper 20 min.",
+      "Sortez le poulet et mesurez 750 ml de bouillon, en complétant avec de l'eau si besoin.",
+      "Ajoutez le riz égoutté, portez à ébullition, couvrez et cuisez 15 min à feu doux.",
+      "Laissez reposer 5 min hors du feu, puis égrenez à la fourchette."
+     ]
+    ],
+    [
+     "Dorer le poulet et servir",
+     "Passez le poulet sous le gril pour une peau croustillante et dressez sur le riz.",
+     "Surveillez le gril : la peau brûle en quelques secondes.",
+     [
+      "Posez le poulet sur une plaque, peau vers le haut.",
+      "Dorez-le 8 min sous le gril du four.",
+      "Étalez le riz dans un grand plat, posez le poulet et parsemez de coriandre."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Oignons",
+       "feu moyen",
+       10
+      ],
+      [
+       "Ail et épices",
+       "feu moyen",
+       1
+      ]
+     ],
+     [
+      [
+       "Poulet à dorer",
+       "feu moyen",
+       6
+      ],
+      [
+       "Mijotage",
+       "feu doux, couvert",
+       35
+      ]
+     ],
+     [
+      [
+       "Trempage du riz",
+       "eau froide",
+       20
+      ],
+      [
+       "Riz",
+       "feu doux, couvert",
+       15
+      ],
+      [
+       "Repos",
+       "hors du feu",
+       5
+      ]
+     ],
+     [
+      [
+       "Poulet",
+       "gril du four",
+       8
+      ]
+     ]
+    ],
+    "dressage": [
+     "Grand plat rond",
+     [
+      "Étalez le riz en couche épaisse.",
+      "Disposez le poulet au centre.",
+      "Ajoutez les citrons séchés et la coriandre."
+     ],
+     "Retirez le bâton de cannelle avant de servir."
+    ]
+   },
+   "cuissonIngredients": "2:1.0,2.1;4:1.1,2.1;0:2.0,2.1,4.0;3:2.1;1:3.0,3.1,3.2",
+   "photosEtapes": "epices poulet riz plat",
+   "country": "Koweït",
+   "countryRegion": "Moyen-Orient",
+   "totalMin": 105,
+   "ingredients": [
+    {
+     "product": "Poulet (cuisses)|g",
+     "name": "Poulet (cuisses)",
+     "qty": 1200,
+     "unit": "g"
+    },
+    {
+     "product": "Riz basmati|g",
+     "name": "Riz basmati",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tomates|g",
+     "name": "Tomates",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 4,
+     "unit": "gousses"
+    },
+    {
+     "product": "Citrons séchés (loomi)|pcs",
+     "name": "Citrons séchés (loomi)",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Cannelle|bâton",
+     "name": "Cannelle",
+     "qty": 1,
+     "unit": "bâton"
+    },
+    {
+     "product": "Cardamome|g",
+     "name": "Cardamome",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Curcuma|g",
+     "name": "Curcuma",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Cumin|g",
+     "name": "Cumin",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre clarifié|g",
+     "name": "Beurre clarifié",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Coriandre fraîche|g",
+     "name": "Coriandre fraîche",
+     "qty": 20,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "chicken-karahi",
+   "name": "Chicken Karahi",
+   "countryCode": "PK",
+   "region": "Pendjab",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Punjabi_Chicken_Karahi.JPG/960px-Punjabi_Chicken_Karahi.JPG",
+   "description": "Poulet saisi à feu vif dans une sauce épaisse de tomates, gingembre et piment.",
+   "history": "Le karahi est le nom de la poêle creuse en métal, proche du wok, dans laquelle le plat est cuit puis servi. Dans les rues de Lahore et de Peshawar, il se commande au kilo et se partage avec des naans.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 45,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Lahore",
+     "Avec un peu de yaourt et beaucoup de gingembre."
+    ],
+    [
+     "Peshawar",
+     "Seulement viande, tomates, sel, piment et graisse, sans oignon ni yaourt."
+    ]
+   ],
+   "steps": [
+    [
+     "Saisir le poulet",
+     "Saisissez les morceaux de poulet dans l'huile chaude avec l'ail et le gingembre.",
+     "Gardez un feu vif : le poulet doit frire, pas bouillir.",
+     [
+      "Coupez les 1000 g de poulet en morceaux de 4 cm, puis lavez la planche et vos mains.",
+      "Râpez les 5 gousses d'ail et la moitié des 40 g de gingembre.",
+      "Chauffez les 80 ml d'huile à feu vif dans un wok et saisissez le poulet 8 min en remuant.",
+      "Ajoutez l'ail et le gingembre, puis remuez 1 min."
+     ]
+    ],
+    [
+     "Cuire les tomates",
+     "Posez les tomates coupées en deux sur le poulet, couvrez, puis retirez les peaux.",
+     "La peau se détache toute seule à la pince.",
+     [
+      "Coupez les 800 g de tomates en deux et posez-les, face coupée dessous, sur le poulet.",
+      "Couvrez et laissez cuire 10 min à feu moyen.",
+      "Retirez les peaux à la pince et écrasez les tomates."
+     ]
+    ],
+    [
+     "Réduire la sauce",
+     "Ajoutez les épices et le yaourt, puis faites réduire à feu vif.",
+     "Le plat est prêt quand l'huile se sépare sur les bords.",
+     [
+      "Ajoutez le cumin, la coriandre moulue et du sel.",
+      "Faites réduire 15 min à feu vif en remuant souvent, jusqu'à une sauce épaisse.",
+      "Baissez le feu, incorporez les 80 g de yaourt cuillère par cuillère et laissez 5 min.",
+      "Vérifiez qu'un gros morceau de poulet n'est plus rose (74 °C à cœur)."
+     ]
+    ],
+    [
+     "Finir et servir",
+     "Ajoutez piments, gingembre en bâtonnets et garam masala, puis servez dans le wok.",
+     "Lavez-vous les mains après avoir coupé les piments.",
+     [
+      "Fendez les 3 piments et taillez le reste du gingembre en fins bâtonnets.",
+      "Ajoutez-les avec le garam masala et laissez infuser 3 min à feu doux.",
+      "Parsemez de coriandre fraîche et servez brûlant avec des naans."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Poulet",
+       "feu vif",
+       8
+      ],
+      [
+       "Ail et gingembre",
+       "feu vif",
+       1
+      ]
+     ],
+     [
+      [
+       "Tomates",
+       "feu moyen, couvert",
+       10
+      ]
+     ],
+     [
+      [
+       "Réduction",
+       "feu vif",
+       15
+      ],
+      [
+       "Yaourt",
+       "feu doux",
+       5
+      ]
+     ],
+     [
+      [
+       "Infusion",
+       "feu doux",
+       3
+      ]
+     ]
+    ],
+    "dressage": [
+     "Dans le wok ou le karahi",
+     [
+      "Laissez le plat dans son récipient de cuisson.",
+      "Disposez les bâtonnets de gingembre au centre.",
+      "Ajoutez la coriandre et un piment entier."
+     ],
+     "Posez le plat sur un dessous de plat : il reste brûlant longtemps."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0,3.0,3.1;2:1.1;3:1.1,4.0;1:2.0,3.0;9:3.1;4:4.0",
+   "photosEtapes": "poulet tomate wok plat",
+   "country": "Pakistan",
+   "countryRegion": "Asie",
+   "totalMin": 65,
+   "ingredients": [
+    {
+     "product": "Poulet (cuisses)|g",
+     "name": "Poulet (cuisses)",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Tomates|g",
+     "name": "Tomates",
+     "qty": 800,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 5,
+     "unit": "gousses"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Piments verts|pcs",
+     "name": "Piments verts",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "product": "Cumin|g",
+     "name": "Cumin",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Coriandre moulue|g",
+     "name": "Coriandre moulue",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Garam masala|g",
+     "name": "Garam masala",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Yaourt nature|g",
+     "name": "Yaourt nature",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Coriandre fraîche|g",
+     "name": "Coriandre fraîche",
+     "qty": 20,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "kottu",
+   "name": "Kottu au poulet",
+   "countryCode": "LK",
+   "region": "Colombo",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Chicken_Kottu.jpg/960px-Chicken_Kottu.jpg",
+   "description": "Galettes coupées en lanières et sautées avec poulet, légumes, œufs et curry.",
+   "history": "Le bruit des lames qui hachent le kottu sur la plaque brûlante rythme les soirées de Colombo. Cette cuisine de rue serait née sur la côte est de l'île pour utiliser les restes de roti et de curry.",
+   "difficulty": "Facile",
+   "prep": 25,
+   "cook": 25,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Colombo",
+     "Avec du poulet et une sauce curry versée à la fin."
+    ],
+    [
+     "Cheese kottu",
+     "Avec du fromage fondu et un peu de lait."
+    ]
+   ],
+   "steps": [
+    [
+     "Tout couper à l'avance",
+     "Taillez galettes, légumes et poulet : la cuisson va très vite.",
+     "Coupez le poulet en dernier, sur une planche à part.",
+     [
+      "Coupez les 6 galettes en lanières de 1 cm.",
+      "Émincez le poireau lavé, l'oignon et les 200 g de chou ; râpez les 2 carottes.",
+      "Hachez les 3 gousses d'ail.",
+      "Coupez les 400 g de poulet en dés de 1 cm, puis lavez la planche et vos mains."
+     ]
+    ],
+    [
+     "Cuire le poulet au curry",
+     "Saisissez le poulet avec l'ail et le curry, puis ajoutez le lait de coco.",
+     "La sauce doit rester assez liquide pour enrober les galettes.",
+     [
+      "Chauffez 20 ml d'huile à feu vif et saisissez le poulet 5 min.",
+      "Ajoutez l'ail et les 12 g de curry, puis remuez 1 min.",
+      "Versez les 150 ml de lait de coco et laissez cuire 5 min à feu moyen.",
+      "Vérifiez que le poulet est blanc à cœur, puis réservez le tout."
+     ]
+    ],
+    [
+     "Sauter légumes et œufs",
+     "Faites sauter les légumes à feu vif, puis brouillez les œufs à côté.",
+     "Les légumes doivent rester croquants.",
+     [
+      "Essuyez la poêle, ajoutez le reste de l'huile et chauffez-la à feu vif.",
+      "Faites sauter oignon, poireau, carottes et chou 5 min.",
+      "Poussez-les sur le côté, cassez les 3 œufs dans l'espace libre et brouillez-les 1 min."
+     ]
+    ],
+    [
+     "Réunir et servir",
+     "Ajoutez les galettes et le poulet en sauce, puis hachez le tout dans la poêle.",
+     "Deux spatules en métal remplacent les lames des marchands de rue.",
+     [
+      "Ajoutez les lanières de galette et les 20 ml de sauce soja.",
+      "Versez le poulet et sa sauce, puis sautez 4 min à feu vif en coupant et en retournant.",
+      "Goûtez et servez aussitôt, bien chaud."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Poulet",
+       "feu vif",
+       5
+      ],
+      [
+       "Ail et curry",
+       "feu vif",
+       1
+      ],
+      [
+       "Sauce coco",
+       "feu moyen",
+       5
+      ]
+     ],
+     [
+      [
+       "Légumes",
+       "feu vif",
+       5
+      ],
+      [
+       "Œufs",
+       "feu vif",
+       1
+      ]
+     ],
+     [
+      [
+       "Kottu",
+       "feu vif",
+       4
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette plate chaude",
+     [
+      "Servez en tas généreux.",
+      "Ajoutez un quartier de citron vert.",
+      "Proposez un peu de sauce curry à part."
+     ],
+     "Le kottu se mange brûlant."
+    ]
+   },
+   "cuissonIngredients": "1:2.0,2.2,4.0;7:2.1;9:2.2;3:3.0,4.0;4:3.0,4.0;5:3.0,4.0;6:3.0,4.0;2:3.1,4.0;0:4.0",
+   "photosEtapes": "couper poulet wok plat",
+   "country": "Sri Lanka",
+   "countryRegion": "Asie",
+   "totalMin": 50,
+   "ingredients": [
+    {
+     "product": "Galettes de blé (roti ou tortillas)|pcs",
+     "name": "Galettes de blé (roti ou tortillas)",
+     "qty": 6,
+     "unit": "pcs"
+    },
+    {
+     "product": "Poulet (blanc)|g",
+     "name": "Poulet (blanc)",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Poireau|pcs",
+     "name": "Poireau",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Chou blanc|g",
+     "name": "Chou blanc",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Curry en poudre|g",
+     "name": "Curry en poudre",
+     "qty": 12,
+     "unit": "g"
+    },
+    {
+     "product": "Lait de coco|ml",
+     "name": "Lait de coco",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 50,
+     "unit": "ml"
+    },
+    {
+     "product": "Sauce soja|ml",
+     "name": "Sauce soja",
+     "qty": 20,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "buuz",
+   "name": "Buuz",
+   "countryCode": "MN",
+   "region": "Oulan-Bator",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Buuz.jpg/960px-Buuz.jpg",
+   "description": "Raviolis mongols à la viande, cuits à la vapeur.",
+   "history": "Les familles mongoles en préparent des centaines avant Tsagaan Sar, le Nouvel An lunaire, et les congèlent dehors. La petite ouverture laissée au sommet laisse entrer la vapeur et garde le jus à l'intérieur.",
+   "difficulty": "Intermédiaire",
+   "prep": 50,
+   "cook": 20,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Oulan-Bator",
+     "Au bœuf et au mouton mélangés."
+    ],
+    [
+     "Khuushuur",
+     "La même farce, dans une pâte pliée en demi-lune et frite."
+    ]
+   ],
+   "steps": [
+    [
+     "Pétrir la pâte",
+     "Mélangez farine et eau tiède, pétrissez, puis laissez reposer.",
+     "Une pâte reposée s'étale sans se rétracter.",
+     [
+      "Mélangez les 400 g de farine avec la moitié du sel et 200 ml d'eau tiède versée peu à peu.",
+      "Pétrissez 8 min à la main, jusqu'à une pâte lisse et ferme.",
+      "Couvrez d'un torchon et laissez reposer 30 min."
+     ]
+    ],
+    [
+     "Préparer la farce",
+     "Mélangez la viande avec oignons, ail, cumin et un peu d'eau.",
+     "L'eau donne le jus à l'intérieur des raviolis.",
+     [
+      "Hachez très finement les 2 oignons, les 2 gousses d'ail et les cébettes.",
+      "Mélangez-les avec les 500 g de bœuf, le cumin, le reste du sel et 60 ml d'eau froide.",
+      "Remuez dans le même sens jusqu'à ce que la farce devienne collante, puis lavez-vous les mains."
+     ]
+    ],
+    [
+     "Façonner les buuz",
+     "Étalez des disques de pâte, garnissez-les et plissez les bords.",
+     "Laissez le centre du disque plus épais que les bords.",
+     [
+      "Roulez la pâte en boudin et coupez 24 morceaux.",
+      "Étalez chacun en disque de 8 cm, plus fin sur les bords.",
+      "Posez une cuillère de farce au centre et plissez le bord tout autour, en laissant une petite ouverture au sommet."
+     ]
+    ],
+    [
+     "Cuire à la vapeur",
+     "Huilez la base des buuz et cuisez-les à la vapeur sans ouvrir.",
+     "Espacez-les : ils gonflent.",
+     [
+      "Huilez le panier vapeur et portez l'eau à ébullition.",
+      "Posez les buuz en les espaçant et cuisez 18 min à la vapeur, couvercle fermé.",
+      "Vérifiez en coupant un buuz : la viande ne doit plus être rose (70 °C à cœur).",
+      "Ouvrez le couvercle loin de vous et servez aussitôt."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pétrissage",
+       "à la main",
+       8
+      ],
+      [
+       "Repos de la pâte",
+       "sous un torchon",
+       30
+      ]
+     ],
+     [],
+     [],
+     [
+      [
+       "Buuz",
+       "vapeur",
+       18
+      ]
+     ]
+    ],
+    "dressage": [
+     "Panier vapeur ou plat chaud",
+     [
+      "Servez les buuz dans le panier.",
+      "Prévoyez une petite assiette creuse par personne.",
+      "Ajoutez une sauce soja à côté."
+     ],
+     "Croquez d'abord un petit trou pour boire le jus."
+    ]
+   },
+   "cuissonIngredients": "0:1.1,4.0;1:4.0;2:4.0",
+   "photosEtapes": "petrir hache raviolis plat",
+   "country": "Mongolie",
+   "countryRegion": "Asie",
+   "totalMin": 70,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Bœuf haché|g",
+     "name": "Bœuf haché",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Cébettes|pcs",
+     "name": "Cébettes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Cumin|g",
+     "name": "Cumin",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 10,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "mafe",
+   "name": "Mafé",
+   "countryCode": "ML",
+   "region": "Bamako",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Mafe.malien.jpg/960px-Mafe.malien.jpg",
+   "description": "Bœuf mijoté dans une sauce à la pâte d'arachide et à la tomate.",
+   "history": "Né chez les Mandingues et les Bambaras du Mali, le mafé s'est diffusé dans toute l'Afrique de l'Ouest avec la culture de l'arachide. Chaque famille y met les légumes du marché : carottes, manioc, patate douce ou chou.",
+   "difficulty": "Facile",
+   "prep": 25,
+   "cook": 100,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Mali",
+     "Au bœuf, sauce épaisse, servie avec du riz."
+    ],
+    [
+     "Sénégal",
+     "Plus de légumes, parfois avec du poisson ou de l'agneau."
+    ]
+   ],
+   "steps": [
+    [
+     "Dorer la viande",
+     "Dorez les cubes de bœuf, puis ajoutez les oignons, l'ail et le concentré.",
+     "Laissez le concentré foncer : la sauce sera moins acide.",
+     [
+      "Coupez les 900 g de bœuf en cubes de 4 cm et épongez-les.",
+      "Dorez-les 8 min à feu vif dans les 40 ml d'huile.",
+      "Ajoutez les 2 oignons et les 4 gousses d'ail hachés, puis faites revenir 5 min à feu moyen.",
+      "Ajoutez les 80 g de concentré et remuez 3 min, jusqu'à ce qu'il fonce."
+     ]
+    ],
+    [
+     "Ajouter l'arachide",
+     "Délayez la pâte d'arachide dans le bouillon chaud, puis versez-la sur la viande.",
+     "Délayée à part, elle ne fait pas de grumeaux.",
+     [
+      "Délayez les 250 g de pâte d'arachide dans deux louches de bouillon chaud.",
+      "Versez-la dans la cocotte avec le reste des 1200 ml de bouillon.",
+      "Ajoutez le piment entier, sans le percer.",
+      "Couvrez et laissez mijoter 45 min à feu doux, en remuant souvent le fond."
+     ]
+    ],
+    [
+     "Cuire les légumes",
+     "Ajoutez carottes et patates douces et poursuivez la cuisson.",
+     "La sauce est prête quand l'huile remonte à la surface.",
+     [
+      "Épluchez les 3 carottes et les 500 g de patates douces, puis coupez-les en morceaux de 4 cm.",
+      "Ajoutez-les et laissez mijoter 30 min à feu doux.",
+      "Vérifiez : la viande est tendre et les légumes se percent sans résistance."
+     ]
+    ],
+    [
+     "Cuire le riz et servir",
+     "Cuisez le riz pendant la fin du mijotage et servez la sauce dessus.",
+     "Retirez le piment avant de servir.",
+     [
+      "Rincez les 400 g de riz.",
+      "Cuisez-le à couvert 12 min à feu doux, avec la quantité d'eau indiquée sur le paquet.",
+      "Retirez le piment, goûtez la sauce et salez.",
+      "Servez la viande et les légumes sur le riz, nappés de sauce."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Bœuf",
+       "feu vif",
+       8
+      ],
+      [
+       "Oignons et ail",
+       "feu moyen",
+       5
+      ],
+      [
+       "Concentré de tomate",
+       "feu moyen",
+       3
+      ]
+     ],
+     [
+      [
+       "Mijotage",
+       "feu doux, couvert",
+       45
+      ]
+     ],
+     [
+      [
+       "Légumes",
+       "feu doux",
+       30
+      ]
+     ],
+     [
+      [
+       "Riz",
+       "feu doux, couvert",
+       12
+      ]
+     ]
+    ],
+    "dressage": [
+     "Grande assiette creuse",
+     [
+      "Étalez le riz au fond.",
+      "Posez la viande et les légumes au centre.",
+      "Nappez généreusement de sauce."
+     ],
+     "Présentez le piment à part."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0,3.0;3:1.1,2.0,3.0;4:1.1;2:1.2;1:2.0,3.0;5:3.0;6:3.0;10:4.0",
+   "photosEtapes": "viande mijoter couper plat",
+   "country": "Mali",
+   "countryRegion": "Afrique",
+   "totalMin": 125,
+   "ingredients": [
+    {
+     "product": "Bœuf à braiser|g",
+     "name": "Bœuf à braiser",
+     "qty": 900,
+     "unit": "g"
+    },
+    {
+     "product": "Pâte d'arachide|g",
+     "name": "Pâte d'arachide",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 4,
+     "unit": "gousses"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Patates douces|g",
+     "name": "Patates douces",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Bouillon de bœuf|ml",
+     "name": "Bouillon de bœuf",
+     "qty": 1200,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Piment|pcs",
+     "name": "Piment",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Riz blanc|g",
+     "name": "Riz blanc",
+     "qty": 400,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "ndole",
+   "name": "Ndolé",
+   "countryCode": "CM",
+   "region": "Douala",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Ndol%C3%A8_%C3%A0_la_viande%2C_morue_et_crevettes.jpg/500px-Ndol%C3%A8_%C3%A0_la_viande%2C_morue_et_crevettes.jpg",
+   "description": "Feuilles vertes mijotées aux arachides, bœuf et crevettes, avec plantains.",
+   "history": "Plat des Sawa de la côte camerounaise, le ndolé porte le nom des feuilles amères de vernonia qui le composent. Elles sont longuement lavées pour perdre leur amertume. Hors d'Afrique, les épinards les remplacent souvent.",
+   "difficulty": "Intermédiaire",
+   "prep": 35,
+   "cook": 85,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Douala",
+     "Bœuf et crevettes ensemble, servis avec du miondo de manioc."
+    ],
+    [
+     "Version rapide",
+     "Épinards frais, sans lavage des feuilles amères."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire le bœuf",
+     "Faites mijoter le bœuf avec un oignon et gardez le bouillon.",
+     "Le bouillon servira à délayer les arachides.",
+     [
+      "Coupez les 500 g de bœuf en cubes de 3 cm.",
+      "Mettez-les dans une marmite avec 1 oignon coupé, le sel et 1 l d'eau.",
+      "Portez à ébullition, écumez et laissez cuire 60 min à feu doux, jusqu'à ce que la viande soit tendre.",
+      "Réservez la viande et le bouillon."
+     ]
+    ],
+    [
+     "Préparer arachides et feuilles",
+     "Faites bouillir les arachides puis mixez-les ; blanchissez les feuilles et pressez-les.",
+     "Avec de vraies feuilles de ndolé, changez l'eau trois fois pour retirer l'amertume.",
+     [
+      "Faites bouillir les 300 g d'arachides 10 min, égouttez-les et retirez les peaux.",
+      "Mixez-les avec 1 oignon, les 5 gousses d'ail, les 20 g de gingembre et une louche de bouillon.",
+      "Lavez les 800 g de feuilles et blanchissez-les 3 min à l'eau bouillante.",
+      "Égouttez-les, rincez-les à l'eau froide, pressez-les fort et hachez-les."
+     ]
+    ],
+    [
+     "Mijoter le ndolé",
+     "Cuisez la pâte d'arachide dans le bouillon, puis ajoutez viande et feuilles.",
+     "Remuez sans arrêt au début : l'arachide accroche.",
+     [
+      "Versez la pâte d'arachide et 500 ml de bouillon dans la marmite, puis cuisez 10 min à feu doux en remuant.",
+      "Ajoutez la viande et les feuilles, mélangez et laissez mijoter 10 min.",
+      "La sauce doit être épaisse et enrober les feuilles."
+     ]
+    ],
+    [
+     "Finir aux crevettes et servir",
+     "Faites sauter crevettes et oignon, versez-les sur le ndolé et servez avec les plantains.",
+     "Les crevettes trop cuites deviennent caoutchouteuses.",
+     [
+      "Pelez les 4 plantains, coupez-les en tronçons et cuisez-les 15 min à l'eau bouillante.",
+      "Émincez le dernier oignon et faites-le revenir 3 min à feu vif dans les 100 ml d'huile.",
+      "Ajoutez les 250 g de crevettes décortiquées et sautez-les 2 min, jusqu'à ce qu'elles soient roses et opaques.",
+      "Versez le tout, huile comprise, sur le ndolé et servez avec les plantains."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Bœuf",
+       "feu doux",
+       60
+      ]
+     ],
+     [
+      [
+       "Arachides",
+       "eau bouillante",
+       10
+      ],
+      [
+       "Feuilles",
+       "eau bouillante",
+       3
+      ]
+     ],
+     [
+      [
+       "Pâte d'arachide",
+       "feu doux",
+       10
+      ],
+      [
+       "Viande et feuilles",
+       "feu doux",
+       10
+      ]
+     ],
+     [
+      [
+       "Plantains",
+       "eau bouillante",
+       15
+      ],
+      [
+       "Oignon",
+       "feu vif",
+       3
+      ],
+      [
+       "Crevettes",
+       "feu vif",
+       2
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette plate",
+     [
+      "Déposez le ndolé au centre.",
+      "Placez les crevettes et l'oignon dessus.",
+      "Alignez les plantains sur le côté."
+     ],
+     "Servez bien chaud."
+    ]
+   },
+   "cuissonIngredients": "1:1.0,3.1;3:2.0,3.0;0:2.1,3.1;8:4.0;4:4.1;2:4.2",
+   "photosEtapes": "viande mixer remuer plat",
+   "country": "Cameroun",
+   "countryRegion": "Afrique",
+   "totalMin": 120,
+   "ingredients": [
+    {
+     "product": "Feuilles de ndolé (ou épinards)|g",
+     "name": "Feuilles de ndolé (ou épinards)",
+     "qty": 800,
+     "unit": "g"
+    },
+    {
+     "product": "Bœuf à braiser|g",
+     "name": "Bœuf à braiser",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Crevettes|g",
+     "name": "Crevettes",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Arachides crues décortiquées|g",
+     "name": "Arachides crues décortiquées",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 5,
+     "unit": "gousses"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "product": "Bananes plantain|pcs",
+     "name": "Bananes plantain",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 8,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "romazava",
+   "name": "Romazava",
+   "countryCode": "MG",
+   "region": "Hautes Terres",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Madagaskar_stew_2019-10-01.jpg/960px-Madagaskar_stew_2019-10-01.jpg",
+   "description": "Bouillon malgache de bœuf et de feuilles vertes au gingembre, servi avec du riz.",
+   "history": "Le romazava, « bouillon clair », est considéré comme le plat national de Madagascar. Il réunit du zébu et des brèdes, des feuilles locales dont les brèdes mafane, qui picotent doucement la langue.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 95,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Hautes Terres",
+     "Zébu et trois sortes de brèdes, bouillon clair."
+    ],
+    [
+     "Fête",
+     "Bœuf, porc et poulet dans la même marmite."
+    ]
+   ],
+   "steps": [
+    [
+     "Dorer la viande",
+     "Dorez les cubes de bœuf dans un peu d'huile.",
+     "Le bouillon reste clair si vous écumez bien ensuite.",
+     [
+      "Coupez les 1000 g de bœuf en cubes de 3 cm et épongez-les.",
+      "Dorez-les 8 min à feu vif dans les 30 ml d'huile.",
+      "Lavez la planche et vos mains après la viande crue."
+     ]
+    ],
+    [
+     "Parfumer et mijoter",
+     "Ajoutez oignons, ail, gingembre et tomates, puis l'eau, et laissez cuire.",
+     "Le gingembre doit rester bien présent.",
+     [
+      "Émincez les 2 oignons, hachez les 4 gousses d'ail, râpez les 30 g de gingembre et coupez les 400 g de tomates en dés.",
+      "Ajoutez-les à la viande et faites revenir 5 min à feu moyen.",
+      "Versez 1,5 l d'eau, ajoutez le sel, portez à ébullition et écumez.",
+      "Couvrez à demi et laissez mijoter 1 h 15 à feu doux, jusqu'à ce que la viande soit tendre."
+     ]
+    ],
+    [
+     "Ajouter les feuilles",
+     "Lavez les feuilles et ajoutez-les en fin de cuisson.",
+     "Elles doivent rester bien vertes.",
+     [
+      "Lavez soigneusement les 300 g d'épinards et les 200 g de cresson, puis retirez les grosses tiges.",
+      "Ajoutez-les par poignées dans le bouillon.",
+      "Laissez cuire 5 min à frémissement, sans couvrir."
+     ]
+    ],
+    [
+     "Cuire le riz et servir",
+     "Servez le bouillon avec du riz blanc.",
+     "À Madagascar, le riz est l'élément principal du repas.",
+     [
+      "Rincez les 500 g de riz.",
+      "Pendant la fin du mijotage, cuisez-le à couvert 12 min à feu doux, avec l'eau indiquée sur le paquet.",
+      "Goûtez le bouillon et salez si besoin.",
+      "Servez le riz dans une assiette et le romazava dans un bol à côté."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Bœuf",
+       "feu vif",
+       8
+      ]
+     ],
+     [
+      [
+       "Aromates et tomates",
+       "feu moyen",
+       5
+      ],
+      [
+       "Mijotage",
+       "feu doux",
+       75
+      ]
+     ],
+     [
+      [
+       "Feuilles",
+       "frémissement",
+       5
+      ]
+     ],
+     [
+      [
+       "Riz",
+       "feu doux, couvert",
+       12
+      ]
+     ]
+    ],
+    "dressage": [
+     "Bol et assiette",
+     [
+      "Remplissez l'assiette de riz.",
+      "Servez viande, feuilles et bouillon dans un bol.",
+      "Chacun arrose son riz de bouillon."
+     ],
+     "Un condiment pimenté se sert à part."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.1,3.0;2:2.0,2.1;3:2.0,2.1;4:2.0,2.1;1:2.0,2.1;5:3.0;6:3.0;8:4.0",
+   "photosEtapes": "viande mijoter herbes plat",
+   "country": "Madagascar",
+   "countryRegion": "Afrique",
+   "totalMin": 115,
+   "ingredients": [
+    {
+     "product": "Bœuf à braiser|g",
+     "name": "Bœuf à braiser",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Tomates|g",
+     "name": "Tomates",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 4,
+     "unit": "gousses"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Épinards frais|g",
+     "name": "Épinards frais",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Cresson|g",
+     "name": "Cresson",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Riz blanc|g",
+     "name": "Riz blanc",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 8,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "frango-piri-piri",
+   "name": "Frango Piri-Piri",
+   "countryCode": "MZ",
+   "region": "Maputo",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/African_Piri_Piri_Chicken.jpg/500px-African_Piri_Piri_Chicken.jpg",
+   "description": "Poulet mariné au piment, citron et ail, grillé jusqu'à une peau croustillante.",
+   "history": "Le piri-piri, « piment-piment » en swahili, est né au Mozambique de la rencontre entre les piments apportés par les Portugais et la cuisine locale. Le poulet grillé ainsi préparé a ensuite conquis le Portugal et l'Afrique du Sud.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 45,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Maputo",
+     "Avec un peu de lait de coco dans la marinade."
+    ],
+    [
+     "Portugal",
+     "Poulet ouvert à plat, cuit sur la braise et badigeonné de sauce."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer la sauce piri-piri",
+     "Mixez piments, ail, citron, huile et épices.",
+     "Retirez les graines des piments pour une sauce plus douce, et ne touchez pas vos yeux.",
+     [
+      "Équeutez les 4 piments et épluchez les 6 gousses d'ail.",
+      "Mixez-les avec le jus des 2 citrons, les 80 ml d'huile, le vinaigre, le paprika, l'origan et le sel.",
+      "Mettez un tiers de la sauce de côté pour le service : elle ne doit jamais toucher le poulet cru."
+     ]
+    ],
+    [
+     "Mariner le poulet",
+     "Entaillez le poulet, enrobez-le de sauce et laissez mariner au frais.",
+     "Une nuit au frais donne encore plus de goût.",
+     [
+      "Entaillez les 1200 g de poulet jusqu'à l'os, deux ou trois fois par morceau.",
+      "Frottez-les avec le reste de la sauce, jusque dans les entailles.",
+      "Couvrez et laissez mariner 2 h au réfrigérateur, puis lavez tout ce qui a touché le poulet cru."
+     ]
+    ],
+    [
+     "Griller",
+     "Cuisez d'abord à feu moyen, puis finissez à feu vif pour la peau.",
+     "Un feu trop vif au début brûle la marinade avant que la viande soit cuite.",
+     [
+      "Préchauffez un gril ou un barbecue à feu moyen et égouttez le poulet.",
+      "Grillez 30 min à feu moyen en retournant les morceaux toutes les 5 min.",
+      "Passez à feu vif et dorez la peau 5 min.",
+      "Vérifiez près de l'os : 74 °C à cœur et jus clair."
+     ]
+    ],
+    [
+     "Reposer et servir",
+     "Laissez reposer le poulet, puis nappez-le de la sauce réservée.",
+     "Le repos redonne du jus à la viande.",
+     [
+      "Posez le poulet sur un plat propre et laissez reposer 5 min.",
+      "Badigeonnez-le avec la sauce mise de côté.",
+      "Servez avec des frites, du riz ou une salade."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Marinade",
+       "au frais",
+       120
+      ]
+     ],
+     [
+      [
+       "Cuisson",
+       "feu moyen",
+       30
+      ],
+      [
+       "Peau croustillante",
+       "feu vif",
+       5
+      ]
+     ],
+     [
+      [
+       "Repos",
+       "hors du feu",
+       5
+      ]
+     ]
+    ],
+    "dressage": [
+     "Planche ou grand plat",
+     [
+      "Empilez les morceaux de poulet.",
+      "Nappez de sauce au dernier moment.",
+      "Ajoutez des quartiers de citron."
+     ],
+     "Proposez un bol de sauce pour les amateurs de piment."
+    ]
+   },
+   "cuissonIngredients": "0:2.0,3.0,3.1,4.0",
+   "photosEtapes": "mixer mariner griller plat",
+   "country": "Mozambique",
+   "countryRegion": "Afrique",
+   "totalMin": 65,
+   "ingredients": [
+    {
+     "product": "Poulet (pilons et cuisses)|g",
+     "name": "Poulet (pilons et cuisses)",
+     "qty": 1200,
+     "unit": "g"
+    },
+    {
+     "product": "Piments rouges|pcs",
+     "name": "Piments rouges",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 6,
+     "unit": "gousses"
+    },
+    {
+     "product": "Citrons|pcs",
+     "name": "Citrons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "product": "Paprika|g",
+     "name": "Paprika",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "product": "Origan séché|g",
+     "name": "Origan séché",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Vinaigre|ml",
+     "name": "Vinaigre",
+     "qty": 20,
+     "unit": "ml"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 10,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "pupusas",
+   "name": "Pupusas",
+   "countryCode": "SV",
+   "region": "San Salvador",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Pupusas_El_Salvador_Centro_America.JPG/960px-Pupusas_El_Salvador_Centro_America.JPG",
+   "description": "Galettes de maïs farcies aux haricots et au fromage, avec salade de chou acidulée.",
+   "history": "Les pupusas existaient chez les Pipils bien avant l'arrivée des Espagnols. Elles sont aujourd'hui le plat national du Salvador, fêté chaque deuxième dimanche de novembre, et se mangent avec les doigts.",
+   "difficulty": "Intermédiaire",
+   "prep": 40,
+   "cook": 25,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Revueltas",
+     "Farce de haricots, fromage et porc haché cuit."
+    ],
+    [
+     "Olocuilta",
+     "Galettes à la farine de riz, plus croustillantes."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer le curtido",
+     "Émincez chou, carotte et oignon, puis assaisonnez au vinaigre.",
+     "Préparé la veille, le curtido est encore meilleur.",
+     [
+      "Émincez très finement les 400 g de chou, râpez la carotte et coupez la moitié de l'oignon en lamelles.",
+      "Ébouillantez le chou 1 min dans une passoire ou une casserole, puis égouttez-le bien.",
+      "Mélangez avec les 80 ml de vinaigre, l'origan et la moitié du sel.",
+      "Laissez reposer 30 min au réfrigérateur."
+     ]
+    ],
+    [
+     "Préparer la pâte et la farce",
+     "Mélangez la farine de maïs et l'eau, puis écrasez haricots et fromage.",
+     "La pâte doit avoir la souplesse d'une pâte à modeler.",
+     [
+      "Mélangez les 400 g de farine de maïs, le reste du sel et 550 ml d'eau tiède, puis couvrez 10 min.",
+      "Faites revenir l'autre moitié de l'oignon haché 4 min à feu moyen dans un peu d'huile.",
+      "Ajoutez les 250 g de haricots égouttés et écrasez-les en purée épaisse.",
+      "Hors du feu, mélangez avec les 250 g de mozzarella râpée."
+     ]
+    ],
+    [
+     "Façonner",
+     "Enfermez une cuillère de farce dans une boule de pâte, puis aplatissez.",
+     "Mouillez et huilez vos mains pour que la pâte ne colle pas.",
+     [
+      "Divisez la pâte en 8 boules.",
+      "Creusez chaque boule, garnissez-la d'une cuillère de farce et refermez bien.",
+      "Aplatissez entre les paumes en galette de 1 cm d'épaisseur, sans laisser sortir la farce."
+     ]
+    ],
+    [
+     "Cuire et servir",
+     "Cuisez les galettes sur une plaque chaude, des deux côtés.",
+     "Un peu de fromage qui s'échappe et grille, c'est bon signe.",
+     [
+      "Chauffez une plaque ou une poêle en fonte légèrement huilée à feu moyen.",
+      "Cuisez la première face 4 min, jusqu'à des taches brunes.",
+      "Retournez et cuisez l'autre face 4 min, en deux ou trois fournées.",
+      "Servez chaud avec le curtido bien égoutté."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Chou ébouillanté",
+       "eau bouillante",
+       1
+      ],
+      [
+       "Repos du curtido",
+       "au frais",
+       30
+      ]
+     ],
+     [
+      [
+       "Repos de la pâte",
+       "couverte",
+       10
+      ],
+      [
+       "Oignon",
+       "feu moyen",
+       4
+      ]
+     ],
+     [],
+     [
+      [
+       "1re face, par fournée",
+       "feu moyen",
+       4
+      ],
+      [
+       "2e face, par fournée",
+       "feu moyen",
+       4
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette plate",
+     [
+      "Posez deux pupusas par personne.",
+      "Ajoutez une poignée de curtido dessus.",
+      "Servez une sauce tomate à part."
+     ],
+     "Se mange avec les doigts."
+    ]
+   },
+   "cuissonIngredients": "3:1.0,1.1;0:2.0,4.0,4.1;5:2.1;1:4.0,4.1;2:4.0,4.1",
+   "photosEtapes": "chou petrir boulettes plat",
+   "country": "Salvador",
+   "countryRegion": "Amérique latine",
+   "totalMin": 65,
+   "ingredients": [
+    {
+     "product": "Farine de maïs (masa harina)|g",
+     "name": "Farine de maïs (masa harina)",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Haricots rouges cuits|g",
+     "name": "Haricots rouges cuits",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Mozzarella|g",
+     "name": "Mozzarella",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Chou blanc|g",
+     "name": "Chou blanc",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Vinaigre|ml",
+     "name": "Vinaigre",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "product": "Origan séché|g",
+     "name": "Origan séché",
+     "qty": 2,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 8,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "gallo-pinto",
+   "name": "Gallo Pinto",
+   "countryCode": "CR",
+   "region": "Vallée centrale",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Gallo_Pinto.jpg/960px-Gallo_Pinto.jpg",
+   "description": "Riz et haricots noirs sautés, coriandre et poivron, pour le petit-déjeuner.",
+   "history": "Gallo pinto, « coq tacheté », doit son nom aux taches des haricots dans le riz. Le Costa Rica et le Nicaragua s'en disputent l'origine depuis des décennies, mais les deux pays le mangent chaque matin.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 40,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Costa Rica",
+     "Haricots noirs, coriandre et sauce lizano."
+    ],
+    [
+     "Nicaragua",
+     "Petits haricots rouges, sans coriandre."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire et refroidir le riz",
+     "Cuisez le riz, puis étalez-le pour qu'il refroidisse vite.",
+     "Le riz de la veille est idéal, s'il a été mis au frais rapidement.",
+     [
+      "Rincez les 300 g de riz.",
+      "Cuisez-le à couvert 12 min à feu doux, avec l'eau indiquée sur le paquet.",
+      "Étalez-le sur un plat et laissez-le refroidir 15 min, puis égrenez-le."
+     ]
+    ],
+    [
+     "Faire revenir les légumes",
+     "Faites fondre oignon, poivron et ail.",
+     "Des dés réguliers cuisent en même temps.",
+     [
+      "Coupez l'oignon et le poivron en dés de 5 mm et hachez les 2 gousses d'ail.",
+      "Chauffez 25 ml d'huile à feu moyen et faites revenir oignon et poivron 6 min.",
+      "Ajoutez l'ail et remuez 1 min."
+     ]
+    ],
+    [
+     "Sauter riz et haricots",
+     "Ajoutez les haricots avec un peu de leur jus, puis le riz.",
+     "Le jus des haricots colore et parfume le riz.",
+     [
+      "Ajoutez les 400 g de haricots et 60 ml de leur jus, puis laissez réduire 4 min.",
+      "Ajoutez le riz froid et les 20 ml de sauce lizano.",
+      "Sautez 5 min à feu vif en remuant, jusqu'à ce que le riz soit bien chaud et tacheté.",
+      "Hors du feu, incorporez la coriandre ciselée."
+     ]
+    ],
+    [
+     "Cuire les œufs et servir",
+     "Faites frire les œufs et posez-les sur le gallo pinto.",
+     "Cuisez le jaune entièrement pour les personnes fragiles.",
+     [
+      "Chauffez le reste de l'huile à feu moyen dans une poêle.",
+      "Cassez les 4 œufs et cuisez-les 3 min, jusqu'à ce que le blanc soit pris.",
+      "Servez le gallo pinto avec un œuf par personne."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Riz",
+       "feu doux, couvert",
+       12
+      ],
+      [
+       "Refroidissement",
+       "à l'air",
+       15
+      ]
+     ],
+     [
+      [
+       "Oignon et poivron",
+       "feu moyen",
+       6
+      ],
+      [
+       "Ail",
+       "feu moyen",
+       1
+      ]
+     ],
+     [
+      [
+       "Haricots",
+       "feu moyen",
+       4
+      ],
+      [
+       "Riz sauté",
+       "feu vif",
+       5
+      ]
+     ],
+     [
+      [
+       "Œufs",
+       "feu moyen",
+       3
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette plate",
+     [
+      "Moulez le riz dans un bol et retournez-le.",
+      "Posez l'œuf à côté ou dessus.",
+      "Ajoutez un peu de coriandre."
+     ],
+     "Servez avec des tortillas ou de la banane plantain."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,3.1;2:2.0,3.1;3:2.0,3.1;4:2.1;1:3.0,3.1;8:4.0",
+   "photosEtapes": "riz legumes wok plat",
+   "country": "Costa Rica",
+   "countryRegion": "Amérique latine",
+   "totalMin": 55,
+   "ingredients": [
+    {
+     "product": "Riz blanc|g",
+     "name": "Riz blanc",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Haricots noirs cuits|g",
+     "name": "Haricots noirs cuits",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Poivron rouge|pcs",
+     "name": "Poivron rouge",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Coriandre fraîche|g",
+     "name": "Coriandre fraîche",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Sauce lizano (ou sauce brune végétarienne)|ml",
+     "name": "Sauce lizano (ou sauce brune végétarienne)",
+     "qty": 20,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 4,
+     "unit": "pcs"
     }
    ]
   }

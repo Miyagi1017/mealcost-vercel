@@ -100,7 +100,7 @@ const cookingCard = ({ label, heat, seconds, ingredients }) => {
 
 // Photo d'illustration de l'étape. Si elle ne charge pas, elle disparaît sans laisser de trou.
 const stepPhoto = (recipe, stepIndex) => {
-  const key = RECIPE_STEP_PHOTOS[recipe.slug]?.split(' ')[stepIndex];
+  const key = (RECIPE_STEP_PHOTOS[recipe.slug] ?? recipe.photosEtapes)?.split(' ')[stepIndex];
   if (!key) return '';
   const photo = STEP_PHOTOS[key];
   const unsplash = photo?.source === 'Unsplash';
@@ -265,11 +265,11 @@ const init = async () => {
   setMeta('meta[property="og:title"]', 'content', title);
   setMeta('meta[property="og:description"]', 'content', recipe.description);
   setMeta('meta[property="og:url"]', 'content', canonical);
-  setMeta('meta[property="og:image"]', 'content', `${origin}${recipe.image}`);
+  setMeta('meta[property="og:image"]', 'content', new URL(recipe.image, origin).href);
   setMeta('meta[property="og:image:alt"]', 'content', recipe.name);
   setMeta('meta[name="twitter:title"]', 'content', title);
   setMeta('meta[name="twitter:description"]', 'content', recipe.description);
-  setMeta('meta[name="twitter:image"]', 'content', `${origin}${recipe.image}`);
+  setMeta('meta[name="twitter:image"]', 'content', new URL(recipe.image, origin).href);
 
   const index = recipes.findIndex((item) => item.slug === recipe.slug);
   const previous = recipes[(index - 1 + recipes.length) % recipes.length];
@@ -671,7 +671,7 @@ const init = async () => {
     '@context': 'https://schema.org',
     '@type': 'Recipe',
     name: recipe.name,
-    image: [`${origin}${recipe.image}`],
+    image: [new URL(recipe.image, origin).href],
     description: recipe.description,
     recipeCuisine: recipe.country,
     recipeCategory: (recipe.diets ?? []).map((diet) => DIETS[diet]?.label ?? diet).join(', '),
