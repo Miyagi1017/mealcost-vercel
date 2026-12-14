@@ -34,10 +34,35 @@ export const RAW_RECIPES_BATCH2 = [
       ['Souabe', 'Marinade au vinaigre de malt, sauce plus claire et sans raisins.'],
     ],
     steps: [
-      ['Mariner la viande', "Faites chauffer le vinaigre, le vin et 300 ml d'eau avec les oignons, les carottes, le céleri, le genièvre et le pain d'épices émietté. Laissez tiédir, puis immergez la viande et réservez 48 h au frais en la retournant deux fois.", "La marinade doit être froide avant d'y plonger la viande."],
-      ['Saisir et déglacer', "Égouttez la viande en réservant la marinade et les légumes. Séchez-la, farinez-la et faites-la dorer sur toutes les faces au beurre dans une cocotte. Ajoutez les légumes de la marinade et faites-les colorer 5 min.", 'Ne surchargez pas la cocotte : la viande doit dorer, pas bouillir.'],
-      ['Mijoter', 'Versez la marinade filtrée, ajoutez les raisins secs, portez à frémissement, couvrez et laissez mijoter 2 h 30 à feu très doux. Retournez la viande à mi-cuisson.', 'Un frémissement à peine visible suffit.'],
-      ['Lier la sauce', 'Retirez la viande, mixez les légumes avec un peu de sauce, versez dans la cocotte et faites réduire 10 min. Tranchez la viande et nappez de sauce. Servez avec des pommes de terre vapeur ou des knödel.', 'La sauce doit napper la cuillère.'],
+      ['Mariner la viande', "Faites chauffer le vinaigre, le vin et 300 ml d'eau avec les oignons, les carottes, le céleri, le genièvre et le pain d'épices émietté. Laissez tiédir, puis immergez la viande et réservez 48 h au frais en la retournant deux fois.", "La marinade doit être froide avant d'y plonger la viande.", [
+        "Émincez les 2 oignons ; coupez les 2 carottes et les 150 g de céleri-rave en dés de 1 cm. Émiettez les 80 g de pain d'épices.",
+        "Dans une casserole, versez 300 ml de vinaigre, 300 ml de vin rouge et 300 ml d'eau, puis ajoutez légumes, 5 g de genièvre et pain d'épices.",
+        "Chauffez à feu moyen jusqu'aux premières petites bulles, puis coupez le feu.",
+        "Laissez tiédir, puis refroidir complètement : la marinade ne doit plus être chaude au toucher avant d'accueillir la viande.",
+        "Mettez les 1200 g de bœuf dans un récipient non métallique, immergez-les et couvrez.",
+        "Gardez 48 h (2880 min) au réfrigérateur, jamais à température ambiante, en retournant la viande deux fois.",
+      ]],
+      ['Saisir et déglacer', "Égouttez la viande en réservant la marinade et les légumes. Séchez-la, farinez-la et faites-la dorer sur toutes les faces au beurre dans une cocotte. Ajoutez les légumes de la marinade et faites-les colorer 5 min.", 'Ne surchargez pas la cocotte : la viande doit dorer, pas bouillir.', [
+        "Sortez la viande et filtrez la marinade dans un saladier : gardez le liquide et les légumes à part.",
+        "Épongez la viande sur toutes ses faces avec du papier absorbant, puis enrobez-la des 20 g de farine et secouez l'excédent.",
+        "Faites mousser les 30 g de beurre dans la cocotte à feu vif.",
+        "Dorez la viande 8 min en la tournant avec une pince, jusqu'à une croûte brune sur chaque face. Attention aux éclaboussures.",
+        "Réservez la viande, baissez à feu moyen et faites colorer les légumes 5 min en grattant le fond.",
+      ]],
+      ['Mijoter', 'Versez la marinade filtrée, ajoutez les raisins secs, portez à frémissement, couvrez et laissez mijoter 2 h 30 à feu très doux. Retournez la viande à mi-cuisson.', 'Un frémissement à peine visible suffit.', [
+        "Remettez la viande dans la cocotte avec les légumes.",
+        "Versez la marinade filtrée et ajoutez les 50 g de raisins secs.",
+        "Montez à feu moyen jusqu'au frémissement, puis couvrez et passez à feu très doux.",
+        "Laissez mijoter 2 h 30 (150 min) : on doit voir à peine quelques bulles.",
+        "Retournez la viande à mi-cuisson, après 75 min ; elle est prête quand la lame d'un couteau entre sans résistance.",
+      ]],
+      ['Lier la sauce', 'Retirez la viande, mixez les légumes avec un peu de sauce, versez dans la cocotte et faites réduire 10 min. Tranchez la viande et nappez de sauce. Servez avec des pommes de terre vapeur ou des knödel.', 'La sauce doit napper la cuillère.', [
+        "Posez la viande sur une planche et couvrez-la de papier aluminium.",
+        "Mixez les légumes avec une louche de sauce ; si vous mixez chaud, entrouvrez le couvercle du mixeur et tenez-le avec un torchon.",
+        "Reversez dans la cocotte et faites réduire à feu doux 10 min en remuant, jusqu'à ce que la sauce nappe la cuillère.",
+        "Tranchez la viande en biais, contre les fibres, en tranches de 1 cm.",
+        "Nappez de sauce et servez avec des pommes de terre vapeur ou des knödel.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -79,10 +104,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Tyrol', 'Escalope de porc, plus fine et plus croustillante.'],
     ],
     steps: [
-      ['Aplatir les escalopes', 'Placez chaque escalope entre deux feuilles de papier cuisson et aplatissez-la à 4 mm au rouleau. Salez et poivrez légèrement.', 'Une escalope trop épaisse reste sèche.'],
-      ["Paner à l'anglaise", "Passez-les dans la farine, puis dans l'œuf battu, puis dans la chapelure sans la tasser. Réservez 10 min au frais pour que la panure adhère.", 'Une panure épaisse boit trop de gras.'],
-      ['Frire', "Chauffez 2 cm d'huile à 170 °C. Faites frire les escalopes 2 à 3 min par face en les secouant doucement. Égouttez sur papier absorbant.", 'La panure doit onduler, pas brunir trop vite.'],
-      ['Servir', 'Servez aussitôt avec un quartier de citron et du persil frit, accompagné de pommes de terre vapeur au beurre.', 'Ne couvrez pas : la panure ramollirait.'],
+      ['Aplatir les escalopes', 'Placez chaque escalope entre deux feuilles de papier cuisson et aplatissez-la à 4 mm au rouleau. Salez et poivrez légèrement.', 'Une escalope trop épaisse reste sèche.', [
+        "Coupez les 600 g de veau en 4 escalopes et épongez-les avec du papier absorbant.",
+        "Glissez chaque escalope entre deux feuilles de papier cuisson.",
+        "Aplatissez au rouleau pendant environ 2 min, du centre vers les bords, jusqu'à 4 mm d'épaisseur régulière.",
+        "Salez et poivrez légèrement les deux faces.",
+        "Lavez à l'eau chaude et au savon la planche, le rouleau et vos mains après la viande crue.",
+      ]],
+      ["Paner à l'anglaise", "Passez-les dans la farine, puis dans l'œuf battu, puis dans la chapelure sans la tasser. Réservez 10 min au frais pour que la panure adhère.", 'Une panure épaisse boit trop de gras.', [
+        "Préparez trois assiettes creuses : les 60 g de farine, les 2 œufs battus, puis les 120 g de chapelure.",
+        "Passez chaque escalope dans la farine et secouez l'excédent.",
+        "Plongez-la dans l'œuf en couvrant toute la surface, puis égouttez.",
+        "Posez-la dans la chapelure et recouvrez sans appuyer, pour que la panure puisse gonfler.",
+        "Placez 10 min au réfrigérateur sur un plateau, sans empiler.",
+      ]],
+      ['Frire', "Chauffez 2 cm d'huile à 170 °C. Faites frire les escalopes 2 à 3 min par face en les secouant doucement. Égouttez sur papier absorbant.", 'La panure doit onduler, pas brunir trop vite.', [
+        "Versez les 500 ml d'huile dans une grande poêle profonde sur 2 cm, sans jamais dépasser la moitié de la hauteur.",
+        "Chauffez à 170 °C (thermomètre, ou une miette de pain qui grésille aussitôt).",
+        "Glissez les escalopes loin de vous, une ou deux à la fois.",
+        "Faites frire 2 à 3 min par face, environ 5 min au total, en secouant doucement la poêle pour que la panure ondule.",
+        "Retirez quand elles sont bien dorées et égouttez sur papier absorbant. Gardez un couvercle à portée : jamais d'eau sur de l'huile en feu.",
+      ]],
+      ['Servir', 'Servez aussitôt avec un quartier de citron et du persil frit, accompagné de pommes de terre vapeur au beurre.', 'Ne couvrez pas : la panure ramollirait.', [
+        "Cuisez les 800 g de pommes de terre, épluchées et coupées en quartiers de 3 à 4 cm, 20 min à la vapeur, jusqu'à ce qu'un couteau les traverse.",
+        "Enrobez-les des 30 g de beurre et salez.",
+        "Essuyez les 10 g de persil parfaitement sec, puis plongez-le quelques secondes dans l'huile chaude : il éclabousse, reculez-vous.",
+        "Coupez le citron en 4 quartiers.",
+        "Servez aussitôt, sans couvrir les escalopes pour garder la panure croustillante.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -124,10 +173,35 @@ export const RAW_RECIPES_BATCH2 = [
       ['À la crème', 'Ajoutez 20 cl de crème fraîche en fin de cuisson.'],
     ],
     steps: [
-      ['Nettoyer les moules', "Grattez et rincez les moules à l'eau froide, retirez celles qui sont ouvertes et ne se referment pas. Émincez les échalotes et l'ail.", 'Jetez aussi les moules fêlées.'],
-      ['Ouvrir les moules', "Faites suer les échalotes au beurre 3 min, ajoutez l'ail, le vin blanc et le thym. Versez les moules, couvrez et cuisez 4 à 5 min à feu vif en secouant la casserole.", "Dès qu'elles s'ouvrent, elles sont cuites."],
-      ['Frire les frites', "Coupez les pommes de terre en bâtonnets, rincez-les et séchez-les. Faites une première friture 6 min à 140 °C, puis une seconde 3 min à 180 °C.", 'Le double bain donne des frites croustillantes.'],
-      ['Servir', 'Ajoutez le persil aux moules, poivrez et servez aussitôt avec les frites et une mayonnaise.', 'Ne salez pas les moules : elles le sont déjà.'],
+      ['Nettoyer les moules', "Grattez et rincez les moules à l'eau froide, retirez celles qui sont ouvertes et ne se referment pas. Émincez les échalotes et l'ail.", 'Jetez aussi les moules fêlées.', [
+        "Versez les 2000 g de moules dans l'évier et travaillez à l'eau froide pendant environ 10 min, sans les laisser tremper.",
+        "Grattez les coquilles avec le dos d'un couteau, lame tournée loin des doigts, et arrachez les filaments (byssus).",
+        "Tapez les moules ouvertes : jetez celles qui ne se referment pas, ainsi que les moules fêlées.",
+        "Gardez-les au frais dans une passoire jusqu'à la cuisson.",
+        "Émincez les 3 échalotes en dés de 3 mm et hachez finement les 2 gousses d'ail.",
+      ]],
+      ['Ouvrir les moules', "Faites suer les échalotes au beurre 3 min, ajoutez l'ail, le vin blanc et le thym. Versez les moules, couvrez et cuisez 4 à 5 min à feu vif en secouant la casserole.", "Dès qu'elles s'ouvrent, elles sont cuites.", [
+        "Faites fondre les 40 g de beurre dans une grande marmite à feu moyen.",
+        "Faites suer les échalotes 3 min sans les colorer, puis ajoutez l'ail et remuez.",
+        "Versez les 200 ml de vin blanc, ajoutez les 5 g de thym et portez à ébullition à feu vif.",
+        "Ajoutez les moules, couvrez et cuisez 4 à 5 min en secouant la marmite deux ou trois fois, couvercle maintenu.",
+        "Arrêtez dès que les coquilles sont ouvertes ; jetez toutes celles restées fermées.",
+      ]],
+      ['Frire les frites', "Coupez les pommes de terre en bâtonnets, rincez-les et séchez-les. Faites une première friture 6 min à 140 °C, puis une seconde 3 min à 180 °C.", 'Le double bain donne des frites croustillantes.', [
+        "Épluchez les 1000 g de pommes de terre et coupez des bâtonnets de 1 cm de côté.",
+        "Rincez à l'eau froide, puis séchez très soigneusement : l'eau fait jaillir l'huile.",
+        "Chauffez les 1000 ml d'huile à 140 °C dans une grande casserole remplie au tiers au maximum.",
+        "Premier bain : 6 min par petites quantités, les frites sont tendres mais pâles. Égouttez.",
+        "Montez à 180 °C et replongez 3 min, jusqu'à ce qu'elles soient dorées et croustillantes.",
+        "Égouttez sur papier absorbant et salez les frites ; ne laissez jamais l'huile sans surveillance.",
+      ]],
+      ['Servir', 'Ajoutez le persil aux moules, poivrez et servez aussitôt avec les frites et une mayonnaise.', 'Ne salez pas les moules : elles le sont déjà.', [
+        "Ciselez finement les 20 g de persil.",
+        "Parsemez-le sur les moules et poivrez, sans saler.",
+        "Mélangez délicatement de bas en haut à la grande cuillère.",
+        "Répartissez moules et jus dans des assiettes creuses en laissant le sable au fond de la marmite.",
+        "Servez aussitôt avec les frites et une mayonnaise, avec un bol pour les coquilles.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -168,10 +242,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Porto', 'Ajoutez des pois chiches et un peu de chouriço pour une version plus riche.'],
     ],
     steps: [
-      ['Préparer la morue', "Faites dessaler la morue 24 h au frais dans plusieurs eaux, puis pochez-la 8 min dans l'eau frémissante. Émiettez-la en retirant les arêtes.", 'Changez l’eau trois fois pendant le dessalage.'],
-      ['Cuire les pommes de terre', "Coupez les pommes de terre en allumettes et faites-les frire 6 min à 160 °C, puis égouttez. Faites revenir les oignons et l'ail dans l'huile d'olive 6 min.", 'La pomme de terre doit rester souple.'],
-      ['Mélanger', 'Ajoutez la morue, les pommes de terre et les olives. Mélangez délicatement à feu doux 5 min, sans écraser.', 'Ne remuez pas trop fort : les pommes de terre se casseraient.'],
-      ['Finir aux œufs', "Battez les œufs, versez-les sur le mélange hors du feu et remuez : ils doivent juste prendre. Parsemez de persil et servez.", 'Hors du feu, les œufs restent crémeux.'],
+      ['Préparer la morue', "Faites dessaler la morue 24 h au frais dans plusieurs eaux, puis pochez-la 8 min dans l'eau frémissante. Émiettez-la en retirant les arêtes.", 'Changez l’eau trois fois pendant le dessalage.', [
+        "Rincez les 600 g de morue et placez-la dans un grand volume d'eau froide, au réfrigérateur.",
+        "Laissez dessaler 24 h (1440 min) en changeant l'eau au moins trois fois ; goûtez un brin après cuisson pour vérifier le sel.",
+        "Portez une casserole d'eau à frémissement, sans gros bouillons.",
+        "Pochez la morue 8 min, jusqu'à ce que la chair soit opaque et se détache en lamelles.",
+        "Égouttez, laissez tiédir et émiettez avec les doigts en retirant peau et arêtes.",
+      ]],
+      ['Cuire les pommes de terre', "Coupez les pommes de terre en allumettes et faites-les frire 6 min à 160 °C, puis égouttez. Faites revenir les oignons et l'ail dans l'huile d'olive 6 min.", 'La pomme de terre doit rester souple.', [
+        "Épluchez les 600 g de pommes de terre et taillez des allumettes de 3 mm ; séchez-les bien.",
+        "Chauffez à 160 °C un bain d'huile neutre dans une casserole remplie au tiers au maximum, puis faites frire 6 min par petites quantités : dorées mais encore souples.",
+        "Égouttez sur papier absorbant.",
+        "Émincez les 2 oignons en lamelles de 3 mm et hachez les 3 gousses d'ail.",
+        "Chauffez les 100 ml d'huile d'olive à feu doux et faites revenir oignons et ail 6 min, jusqu'à ce qu'ils soient fondants et translucides.",
+      ]],
+      ['Mélanger', 'Ajoutez la morue, les pommes de terre et les olives. Mélangez délicatement à feu doux 5 min, sans écraser.', 'Ne remuez pas trop fort : les pommes de terre se casseraient.', [
+        "Ajoutez la morue émiettée aux oignons et remuez pour l'enrober d'huile.",
+        "Ajoutez les pommes de terre et les 80 g d'olives noires.",
+        "Mélangez à feu doux pendant 5 min, en soulevant avec une spatule sans écraser.",
+        "Vérifiez que le tout est bien chaud, puis goûtez avant d'ajouter le moindre sel.",
+      ]],
+      ['Finir aux œufs', "Battez les œufs, versez-les sur le mélange hors du feu et remuez : ils doivent juste prendre. Parsemez de persil et servez.", 'Hors du feu, les œufs restent crémeux.', [
+        "Cassez les 4 œufs dans un bol et battez-les brièvement à la fourchette ; poivrez.",
+        "Retirez la poêle du feu.",
+        "Versez les œufs en filet sur toute la surface.",
+        "Remuez doucement 1 à 2 min avec la chaleur de la poêle, jusqu'à une texture crémeuse, sans liquide cru ; remettez quelques secondes à feu très doux si besoin.",
+        "Ciselez les 20 g de persil, parsemez et servez aussitôt.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -212,10 +309,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Zuurkool', 'Remplacez le kale par de la choucroute cuite.'],
     ],
     steps: [
-      ['Cuire les pommes de terre', "Épluchez et coupez les pommes de terre, couvrez d'eau salée et cuisez 20 min.", 'Gardez un peu d’eau de cuisson.'],
-      ['Blanchir le chou', "Retirez les côtes du kale et émincez les feuilles. Ajoutez-les dans la casserole pour les 8 dernières minutes.", 'Le chou doit rester vert.'],
-      ['Cuire les saucisses', "Pochez les saucisses fumées 10 min dans l'eau frémissante, puis dorez-les 5 min à la poêle.", 'Piquez-les à peine pour garder leur jus.'],
-      ['Écraser et servir', 'Écrasez pommes de terre et chou avec le beurre, le lait chaud, la moutarde et la muscade. Servez avec les saucisses et leur jus.', 'Gardez un peu de liquide de cuisson pour détendre la purée.'],
+      ['Cuire les pommes de terre', "Épluchez et coupez les pommes de terre, couvrez d'eau salée et cuisez 20 min.", 'Gardez un peu d’eau de cuisson.', [
+        "Épluchez les 1000 g de pommes de terre et coupez-les en morceaux réguliers de 3 à 4 cm.",
+        "Mettez-les dans une grande marmite, couvrez d'eau froide de 2 cm au-dessus et salez.",
+        "Portez à ébullition à feu vif, puis baissez à feu moyen.",
+        "Cuisez 20 min à partir de l'ébullition, jusqu'à ce qu'un couteau entre sans résistance.",
+        "Avant d'égoutter, gardez une tasse d'eau de cuisson.",
+      ]],
+      ['Blanchir le chou', "Retirez les côtes du kale et émincez les feuilles. Ajoutez-les dans la casserole pour les 8 dernières minutes.", 'Le chou doit rester vert.', [
+        "Retirez les côtes épaisses des 400 g de chou kale au couteau.",
+        "Lavez les feuilles et émincez-les en lanières de 1 cm.",
+        "Ajoutez-les sur les pommes de terre quand il reste 8 min de cuisson.",
+        "Enfoncez-les à l'écumoire pour qu'elles soient immergées.",
+        "Le kale est prêt quand il est tendre et encore vert vif.",
+      ]],
+      ['Cuire les saucisses', "Pochez les saucisses fumées 10 min dans l'eau frémissante, puis dorez-les 5 min à la poêle.", 'Piquez-les à peine pour garder leur jus.', [
+        "Piquez à peine les 400 g de saucisse fumée.",
+        "Plongez-la dans une eau frémissante, sans gros bouillons, et pochez 10 min.",
+        "Égouttez et épongez pour éviter les éclaboussures dans la poêle.",
+        "Dorez 5 min à feu moyen en la retournant, jusqu'à une peau brune et brillante.",
+        "Coupez l'oignon en demi-rondelles de 3 mm et faites-le blondir dans le gras de la poêle, puis réservez au chaud.",
+      ]],
+      ['Écraser et servir', 'Écrasez pommes de terre et chou avec le beurre, le lait chaud, la moutarde et la muscade. Servez avec les saucisses et leur jus.', 'Gardez un peu de liquide de cuisson pour détendre la purée.', [
+        "Faites chauffer les 100 ml de lait sans le faire bouillir.",
+        "Égouttez pommes de terre et kale et remettez-les dans la marmite chaude.",
+        "Écrasez environ 3 min au presse-purée avec les 40 g de beurre et le lait, en gardant de petits morceaux.",
+        "Incorporez les 20 g de moutarde et les 2 g de muscade, puis détendez avec un peu d'eau de cuisson si besoin.",
+        "Servez avec la saucisse en tronçons de 3 cm, les oignons et le jus de la poêle.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -259,10 +380,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Finlande', 'Lihapullat : sauce brune et betterave marinée.'],
     ],
     steps: [
-      ['Tremper la chapelure', "Mélangez la chapelure et le lait, laissez gonfler 5 min. Râpez l'oignon et faites-le suer 3 min au beurre.", 'La chapelure doit être bien imbibée.'],
-      ['Façonner les boulettes', "Mélangez la viande, la chapelure, l'oignon, l'œuf, sel et poivre. Façonnez 20 boulettes de 2 cm et réservez 10 min au frais.", 'Des mains humides facilitent le façonnage.'],
-      ['Dorer et mijoter', 'Dorez les boulettes au beurre 5 min en les roulant, puis ajoutez la farine, le bouillon et la crème. Laissez mijoter 8 min.', 'Secouez la poêle plutôt que de piquer les boulettes.'],
-      ['Servir', "Servez avec la purée de pommes de terre et la confiture d'airelles.", 'Une pointe de moutarde dans la sauce relève le tout.'],
+      ['Tremper la chapelure', "Mélangez la chapelure et le lait, laissez gonfler 5 min. Râpez l'oignon et faites-le suer 3 min au beurre.", 'La chapelure doit être bien imbibée.', [
+        "Versez les 100 ml de lait sur les 60 g de chapelure dans un grand saladier.",
+        "Laissez gonfler 5 min, jusqu'à ce que le lait soit entièrement absorbé.",
+        "Râpez l'oignon à la grosse grille, en protégeant vos doigts.",
+        "Faites-le suer 3 min à feu doux dans une noix des 40 g de beurre, jusqu'à ce qu'il soit translucide.",
+        "Laissez tiédir avant de l'ajouter à la viande.",
+      ]],
+      ['Façonner les boulettes', "Mélangez la viande, la chapelure, l'oignon, l'œuf, sel et poivre. Façonnez 20 boulettes de 2 cm et réservez 10 min au frais.", 'Des mains humides facilitent le façonnage.', [
+        "Ajoutez à la chapelure les 500 g de viande, l'oignon, l'œuf, sel et poivre.",
+        "Mélangez à la main juste jusqu'à une farce homogène.",
+        "Mouillez vos mains et roulez 20 boulettes d'environ 2 cm, toutes de la même taille.",
+        "Posez-les sur un plateau et gardez 10 min au réfrigérateur pour qu'elles se tiennent.",
+        "Lavez mains, saladier et plan de travail après la viande crue.",
+      ]],
+      ['Dorer et mijoter', 'Dorez les boulettes au beurre 5 min en les roulant, puis ajoutez la farine, le bouillon et la crème. Laissez mijoter 8 min.', 'Secouez la poêle plutôt que de piquer les boulettes.', [
+        "Faites mousser le reste du beurre dans une grande poêle à feu moyen.",
+        "Dorez les boulettes 5 min en secouant la poêle, jusqu'à ce qu'elles soient brunes de tous côtés.",
+        "Saupoudrez les 20 g de farine et remuez doucement pour l'enrober de beurre.",
+        "Versez les 300 ml de bouillon puis les 100 ml de crème en remuant.",
+        "Laissez mijoter 8 min à feu doux : la sauce épaissit et les boulettes ne doivent plus être roses au centre.",
+      ]],
+      ['Servir', "Servez avec la purée de pommes de terre et la confiture d'airelles.", 'Une pointe de moutarde dans la sauce relève le tout.', [
+        "Cuisez les 800 g de pommes de terre, en morceaux de 4 cm, 20 min à la vapeur jusqu'à tendreté.",
+        "Écrasez-les en purée et assaisonnez.",
+        "Goûtez la sauce et ajustez sel et poivre.",
+        "Dressez la purée, les boulettes et la sauce dans des assiettes chaudes.",
+        "Ajoutez à côté les 100 g de confiture d'airelles.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -304,10 +449,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Kartoffelmad', 'Pommes de terre, ciboulette et mayonnaise, sans crevettes.'],
     ],
     steps: [
-      ['Beurrer le pain', 'Coupez 4 tranches épaisses de pain de seigle et beurrez-les généreusement.', 'Le beurre protège le pain de l’humidité.'],
-      ['Cuire les œufs', 'Cuisez les œufs 8 min, refroidissez-les, écalez-les et coupez-les en quartiers.', 'Un œuf trop cuit durcit le jaune.'],
-      ['Préparer les crevettes', 'Mélangez les crevettes avec la mayonnaise, un trait de citron et la ciboulette. Salez peu.', 'Égouttez bien les crevettes.'],
-      ['Dresser', "Répartissez les crevettes sur le pain, ajoutez les œufs, les radis en fines rondelles et l'aneth. Servez frais.", 'Assemblez au dernier moment pour que le pain reste croustillant.'],
+      ['Beurrer le pain', 'Coupez 4 tranches épaisses de pain de seigle et beurrez-les généreusement.', 'Le beurre protège le pain de l’humidité.', [
+        "Posez le pain de seigle sur une planche stable.",
+        "Coupez 4 tranches d'environ 1 cm d'épaisseur au couteau à pain, doigts repliés.",
+        "Sortez les 30 g de beurre un peu à l'avance pour qu'il soit souple.",
+        "Tartinez chaque tranche jusqu'aux bords, environ 2 min pour le tout.",
+        "La couche doit être continue pour isoler le pain de l'humidité.",
+      ]],
+      ['Cuire les œufs', 'Cuisez les œufs 8 min, refroidissez-les, écalez-les et coupez-les en quartiers.', 'Un œuf trop cuit durcit le jaune.', [
+        "Portez une casserole d'eau à ébullition.",
+        "Descendez les 2 œufs à la cuillère pour ne pas les fêler.",
+        "Cuisez 8 min à eau bouillante.",
+        "Plongez-les aussitôt dans l'eau froide quelques minutes.",
+        "Écalez-les et coupez chacun en quartiers : le jaune doit être pris et encore orangé.",
+      ]],
+      ['Préparer les crevettes', 'Mélangez les crevettes avec la mayonnaise, un trait de citron et la ciboulette. Salez peu.', 'Égouttez bien les crevettes.', [
+        "Égouttez les 200 g de crevettes et épongez-les sur du papier absorbant.",
+        "Ciselez les 10 g de ciboulette en tronçons de 3 mm.",
+        "Mélangez crevettes, 60 g de mayonnaise, un trait de citron et la ciboulette.",
+        "Goûtez avant de saler légèrement et poivrez.",
+        "Gardez au réfrigérateur jusqu'au dressage.",
+      ]],
+      ['Dresser', "Répartissez les crevettes sur le pain, ajoutez les œufs, les radis en fines rondelles et l'aneth. Servez frais.", 'Assemblez au dernier moment pour que le pain reste croustillant.', [
+        "Lavez les 4 radis et taillez-les en rondelles de 2 mm.",
+        "Effeuillez les 10 g d'aneth.",
+        "Répartissez les crevettes sur les tartines beurrées.",
+        "Ajoutez les quartiers d'œufs et les rondelles de radis en les chevauchant.",
+        "Terminez par l'aneth, ajoutez le reste du citron en quartiers et servez frais sans attendre.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -349,10 +518,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Scandinavie', 'Bouillon clair, sans crème, avec carottes.'],
     ],
     steps: [
-      ["Suer le poireau", "Émincez le poireau et l'oignon, faites-les suer au beurre 5 min sans colorer.", 'Le poireau doit rester tendre, pas doré.'],
-      ['Cuire les pommes de terre', 'Ajoutez les pommes de terre en dés, le bouillon et le laurier. Laissez frémir 12 min.', 'Coupez les pommes de terre en morceaux réguliers.'],
-      ['Pocher le saumon', 'Coupez le saumon en cubes, ajoutez-le et laissez frémir 5 min hors du gros bouillon.', 'Un bouillon trop fort défait le saumon.'],
-      ['Crémer', "Versez la crème, réchauffez 2 min sans bouillir, ajoutez l'aneth et servez.", 'Le saumon finit de cuire dans la soupe chaude.'],
+      ["Suer le poireau", "Émincez le poireau et l'oignon, faites-les suer au beurre 5 min sans colorer.", 'Le poireau doit rester tendre, pas doré.', [
+        "Fendez le poireau en deux et rincez bien entre les feuilles pour retirer la terre.",
+        "Émincez-le en demi-rondelles de 5 mm et coupez l'oignon en dés de 5 mm.",
+        "Faites fondre les 30 g de beurre dans une marmite à feu doux.",
+        "Ajoutez poireau et oignon, salez un peu et remuez.",
+        "Laissez suer 5 min : ils doivent être tendres et brillants, sans coloration.",
+      ]],
+      ['Cuire les pommes de terre', 'Ajoutez les pommes de terre en dés, le bouillon et le laurier. Laissez frémir 12 min.', 'Coupez les pommes de terre en morceaux réguliers.', [
+        "Épluchez les 600 g de pommes de terre et coupez-les en dés de 2 cm.",
+        "Ajoutez-les dans la marmite avec les 800 ml de bouillon et la feuille de laurier.",
+        "Portez à ébullition à feu moyen, puis baissez pour un léger frémissement.",
+        "Laissez cuire 12 min : les dés doivent être presque fondants sans se défaire.",
+      ]],
+      ['Pocher le saumon', 'Coupez le saumon en cubes, ajoutez-le et laissez frémir 5 min hors du gros bouillon.', 'Un bouillon trop fort défait le saumon.', [
+        "Retirez peau et arêtes des 500 g de saumon, avec une pince si nécessaire.",
+        "Coupez-le en cubes de 3 cm sur une planche réservée au poisson.",
+        "Glissez les cubes dans le bouillon frémissant, jamais à gros bouillons.",
+        "Laissez 5 min sans remuer fort.",
+        "Le saumon est cuit quand il devient rose pâle et opaque et s'effeuille à la fourchette.",
+      ]],
+      ['Crémer', "Versez la crème, réchauffez 2 min sans bouillir, ajoutez l'aneth et servez.", 'Le saumon finit de cuire dans la soupe chaude.', [
+        "Ciselez finement les 15 g d'aneth.",
+        "Versez les 200 ml de crème en filet et remuez doucement la marmite.",
+        "Réchauffez 2 min à feu doux sans laisser bouillir.",
+        "Retirez la feuille de laurier, goûtez et ajustez sel et poivre.",
+        "Ajoutez l'aneth et servez dans des bols chauds.",
+      ]],
     ],
     cuisson: {
       etapes: [
