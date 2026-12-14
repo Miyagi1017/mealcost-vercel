@@ -2,6 +2,7 @@
 // Les données et les prix estimés viennent de l'API MealCost (/api/catalogue).
 import credits from '../data/image-credits.json';
 import { DIETS, formatEuro, formatNumber, formatTime } from './format.js';
+import { cookingSteps } from './minuteurs.js';
 
 const params = new URLSearchParams(window.location.search);
 const slug = params.get('recette') || '';
@@ -33,6 +34,104 @@ const dietBadge = (key) => {
   const diet = DIETS[key];
   if (!diet) return '';
   return `<span class="inline-flex items-center rounded-full border px-gutter-sm py-gutter-xs font-label text-label-sm ${dietTone[diet.tone] ?? dietTone.green}">${diet.label}</span>`;
+};
+
+const formatCountdown = (seconds) =>
+  `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
+
+// Le son doit être préparé pendant un clic, sinon le navigateur le bloque à la fin du minuteur.
+let audio;
+const unlockAudio = () => {
+  try {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return;
+    audio ??= new AudioCtx();
+    audio.resume();
+  } catch {
+    audio = undefined;
+  }
+};
+
+const beep = () => {
+  window.navigator.vibrate?.([200, 100, 200]);
+  if (!audio) return;
+  [0, 0.35, 0.7].forEach((delay) => {
+    const start = audio.currentTime + delay;
+    const oscillator = audio.createOscillator();
+    const gain = audio.createGain();
+    oscillator.frequency.value = 880;
+    gain.gain.setValueAtTime(0.1, start);
+    gain.gain.exponentialRampToValueAtTime(0.001, start + 0.25);
+    oscillator.connect(gain).connect(audio.destination);
+    oscillator.start(start);
+    oscillator.stop(start + 0.25);
+  });
+};
+
+const stepTimer = ({ label, heat, seconds }) => `
+  <div data-timer data-seconds="${seconds}" data-label="${escapeHtml(label)}" class="mt-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-sm">
+    <div class="min-w-0">
+      <p class="font-title text-title-sm text-light-on-surface">${escapeHtml(label)}</p>
+      <p class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml(heat)}</p>
+    </div>
+    <div class="flex flex-wrap items-center gap-gutter-xs">
+      <span data-time role="timer" class="font-mono text-mono-md tabular-nums text-light-on-surface">${formatCountdown(seconds)}</span>
+      <button type="button" data-toggle class="rounded bg-light-primary-container px-gutter-sm py-gutter-xs font-label text-label-sm text-white hover:bg-light-primary transition-colors"><span data-action>Démarrer</span><span class="sr-only"> : ${escapeHtml(label)}</span></button>
+      <button type="button" data-reset class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface hover:bg-mint-soft transition-colors">Réinitialiser<span class="sr-only"> : ${escapeHtml(label)}</span></button>
+    </div>
+  </div>`;
+
+// Le temps restant vient de l'heure réelle : il reste juste même si l'onglet est en veille.
+const setupTimers = (announce) => {
+  root.querySelectorAll('[data-timer]').forEach((timer) => {
+    const duration = Number(timer.dataset.seconds);
+    const { label } = timer.dataset;
+    const time = timer.querySelector('[data-time]');
+    const action = timer.querySelector('[data-action]');
+    let remainingMs = duration * 1000;
+    let endsAt = 0;
+    let interval = null;
+
+    const show = () => {
+      time.textContent = formatCountdown(Math.ceil(remainingMs / 1000));
+    };
+    const stop = () => {
+      window.clearInterval(interval);
+      interval = null;
+      action.textContent = 'Démarrer';
+    };
+    const tick = () => {
+      remainingMs = Math.max(0, endsAt - Date.now());
+      show();
+      if (remainingMs > 0) return false;
+      stop();
+      beep();
+      announce(`Minuteur terminé : ${label}.`);
+      return true;
+    };
+
+    timer.querySelector('[data-toggle]').addEventListener('click', () => {
+      if (interval) {
+        if (tick()) return;
+        stop();
+        announce(`Minuteur en pause : ${label}, ${time.textContent} restantes.`);
+        return;
+      }
+      unlockAudio();
+      if (remainingMs <= 0) remainingMs = duration * 1000;
+      endsAt = Date.now() + remainingMs;
+      interval = window.setInterval(tick, 250);
+      action.textContent = 'Pause';
+      show();
+      announce(`Minuteur démarré : ${label}, ${time.textContent}.`);
+    });
+    timer.querySelector('[data-reset]').addEventListener('click', () => {
+      stop();
+      remainingMs = duration * 1000;
+      show();
+      announce(`Minuteur réinitialisé : ${label}.`);
+    });
+  });
 };
 
 const priceInfo = (recipe, storeMode, ratio, stores) => {
@@ -157,6 +256,8 @@ const init = async () => {
       </p>`
     : '';
 
+  const timedSteps = cookingSteps(recipe);
+
   root.innerHTML = `
     <div class="max-w-7xl w-full mx-auto px-gutter-lg lg:px-page-margin py-gutter-lg lg:py-gutter-xl flex flex-col gap-gutter-lg lg:gap-gutter-xl">
       <nav class="flex flex-wrap items-center gap-2 font-body text-body-sm text-light-on-surface-variant" aria-label="Fil d'Ariane">
@@ -235,11 +336,17 @@ const init = async () => {
             </div>
             ${recipe.steps
               .map(
-                ([stepTitle, text, tip], stepIndex) => `
+                ([stepTitle, text, tip, substeps], stepIndex) => `
               <article class="relative rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg pl-14">
                 <span class="absolute left-4 top-4 inline-flex h-7 w-7 items-center justify-center rounded-full bg-light-primary-container font-mono text-mono-sm text-white">${stepIndex + 1}</span>
                 <h3 class="font-title text-title-lg text-light-on-surface">${escapeHtml(stepTitle)}</h3>
                 <p class="mt-1 font-body text-body-md text-light-on-surface-variant">${escapeHtml(text)}</p>
+                ${
+                  Array.isArray(substeps) && substeps.length
+                    ? `<ol class="mt-gutter-sm list-decimal pl-5 font-body text-body-md text-light-on-surface-variant">${substeps.map((substep) => `<li>${escapeHtml(substep)}</li>`).join('')}</ol>`
+                    : ''
+                }
+                ${timedSteps[stepIndex].elements.map(stepTimer).join('')}
                 ${
                   tip
                     ? `<div class="mt-gutter-sm flex items-start gap-2 rounded bg-mint-soft px-gutter-sm py-gutter-xs">
@@ -252,6 +359,7 @@ const init = async () => {
             `,
               )
               .join('')}
+            <p id="timer-status" class="sr-only" aria-live="polite"></p>
           </section>
 
           <section aria-labelledby="variants-title" class="flex flex-col gap-gutter-sm">
@@ -508,6 +616,11 @@ const init = async () => {
   });
 
   render();
+
+  const timerStatus = document.getElementById('timer-status');
+  setupTimers((message) => {
+    timerStatus.textContent = message;
+  });
 
   const jsonLd = {
     '@context': 'https://schema.org',
