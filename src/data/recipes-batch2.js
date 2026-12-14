@@ -2841,10 +2841,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Rendang ayam', 'Poulet, cuisson plus courte.'],
     ],
     steps: [
-      ['Pâte d’épices', 'Mixez citronnelle, galanga, gingembre, ail, échalotes, piments et curcuma.', 'La pâte doit être fine.'],
-      ['Saisir', 'Faites revenir la pâte 5 min, ajoutez le bœuf et faites dorer 5 min.', 'La pâte doit embaumer.'],
-      ['Mijoter', 'Versez le lait de coco et les feuilles de combava, laissez réduire 2 h 30 à feu doux sans couvrir.', 'Remuez régulièrement pour éviter d’attacher.'],
-      ['Servir', 'Servez avec le riz quand la sauce est presque sèche.', 'La viande doit être foncée et brillante.'],
+      ['Pâte d’épices', 'Mixez citronnelle, galanga, gingembre, ail, échalotes, piments et curcuma.', 'La pâte doit être fine.', [
+        "Retirez les feuilles dures des 2 tiges de citronnelle et émincez le cœur tendre.",
+        "Pelez les 30 g de galanga, les 30 g de gingembre, les 6 gousses d'ail et les 6 échalotes, puis coupez-les en morceaux de 1 cm.",
+        "Équeutez les 6 piments avec des gants.",
+        "Mixez le tout avec les 5 g de curcuma environ 3 min, en raclant les bords.",
+        "La pâte est fine et homogène ; ajoutez un peu de lait de coco si le mixeur bloque.",
+      ]],
+      ['Saisir', 'Faites revenir la pâte 5 min, ajoutez le bœuf et faites dorer 5 min.', 'La pâte doit embaumer.', [
+        "Coupez les 1200 g de bœuf en cubes de 4 cm et épongez-les.",
+        "Chauffez un peu d'huile dans une large cocotte à feu moyen.",
+        "Faites revenir la pâte 5 min en remuant, jusqu'à ce qu'elle embaume et fonce.",
+        "Montez à feu vif et ajoutez le bœuf.",
+        "Dorez 5 min en enrobant chaque cube.",
+      ]],
+      ['Mijoter', 'Versez le lait de coco et les feuilles de combava, laissez réduire 2 h 30 à feu doux sans couvrir.', 'Remuez régulièrement pour éviter d’attacher.', [
+        "Versez les 800 ml de lait de coco et ajoutez les 4 feuilles de combava froissées.",
+        "Portez à frémissement, puis baissez à feu doux.",
+        "Laissez 2 h 30 (150 min) sans couvrir, en remuant toutes les 15 min.",
+        "Sur la fin, remuez presque sans arrêt car la sauce attache.",
+        "Elle est prête quand l'huile se sépare et que la sauce devient brune et épaisse.",
+      ]],
+      ['Servir', 'Servez avec le riz quand la sauce est presque sèche.', 'La viande doit être foncée et brillante.', [
+        "Rincez les 400 g de riz.",
+        "Cuisez-le couvert, 12 min à feu doux, avec l'eau indiquée sur le paquet.",
+        "Retirez les feuilles de combava du rendang et salez au goût.",
+        "La viande est foncée, brillante et la sauce presque sèche.",
+        "Servez avec le riz aéré à la fourchette.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2888,10 +2912,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Hainan', 'Plus de gingembre et une sauce plus relevée.'],
     ],
     steps: [
-      ['Pocher le poulet', "Plongez le poulet dans l'eau frémissante avec gingembre et cébette 40 min.", 'Le poulet doit être juste cuit.'],
-      ['Riz', 'Faites revenir ail et gingembre, ajoutez le riz et le bouillon de poulet, cuisez 15 min.', 'Le riz doit absorber tout le bouillon.'],
-      ['Sauce', 'Mixez gingembre, ail, huile de sésame, soja et citron vert.', 'La sauce doit être fraîche et parfumée.'],
-      ['Dresser', 'Servez poulet tranché, riz, sauce et concombre.', 'Refroidissez le poulet dans l’eau glacée avant de le trancher.'],
+      ['Pocher le poulet', "Plongez le poulet dans l'eau frémissante avec gingembre et cébette 40 min.", 'Le poulet doit être juste cuit.', [
+        "Retirez les abats du poulet de 1400 g, sans le rincer sous le robinet (l'eau projette les bactéries).",
+        "Tranchez une partie des 60 g de gingembre et coupez les 3 cébettes en deux.",
+        "Portez une grande marmite d'eau salée à frémissement avec gingembre et cébette.",
+        "Plongez le poulet entièrement, poitrine vers le bas, et laissez frémir 40 min à feu doux.",
+        "Vérifiez la cuisse : 74 °C et jus clair ; sinon prolongez. Gardez le bouillon.",
+      ]],
+      ['Riz', 'Faites revenir ail et gingembre, ajoutez le riz et le bouillon de poulet, cuisez 15 min.', 'Le riz doit absorber tout le bouillon.', [
+        "Rincez les 400 g de riz et égouttez-le.",
+        "Hachez une partie de l'ail et du gingembre et faites-les revenir dans un peu d'huile, 1 à 2 min à feu moyen.",
+        "Ajoutez le riz et remuez pour l'enrober.",
+        "Versez le bouillon du poulet à la hauteur indiquée sur le paquet.",
+        "Couvrez et cuisez 15 min à feu doux, jusqu'à absorption.",
+      ]],
+      ['Sauce', 'Mixez gingembre, ail, huile de sésame, soja et citron vert.', 'La sauce doit être fraîche et parfumée.', [
+        "Pelez le reste du gingembre et de l'ail.",
+        "Pressez les 2 citrons verts et équeutez les 2 piments.",
+        "Mixez gingembre, ail, piments au goût, les 20 ml d'huile de sésame, les 40 ml de soja et le jus, environ 2 min.",
+        "Goûtez et ajustez avec un peu de bouillon.",
+        "Versez dans des coupelles.",
+      ]],
+      ['Dresser', 'Servez poulet tranché, riz, sauce et concombre.', 'Refroidissez le poulet dans l’eau glacée avant de le trancher.', [
+        "Sortez le poulet cuit et plongez-le quelques minutes dans de l'eau glacée, puis égouttez.",
+        "Coupez le concombre en rondelles de 5 mm et ciselez les 20 g de coriandre.",
+        "Découpez le poulet en tranches de 1 cm sur une planche propre, différente de celle du cru.",
+        "Répartissez riz, poulet et concombre.",
+        "Parsemez de coriandre et servez aussitôt avec la sauce.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2936,10 +2984,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Delta', 'Plus de poisson et un bouillon plus clair.'],
     ],
     steps: [
-      ['Bouillon', "Faites revenir citronnelle, gingembre, ail et oignons 5 min, ajoutez curcuma et 1,5 l d'eau.", 'Écrasez la citronnelle pour libérer ses arômes.'],
-      ['Poisson', "Ajoutez le poisson et laissez frémir 15 min, retirez les arêtes et émiettez.", 'Filtrez le bouillon si nécessaire.'],
-      ['Épaissir', 'Délayez la farine de riz, versez dans la soupe et cuisez 5 min.', 'La soupe doit napper la cuillère.'],
-      ['Servir', 'Servez sur les nouilles avec œuf, coriandre et citron vert.', 'Ajoutez la sauce de poisson à table.'],
+      ['Bouillon', "Faites revenir citronnelle, gingembre, ail et oignons 5 min, ajoutez curcuma et 1,5 l d'eau.", 'Écrasez la citronnelle pour libérer ses arômes.', [
+        "Écrasez les 2 tiges de citronnelle avec le plat du couteau, puis émincez le cœur tendre.",
+        "Hachez les 30 g de gingembre, les 4 gousses d'ail et les 2 oignons en dés de 5 mm.",
+        "Faites revenir le tout à feu moyen dans un filet d'huile, 5 min en remuant.",
+        "Ajoutez les 5 g de curcuma et remuez 30 secondes.",
+        "Versez 1,5 l d'eau et portez à ébullition.",
+      ]],
+      ['Poisson', "Ajoutez le poisson et laissez frémir 15 min, retirez les arêtes et émiettez.", 'Filtrez le bouillon si nécessaire.', [
+        "Videz et rincez les 500 g de poisson (ou utilisez des filets).",
+        "Glissez-le dans le bouillon et laissez frémir 15 min.",
+        "La chair est opaque et se détache à la fourchette.",
+        "Sortez-le, retirez peau et toutes les arêtes, puis émiettez-le.",
+        "Filtrez le bouillon et remettez la chair dedans.",
+      ]],
+      ['Épaissir', 'Délayez la farine de riz, versez dans la soupe et cuisez 5 min.', 'La soupe doit napper la cuillère.', [
+        "Délayez les 40 g de farine de riz dans un bol avec de l'eau froide, sans grumeaux.",
+        "Versez en filet dans la soupe frémissante en fouettant.",
+        "Ajoutez les 30 ml de sauce de poisson ou gardez-en une partie pour la table.",
+        "Laissez 5 min à feu doux en remuant.",
+        "La soupe nappe légèrement la cuillère.",
+      ]],
+      ['Servir', 'Servez sur les nouilles avec œuf, coriandre et citron vert.', 'Ajoutez la sauce de poisson à table.', [
+        "Faites durcir les 2 œufs 9 à 10 min, refroidissez-les et coupez-les en quartiers.",
+        "Cuisez les 400 g de nouilles 4 min à l'eau bouillante, puis égouttez.",
+        "Ciselez les 20 g de coriandre et coupez les 2 citrons verts en quartiers.",
+        "Mettez les nouilles dans des bols et versez la soupe brûlante.",
+        "Ajoutez œuf, coriandre et citron vert.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2982,10 +3054,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Siem Reap', 'Poulet à la place du poisson.'],
     ],
     steps: [
-      ['Pâte', 'Mélangez la pâte de kroeung avec le lait de coco, les œufs, le sucre et la sauce de poisson.', 'Fouettez jusqu’à obtenir un appareil lisse.'],
-      ['Poisson', 'Ajoutez le poisson en cubes et mélangez délicatement.', 'Ne cassez pas les cubes.'],
-      ['Cuire', 'Répartissez dans des feuilles de bananier et cuisez 20 min à la vapeur.', 'Les feuilles doivent être bien refermées.'],
-      ['Servir', 'Servez avec le riz et un trait de citron vert.', 'Ajoutez un peu de piment pour les amateurs.'],
+      ['Pâte', 'Mélangez la pâte de kroeung avec le lait de coco, les œufs, le sucre et la sauce de poisson.', 'Fouettez jusqu’à obtenir un appareil lisse.', [
+        "Versez les 60 g de pâte de kroeung dans un saladier.",
+        "Délayez-la peu à peu avec les 400 ml de lait de coco.",
+        "Ajoutez les 2 œufs, les 20 g de sucre de palme râpé et les 20 ml de sauce de poisson.",
+        "Fouettez environ 3 min.",
+        "L'appareil est lisse, sans grumeaux de sucre.",
+      ]],
+      ['Poisson', 'Ajoutez le poisson en cubes et mélangez délicatement.', 'Ne cassez pas les cubes.', [
+        "Retirez les arêtes des 600 g de poisson blanc avec une pince.",
+        "Coupez-le en cubes de 3 cm.",
+        "Glissez-les dans l'appareil.",
+        "Mélangez 3 min à la spatule, de bas en haut, sans casser les cubes.",
+        "Lavez planche, couteau et mains après le poisson cru.",
+      ]],
+      ['Cuire', 'Répartissez dans des feuilles de bananier et cuisez 20 min à la vapeur.', 'Les feuilles doivent être bien refermées.', [
+        "Passez les 4 feuilles de bananier quelques secondes au-dessus d'une flamme ou dans l'eau chaude pour les assouplir.",
+        "Façonnez des coupelles et fixez les coins avec des piques en bois.",
+        "Remplissez aux trois quarts.",
+        "Posez-les dans le panier vapeur, eau frémissante en dessous.",
+        "Cuisez 20 min à couvert : l'appareil est pris et le poisson opaque.",
+      ]],
+      ['Servir', 'Servez avec le riz et un trait de citron vert.', 'Ajoutez un peu de piment pour les amateurs.', [
+        "Rincez les 300 g de riz et cuisez-le couvert, 12 min à feu doux, avec l'eau du paquet.",
+        "Épépinez le piment et taillez-le en fines lanières.",
+        "Coupez le citron vert en quartiers.",
+        "Sortez les coupelles avec précaution, la vapeur brûle.",
+        "Servez avec le riz, le citron et le piment.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -3028,10 +3124,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Tibet', 'Bœuf et bouillon clair.'],
     ],
     steps: [
-      ['Pâte', "Mélangez farine et 200 ml d'eau, pétrissez 5 min et laissez reposer 20 min.", 'La pâte doit être lisse et souple.'],
-      ['Farce', 'Mélangez poulet, oignons, ail, gingembre, coriandre et cumin.', 'Hachez finement les aromates.'],
-      ['Façonner', 'Étalez fin, découpez des disques, garnissez et plissez.', 'Ne surchargez pas la farce.'],
-      ['Cuire', 'Cuisez à la vapeur 12 min et servez avec la sauce tomate piment.', 'Huilez la marguerite du panier vapeur.'],
+      ['Pâte', "Mélangez farine et 200 ml d'eau, pétrissez 5 min et laissez reposer 20 min.", 'La pâte doit être lisse et souple.', [
+        "Mettez les 400 g de farine et une pincée de sel dans un saladier.",
+        "Versez 200 ml d'eau peu à peu en mélangeant.",
+        "Pétrissez 5 min, jusqu'à une pâte lisse et élastique.",
+        "Couvrez d'un linge humide.",
+        "Laissez reposer 20 min.",
+      ]],
+      ['Farce', 'Mélangez poulet, oignons, ail, gingembre, coriandre et cumin.', 'Hachez finement les aromates.', [
+        "Hachez très finement les 2 oignons, les 3 gousses d'ail, les 20 g de gingembre et les 20 g de coriandre.",
+        "Mettez les 400 g de poulet haché dans un saladier.",
+        "Ajoutez les aromates, les 4 g de cumin, du sel et un peu d'huile de sésame.",
+        "Mélangez à la main 5 min.",
+        "Gardez au frais et lavez-vous les mains.",
+      ]],
+      ['Façonner', 'Étalez fin, découpez des disques, garnissez et plissez.', 'Ne surchargez pas la farce.', [
+        "Divisez la pâte en boules d'environ 15 g.",
+        "Étalez chacune en disque de 8 cm, bords plus fins que le centre.",
+        "Posez une petite cuillère de farce au milieu.",
+        "Plissez les bords en rassemblant vers le haut et pincez pour fermer.",
+        "Couvrez les momos terminés ; comptez environ 20 min.",
+      ]],
+      ['Cuire', 'Cuisez à la vapeur 12 min et servez avec la sauce tomate piment.', 'Huilez la marguerite du panier vapeur.', [
+        "Coupez les 400 g de tomates en dés et les 2 piments, puis cuisez-les 8 min à feu doux.",
+        "Mixez avec le reste d'huile de sésame et salez.",
+        "Huilez le panier vapeur et posez les momos sans qu'ils se touchent.",
+        "Cuisez 12 min à couvert, sur eau bouillante.",
+        "La pâte devient translucide et le poulet est cuit à cœur, sans rose.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -3077,10 +3197,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Lucknow', 'Poulet et safran, cuisson plus douce.'],
     ],
     steps: [
-      ['Mariner', 'Mélangez agneau, yaourt, ail, gingembre, épices et la moitié des herbes. Repos 1 h.', 'Le yaourt attendrit la viande.'],
-      ['Riz', 'Faites tremper le riz 30 min, puis cuisez-le 5 min dans l’eau bouillante salée avec la cardamome et les clous de girofle.', 'Le riz doit être à moitié cuit.'],
-      ['Cuire la viande', 'Faites dorer les oignons au ghee, ajoutez la viande marinée et 200 ml d’eau, mijotez 30 min.', 'Gardez les oignons frits pour le dressage.'],
-      ['Dum', 'Alternez riz et viande, ajoutez safran, herbes et ghee. Couvrez et cuisez 20 min à feu très doux.', 'Scellez le couvercle avec de la pâte si possible.'],
+      ['Mariner', 'Mélangez agneau, yaourt, ail, gingembre, épices et la moitié des herbes. Repos 1 h.', 'Le yaourt attendrit la viande.', [
+        "Coupez les 1000 g d'agneau en cubes de 4 cm.",
+        "Hachez les 6 gousses d'ail et les 30 g de gingembre en pâte, et ciselez les 30 g de menthe et les 30 g de coriandre.",
+        "Mélangez la viande avec les 300 g de yaourt, l'ail, le gingembre et la cannelle, avec une partie de la cardamome et du girofle.",
+        "Ajoutez la moitié des herbes et du sel.",
+        "Couvrez et laissez 1 h (60 min) au réfrigérateur.",
+      ]],
+      ['Riz', 'Faites tremper le riz 30 min, puis cuisez-le 5 min dans l’eau bouillante salée avec la cardamome et les clous de girofle.', 'Le riz doit être à moitié cuit.', [
+        "Rincez les 500 g de riz, puis faites-le tremper 30 min dans l'eau froide.",
+        "Faites infuser les 0,5 g de safran dans 2 cuillères d'eau chaude.",
+        "Portez une grande casserole d'eau salée à ébullition avec le reste de cardamome et de girofle.",
+        "Versez le riz égoutté et cuisez 5 min.",
+        "Égouttez : le grain est encore ferme au centre.",
+      ]],
+      ['Cuire la viande', 'Faites dorer les oignons au ghee, ajoutez la viande marinée et 200 ml d’eau, mijotez 30 min.', 'Gardez les oignons frits pour le dressage.', [
+        "Émincez les 3 oignons en lamelles de 2 mm.",
+        "Dorez-les dans une partie des 80 g de ghee à feu moyen jusqu'à un brun doré, puis réservez-en pour le dressage.",
+        "Ajoutez la viande marinée dans la cocotte et 200 ml d'eau.",
+        "Portez à frémissement et couvrez.",
+        "Mijotez 30 min à feu doux en remuant de temps en temps.",
+      ]],
+      ['Dum', 'Alternez riz et viande, ajoutez safran, herbes et ghee. Couvrez et cuisez 20 min à feu très doux.', 'Scellez le couvercle avec de la pâte si possible.', [
+        "Gardez la viande et sa sauce au fond d'une cocotte à fond épais.",
+        "Couvrez d'une couche de riz, puis des oignons et des herbes, et terminez par le riz.",
+        "Arrosez de safran et du reste de ghee.",
+        "Fermez hermétiquement (cordon de pâte ou feuille d'aluminium sous le couvercle).",
+        "Cuisez 20 min à feu très doux ; ouvrez loin de vous et servez en remontant le fond.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -3124,10 +3268,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Hérat', 'Poulet et plus de raisins secs.'],
     ],
     steps: [
-      ["Cuire l'agneau", "Faites dorer l'agneau avec l'oignon, couvrez d'eau et mijotez 1 h.", 'Gardez le bouillon pour cuire le riz.'],
-      ['Carottes', 'Faites revenir les carottes en julienne avec le sucre et les raisins 5 min.', 'Les carottes doivent rester croquantes.'],
-      ['Riz', 'Cuisez le riz 5 min dans l’eau salée, égouttez.', 'Le riz doit être à moitié cuit.'],
-      ['Dressage', 'Alternez riz, agneau, carottes et amandes. Couvrez et cuisez 20 min à feu doux.', 'Ajoutez les amandes grillées au dernier moment.'],
+      ["Cuire l'agneau", "Faites dorer l'agneau avec l'oignon, couvrez d'eau et mijotez 1 h.", 'Gardez le bouillon pour cuire le riz.', [
+        "Coupez les 1000 g d'agneau en gros morceaux et émincez les 2 oignons.",
+        "Chauffez une partie des 80 ml d'huile à feu moyen-vif et dorez l'agneau avec les oignons.",
+        "Ajoutez les 5 g de cumin, les 4 g de cardamome et du sel.",
+        "Couvrez d'eau et portez à frémissement.",
+        "Mijotez 1 h (60 min) à feu doux, jusqu'à tendreté, et gardez le bouillon.",
+      ]],
+      ['Carottes', 'Faites revenir les carottes en julienne avec le sucre et les raisins 5 min.', 'Les carottes doivent rester croquantes.', [
+        "Taillez les 400 g de carottes en bâtonnets fins de 3 mm sur 4 cm.",
+        "Chauffez un peu d'huile à feu moyen.",
+        "Ajoutez les carottes et les 20 g de sucre.",
+        "Ajoutez les 100 g de raisins secs.",
+        "Faites revenir 5 min : les carottes brillent et restent croquantes, les raisins gonflent.",
+      ]],
+      ['Riz', 'Cuisez le riz 5 min dans l’eau salée, égouttez.', 'Le riz doit être à moitié cuit.', [
+        "Rincez les 500 g de riz jusqu'à ce que l'eau soit claire.",
+        "Portez une grande casserole d'eau salée à ébullition.",
+        "Versez le riz et cuisez 5 min.",
+        "Égouttez : le grain est encore ferme au centre.",
+        "Arrosez-le de quelques louches de bouillon d'agneau.",
+      ]],
+      ['Dressage', 'Alternez riz, agneau, carottes et amandes. Couvrez et cuisez 20 min à feu doux.', 'Ajoutez les amandes grillées au dernier moment.', [
+        "Faites griller les 80 g d'amandes à sec, 2 à 3 min à feu moyen, puis réservez.",
+        "Placez l'agneau au fond d'une cocotte, couvrez de riz, puis de carottes et raisins.",
+        "Arrosez du reste d'huile et d'un peu de bouillon.",
+        "Couvrez avec un linge sous le couvercle, bords rabattus loin de la flamme.",
+        "Cuisez 20 min à feu doux, parsemez d'amandes et servez avec les 200 g de yaourt.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -3170,10 +3338,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Iméréthie', 'Disque plat, fromage uniquement.'],
     ],
     steps: [
-      ['Pâte', 'Délayez la levure dans le lait tiède avec le sucre, ajoutez farine, sel et huile. Pétrissez 8 min et laissez lever 1 h.', 'Le lait ne doit pas dépasser 35 °C.'],
-      ['Farce', 'Mélangez les fromages râpés.', 'Ajoutez un peu de fromage frais pour la texture.'],
-      ['Façonner', 'Étalez la pâte en ovale, garnissez de fromage et roulez les bords en bateau.', 'Pincez les extrémités en pointe.'],
-      ['Cuire', 'Cuisez 15 min à 240 °C, cassez un œuf au centre et remettez 3 min. Ajoutez le beurre.', 'Le jaune doit rester coulant.'],
+      ['Pâte', 'Délayez la levure dans le lait tiède avec le sucre, ajoutez farine, sel et huile. Pétrissez 8 min et laissez lever 1 h.', 'Le lait ne doit pas dépasser 35 °C.', [
+        "Tiédissez les 250 ml de lait sans dépasser 35 °C, puis délayez les 10 g de levure avec les 10 g de sucre.",
+        "Mettez les 500 g de farine et les 8 g de sel dans un saladier, sel éloigné de la levure.",
+        "Versez le lait et les 20 ml d'huile, et mélangez.",
+        "Pétrissez 8 min jusqu'à une pâte souple et élastique, en ajoutant un peu d'eau tiède si elle est sèche.",
+        "Couvrez et laissez lever 1 h (60 min) au tiède : elle double de volume.",
+      ]],
+      ['Farce', 'Mélangez les fromages râpés.', 'Ajoutez un peu de fromage frais pour la texture.', [
+        "Râpez les 400 g d'imeruli à la grosse grille.",
+        "Émiettez les 150 g de feta.",
+        "Mélangez-les à la main 3 min.",
+        "Ajoutez un peu d'eau ou de fromage frais si le mélange est sec.",
+        "Ne salez pas.",
+      ]],
+      ['Façonner', 'Étalez la pâte en ovale, garnissez de fromage et roulez les bords en bateau.', 'Pincez les extrémités en pointe.', [
+        "Préchauffez le four à 240 °C avec la plaque dedans.",
+        "Divisez la pâte en 4 et étalez chaque part en ovale sur du papier cuisson.",
+        "Répartissez le fromage en laissant 2 cm de bord.",
+        "Roulez les longs côtés vers le centre.",
+        "Pincez et tordez les deux pointes pour former un bateau ; comptez 10 min.",
+      ]],
+      ['Cuire', 'Cuisez 15 min à 240 °C, cassez un œuf au centre et remettez 3 min. Ajoutez le beurre.', 'Le jaune doit rester coulant.', [
+        "Glissez les bateaux sur la plaque chaude avec des gants.",
+        "Cuisez 15 min à 240 °C, jusqu'à une croûte dorée et un fromage bouillonnant.",
+        "Sortez, creusez un puits et cassez un œuf au centre de chacun.",
+        "Remettez 3 min : blanc pris, jaune coulant (cuisez plus longtemps pour des personnes fragiles).",
+        "Ajoutez une noix des 50 g de beurre et servez aussitôt.",
+      ]],
     ],
     cuisson: {
       etapes: [
