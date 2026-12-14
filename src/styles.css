@@ -3,6 +3,11 @@
 @tailwind utilities;
 
 @layer base {
+  /* Les classes flex ne doivent pas réafficher un élément masqué. */
+  [hidden] {
+    display: none !important;
+  }
+
   html {
     scroll-behavior: smooth;
   }

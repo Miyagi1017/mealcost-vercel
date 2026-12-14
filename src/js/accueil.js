@@ -8,6 +8,10 @@ const byId = (id) => document.getElementById(id);
 const CARD_ON = 'dish-card h-full bg-light-surface-container-lowest border-2 border-savings-green rounded-md overflow-hidden flex flex-col justify-between cursor-pointer transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
 const CARD_OFF = 'dish-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green cursor-pointer transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
 
+const LABEL_ON = 'Fermer la recette';
+const LABEL_OFF = 'Voir la recette et le coût';
+const panel = byId('selected-dish-panel');
+
 const DISHES = RECIPES.map((recipe) => {
   const [vessel, steps, note] = recipe.cuisson.dressage;
   return {
@@ -43,9 +47,9 @@ const SORTS = {
 
 const cardHtml = (recipe, order) => {
   const idx = RECIPES.indexOf(recipe);
-  const active = idx === activeDishIdx;
+  const active = panelOpen && idx === activeDishIdx;
   return `
-    <div role="button" tabindex="0" data-dish="${idx}" aria-pressed="${active}" class="${active ? CARD_ON : CARD_OFF}">
+    <div role="button" tabindex="0" data-dish="${idx}" aria-expanded="${active}" aria-controls="selected-dish-panel" class="${active ? CARD_ON : CARD_OFF}">
       <div class="relative h-44 overflow-hidden bg-sidebar-bg">
         <img src="${recipe.image}" alt="" loading="lazy" class="dish-photo-motion w-full h-full object-cover" style="animation-delay: ${(order % 3) * -3.5}s;">
         <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm">${recipe.country} · ${formatTime(recipe.totalMin)}</span>
@@ -56,18 +60,45 @@ const cardHtml = (recipe, order) => {
           <h3 class="font-title text-title-lg text-light-on-surface">${recipe.name}</h3>
           <p class="font-body text-body-sm text-light-on-surface-variant">${recipe.description}</p>
         </div>
-        <div class="pt-gutter-sm border-t border-light-outline-variant flex items-baseline justify-between">
-          <div>
-            <span class="font-body text-body-sm text-light-on-surface-variant block">Coût total</span>
-            <span class="font-mono text-mono-md text-light-on-surface tabular-nums">${formatEuro(recipe.totalCost)}</span>
-          </div>
-          <div class="text-right">
-            <span class="font-body text-body-sm text-light-on-surface-variant block">Par portion</span>
-            <span class="font-headline text-headline-md text-savings-green tabular-nums">${formatEuro(recipe.costPerServing)}</span>
-          </div>
-        </div>
+        <span class="inline-flex items-center gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant font-label text-label-sm text-light-primary">
+          <span data-card-label>${active ? LABEL_ON : LABEL_OFF}</span>
+          <span class="material-symbols-outlined text-title-sm" aria-hidden="true">expand_more</span>
+        </span>
       </div>
     </div>`;
+};
+
+// La fiche s'insère dans la grille, sous la rangée de la carte choisie.
+const placePanel = () => {
+  const grid = byId('dish-grid');
+  const cards = [...grid.querySelectorAll('[data-dish]')];
+  const position = cards.findIndex((card) => Number(card.dataset.dish) === activeDishIdx);
+  if (!panelOpen || position < 0) {
+    panel.remove();
+    return;
+  }
+  const columns = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+  const last = Math.min(cards.length, (Math.floor(position / columns) + 1) * columns) - 1;
+  if (cards[last].nextElementSibling !== panel) cards[last].after(panel);
+};
+
+const markCards = () => {
+  document.querySelectorAll('[data-dish]').forEach((card) => {
+    const active = panelOpen && Number(card.dataset.dish) === activeDishIdx;
+    card.className = active ? CARD_ON : CARD_OFF;
+    card.setAttribute('aria-expanded', String(active));
+    card.querySelector('[data-card-label]').textContent = active ? LABEL_ON : LABEL_OFF;
+  });
+};
+
+const closeDish = () => {
+  panelOpen = false;
+  placePanel();
+  markCards();
+  history.replaceState(null, '', window.location.pathname);
+  const card = document.querySelector(`[data-dish="${activeDishIdx}"]`);
+  card?.focus({ preventScroll: true });
+  card?.scrollIntoView({ block: 'nearest' });
 };
 
 const renderCards = () => {
@@ -78,7 +109,13 @@ const renderCards = () => {
       (!country || recipe.countryCode === country) &&
       plain([recipe.name, recipe.country, recipe.region, recipe.description, ...recipe.ingredients.map((i) => i.name)].join(' ')).includes(query),
   ).sort(SORTS[byId('sort-filter').value]);
+  panel.remove();
   byId('dish-grid').innerHTML = found.map(cardHtml).join('');
+  placePanel();
+  if (panel.isConnected) {
+    renderTimerBar();
+    renderSteps();
+  }
   byId('empty-state').hidden = found.length > 0;
   byId('result-count').textContent = `${found.length} recette${found.length > 1 ? 's' : ''}`;
 };
@@ -90,6 +127,7 @@ const renderBasketButton = () => {
 
 const initCatalogue = () => {
   const params = new URLSearchParams(window.location.search);
+  const requested = DISHES.findIndex((dish) => dish.slug === params.get('recette'));
   const countries = [...new Map(RECIPES.map((recipe) => [recipe.countryCode, recipe.country]))].sort((a, b) =>
     a[1].localeCompare(b[1], 'fr'),
   );
@@ -97,7 +135,7 @@ const initCatalogue = () => {
     'beforeend',
     countries.map(([code, name]) => `<option value="${code}">${name}</option>`).join(''),
   );
-  if (countries.some(([code]) => code === params.get('pays'))) byId('country-filter').value = params.get('pays');
+  if (requested < 0 && countries.some(([code]) => code === params.get('pays'))) byId('country-filter').value = params.get('pays');
   byId('recipe-total').textContent = String(RECIPES.length);
 
   byId('search-input').addEventListener('input', renderCards);
@@ -107,12 +145,16 @@ const initCatalogue = () => {
     const card = event.target.closest('[data-dish]');
     if (!card) return;
     event.preventDefault();
-    window.selectDish(Number(card.dataset.dish));
+    const idx = Number(card.dataset.dish);
+    if (panelOpen && idx === activeDishIdx) closeDish();
+    else window.selectDish(idx);
   };
   byId('dish-grid').addEventListener('click', open);
   byId('dish-grid').addEventListener('keydown', (event) => {
     if (event.key === 'Enter' || event.key === ' ') open(event);
   });
+  byId('detail-close').addEventListener('click', closeDish);
+  window.addEventListener('resize', placePanel);
   byId('basket-toggle').addEventListener('click', () => {
     const { slug, servings } = DISHES[activeDishIdx];
     if (readBasket().some((item) => item.slug === slug)) removeFromBasket(slug);
@@ -131,15 +173,14 @@ const initCatalogue = () => {
     )
     .join('');
 
-  const requested = DISHES.findIndex((dish) => dish.slug === params.get('recette'));
-  activeDishIdx = requested >= 0 ? requested : DISHES.findIndex((dish) => dish.slug === 'ramen-miso-oeuf-mollet');
   renderCards();
-  window.selectDish(activeDishIdx, requested >= 0);
+  if (requested >= 0) window.selectDish(requested);
 };
 
 // --- Plat sélectionné et minuteurs
 
-let activeDishIdx = 0;
+let activeDishIdx = -1;
+let panelOpen = false;
 let activeStepIdx = 0;
 let timerTotal = 420;
 let timerRemaining = 420;
@@ -327,17 +368,34 @@ window.startStepTimer = function (stepIdx) {
   renderTimerBar();
 };
 
-window.selectDish = function (idx, reveal = true) {
+const showPanel = () => {
+  panel.hidden = false;
+  panelOpen = true;
+  placePanel();
+  markCards();
+  if (panel.isConnected) {
+    renderTimerBar();
+    renderSteps();
+  }
+  history.replaceState(null, '', `?recette=${DISHES[activeDishIdx].slug}`);
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  byId('detail-title').focus({ preventScroll: true });
+  panel.scrollIntoView({ behavior: calm ? 'auto' : 'smooth' });
+};
+
+window.selectDish = function (idx) {
   const dish = DISHES[idx];
   if (!dish) return;
+  // Rouvrir le même plat garde ses minuteurs en cours.
+  if (idx === activeDishIdx) {
+    showPanel();
+    return;
+  }
   activeDishIdx = idx;
+  panelOpen = true;
+  placePanel();
   initDishElementTimers(idx);
   window.resetHomeTimer(Math.max(0, dish.steps.findIndex((step) => step.seconds)));
-  document.querySelectorAll('[data-dish]').forEach((card) => {
-    const active = Number(card.dataset.dish) === idx;
-    card.className = active ? CARD_ON : CARD_OFF;
-    card.setAttribute('aria-pressed', String(active));
-  });
 
   byId('detail-eyebrow').textContent = dish.eyebrow;
   byId('detail-title').textContent = dish.title;
@@ -372,13 +430,7 @@ window.selectDish = function (idx, reveal = true) {
     )
     .join('');
 
-  byId('selected-dish-panel').hidden = false;
-  if (reveal) {
-    history.replaceState(null, '', `?recette=${dish.slug}`);
-    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    byId('detail-title').focus({ preventScroll: true });
-    byId('selected-dish-panel').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' });
-  }
+  showPanel();
 };
 
 everySecond((elapsed) => {
@@ -388,7 +440,7 @@ everySecond((elapsed) => {
       timerRunning = false;
       playChime();
     }
-    renderTimerBar();
+    if (panel.isConnected) renderTimerBar();
   }
   const running = Object.values(elementTimers).filter((timer) => timer.running);
   running.forEach((timer) => {
@@ -399,7 +451,7 @@ everySecond((elapsed) => {
       playChime();
     }
   });
-  if (running.length) renderSteps();
+  if (running.length && panel.isConnected) renderSteps();
 });
 
 initCatalogue();

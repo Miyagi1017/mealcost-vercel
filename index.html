@@ -132,7 +132,7 @@
               Vos Recettes &amp; Coût par Portion
             </h1>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-prose mt-gutter-xs text-pretty" data-design-text-token="body-md">
-              32 plats du monde en photo, avec leur coût total et leur prix estimé par assiette.
+              32 plats du monde. Choisissez-en un pour voir sa recette et son coût par assiette.
             </p>
           </div>
         </section>
@@ -143,7 +143,7 @@
             <div>
               <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Toutes les recettes</h2>
               <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                Choisissez un plat pour ouvrir ses ingrédients, son guide de cuisson et son minuteur.
+                Choisissez un plat : sa recette et son coût s’affichent juste en dessous.
               </p>
             </div>
             <span class="font-mono text-mono-sm text-savings-green tabular-nums" id="result-count" role="status" data-design-text-token="mono-sm">32 recettes</span>
@@ -162,12 +162,9 @@
               </select></label>
           </div>
 
-          <div id="dish-grid" data-api-root class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter-md items-stretch"></div>
-          <p id="empty-state" hidden class="rounded-md border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-xl text-center font-body text-body-md text-light-on-surface">Aucune recette ne correspond. Essayez un autre mot ou un autre pays.</p>
-        </section>
-
+          <div id="dish-grid" data-api-root class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter-md items-stretch">
         <!-- Selected Dish: Ingredients, Cooking Guide, Timer & Plating Advice -->
-        <section id="selected-dish-panel" hidden class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+        <section id="selected-dish-panel" hidden aria-labelledby="detail-title" class="col-span-full min-w-0 scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
           <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
             <div>
               <span class="font-label text-label-sm uppercase tracking-wider text-savings-green block mb-gutter-xs" id="detail-eyebrow" data-design-text-token="label-sm">
@@ -180,7 +177,7 @@
             <div class="flex flex-wrap items-center gap-gutter-md">
               <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-mono text-mono-sm tabular-nums" id="detail-cost-pill" data-design-text-token="mono-sm"></span>
               <button type="button" id="basket-toggle" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary font-label text-label-sm hover:bg-light-primary transition-colors"></button>
-              <a href="#recipes" class="font-label text-label-sm text-light-primary underline">Toutes les recettes</a>
+              <button type="button" id="detail-close" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-mint-soft transition-colors"><span class="material-symbols-outlined text-title-sm" aria-hidden="true">close</span>Fermer</button>
             </div>
           </div>
 
@@ -254,6 +251,9 @@
               <p id="detail-plating-note" class="font-body text-body-sm text-amber-text text-pretty" data-design-text-token="body-sm"></p>
             </div>
           </div>
+        </section>
+          </div>
+          <p id="empty-state" hidden class="rounded-md border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-xl text-center font-body text-body-md text-light-on-surface">Aucune recette ne correspond. Essayez un autre mot ou un autre pays.</p>
         </section>
 
         <details id="credits" class="scroll-mt-24 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
