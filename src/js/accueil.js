@@ -1,13 +1,16 @@
 // Ajoute les recettes de l'API aux 3 plats déjà écrits dans index.html.
-import { ADDED, BUILT_IN, bestPrice } from './api.js';
-import { formatEuro, formatNumber, formatTime } from './format.js';
-import { cookingSteps } from './minuteurs.js';
+import { ADDED, BUILT_IN } from './api.js';
+import { formatEuro, formatTime } from './format.js';
 import credits from '../data/image-credits.json';
 
-const DISHES = window.MEALCOST_DISHES;
-const grid = document.getElementById('dish-grid');
-const slugs = [...Object.keys(BUILT_IN), ...ADDED.map((recipe) => recipe.slug)];
+const builtInCount = Object.keys(BUILT_IN).length;
 const cardClass = document.getElementById('dish-card-1').className;
+
+// Les anciens liens /?recette=<slug> ouvrent la fiche complète.
+const requested = new URLSearchParams(window.location.search).get('recette');
+if (requested && [...Object.keys(BUILT_IN), ...ADDED.map((recipe) => recipe.slug)].includes(requested)) {
+  window.location.replace(`/recette.html?recette=${encodeURIComponent(requested)}`);
+}
 
 const cardHtml = (recipe, idx) => `
   <div role="link" tabindex="0" id="dish-card-${idx}" onclick="location.href='/recette.html?recette=${recipe.slug}'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" class="${cardClass}">
@@ -34,53 +37,9 @@ const cardHtml = (recipe, idx) => `
     </div>
   </div>`;
 
-const builtInCosts = DISHES.map((dish) => parseFloat(dish.costSummary.split('·')[1].replace(',', '.')));
-const costs = [...builtInCosts, ...ADDED.map((recipe) => recipe.costPerServing)];
-const average = costs.reduce((sum, cost) => sum + cost, 0) / costs.length;
-document.getElementById('average-cost').textContent = `Coût moyen : ${formatEuro(average)} / portion`;
-
-grid.insertAdjacentHTML('beforeend', ADDED.map((recipe, i) => cardHtml(recipe, DISHES.length + i)).join(''));
-
-DISHES.push(
-  ...ADDED.map((recipe) => {
-    const [vessel, steps, note] = recipe.cuisson.dressage;
-    return {
-      title: recipe.name,
-      eyebrow: `PLAT SÉLECTIONNÉ · ${recipe.country} · ${formatTime(recipe.totalMin)}`,
-      servings: recipe.servings,
-      costSummary: `${formatEuro(recipe.totalCost)} · ${formatEuro(recipe.costPerServing)} / portion`,
-      plating: { vessel, steps, note },
-      ingredients: recipe.ingredients.map((ingredient) => {
-        const best = bestPrice(ingredient);
-        return {
-          name: ingredient.name,
-          qty: `${formatNumber(ingredient.qty)} ${ingredient.unit}`,
-          cook: best.store,
-          price: formatEuro(best.price),
-        };
-      }),
-      steps: cookingSteps(recipe),
-    };
-  }),
-);
-
-// Un clic sur une carte ouvre la fiche complète (recette.html).
-// Avec ?recette=<slug> dans l'adresse, l'accueil montre ce plat et descend à son détail.
-const reveal = (idx) => {
-  document.querySelector('nav a[href^="/minuteur.html"]').href = `/minuteur.html?recette=${slugs[idx]}`;
-  document.getElementById('detail-link')?.setAttribute('href', `/recette.html?recette=${slugs[idx]}`);
-  history.replaceState(null, '', `?recette=${slugs[idx]}`);
-  const panel = document.getElementById('selected-dish-panel');
-  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const far = panel.getBoundingClientRect().top > window.innerHeight * 2;
-  panel.scrollIntoView({ behavior: calm || far ? 'instant' : 'smooth' });
-};
-
-const requested = slugs.indexOf(new URLSearchParams(window.location.search).get('recette'));
-if (requested >= 0) {
-  window.selectDish(requested);
-  reveal(requested);
-}
+document
+  .getElementById('dish-grid')
+  .insertAdjacentHTML('beforeend', ADDED.map((recipe, i) => cardHtml(recipe, builtInCount + i)).join(''));
 
 const added = new Map(ADDED.map((recipe) => [recipe.slug, recipe.name]));
 document.getElementById('credits-list').innerHTML = credits
