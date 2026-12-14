@@ -5,6 +5,7 @@ import { RECIPE_STEP_PHOTOS, STEP_PHOTOS } from '../data/photos-etapes.js';
 import { DIETS, formatEuro, formatNumber, formatTime } from './format.js';
 import { formatDuration } from './minuteurs.js';
 import { stepCooking } from './cuisson-ingredients.js';
+import { adultHelp, heatHelp, simpleSteps, toolsFor } from './gestes-simples.js';
 
 const params = new URLSearchParams(window.location.search);
 const slug = params.get('recette') || '';
@@ -84,6 +85,7 @@ const cookingCard = ({ label, heat, seconds, ingredients }) => {
     <div class="min-w-0 flex-1 basis-56">
       <p class="font-title text-title-sm text-light-on-surface">${escapeHtml(label)}</p>
       <p class="font-label text-label-sm text-savings-green">${escapeHtml(heat)} · ${seconds ? formatDuration(seconds) : "à l'œil"}</p>
+      ${heatHelp(heat) ? `<p class="font-body text-body-sm text-light-on-surface-variant">${tidy(heatHelp(heat))}</p>` : ''}
       ${ingredients.length ? `<ul class="mt-gutter-xs font-body text-body-sm text-light-on-surface-variant">${ingredients.map(({ name, qty, unit }) => `<li>${escapeHtml(name)} · <span class="font-mono text-mono-sm tabular-nums">${formatNumber(qty)} ${escapeHtml(unit)}</span></li>`).join('')}</ul>` : ''}
     </div>
     ${
@@ -114,10 +116,34 @@ const stepPhoto = (recipe, stepIndex) => {
     </figure>`;
 };
 
-const gesturesHtml = (gestures, cookings) => {
+// Garde « : », « ? » et les guillemets collés à leur mot en fin de ligne.
+const tidy = (value) => escapeHtml(value).replace(/ ([:;?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+
+// L'explication simple d'un geste, pour quelqu'un qui n'a jamais cuisiné.
+const simpleNote = (help) =>
+  help
+    ? `<p data-explication class="mt-gutter-xs border-l-2 border-savings-green pl-gutter-sm font-body text-body-sm text-light-on-surface-variant"><strong class="font-title text-light-on-surface">${escapeHtml(help.title)}.</strong> ${tidy(help.text)}</p>`
+    : '';
+
+const beforeYouStart = (recipe) => {
+  const dangers = adultHelp(recipe);
+  return `
+    <div id="avant-de-commencer" class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-lg font-body text-body-md text-light-on-surface-variant">
+      <h3 class="font-title text-title-lg text-light-on-surface">Avant de commencer</h3>
+      <ol class="mt-gutter-sm list-decimal space-y-2 pl-5">
+        <li>Lisez toute la recette une fois, sans rien faire.</li>
+        <li>Lavez-vous les mains, attachez vos cheveux et remontez vos manches.</li>
+        <li>Pesez tous les ingrédients et posez-les devant vous.</li>
+        <li>Sortez le matériel : ${escapeHtml(toolsFor(recipe).join(', ').toLowerCase())}.</li>
+      </ol>
+      ${dangers.length ? `<p class="mt-gutter-sm"><strong class="font-title text-light-on-surface">Si vous êtes jeune ou débutant</strong>, gardez un adulte près de vous pour : ${escapeHtml(dangers.join(', '))}. Tournez toujours les manches des casseroles vers l'intérieur.</p>` : ''}
+    </div>`;
+};
+
+const gesturesHtml = (gestures, cookings, helps) => {
   const cards = (index) => cookings.filter(({ gesture }) => gesture === index).map(cookingCard).join('');
   return `
-    <ol class="mt-gutter-sm list-decimal pl-5 space-y-2 font-body text-body-md text-light-on-surface-variant">${gestures.map((text, index) => `<li>${escapeHtml(text)}${cards(index)}</li>`).join('')}</ol>
+    <ol class="mt-gutter-sm list-decimal pl-5 space-y-2 font-body text-body-md text-light-on-surface-variant">${gestures.map((text, index) => `<li>${escapeHtml(text)}${simpleNote(helps[index])}${cards(index)}</li>`).join('')}</ol>
     ${cards(-1)}`;
 };
 
@@ -297,6 +323,7 @@ const init = async () => {
     : '';
 
   const cookings = stepCooking(recipe);
+  const helps = simpleSteps(recipe);
 
   root.innerHTML = `
     <div class="max-w-7xl w-full mx-auto px-gutter-lg lg:px-page-margin py-gutter-lg lg:py-gutter-xl flex flex-col gap-gutter-lg lg:gap-gutter-xl">
@@ -377,6 +404,7 @@ const init = async () => {
               </div>
             </div>
             <p id="steps-servings" class="font-body text-body-sm text-light-on-surface-variant"></p>
+            ${beforeYouStart(recipe)}
             ${recipe.steps
               .map(
                 ([stepTitle, text, tip, substeps], stepIndex) => `
@@ -389,7 +417,7 @@ const init = async () => {
                   </div>
                   ${stepPhoto(recipe, stepIndex)}
                 </div>
-                ${gesturesHtml(substeps ?? [], cookings[stepIndex])}
+                ${gesturesHtml(substeps ?? [], cookings[stepIndex], helps[stepIndex])}
                 ${
                   tip
                     ? `<div class="mt-gutter-sm flex items-start gap-2 rounded bg-mint-soft px-gutter-sm py-gutter-xs">

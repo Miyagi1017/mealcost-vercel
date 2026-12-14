@@ -450,7 +450,7 @@ const RAW_RECIPES = [
       ]],
       ['Façonner et frire', "Formez des boules de la taille d'une noix avec les mains humides. Faites chauffer 1 L d'huile à 170 °C et frire les falafels 3 à 4 min, jusqu'à ce qu'ils soient bien dorés. Égouttez sur papier absorbant.", "Testez un falafel : s'il se défait, ajoutez une cuillère de farine de pois chiches.", [
         'Humidifiez vos mains et formez des boules de la taille d’une noix sans trop les tasser.',
-        'Chauffez le litre d’huile à 170 °C dans une casserole haute remplie à moitié au plus, et contrôlez au thermomètre.',
+        'Chauffez le litre d’huile à 170 °C dans une casserole haute remplie au tiers au maximum, et contrôlez au thermomètre.',
         'Faites d’abord frire une boule d’essai ; si elle se défait, ajoutez un peu de farine de pois chiches.',
         'Déposez les boules avec une écumoire, par petites fournées, sans les lâcher de haut.',
         'Faites frire 4 min en les retournant, jusqu’à une croûte brun doré et un cœur chaud.',
@@ -559,7 +559,7 @@ const RAW_RECIPES = [
       ['Précuire les frites', "Coupez 1 kg de pommes de terre en bâtonnets épais et rincez-les. Blanchissez-les 6 min dans l'huile à 140 °C, puis égouttez et laissez refroidir.", 'La double cuisson donne des frites croustillantes à l’extérieur et fondantes à l’intérieur.', [
         'Pelez les 1 000 g de pommes de terre et coupez-les en bâtonnets d’environ 1,5 cm de côté.',
         'Rincez-les à l’eau froide, puis séchez-les complètement : l’eau fait gicler l’huile.',
-        'Chauffez le litre d’huile à 140 °C dans une casserole haute remplie à moitié au plus, avec un thermomètre.',
+        'Chauffez le litre d’huile à 140 °C dans une casserole haute remplie au tiers au maximum, avec un thermomètre.',
         'Plongez les frites par petites quantités avec une écumoire.',
         'Blanchissez 6 min : elles doivent être tendres mais encore pâles.',
         'Égouttez et laissez-les refroidir en une seule couche.',
