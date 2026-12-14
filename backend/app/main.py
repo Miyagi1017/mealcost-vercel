@@ -112,7 +112,7 @@ ESTIMATE_SOURCE = "Estimation MealCost"
 def seed():
     db = SessionLocal()
     if db.query(Store).count() == 0:
-        stores = [Store(name=n, slug=s) for n,s in [("Carrefour","carrefour"),("E.Leclerc","leclerc"),("Lidl","lidl"),("Aldi","aldi"),("Intermarché","intermarche"),("Auchan","auchan"),("Système U","systeme-u")]]
+        stores = [Store(name=n, slug=s) for n,s in [("Carrefour","carrefour"),("E.Leclerc","leclerc"),("Lidl","lidl"),("Intermarché","intermarche")]]
         db.add_all(stores); db.commit()
     cookbook_url = "https://upload.wikimedia.org/wikipedia/commons/f/fa/Encyclopedia_of_cookery%3B_1001_recipes%2C_menus_%26_rules_for_modern%2C_scientific_and_economic_cookery_%28Vol._4%29_%28IA_encyclopediaofco04chri%29.pdf"
     if not db.query(CookbookSource).filter_by(source_url=cookbook_url).first():
