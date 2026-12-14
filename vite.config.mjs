@@ -35,7 +35,7 @@ function siteMetaPlugin(env) {
   const vercelUrl = process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : '';
   const fallback =
     process.env.VERCEL_ENV === 'production'
-      ? 'https://mealcost-vercel.vercel.app'
+      ? 'https://mealcost.vercel.app'
       : 'http://localhost:5173';
   const siteUrl = (configuredUrl || vercelUrl || fallback).replace(/\/+$/, '');
 

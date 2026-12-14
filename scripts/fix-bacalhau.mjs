@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const UA = {
-  'User-Agent': 'MealCost/1.0 (recipe catalogue; https://mealcost-vercel.vercel.app)',
+  'User-Agent': 'MealCost/1.0 (recipe catalogue; https://mealcost.vercel.app)',
 };
 const file = 'Bacalhau a Bras.jpg';
 const data = await (

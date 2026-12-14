@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const UA = {
-  'User-Agent': 'MealCost/1.0 (recipe catalogue; https://mealcost-vercel.vercel.app)',
+  'User-Agent': 'MealCost/1.0 (recipe catalogue; https://mealcost.vercel.app)',
 };
 const FILES = [
   ['kottbullar', 'Köttbullar', 'Kottbullar.jpg'],
