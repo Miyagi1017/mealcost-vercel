@@ -110,6 +110,12 @@
         <!-- Recipe Cards with Cost per Serving -->
         <section class="flex flex-col gap-gutter-md">
           <h2 class="sr-only">Choisissez un plat</h2>
+          <div class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Plats à afficher">
+            <button type="button" id="show-all" aria-pressed="true" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Tous les plats</button>
+            <button type="button" id="show-favorites" aria-pressed="false" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Favoris (<span id="favorites-count">0</span>)</button>
+          </div>
+          <p id="favorites-empty" hidden class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg font-body text-body-md text-light-on-surface-variant">Aucun favori pour l’instant. Touchez le cœur d’un plat pour le retrouver ici.</p>
+          <p id="favorites-status" class="sr-only" aria-live="polite"></p>
           <div id="dish-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
             <!-- Recipe 1 -->
             <div role="link" tabindex="0" id="dish-card-0" onclick="location.href=&#39;/recette.html?recette=ramen-miso-oeuf-mollet&#39;" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;){event.preventDefault();this.click()}" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="dish-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green cursor-pointer transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
@@ -192,6 +198,14 @@
               </div>
             </div>
           </div>
+          <script>
+            // Les plats sont mélangés dès que le catalogue arrive : on évite de les voir bouger.
+            (function () {
+              const grid = document.getElementById('dish-grid');
+              grid.classList.add('invisible');
+              setTimeout(() => grid.classList.remove('invisible'), 4000);
+            })();
+          </script>
           <p data-api-error hidden role="alert" class="rounded-md bg-amber-bg px-gutter-md py-gutter-sm font-body text-body-sm text-amber-text">Les autres recettes n’ont pas pu être chargées. Rechargez la page pour réessayer.</p>
         </section>
 

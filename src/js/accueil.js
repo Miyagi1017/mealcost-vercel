@@ -37,9 +37,104 @@ const cardHtml = (recipe, idx) => `
     </div>
   </div>`;
 
-document
-  .getElementById('dish-grid')
-  .insertAdjacentHTML('beforeend', ADDED.map((recipe, i) => cardHtml(recipe, builtInCount + i)).join(''));
+const grid = document.getElementById('dish-grid');
+grid.insertAdjacentHTML('beforeend', ADDED.map((recipe, i) => cardHtml(recipe, builtInCount + i)).join(''));
+
+// Le navigateur peut interdire le stockage (navigation privée) : la page marche alors sans mémoire.
+const read = (storage, key) => {
+  try {
+    const value = JSON.parse(window[storage].getItem(key));
+    return Array.isArray(value) ? value : [];
+  } catch {
+    return [];
+  }
+};
+const save = (storage, key, value) => {
+  try {
+    window[storage].setItem(key, JSON.stringify(value));
+  } catch {
+    // Rien à faire : le choix reste valable jusqu'à la fermeture de la page.
+  }
+};
+
+const FAVORITES = 'mealcost-favoris';
+const ORDER = 'mealcost-ordre';
+const slugs = [...Object.keys(BUILT_IN), ...ADDED.map((recipe) => recipe.slug)];
+const favorites = new Set(read('localStorage', FAVORITES).filter((slug) => slugs.includes(slug)));
+
+// Le cœur est à côté de la carte, pas dedans : toucher le cœur n'ouvre pas la fiche.
+const items = new Map(
+  slugs.map((slug, idx) => {
+    const card = document.getElementById(`dish-card-${idx}`);
+    const item = document.createElement('div');
+    item.className = 'relative h-full';
+    const heart = document.createElement('button');
+    heart.type = 'button';
+    heart.dataset.favorite = slug;
+    heart.className =
+      'absolute right-gutter-sm top-[7.75rem] z-[1] inline-flex h-11 w-11 items-center justify-center rounded-full bg-light-surface-container-lowest text-light-primary-container shadow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary [&[aria-pressed=true]_path]:fill-current';
+    heart.innerHTML =
+      '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 20.5 4.2 12.9a5 5 0 0 1 7.1-7l.7.7.7-.7a5 5 0 0 1 7.1 7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+    const name = card.querySelector('h3').textContent.trim();
+    heart.setAttribute('aria-label', `Favori : ${name}`);
+    item.append(card, heart);
+    return [slug, { item, heart, name }];
+  }),
+);
+
+// Nouvel ordre à chaque chargement ; le bouton Retour garde l'ordre précédent pour retrouver sa place.
+const shuffle = (list) => {
+  const mixed = [...list];
+  for (let i = mixed.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [mixed[i], mixed[j]] = [mixed[j], mixed[i]];
+  }
+  return mixed;
+};
+const previous = read('sessionStorage', ORDER);
+const isBack = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
+const order = isBack && previous.length === slugs.length && slugs.every((slug) => previous.includes(slug)) ? previous : shuffle(slugs);
+save('sessionStorage', ORDER, order);
+grid.append(...order.map((slug) => items.get(slug).item));
+grid.classList.remove('invisible');
+
+const showAll = document.getElementById('show-all');
+const showFavorites = document.getElementById('show-favorites');
+const status = document.getElementById('favorites-status');
+let onlyFavorites = false;
+
+const render = () => {
+  items.forEach(({ item, heart }, slug) => {
+    heart.setAttribute('aria-pressed', String(favorites.has(slug)));
+    item.hidden = onlyFavorites && !favorites.has(slug);
+  });
+  document.getElementById('favorites-count').textContent = String(favorites.size);
+  document.getElementById('favorites-empty').hidden = !onlyFavorites || favorites.size > 0;
+  showAll.setAttribute('aria-pressed', String(!onlyFavorites));
+  showFavorites.setAttribute('aria-pressed', String(onlyFavorites));
+};
+
+grid.addEventListener('click', (event) => {
+  const heart = event.target.closest('[data-favorite]');
+  if (!heart) return;
+  const slug = heart.dataset.favorite;
+  const added = !favorites.has(slug);
+  if (added) favorites.add(slug);
+  else favorites.delete(slug);
+  save('localStorage', FAVORITES, [...favorites]);
+  render();
+  status.textContent = `${items.get(slug).name} ${added ? 'ajouté aux' : 'retiré des'} favoris.`;
+  if (onlyFavorites) showFavorites.focus();
+});
+showAll.addEventListener('click', () => {
+  onlyFavorites = false;
+  render();
+});
+showFavorites.addEventListener('click', () => {
+  onlyFavorites = true;
+  render();
+});
+render();
 
 const added = new Map(ADDED.map((recipe) => [recipe.slug, recipe.name]));
 document.getElementById('credits-list').innerHTML = credits

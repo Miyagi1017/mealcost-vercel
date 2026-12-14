@@ -8,6 +8,7 @@ const loadCatalogue = async () => {
   } catch (error) {
     const alert = document.querySelector('[data-api-error]');
     if (alert) alert.hidden = false;
+    document.getElementById('dish-grid')?.classList.remove('invisible');
     throw error;
   }
 };
