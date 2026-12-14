@@ -1,6 +1,7 @@
 // Fiche recette : histoire, variantes, ingrédients et prix par enseigne.
 // Les données et les prix estimés viennent de l'API MealCost (/api/catalogue).
 import credits from '../data/image-credits.json';
+import { RECIPE_STEP_PHOTOS, STEP_PHOTOS } from '../data/photos-etapes.js';
 import { DIETS, formatEuro, formatNumber, formatTime } from './format.js';
 import { formatDuration } from './minuteurs.js';
 import { stepCooking } from './cuisson-ingredients.js';
@@ -95,6 +96,22 @@ const cookingCard = ({ label, heat, seconds, ingredients }) => {
         : ''
     }
   </div>`;
+};
+
+// Photo d'illustration de l'étape. Si elle ne charge pas, elle disparaît sans laisser de trou.
+const stepPhoto = (recipe, stepIndex) => {
+  const key = RECIPE_STEP_PHOTOS[recipe.slug]?.split(' ')[stepIndex];
+  if (!key) return '';
+  const photo = STEP_PHOTOS[key];
+  const unsplash = photo?.source === 'Unsplash';
+  const sized = (width) => `${photo.src}?w=${width}&h=${Math.round((width * 9) / 16)}&fit=crop&q=70&auto=format`;
+  const src = photo ? (unsplash ? sized(800) : photo.src) : recipe.image;
+  const label = photo?.label ?? (stepIndex === recipe.steps.length - 1 ? 'Le plat terminé' : `Le plat : ${recipe.name}`);
+  return `
+    <figure class="mt-gutter-sm">
+      <img src="${escapeHtml(src)}" ${unsplash ? `srcset="${escapeHtml(`${sized(480)} 480w, ${sized(800)} 800w, ${sized(1200)} 1200w`)}" sizes="(min-width: 1024px) 600px, 85vw"` : ''} alt="${escapeHtml(label)}" width="800" height="450" loading="lazy" decoding="async" onerror="this.closest('figure').remove()" class="aspect-video w-full rounded object-cover bg-light-surface-container-low">
+      <figcaption class="mt-gutter-xs font-body text-body-sm text-light-on-surface-variant">${photo ? 'Illustration : ' : ''}${escapeHtml(label)}${photo ? ` · Photo : <a href="${escapeHtml(photo.page)}" target="_blank" rel="noopener noreferrer" class="underline">${escapeHtml(photo.artist)}</a> (${escapeHtml(photo.source)})` : ''}</figcaption>
+    </figure>`;
 };
 
 const gesturesHtml = (gestures, cookings) => {
@@ -365,6 +382,7 @@ const init = async () => {
                 <span class="absolute left-4 top-4 inline-flex h-7 w-7 items-center justify-center rounded-full bg-light-primary-container font-mono text-mono-sm text-white">${stepIndex + 1}</span>
                 <h3 class="font-title text-title-lg text-light-on-surface">${escapeHtml(stepTitle)}</h3>
                 <p class="mt-1 font-body text-body-md text-light-on-surface-variant">${escapeHtml(text)}</p>
+                ${stepPhoto(recipe, stepIndex)}
                 ${gesturesHtml(substeps ?? [], cookings[stepIndex])}
                 ${
                   tip

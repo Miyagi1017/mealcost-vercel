@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { RECIPES, COUNTRIES, DIETS } from '../src/data/recipes.js';
 import { bestBasket, storeRanking } from '../src/data/stores.js';
 import { stepCooking } from '../src/js/cuisson-ingredients.js';
+import { RECIPE_STEP_PHOTOS, STEP_PHOTOS } from '../src/data/photos-etapes.js';
 import credits from '../src/data/image-credits.json' with { type: 'json' };
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -53,6 +54,11 @@ for (const recipe of RECIPES) {
         errors.push(`${label} : coût d'ingrédient invalide (${ingredient.name})`);
       }
     }
+  }
+
+  const photos = RECIPE_STEP_PHOTOS[recipe.slug]?.split(' ') ?? [];
+  if (photos.length !== recipe.steps.length || photos.some((key) => key !== 'plat' && !STEP_PHOTOS[key])) {
+    errors.push(`${label} : photos d'étapes manquantes`);
   }
 
   try {
