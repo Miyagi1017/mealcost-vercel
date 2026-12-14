@@ -72,7 +72,7 @@
           </div>
           <div class="min-w-0 flex-1">
             <p class="font-title text-title-sm text-light-on-primary" data-design-text-token="title-sm">Camille Laurent</p>
-            <p class="font-body text-body-sm text-sidebar-muted" data-design-text-token="body-sm">120 recettes actives</p>
+            <p class="font-body text-body-sm text-sidebar-muted" data-design-text-token="body-sm">140 recettes actives</p>
           </div>
         </div>
       </div>
@@ -91,7 +91,7 @@
         <div class="flex items-center gap-gutter-sm">
           <span data-component-id="badge-status-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-label text-label-sm">
             <span class="inline-block w-2 h-2 rounded-full bg-savings-green" aria-hidden="true"></span>
-            <span data-design-text-token="label-sm">120 recettes chiffrées</span>
+            <span data-design-text-token="label-sm">140 recettes chiffrées</span>
           </span>
         </div>
       </header>
@@ -109,11 +109,14 @@
 
         <!-- Recipe Cards with Cost per Serving -->
         <section class="flex flex-col gap-gutter-md">
-          <h2 class="sr-only">Choisissez un plat</h2>
-          <div class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Plats à afficher">
-            <button type="button" id="show-all" aria-pressed="true" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Tous les plats</button>
-            <button type="button" id="show-desserts" aria-pressed="false" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Desserts</button>
-            <button type="button" id="show-favorites" aria-pressed="false" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Favoris (<span id="favorites-count">0</span>)</button>
+          <h2 class="sr-only">Choisissez une recette</h2>
+          <div class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Recettes à afficher">
+            <button type="button" data-tab="tout" aria-pressed="true" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Tout</button>
+            <button type="button" data-tab="entree" aria-pressed="false" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Entrées</button>
+            <button type="button" data-tab="plat" aria-pressed="false" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Plats</button>
+            <button type="button" data-tab="dessert" aria-pressed="false" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Desserts</button>
+            <button type="button" data-tab="cocktail" aria-pressed="false" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Cocktails</button>
+            <button type="button" data-tab="favoris" aria-pressed="false" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Favoris (<span id="favorites-count">0</span>)</button>
           </div>
           <p id="favorites-empty" hidden class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg font-body text-body-md text-light-on-surface-variant">Aucun favori pour l’instant. Touchez le cœur d’un plat pour le retrouver ici.</p>
           <p id="favorites-status" class="sr-only" aria-live="polite"></p>

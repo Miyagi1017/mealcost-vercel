@@ -98,23 +98,24 @@ save('sessionStorage', ORDER, order);
 grid.append(...order.map((slug) => items.get(slug).item));
 grid.classList.remove('invisible');
 
-const showAll = document.getElementById('show-all');
-const showDesserts = document.getElementById('show-desserts');
-const showFavorites = document.getElementById('show-favorites');
+// Onglets : une catégorie, ou les favoris. Le bouton Retour rouvre l'onglet quitté.
+const TAB = 'mealcost-onglet';
+const tabs = [...document.querySelectorAll('[data-tab]')];
+const types = new Map(RECIPES.map((recipe) => [recipe.slug, recipe.type]));
 const status = document.getElementById('favorites-status');
-const desserts = new Set(RECIPES.filter((recipe) => recipe.type === 'dessert').map((recipe) => recipe.slug));
-let view = 'tout';
+const [lastTab] = read('sessionStorage', TAB);
+let view = isBack && tabs.some((tab) => tab.dataset.tab === lastTab) ? lastTab : 'tout';
+
+const isVisible = (slug) => view === 'tout' || (view === 'favoris' ? favorites.has(slug) : types.get(slug) === view);
 
 const render = () => {
   items.forEach(({ item, heart }, slug) => {
     heart.setAttribute('aria-pressed', String(favorites.has(slug)));
-    item.hidden = (view === 'favoris' && !favorites.has(slug)) || (view === 'desserts' && !desserts.has(slug));
+    item.hidden = !isVisible(slug);
   });
   document.getElementById('favorites-count').textContent = String(favorites.size);
   document.getElementById('favorites-empty').hidden = view !== 'favoris' || favorites.size > 0;
-  showAll.setAttribute('aria-pressed', String(view === 'tout'));
-  showDesserts.setAttribute('aria-pressed', String(view === 'desserts'));
-  showFavorites.setAttribute('aria-pressed', String(view === 'favoris'));
+  tabs.forEach((tab) => tab.setAttribute('aria-pressed', String(tab.dataset.tab === view)));
 };
 
 grid.addEventListener('click', (event) => {
@@ -127,20 +128,17 @@ grid.addEventListener('click', (event) => {
   save('localStorage', FAVORITES, [...favorites]);
   render();
   status.textContent = `${items.get(slug).name} ${added ? 'ajouté aux' : 'retiré des'} favoris.`;
-  if (view === 'favoris') showFavorites.focus();
+  if (view === 'favoris') tabs.find((tab) => tab.dataset.tab === 'favoris').focus();
 });
-showAll.addEventListener('click', () => {
-  view = 'tout';
-  render();
-});
-showDesserts.addEventListener('click', () => {
-  view = 'desserts';
-  render();
-});
-showFavorites.addEventListener('click', () => {
-  view = 'favoris';
-  render();
-});
+tabs.forEach((tab) =>
+  tab.addEventListener('click', () => {
+    view = tab.dataset.tab;
+    save('sessionStorage', TAB, [view]);
+    render();
+    status.textContent = `${slugs.filter(isVisible).length} recettes affichées.`;
+  }),
+);
+save('sessionStorage', TAB, [view]);
 render();
 
 const added = new Map(RECIPES.map((recipe) => [recipe.slug, recipe.name]));

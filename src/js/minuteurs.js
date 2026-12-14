@@ -9,7 +9,7 @@ export const formatDuration = (seconds) => {
 
 export const cookingSteps = (recipe) =>
   recipe.steps.map(([title, detail, tip], index) => {
-    const elements = recipe.cuisson.etapes[index].map(([label, heat, minutes]) => ({ label, heat, seconds: minutes * 60 }));
+    const elements = recipe.cuisson.etapes[index].map(([label, heat, minutes]) => ({ label, heat, seconds: Math.round(minutes * 60) }));
     const seconds = elements.reduce((sum, element) => sum + element.seconds, 0);
     return { title: `${index + 1}. ${title}`, detail, tip, elements, seconds, total: seconds ? formatDuration(seconds) : 'Préparation' };
   });

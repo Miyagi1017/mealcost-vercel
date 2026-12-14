@@ -82,7 +82,7 @@
    "prices": {
     "lidl": 0.24,
     "leclerc": 0.27,
-    "intermarche": 0.29,
+    "intermarche": 0.28,
     "carrefour": 0.3,
     "tang-freres": 0.23,
     "paris-store": 0.23
@@ -365,12 +365,12 @@
    "category": "Fruits & légumes",
    "pack": 10,
    "prices": {
-    "lidl": 0.59,
-    "leclerc": 0.67,
-    "intermarche": 0.7,
-    "carrefour": 0.75,
-    "tang-freres": 0.56,
-    "paris-store": 0.57
+    "lidl": 0.6,
+    "leclerc": 0.68,
+    "intermarche": 0.71,
+    "carrefour": 0.76,
+    "tang-freres": 0.57,
+    "paris-store": 0.58
    }
   },
   {
@@ -425,12 +425,12 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 4.03,
-    "leclerc": 4.41,
-    "intermarche": 4.65,
-    "carrefour": 4.89,
-    "tang-freres": 3.42,
-    "paris-store": 3.56
+    "lidl": 4.05,
+    "leclerc": 4.43,
+    "intermarche": 4.67,
+    "carrefour": 4.91,
+    "tang-freres": 3.43,
+    "paris-store": 3.57
    }
   },
   {
@@ -485,12 +485,12 @@
    "category": "Épices & condiments",
    "pack": 50,
    "prices": {
-    "lidl": 0.48,
-    "leclerc": 0.52,
-    "intermarche": 0.53,
+    "lidl": 0.47,
+    "leclerc": 0.51,
+    "intermarche": 0.52,
     "carrefour": 0.56,
     "tang-freres": 0.4,
-    "paris-store": 0.42
+    "paris-store": 0.41
    }
   },
   {
@@ -650,12 +650,12 @@
    "category": "Épicerie",
    "pack": 100,
    "prices": {
-    "lidl": 0.81,
-    "leclerc": 0.89,
-    "intermarche": 0.93,
-    "carrefour": 0.98,
-    "tang-freres": 0.69,
-    "paris-store": 0.71
+    "lidl": 0.82,
+    "leclerc": 0.9,
+    "intermarche": 0.95,
+    "carrefour": 1,
+    "tang-freres": 0.7,
+    "paris-store": 0.72
    }
   },
   {
@@ -800,12 +800,12 @@
    "category": "Épicerie",
    "pack": 100,
    "prices": {
-    "lidl": 1.02,
-    "leclerc": 1.12,
-    "intermarche": 1.18,
-    "carrefour": 1.24,
-    "tang-freres": 0.86,
-    "paris-store": 0.9
+    "lidl": 1.15,
+    "leclerc": 1.26,
+    "intermarche": 1.32,
+    "carrefour": 1.39,
+    "tang-freres": 0.97,
+    "paris-store": 1.01
    }
   },
   {
@@ -815,12 +815,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.78,
+    "lidl": 0.77,
     "leclerc": 0.88,
-    "intermarche": 0.93,
-    "carrefour": 0.99,
+    "intermarche": 0.92,
+    "carrefour": 0.98,
     "tang-freres": 0.74,
-    "paris-store": 0.76
+    "paris-store": 0.75
    }
   },
   {
@@ -950,12 +950,12 @@
    "category": "Fruits & légumes",
    "pack": 500,
    "prices": {
-    "lidl": 1.23,
-    "leclerc": 1.4,
-    "intermarche": 1.47,
-    "carrefour": 1.56,
-    "tang-freres": 1.17,
-    "paris-store": 1.2
+    "lidl": 1.33,
+    "leclerc": 1.51,
+    "intermarche": 1.59,
+    "carrefour": 1.69,
+    "tang-freres": 1.27,
+    "paris-store": 1.3
    }
   },
   {
@@ -965,12 +965,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.34,
-    "leclerc": 0.39,
-    "intermarche": 0.41,
-    "carrefour": 0.43,
-    "tang-freres": 0.32,
-    "paris-store": 0.33
+    "lidl": 0.35,
+    "leclerc": 0.4,
+    "intermarche": 0.42,
+    "carrefour": 0.44,
+    "tang-freres": 0.33,
+    "paris-store": 0.34
    }
   },
   {
@@ -1055,12 +1055,12 @@
    "category": "Fruits & légumes",
    "pack": 200,
    "prices": {
-    "lidl": 0.66,
-    "leclerc": 0.74,
-    "intermarche": 0.78,
-    "carrefour": 0.83,
-    "tang-freres": 0.62,
-    "paris-store": 0.64
+    "lidl": 0.74,
+    "leclerc": 0.84,
+    "intermarche": 0.88,
+    "carrefour": 0.94,
+    "tang-freres": 0.7,
+    "paris-store": 0.72
    }
   },
   {
@@ -1085,12 +1085,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.27,
-    "leclerc": 0.3,
-    "intermarche": 0.32,
-    "carrefour": 0.34,
-    "tang-freres": 0.26,
-    "paris-store": 0.26
+    "lidl": 0.3,
+    "leclerc": 0.33,
+    "intermarche": 0.35,
+    "carrefour": 0.37,
+    "tang-freres": 0.28,
+    "paris-store": 0.29
    }
   },
   {
@@ -1175,12 +1175,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.04,
-    "leclerc": 1.14,
-    "intermarche": 1.2,
-    "carrefour": 1.27,
-    "tang-freres": 0.88,
-    "paris-store": 0.92
+    "lidl": 1.05,
+    "leclerc": 1.15,
+    "intermarche": 1.21,
+    "carrefour": 1.28,
+    "tang-freres": 0.89,
+    "paris-store": 0.93
    }
   },
   {
@@ -1190,12 +1190,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.28,
-    "intermarche": 0.29,
-    "carrefour": 0.31,
-    "tang-freres": 0.23,
-    "paris-store": 0.24
+    "lidl": 0.37,
+    "leclerc": 0.42,
+    "intermarche": 0.44,
+    "carrefour": 0.47,
+    "tang-freres": 0.35,
+    "paris-store": 0.36
    }
   },
   {
@@ -1237,10 +1237,10 @@
    "prices": {
     "lidl": 0.29,
     "leclerc": 0.33,
-    "intermarche": 0.34,
-    "carrefour": 0.36,
-    "tang-freres": 0.27,
-    "paris-store": 0.28
+    "intermarche": 0.35,
+    "carrefour": 0.37,
+    "tang-freres": 0.28,
+    "paris-store": 0.29
    }
   },
   {
@@ -1389,7 +1389,7 @@
     "leclerc": 0.95,
     "intermarche": 1,
     "carrefour": 1.06,
-    "tang-freres": 0.8,
+    "tang-freres": 0.79,
     "paris-store": 0.82
    }
   },
@@ -1490,12 +1490,12 @@
    "category": "Épices & condiments",
    "pack": 1,
    "prices": {
-    "lidl": 0.23,
-    "leclerc": 0.25,
-    "intermarche": 0.25,
-    "carrefour": 0.27,
-    "tang-freres": 0.19,
-    "paris-store": 0.2
+    "lidl": 0.24,
+    "leclerc": 0.26,
+    "intermarche": 0.26,
+    "carrefour": 0.28,
+    "tang-freres": 0.2,
+    "paris-store": 0.21
    }
   },
   {
@@ -1685,12 +1685,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.57,
-    "leclerc": 0.65,
-    "intermarche": 0.69,
-    "carrefour": 0.73,
-    "tang-freres": 0.55,
-    "paris-store": 0.56
+    "lidl": 0.63,
+    "leclerc": 0.71,
+    "intermarche": 0.75,
+    "carrefour": 0.8,
+    "tang-freres": 0.6,
+    "paris-store": 0.61
    }
   },
   {
@@ -1863,14 +1863,14 @@
    "name": "Yaourt nature",
    "unit": "g",
    "category": "Crémerie",
-   "pack": 200,
+   "pack": 500,
    "prices": {
-    "lidl": 0.63,
-    "leclerc": 0.69,
-    "intermarche": 0.72,
-    "carrefour": 0.76,
-    "tang-freres": 0.81,
-    "paris-store": 0.83
+    "lidl": 1.25,
+    "leclerc": 1.38,
+    "intermarche": 1.44,
+    "carrefour": 1.51,
+    "tang-freres": 1.62,
+    "paris-store": 1.64
    }
   },
   {
@@ -1880,12 +1880,12 @@
    "category": "Épices & condiments",
    "pack": 20,
    "prices": {
-    "lidl": 0.62,
-    "leclerc": 0.66,
-    "intermarche": 0.68,
-    "carrefour": 0.73,
-    "tang-freres": 0.52,
-    "paris-store": 0.54
+    "lidl": 0.68,
+    "leclerc": 0.73,
+    "intermarche": 0.75,
+    "carrefour": 0.8,
+    "tang-freres": 0.57,
+    "paris-store": 0.59
    }
   },
   {
@@ -1940,12 +1940,12 @@
    "category": "Poissonnerie",
    "pack": 500,
    "prices": {
-    "lidl": 8.86,
-    "leclerc": 8.77,
-    "intermarche": 9.13,
-    "carrefour": 9.5,
-    "tang-freres": 8.59,
-    "paris-store": 8.77
+    "lidl": 9.2,
+    "leclerc": 9.1,
+    "intermarche": 9.48,
+    "carrefour": 9.86,
+    "tang-freres": 8.91,
+    "paris-store": 9.1
    }
   },
   {
@@ -2032,9 +2032,9 @@
    "prices": {
     "lidl": 0.29,
     "leclerc": 0.33,
-    "intermarche": 0.34,
-    "carrefour": 0.36,
-    "tang-freres": 0.27,
+    "intermarche": 0.35,
+    "carrefour": 0.37,
+    "tang-freres": 0.28,
     "paris-store": 0.28
    }
   },
@@ -2090,10 +2090,10 @@
    "category": "Épices & condiments",
    "pack": 20,
    "prices": {
-    "lidl": 0.05,
+    "lidl": 0.06,
     "leclerc": 0.06,
     "intermarche": 0.06,
-    "carrefour": 0.06,
+    "carrefour": 0.07,
     "tang-freres": 0.05,
     "paris-store": 0.05
    }
@@ -2225,12 +2225,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.28,
-    "intermarche": 0.29,
-    "carrefour": 0.31,
-    "tang-freres": 0.23,
-    "paris-store": 0.24
+    "lidl": 0.32,
+    "leclerc": 0.36,
+    "intermarche": 0.38,
+    "carrefour": 0.4,
+    "tang-freres": 0.3,
+    "paris-store": 0.31
    }
   },
   {
@@ -2424,8 +2424,8 @@
     "leclerc": 3.71,
     "intermarche": 3.91,
     "carrefour": 4.11,
-    "tang-freres": 2.87,
-    "paris-store": 2.99
+    "tang-freres": 2.88,
+    "paris-store": 3
    }
   },
   {
@@ -2645,12 +2645,12 @@
    "category": "Fruits & légumes",
    "pack": 1000,
    "prices": {
-    "lidl": 2.57,
-    "leclerc": 2.92,
-    "intermarche": 3.08,
-    "carrefour": 3.27,
-    "tang-freres": 2.45,
-    "paris-store": 2.51
+    "lidl": 2.55,
+    "leclerc": 2.9,
+    "intermarche": 3.05,
+    "carrefour": 3.24,
+    "tang-freres": 2.43,
+    "paris-store": 2.49
    }
   },
   {
@@ -2660,7 +2660,7 @@
    "category": "Épices & condiments",
    "pack": 10,
    "prices": {
-    "lidl": 0.33,
+    "lidl": 0.34,
     "leclerc": 0.36,
     "intermarche": 0.37,
     "carrefour": 0.4,
@@ -2853,14 +2853,14 @@
    "name": "Vin rouge",
    "unit": "ml",
    "category": "Cave",
-   "pack": 500,
+   "pack": 1000,
    "prices": {
-    "lidl": 3.6,
-    "leclerc": 3.88,
-    "intermarche": 3.96,
-    "carrefour": 4.2,
-    "tang-freres": 4.48,
-    "paris-store": 4.6
+    "lidl": 5.49,
+    "leclerc": 5.91,
+    "intermarche": 6.03,
+    "carrefour": 6.4,
+    "tang-freres": 6.83,
+    "paris-store": 7.01
    }
   },
   {
@@ -2930,12 +2930,12 @@
    "category": "Épicerie",
    "pack": 200,
    "prices": {
-    "lidl": 0.85,
-    "leclerc": 0.93,
-    "intermarche": 0.98,
-    "carrefour": 1.03,
-    "tang-freres": 0.72,
-    "paris-store": 0.75
+    "lidl": 0.81,
+    "leclerc": 0.89,
+    "intermarche": 0.94,
+    "carrefour": 0.99,
+    "tang-freres": 0.69,
+    "paris-store": 0.72
    }
   },
   {
@@ -3140,12 +3140,12 @@
    "category": "Fruits & légumes",
    "pack": 20,
    "prices": {
-    "lidl": 0.66,
-    "leclerc": 0.74,
-    "intermarche": 0.78,
-    "carrefour": 0.83,
-    "tang-freres": 0.62,
-    "paris-store": 0.64
+    "lidl": 0.63,
+    "leclerc": 0.71,
+    "intermarche": 0.75,
+    "carrefour": 0.79,
+    "tang-freres": 0.6,
+    "paris-store": 0.61
    }
   },
   {
@@ -3275,12 +3275,12 @@
    "category": "Épicerie",
    "pack": 100,
    "prices": {
-    "lidl": 0.34,
-    "leclerc": 0.37,
-    "intermarche": 0.39,
-    "carrefour": 0.41,
-    "tang-freres": 0.29,
-    "paris-store": 0.3
+    "lidl": 0.33,
+    "leclerc": 0.36,
+    "intermarche": 0.38,
+    "carrefour": 0.39,
+    "tang-freres": 0.28,
+    "paris-store": 0.29
    }
   },
   {
@@ -3545,12 +3545,12 @@
    "category": "Crémerie",
    "pack": 1000,
    "prices": {
-    "lidl": 3.92,
-    "leclerc": 4.34,
-    "intermarche": 4.52,
-    "carrefour": 4.75,
-    "tang-freres": 5.08,
-    "paris-store": 5.17
+    "lidl": 3.9,
+    "leclerc": 4.31,
+    "intermarche": 4.5,
+    "carrefour": 4.73,
+    "tang-freres": 5.05,
+    "paris-store": 5.14
    }
   },
   {
@@ -3755,12 +3755,12 @@
    "category": "Épices & condiments",
    "pack": 5,
    "prices": {
-    "lidl": 0.39,
-    "leclerc": 0.42,
-    "intermarche": 0.42,
-    "carrefour": 0.46,
-    "tang-freres": 0.32,
-    "paris-store": 0.34
+    "lidl": 0.4,
+    "leclerc": 0.43,
+    "intermarche": 0.44,
+    "carrefour": 0.47,
+    "tang-freres": 0.34,
+    "paris-store": 0.35
    }
   },
   {
@@ -3978,14 +3978,14 @@
    "name": "Basilic",
    "unit": "g",
    "category": "Fruits & légumes",
-   "pack": 10,
+   "pack": 20,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.28,
-    "intermarche": 0.29,
-    "carrefour": 0.31,
-    "tang-freres": 0.23,
-    "paris-store": 0.24
+    "lidl": 0.52,
+    "leclerc": 0.6,
+    "intermarche": 0.63,
+    "carrefour": 0.67,
+    "tang-freres": 0.5,
+    "paris-store": 0.51
    }
   },
   {
@@ -4235,12 +4235,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.16,
-    "leclerc": 1.27,
-    "intermarche": 1.34,
-    "carrefour": 1.41,
-    "tang-freres": 0.98,
-    "paris-store": 1.03
+    "lidl": 1.19,
+    "leclerc": 1.3,
+    "intermarche": 1.37,
+    "carrefour": 1.44,
+    "tang-freres": 1,
+    "paris-store": 1.05
    }
   },
   {
@@ -4535,12 +4535,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.52,
-    "leclerc": 0.59,
-    "intermarche": 0.62,
-    "carrefour": 0.66,
-    "tang-freres": 0.49,
-    "paris-store": 0.51
+    "lidl": 0.62,
+    "leclerc": 0.7,
+    "intermarche": 0.74,
+    "carrefour": 0.78,
+    "tang-freres": 0.59,
+    "paris-store": 0.6
    }
   },
   {
@@ -4580,12 +4580,12 @@
    "category": "Fruits & légumes",
    "pack": 50,
    "prices": {
-    "lidl": 0.55,
-    "leclerc": 0.62,
-    "intermarche": 0.65,
-    "carrefour": 0.69,
-    "tang-freres": 0.52,
-    "paris-store": 0.53
+    "lidl": 0.74,
+    "leclerc": 0.84,
+    "intermarche": 0.88,
+    "carrefour": 0.94,
+    "tang-freres": 0.7,
+    "paris-store": 0.72
    }
   },
   {
@@ -4610,12 +4610,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.08,
-    "leclerc": 0.09,
-    "intermarche": 0.1,
-    "carrefour": 0.1,
-    "tang-freres": 0.08,
-    "paris-store": 0.08
+    "lidl": 0.09,
+    "leclerc": 0.1,
+    "intermarche": 0.11,
+    "carrefour": 0.12,
+    "tang-freres": 0.09,
+    "paris-store": 0.09
    }
   },
   {
@@ -4760,12 +4760,12 @@
    "category": "Fruits & légumes",
    "pack": 50,
    "prices": {
-    "lidl": 0.96,
-    "leclerc": 1.09,
-    "intermarche": 1.14,
-    "carrefour": 1.21,
-    "tang-freres": 0.91,
-    "paris-store": 0.93
+    "lidl": 1.17,
+    "leclerc": 1.33,
+    "intermarche": 1.4,
+    "carrefour": 1.49,
+    "tang-freres": 1.11,
+    "paris-store": 1.14
    }
   },
   {
@@ -5375,12 +5375,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.45,
+    "lidl": 1.44,
     "leclerc": 1.58,
     "intermarche": 1.67,
     "carrefour": 1.75,
     "tang-freres": 1.22,
-    "paris-store": 1.28
+    "paris-store": 1.27
    }
   },
   {
@@ -5553,14 +5553,14 @@
    "name": "Miel",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 20,
+   "pack": 50,
    "prices": {
-    "lidl": 0.21,
-    "leclerc": 0.23,
-    "intermarche": 0.25,
-    "carrefour": 0.26,
-    "tang-freres": 0.18,
-    "paris-store": 0.19
+    "lidl": 0.54,
+    "leclerc": 0.59,
+    "intermarche": 0.62,
+    "carrefour": 0.65,
+    "tang-freres": 0.45,
+    "paris-store": 0.47
    }
   },
   {
@@ -5727,6 +5727,456 @@
     "tang-freres": 1.95,
     "paris-store": 2
    }
+  },
+  {
+   "key": "Pain de campagne|g",
+   "name": "Pain de campagne",
+   "unit": "g",
+   "category": "Boulangerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.1,
+    "leclerc": 2.4,
+    "intermarche": 2.48,
+    "carrefour": 2.55,
+    "tang-freres": 2.65,
+    "paris-store": 2.7
+   }
+  },
+  {
+   "key": "Avocats|pcs",
+   "name": "Avocats",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.98,
+    "leclerc": 1.12,
+    "intermarche": 1.18,
+    "carrefour": 1.25,
+    "tang-freres": 0.94,
+    "paris-store": 0.96
+   }
+  },
+  {
+   "key": "Piment vert|pcs",
+   "name": "Piment vert",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.12,
+    "leclerc": 0.14,
+    "intermarche": 0.15,
+    "carrefour": 0.16,
+    "tang-freres": 0.12,
+    "paris-store": 0.12
+   }
+  },
+  {
+   "key": "Tortillas de blé|pcs",
+   "name": "Tortillas de blé",
+   "unit": "pcs",
+   "category": "Boulangerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.21,
+    "leclerc": 0.24,
+    "intermarche": 0.25,
+    "carrefour": 0.26,
+    "tang-freres": 0.27,
+    "paris-store": 0.27
+   }
+  },
+  {
+   "key": "Galettes de riz|pcs",
+   "name": "Galettes de riz",
+   "unit": "pcs",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.09,
+    "leclerc": 0.09,
+    "intermarche": 0.1,
+    "carrefour": 0.1,
+    "tang-freres": 0.07,
+    "paris-store": 0.08
+   }
+  },
+  {
+   "key": "Vermicelles de riz|g",
+   "name": "Vermicelles de riz",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.43,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52,
+    "tang-freres": 0.36,
+    "paris-store": 0.38
+   }
+  },
+  {
+   "key": "Sauce hoisin|ml",
+   "name": "Sauce hoisin",
+   "unit": "ml",
+   "category": "Épices & condiments",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.66,
+    "leclerc": 0.71,
+    "intermarche": 0.73,
+    "carrefour": 0.78,
+    "tang-freres": 0.55,
+    "paris-store": 0.58
+   }
+  },
+  {
+   "key": "Pain pita|pcs",
+   "name": "Pain pita",
+   "unit": "pcs",
+   "category": "Boulangerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.34,
+    "leclerc": 0.38,
+    "intermarche": 0.4,
+    "carrefour": 0.41,
+    "tang-freres": 0.42,
+    "paris-store": 0.43
+   }
+  },
+  {
+   "key": "Feuilles de brick|pcs",
+   "name": "Feuilles de brick",
+   "unit": "pcs",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.15,
+    "leclerc": 0.17,
+    "intermarche": 0.18,
+    "carrefour": 0.19,
+    "tang-freres": 0.13,
+    "paris-store": 0.14
+   }
+  },
+  {
+   "key": "Champignons|g",
+   "name": "Champignons",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.98,
+    "leclerc": 1.12,
+    "intermarche": 1.18,
+    "carrefour": 1.25,
+    "tang-freres": 0.94,
+    "paris-store": 0.96
+   }
+  },
+  {
+   "key": "Citronnelle|tiges",
+   "name": "Citronnelle",
+   "unit": "tiges",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.33,
+    "leclerc": 0.37,
+    "intermarche": 0.39,
+    "carrefour": 0.42,
+    "tang-freres": 0.31,
+    "paris-store": 0.32
+   }
+  },
+  {
+   "key": "Piments thaï|pcs",
+   "name": "Piments thaï",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.12,
+    "leclerc": 0.14,
+    "intermarche": 0.15,
+    "carrefour": 0.16,
+    "tang-freres": 0.12,
+    "paris-store": 0.12
+   }
+  },
+  {
+   "key": "Poivrons rouges|g",
+   "name": "Poivrons rouges",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 1000,
+   "prices": {
+    "lidl": 3.28,
+    "leclerc": 3.72,
+    "intermarche": 3.92,
+    "carrefour": 4.16,
+    "tang-freres": 3.12,
+    "paris-store": 3.2
+   }
+  },
+  {
+   "key": "Noix|g",
+   "name": "Noix",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 2.83,
+    "leclerc": 3.1,
+    "intermarche": 3.27,
+    "carrefour": 3.43,
+    "tang-freres": 2.4,
+    "paris-store": 2.5
+   }
+  },
+  {
+   "key": "Mélasse de grenade|ml",
+   "name": "Mélasse de grenade",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
+   }
+  },
+  {
+   "key": "Glaçons|pcs",
+   "name": "Glaçons",
+   "unit": "pcs",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.02,
+    "leclerc": 0.02,
+    "intermarche": 0.02,
+    "carrefour": 0.03,
+    "tang-freres": 0.02,
+    "paris-store": 0.02
+   }
+  },
+  {
+   "key": "Fleurs d'hibiscus séchées|g",
+   "name": "Fleurs d'hibiscus séchées",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 1.27,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.55,
+    "tang-freres": 1.08,
+    "paris-store": 1.13
+   }
+  },
+  {
+   "key": "Sucre vanillé|g",
+   "name": "Sucre vanillé",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 10,
+   "prices": {
+    "lidl": 0.11,
+    "leclerc": 0.12,
+    "intermarche": 0.12,
+    "carrefour": 0.13,
+    "tang-freres": 0.09,
+    "paris-store": 0.09
+   }
+  },
+  {
+   "key": "Eau de fleur d'oranger|ml",
+   "name": "Eau de fleur d'oranger",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.09,
+    "leclerc": 0.09,
+    "intermarche": 0.1,
+    "carrefour": 0.1,
+    "tang-freres": 0.07,
+    "paris-store": 0.08
+   }
+  },
+  {
+   "key": "Ginger ale|ml",
+   "name": "Ginger ale",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 1000,
+   "prices": {
+    "lidl": 1.8,
+    "leclerc": 1.94,
+    "intermarche": 1.98,
+    "carrefour": 2.1,
+    "tang-freres": 2.24,
+    "paris-store": 2.3
+   }
+  },
+  {
+   "key": "Sirop de grenadine|ml",
+   "name": "Sirop de grenadine",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.6,
+    "leclerc": 0.65,
+    "intermarche": 0.66,
+    "carrefour": 0.7,
+    "tang-freres": 0.75,
+    "paris-store": 0.77
+   }
+  },
+  {
+   "key": "Cerises au sirop|pcs",
+   "name": "Cerises au sirop",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.08,
+    "leclerc": 0.09,
+    "intermarche": 0.1,
+    "carrefour": 0.1,
+    "tang-freres": 0.08,
+    "paris-store": 0.08
+   }
+  },
+  {
+   "key": "Extrait de vanille|ml",
+   "name": "Extrait de vanille",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.43,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52,
+    "tang-freres": 0.36,
+    "paris-store": 0.38
+   }
+  },
+  {
+   "key": "Rhum blanc|ml",
+   "name": "Rhum blanc",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 100,
+   "prices": {
+    "lidl": 2.03,
+    "leclerc": 2.18,
+    "intermarche": 2.23,
+    "carrefour": 2.36,
+    "tang-freres": 2.52,
+    "paris-store": 2.59
+   }
+  },
+  {
+   "key": "Eau gazeuse|ml",
+   "name": "Eau gazeuse",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.34,
+    "leclerc": 0.37,
+    "intermarche": 0.38,
+    "carrefour": 0.4,
+    "tang-freres": 0.42,
+    "paris-store": 0.44
+   }
+  },
+  {
+   "key": "Cachaça|ml",
+   "name": "Cachaça",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 100,
+   "prices": {
+    "lidl": 2.16,
+    "leclerc": 2.33,
+    "intermarche": 2.38,
+    "carrefour": 2.52,
+    "tang-freres": 2.69,
+    "paris-store": 2.76
+   }
+  },
+  {
+   "key": "Prosecco|ml",
+   "name": "Prosecco",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 200,
+   "prices": {
+    "lidl": 2.2,
+    "leclerc": 2.37,
+    "intermarche": 2.42,
+    "carrefour": 2.57,
+    "tang-freres": 2.74,
+    "paris-store": 2.81
+   }
+  },
+  {
+   "key": "Apéritif à l'orange amère (type Aperol)|ml",
+   "name": "Apéritif à l'orange amère (type Aperol)",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 200,
+   "prices": {
+    "lidl": 3,
+    "leclerc": 3.23,
+    "intermarche": 3.3,
+    "carrefour": 3.5,
+    "tang-freres": 3.73,
+    "paris-store": 3.83
+   }
+  },
+  {
+   "key": "Jus d'ananas|ml",
+   "name": "Jus d'ananas",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.39,
+    "leclerc": 0.42,
+    "intermarche": 0.43,
+    "carrefour": 0.46,
+    "tang-freres": 0.49,
+    "paris-store": 0.5
+   }
+  },
+  {
+   "key": "Pêches|pcs",
+   "name": "Pêches",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.49,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62,
+    "tang-freres": 0.47,
+    "paris-store": 0.48
+   }
   }
  ],
  "recipes": [
@@ -5806,6 +6256,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -6001,6 +6452,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -6189,6 +6641,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -6343,6 +6796,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -6514,6 +6968,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -6704,6 +7159,7 @@
      ]
     ]
    ],
+   "type": "entree",
    "cuisson": {
     "etapes": [
      [],
@@ -6869,6 +7325,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -7061,6 +7518,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -7232,6 +7690,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -7412,6 +7871,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [],
@@ -7596,6 +8056,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [],
@@ -7783,6 +8244,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -7966,6 +8428,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -8147,6 +8610,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -8318,6 +8782,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -8493,6 +8958,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -8668,6 +9134,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -8858,6 +9325,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -9048,6 +9516,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -9220,6 +9689,7 @@
      ]
     ]
    ],
+   "type": "entree",
    "cuisson": {
     "etapes": [
      [],
@@ -9374,6 +9844,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [],
@@ -9559,6 +10030,7 @@
      ]
     ]
    ],
+   "type": "entree",
    "cuisson": {
     "etapes": [
      [
@@ -9737,6 +10209,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -9923,6 +10396,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [],
@@ -10094,6 +10568,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -10276,6 +10751,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -10447,6 +10923,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -10629,6 +11106,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -10807,6 +11285,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -10995,6 +11474,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -11161,6 +11641,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -11351,6 +11832,7 @@
      ]
     ]
    ],
+   "type": "plat",
    "cuisson": {
     "etapes": [
      [
@@ -11544,6 +12026,7 @@
      "Servez la sauce à part pour garder la viande brillante."
     ]
    },
+   "type": "plat",
    "country": "Allemagne",
    "countryRegion": "Europe",
    "totalMin": 210,
@@ -11732,6 +12215,7 @@
      "Le citron se presse à table."
     ]
    },
+   "type": "plat",
    "country": "Autriche",
    "countryRegion": "Europe",
    "totalMin": 35,
@@ -11913,6 +12397,7 @@
      "Servez avec une assiette à coquilles vide."
     ]
    },
+   "type": "plat",
    "country": "France",
    "countryRegion": "Europe",
    "totalMin": 50,
@@ -12092,6 +12577,7 @@
      "Servez avec une salade verte et du pain."
     ]
    },
+   "type": "plat",
    "country": "Portugal",
    "countryRegion": "Europe",
    "totalMin": 50,
@@ -12267,6 +12753,7 @@
      "Poivrez généreusement."
     ]
    },
+   "type": "plat",
    "country": "Pays-Bas",
    "countryRegion": "Europe",
    "totalMin": 50,
@@ -12447,6 +12934,7 @@
      "L'airelle acidulée équilibre la crème."
     ]
    },
+   "type": "plat",
    "country": "Suède",
    "countryRegion": "Europe",
    "totalMin": 45,
@@ -12623,6 +13111,7 @@
      "Servez avec un citron coupé en quartiers."
     ]
    },
+   "type": "entree",
    "country": "Danemark",
    "countryRegion": "Europe",
    "totalMin": 30,
@@ -12798,6 +13287,7 @@
      "Passez le pain à part."
     ]
    },
+   "type": "plat",
    "country": "Finlande",
    "countryRegion": "Europe",
    "totalMin": 40,
@@ -12968,6 +13458,7 @@
      "Présentez l'ail à part pour les amateurs."
     ]
    },
+   "type": "plat",
    "country": "Ukraine",
    "countryRegion": "Europe",
    "totalMin": 115,
@@ -13156,6 +13647,7 @@
      "Servez la sauce très chaude."
     ]
    },
+   "type": "plat",
    "country": "Tchéquie",
    "countryRegion": "Europe",
    "totalMin": 120,
@@ -13356,6 +13848,7 @@
      "Poivrez au dernier moment."
     ]
    },
+   "type": "plat",
    "country": "Roumanie",
    "countryRegion": "Europe",
    "totalMin": 160,
@@ -13533,6 +14026,7 @@
      "Servez avec du pain grillé."
     ]
    },
+   "type": "entree",
    "country": "Bulgarie",
    "countryRegion": "Europe",
    "totalMin": 15,
@@ -13691,6 +14185,7 @@
      "Servez avec un verre de yaourt à boire."
     ]
    },
+   "type": "plat",
    "country": "Bosnie-Herzégovine",
    "countryRegion": "Europe",
    "totalMin": 40,
@@ -13878,6 +14373,7 @@
      "Servez immédiatement."
     ]
    },
+   "type": "plat",
    "country": "Croatie",
    "countryRegion": "Europe",
    "totalMin": 50,
@@ -14067,6 +14563,7 @@
      "Mélangez à table avant de manger."
     ]
    },
+   "type": "plat",
    "country": "Turquie",
    "countryRegion": "Moyen-Orient",
    "totalMin": 70,
@@ -14255,6 +14752,7 @@
      "Servez le yaourt à part."
     ]
    },
+   "type": "plat",
    "country": "Iran",
    "countryRegion": "Moyen-Orient",
    "totalMin": 150,
@@ -14443,6 +14941,7 @@
      "Posez la poêle sur un dessous-de-plat."
     ]
    },
+   "type": "plat",
    "country": "Israël",
    "countryRegion": "Moyen-Orient",
    "totalMin": 30,
@@ -14630,6 +15129,7 @@
      "Servez tiède pour garder le croustillant."
     ]
    },
+   "type": "entree",
    "country": "Liban",
    "countryRegion": "Moyen-Orient",
    "totalMin": 55,
@@ -14812,6 +15312,7 @@
      "Servez avec le reste de sauce à part."
     ]
    },
+   "type": "plat",
    "country": "Jordanie",
    "countryRegion": "Moyen-Orient",
    "totalMin": 150,
@@ -15005,6 +15506,7 @@
      "Servez le vinaigre piquant à part."
     ]
    },
+   "type": "plat",
    "country": "Égypte",
    "countryRegion": "Afrique du Nord",
    "totalMin": 65,
@@ -15193,6 +15695,7 @@
      "Posez la poêle sur un dessous-de-plat."
     ]
    },
+   "type": "plat",
    "country": "Tunisie",
    "countryRegion": "Afrique du Nord",
    "totalMin": 30,
@@ -15381,6 +15884,7 @@
      "Servez avec du pain tabouna."
     ]
    },
+   "type": "entree",
    "country": "Tunisie",
    "countryRegion": "Afrique du Nord",
    "totalMin": 80,
@@ -15569,6 +16073,7 @@
      "Servez très chaud."
     ]
    },
+   "type": "plat",
    "country": "Ghana",
    "countryRegion": "Afrique",
    "totalMin": 80,
@@ -15757,6 +16262,7 @@
      "Servez avec les doigts ou des couverts."
     ]
    },
+   "type": "plat",
    "country": "Kenya",
    "countryRegion": "Afrique",
    "totalMin": 60,
@@ -15938,6 +16444,7 @@
      "Le riz peut être cuit avec un peu de curcuma."
     ]
    },
+   "type": "plat",
    "country": "Afrique du Sud",
    "countryRegion": "Afrique",
    "totalMin": 65,
@@ -16126,6 +16633,7 @@
      "Mangez-les à la main."
     ]
    },
+   "type": "entree",
    "country": "Argentine",
    "countryRegion": "Amérique latine",
    "totalMin": 65,
@@ -16308,6 +16816,7 @@
      "Laissez reposer 5 min avant de servir."
     ]
    },
+   "type": "plat",
    "country": "Chili",
    "countryRegion": "Amérique latine",
    "totalMin": 75,
@@ -16501,6 +17010,7 @@
      "Servez avec une sauce tomate-oignon."
     ]
    },
+   "type": "plat",
    "country": "Colombie",
    "countryRegion": "Amérique latine",
    "totalMin": 90,
@@ -16690,6 +17200,7 @@
      "Servez aussitôt."
     ]
    },
+   "type": "plat",
    "country": "Venezuela",
    "countryRegion": "Amérique latine",
    "totalMin": 30,
@@ -16860,6 +17371,7 @@
      "Servez avec des haricots noirs si vous aimez."
     ]
    },
+   "type": "plat",
    "country": "Cuba",
    "countryRegion": "Caraïbes",
    "totalMin": 140,
@@ -17047,6 +17559,7 @@
      "Servez avec une sauce piquante à part."
     ]
    },
+   "type": "plat",
    "country": "Jamaïque",
    "countryRegion": "Caraïbes",
    "totalMin": 70,
@@ -17235,6 +17748,7 @@
      "Le pikliz relève le porc."
     ]
    },
+   "type": "plat",
    "country": "Haïti",
    "countryRegion": "Caraïbes",
    "totalMin": 90,
@@ -17417,6 +17931,7 @@
      "Servez avec du pain de maïs."
     ]
    },
+   "type": "plat",
    "country": "États-Unis",
    "countryRegion": "Amérique du Nord",
    "totalMin": 85,
@@ -17605,6 +18120,7 @@
      "Mangez tout de suite."
     ]
    },
+   "type": "plat",
    "country": "Canada",
    "countryRegion": "Amérique du Nord",
    "totalMin": 45,
@@ -17780,6 +18296,7 @@
      "Mangez-la à la main ou à la fourchette."
     ]
    },
+   "type": "plat",
    "country": "Australie",
    "countryRegion": "Océanie",
    "totalMin": 90,
@@ -18145,6 +18662,7 @@
      "Servez très chaud."
     ]
    },
+   "type": "plat",
    "country": "Chine",
    "countryRegion": "Asie",
    "totalMin": 30,
@@ -18333,6 +18851,7 @@
      "Servez avec du piment à l’huile."
     ]
    },
+   "type": "plat",
    "country": "Taïwan",
    "countryRegion": "Asie",
    "totalMin": 170,
@@ -18525,6 +19044,7 @@
      "Servez avec du vinaigre pimenté à part."
     ]
    },
+   "type": "plat",
    "country": "Philippines",
    "countryRegion": "Asie",
    "totalMin": 55,
@@ -18712,6 +19232,7 @@
      "Servez avec une feuille de bananier si possible."
     ]
    },
+   "type": "plat",
    "country": "Malaisie",
    "countryRegion": "Asie",
    "totalMin": 50,
@@ -18905,6 +19426,7 @@
      "Servez avec des légumes sautés."
     ]
    },
+   "type": "plat",
    "country": "Indonésie",
    "countryRegion": "Asie",
    "totalMin": 210,
@@ -19093,6 +19615,7 @@
      "Servez la sauce piment à part."
     ]
    },
+   "type": "plat",
    "country": "Singapour",
    "countryRegion": "Asie",
    "totalMin": 85,
@@ -19281,6 +19804,7 @@
      "Servez avec des beignets de pois chiches."
     ]
    },
+   "type": "plat",
    "country": "Birmanie",
    "countryRegion": "Asie",
    "totalMin": 60,
@@ -19475,6 +19999,7 @@
      "Servez dans la feuille."
     ]
    },
+   "type": "plat",
    "country": "Cambodge",
    "countryRegion": "Asie",
    "totalMin": 50,
@@ -19662,6 +20187,7 @@
      "Servez brûlant."
     ]
    },
+   "type": "entree",
    "country": "Népal",
    "countryRegion": "Asie",
    "totalMin": 60,
@@ -19844,6 +20370,7 @@
      "Servez avec un raita de yaourt."
     ]
    },
+   "type": "plat",
    "country": "Inde",
    "countryRegion": "Asie",
    "totalMin": 100,
@@ -20044,6 +20571,7 @@
      "Servez avec du yaourt à part."
     ]
    },
+   "type": "plat",
    "country": "Afghanistan",
    "countryRegion": "Asie",
    "totalMin": 120,
@@ -20237,6 +20765,7 @@
      "Servez brûlant."
     ]
    },
+   "type": "plat",
    "country": "Géorgie",
    "countryRegion": "Europe",
    "totalMin": 65,
@@ -20423,6 +20952,7 @@
    },
    "cuissonIngredients": "0:1.0,3.0,4.0;1:2.0,2.1,3.0;3:3.0;5:2.1",
    "photosEtapes": "saisir suer mijoter plat",
+   "type": "plat",
    "country": "Belgique",
    "countryRegion": "Europe",
    "totalMin": 195,
@@ -20590,6 +21120,7 @@
    },
    "cuissonIngredients": "0:1.0,3.0,4.0",
    "photosEtapes": "patate patate galette plat",
+   "type": "plat",
    "country": "Suisse",
    "countryRegion": "Europe",
    "totalMin": 65,
@@ -20751,6 +21282,7 @@
    },
    "cuissonIngredients": "0:1.0,3.0,3.1;3:2.0,3.0,3.1;4:2.0,3.0,3.1;2:3.1;1:3.1",
    "photosEtapes": "viande couper mijoter plat",
+   "type": "plat",
    "country": "Irlande",
    "countryRegion": "Europe",
    "totalMin": 155,
@@ -20917,6 +21449,7 @@
    },
    "cuissonIngredients": "0:3.0;1:3.0;5:4.0",
    "photosEtapes": "viande chou casserole plat",
+   "type": "plat",
    "country": "Norvège",
    "countryRegion": "Europe",
    "totalMin": 170,
@@ -21080,6 +21613,7 @@
    },
    "cuissonIngredients": "0:1.0,4.0;2:2.0,3.1;1:2.1,3.1;9:3.0;3:3.1",
    "photosEtapes": "saisir champignons remuer plat",
+   "type": "plat",
    "country": "Russie",
    "countryRegion": "Europe",
    "totalMin": 45,
@@ -21263,6 +21797,7 @@
    },
    "cuissonIngredients": "0:1.0,1.1,4.0;6:1.1;5:2.0;1:4.0;2:4.0;3:4.0",
    "photosEtapes": "viande fouet four plat",
+   "type": "plat",
    "country": "Albanie",
    "countryRegion": "Europe",
    "totalMin": 140,
@@ -21440,6 +21975,7 @@
    },
    "cuissonIngredients": "0:1.0,2.0,3.0,4.1;1:3.0,4.1;2:3.0,4.1;3:3.0,4.1;4:3.0;7:4.0",
    "photosEtapes": "plat casserole mijoter plat",
+   "type": "plat",
    "country": "Serbie",
    "countryRegion": "Europe",
    "totalMin": 145,
@@ -21600,6 +22136,7 @@
    },
    "cuissonIngredients": "4:2.0;0:3.0;1:3.0",
    "photosEtapes": "patate lard casserole plat",
+   "type": "plat",
    "country": "Slovaquie",
    "countryRegion": "Europe",
    "totalMin": 50,
@@ -21762,6 +22299,7 @@
    },
    "cuissonIngredients": "0:2.0,3.0;1:3.0;4:4.0;2:3.0,4.0;5:4.1",
    "photosEtapes": "hache patate casserole plat",
+   "type": "plat",
    "country": "Lituanie",
    "countryRegion": "Europe",
    "totalMin": 120,
@@ -21951,6 +22489,7 @@
    },
    "cuissonIngredients": "1:1.0,4.0,4.1;0:2.0,3.1,4.1;3:2.1,3.1,4.1;2:3.0,3.1,4.1;5:3.1,4.1;8:4.0,4.1",
    "photosEtapes": "riz viande couper plat",
+   "type": "plat",
    "country": "Ouzbékistan",
    "countryRegion": "Asie",
    "totalMin": 130,
@@ -22150,6 +22689,7 @@
    },
    "cuissonIngredients": "2:1.0,2.1;4:1.1,2.1;0:2.0,2.1,4.0;3:2.1;1:3.0,3.1,3.2",
    "photosEtapes": "epices poulet riz plat",
+   "type": "plat",
    "country": "Koweït",
    "countryRegion": "Moyen-Orient",
    "totalMin": 105,
@@ -22350,6 +22890,7 @@
    },
    "cuissonIngredients": "0:1.0,2.0,3.0,3.1;2:1.1;3:1.1,4.0;1:2.0,3.0;9:3.1;4:4.0",
    "photosEtapes": "poulet tomate wok plat",
+   "type": "plat",
    "country": "Pakistan",
    "countryRegion": "Asie",
    "totalMin": 65,
@@ -22543,6 +23084,7 @@
    },
    "cuissonIngredients": "1:2.0,2.2,4.0;7:2.1;9:2.2;3:3.0,4.0;4:3.0,4.0;5:3.0,4.0;6:3.0,4.0;2:3.1,4.0;0:4.0",
    "photosEtapes": "couper poulet wok plat",
+   "type": "plat",
    "country": "Sri Lanka",
    "countryRegion": "Asie",
    "totalMin": 50,
@@ -22725,6 +23267,7 @@
    },
    "cuissonIngredients": "0:1.1,4.0;1:4.0;2:4.0",
    "photosEtapes": "petrir hache raviolis plat",
+   "type": "plat",
    "country": "Mongolie",
    "countryRegion": "Asie",
    "totalMin": 70,
@@ -22902,6 +23445,7 @@
    },
    "cuissonIngredients": "0:1.0,2.0,3.0;3:1.1,2.0,3.0;4:1.1;2:1.2;1:2.0,3.0;5:3.0;6:3.0;10:4.0",
    "photosEtapes": "viande mijoter couper plat",
+   "type": "plat",
    "country": "Mali",
    "countryRegion": "Afrique",
    "totalMin": 125,
@@ -23107,6 +23651,7 @@
    },
    "cuissonIngredients": "1:1.0,3.1;3:2.0,3.0;0:2.1,3.1;8:4.0;4:4.1;2:4.2",
    "photosEtapes": "viande mixer remuer plat",
+   "type": "plat",
    "country": "Cameroun",
    "countryRegion": "Afrique",
    "totalMin": 120,
@@ -23290,6 +23835,7 @@
    },
    "cuissonIngredients": "0:1.0,2.1,3.0;2:2.0,2.1;3:2.0,2.1;4:2.0,2.1;1:2.0,2.1;5:3.0;6:3.0;8:4.0",
    "photosEtapes": "viande mijoter herbes plat",
+   "type": "plat",
    "country": "Madagascar",
    "countryRegion": "Afrique",
    "totalMin": 115,
@@ -23466,6 +24012,7 @@
    },
    "cuissonIngredients": "0:2.0,3.0,3.1,4.0",
    "photosEtapes": "mixer mariner griller plat",
+   "type": "plat",
    "country": "Mozambique",
    "countryRegion": "Afrique",
    "totalMin": 65,
@@ -23648,6 +24195,7 @@
    },
    "cuissonIngredients": "3:1.0,1.1;0:2.0,4.0,4.1;5:2.1;1:4.0,4.1;2:4.0,4.1",
    "photosEtapes": "chou petrir boulettes plat",
+   "type": "plat",
    "country": "Salvador",
    "countryRegion": "Amérique latine",
    "totalMin": 65,
@@ -23840,6 +24388,7 @@
    },
    "cuissonIngredients": "0:1.0,3.1;2:2.0,3.1;3:2.0,3.1;4:2.1;1:3.0,3.1;8:4.0",
    "photosEtapes": "riz legumes wok plat",
+   "type": "plat",
    "country": "Costa Rica",
    "countryRegion": "Amérique latine",
    "totalMin": 55,
@@ -24035,6 +24584,7 @@
    },
    "cuissonIngredients": "0:1.0;2:2.0;3:2.0;5:3.0;6:3.0;1:4.0,4.1;7:4.2",
    "photosEtapes": "patate boulettes casserole plat",
+   "type": "plat",
    "country": "Équateur",
    "countryRegion": "Amérique latine",
    "totalMin": 70,
@@ -24206,6 +24756,7 @@
    },
    "cuissonIngredients": "1:2.0;0:3.0,3.1;2:3.1;3:3.1;4:4.0",
    "photosEtapes": "couper plat steak oeufpoele",
+   "type": "plat",
    "country": "Uruguay",
    "countryRegion": "Amérique latine",
    "totalMin": 35,
@@ -24387,6 +24938,7 @@
    },
    "cuissonIngredients": "0:1.0,3.0,3.1;2:4.0,4.1;3:4.0;4:4.0;5:4.0",
    "photosEtapes": "petrir oignon galette plat",
+   "type": "plat",
    "country": "Ouganda",
    "countryRegion": "Afrique",
    "totalMin": 65,
@@ -24563,6 +25115,7 @@
    },
    "cuissonIngredients": "1:1.0,4.0;0:2.0,4.0;5:2.0,3.2;2:3.0;3:3.0;4:3.1;6:4.0",
    "photosEtapes": "patate poisson casserole plat",
+   "type": "plat",
    "country": "Islande",
    "countryRegion": "Europe",
    "totalMin": 75,
@@ -24737,6 +25290,7 @@
    },
    "cuissonIngredients": "1:1.0,3.0,4.0;2:2.0;5:2.0;3:2.1;4:2.1;6:2.1;7:2.1;8:2.1;0:3.0,4.0;9:4.0",
    "photosEtapes": "epices suer riz plat",
+   "type": "plat",
    "country": "Bangladesh",
    "countryRegion": "Asie",
    "totalMin": 60,
@@ -24920,6 +25474,7 @@
    },
    "cuissonIngredients": "1:1.0,3.0;2:1.0;4:2.0,3.0;0:3.0;3:3.0;5:3.0",
    "photosEtapes": "suer pate four plat",
+   "type": "plat",
    "country": "Paraguay",
    "countryRegion": "Amérique latine",
    "totalMin": 85,
@@ -25093,6 +25648,7 @@
    },
    "cuissonIngredients": "0:1.0,3.0,3.1;1:1.0;2:1.0,2.1;4:2.0;5:2.1;6:2.1;7:2.1;3:2.2;8:3.1",
    "photosEtapes": "petrir poischiches friture plat",
+   "type": "plat",
    "country": "Trinité-et-Tobago",
    "countryRegion": "Caraïbes",
    "totalMin": 75,
@@ -25266,6 +25822,7 @@
    },
    "cuissonIngredients": "0:3.0,3.1;1:3.1;2:3.1;3:3.1;4:3.1;5:3.1;6:3.1;7:3.1;8:4.0",
    "photosEtapes": "aubergine poulet mijoter plat",
+   "type": "plat",
    "country": "Côte d’Ivoire",
    "countryRegion": "Afrique",
    "totalMin": 85,
@@ -25448,6 +26005,7 @@
    },
    "cuissonIngredients": "0:1.0,4.0;8:1.0;2:2.0,4.0;3:3.0;4:3.1;5:3.1;6:3.2;1:4.0",
    "photosEtapes": "chou patate lard plat",
+   "type": "plat",
    "country": "Slovénie",
    "countryRegion": "Europe",
    "totalMin": 80,
@@ -25631,6 +26189,7 @@
    },
    "cuissonIngredients": "0:1.0,3.0,3.1;9:1.0;3:2.0;4:2.1;5:2.1;7:2.1;8:2.1;2:3.1;6:3.1;1:4.0",
    "photosEtapes": "viande epices mijoter plat",
+   "type": "plat",
    "country": "Algérie",
    "countryRegion": "Afrique du Nord",
    "totalMin": 125,
@@ -27323,6 +27882,2885 @@
      "product": "Œuf|pcs",
      "name": "Œuf",
      "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "gaspacho",
+   "name": "Gaspacho andalou",
+   "type": "entree",
+   "countryCode": "ES",
+   "region": "Andalousie",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gazpacho_Cazuela_Barro.jpg/960px-Gazpacho_Cazuela_Barro.jpg",
+   "description": "Soupe froide de tomates, concombre et poivron, sans aucune cuisson.",
+   "history": "Les ouvriers agricoles andalous écrasaient du pain, de l'ail et de l'huile pour se rafraîchir dans les champs. La tomate n'est arrivée qu'après la découverte de l'Amérique, et a donné au gaspacho sa couleur.",
+   "difficulty": "Facile",
+   "prep": 25,
+   "cook": 0,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Cordoue",
+     "Le salmorejo : plus de pain, plus épais, avec de l'œuf dur et du jambon."
+    ],
+    [
+     "Version rapide",
+     "Sans pain, plus léger, à boire dans un verre."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer les légumes",
+     "Lavez et coupez les légumes en gros morceaux.",
+     "Choisissez des tomates bien mûres : tout le goût vient d'elles.",
+     [
+      "Lavez tous les légumes.",
+      "Coupez les 1000 g de tomates en quartiers et retirez la partie dure près de la queue.",
+      "Épluchez le concombre, épépinez le poivron et coupez-les en morceaux. Gardez un peu des deux en petits dés pour la décoration.",
+      "Pelez la gousse d'ail et retirez le germe."
+     ]
+    ],
+    [
+     "Mouiller le pain",
+     "Laissez le pain boire le jus des tomates.",
+     "Le pain rend la soupe veloutée, sans crème.",
+     [
+      "Mettez les 60 g de pain en morceaux dans un grand saladier avec les légumes.",
+      "Ajoutez les 20 ml de vinaigre et une petite cuillère de sel, puis mélangez.",
+      "Laissez reposer 10 min : le pain devient mou."
+     ]
+    ],
+    [
+     "Mixer",
+     "Mixez longtemps, puis versez l'huile en filet.",
+     "Trop épais ? Ajoutez un peu d'eau froide.",
+     [
+      "Mixez le tout 2 min, jusqu'à une soupe bien lisse.",
+      "Versez les 50 ml d'huile d'olive en filet, pendant que le mixeur tourne.",
+      "Passez la soupe dans une passoire fine si vous la voulez très lisse.",
+      "Goûtez et ajustez le sel et le vinaigre."
+     ]
+    ],
+    [
+     "Refroidir et servir",
+     "Gardez au frais, puis servez avec les petits dés.",
+     "Goûtez encore avant de servir : le froid cache le sel.",
+     [
+      "Couvrez et laissez 2 h (120 min) au réfrigérateur.",
+      "Servez dans des bols froids.",
+      "Parsemez des petits dés de concombre et de poivron."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Pain et légumes",
+       "repos",
+       10
+      ]
+     ],
+     [
+      [
+       "Mixage",
+       "au mixeur",
+       2
+      ]
+     ],
+     [
+      [
+       "Refroidissement",
+       "réfrigérateur",
+       120
+      ]
+     ]
+    ],
+    "dressage": [
+     "Bol ou verre bien froid",
+     [
+      "Versez la soupe.",
+      "Posez les dés au centre.",
+      "Finissez par un trait d'huile d'olive."
+     ],
+     "Des croûtons ajoutent du croquant."
+    ]
+   },
+   "cuissonIngredients": "4:2.0;0:2.0,3.0;1:2.0,3.0;2:2.0,3.0;3:3.0",
+   "photosEtapes": "couper tomate mixer plat",
+   "country": "Espagne",
+   "countryRegion": "Europe",
+   "totalMin": 25,
+   "ingredients": [
+    {
+     "product": "Tomates|g",
+     "name": "Tomates",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Concombre|pcs",
+     "name": "Concombre",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Poivron rouge|pcs",
+     "name": "Poivron rouge",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 1,
+     "unit": "gousses"
+    },
+    {
+     "product": "Pain de campagne|g",
+     "name": "Pain de campagne",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 50,
+     "unit": "ml"
+    },
+    {
+     "product": "Vinaigre|ml",
+     "name": "Vinaigre",
+     "qty": 20,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "guacamole",
+   "name": "Guacamole",
+   "type": "entree",
+   "countryCode": "MX",
+   "region": "Michoacán",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Guacamole_IMGP1271.jpg/960px-Guacamole_IMGP1271.jpg",
+   "description": "Avocats écrasés au citron vert, oignon, coriandre et tomate, avec des tortillas croustillantes.",
+   "history": "Les Aztèques l'appelaient « ahuacamolli », la sauce d'avocat. Ils l'écrasaient dans un mortier de pierre volcanique, le molcajete. Le Michoacán est encore aujourd'hui la grande région de l'avocat.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 8,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Mexico",
+     "Sans tomate, écrasé au mortier avec du piment serrano."
+    ],
+    [
+     "Oaxaca",
+     "Avec des graines de grenade sur le dessus."
+    ]
+   ],
+   "steps": [
+    [
+     "Griller les tortillas",
+     "Coupez les tortillas en triangles et passez-les au four.",
+     "Surveillez la fin : elles brunissent en une minute.",
+     [
+      "Préchauffez le four à 200 °C.",
+      "Passez les 10 ml d'huile sur les 4 tortillas avec un pinceau et coupez chacune en 8 triangles.",
+      "Posez-les sur du papier cuisson sans les empiler et enfournez 8 min à 200 °C."
+     ]
+    ],
+    [
+     "Couper les petits ingrédients",
+     "Hachez très fin l'oignon, la tomate, la coriandre et le piment.",
+     "Retirez les graines du piment pour un goût plus doux.",
+     [
+      "Hachez finement le demi-oignon rouge et les 15 g de coriandre.",
+      "Épépinez le piment et hachez-le, puis lavez-vous les mains sans toucher vos yeux.",
+      "Coupez la tomate en petits dés et jetez les graines, trop mouillées."
+     ]
+    ],
+    [
+     "Écraser l'avocat",
+     "Écrasez la chair à la fourchette avec le citron et le sel.",
+     "Gardez des petits morceaux : c'est meilleur qu'une purée lisse.",
+     [
+      "Coupez les 3 avocats en deux en tournant autour du noyau, puis retirez le noyau avec une cuillère.",
+      "Videz la chair dans un saladier et ajoutez le jus du citron vert.",
+      "Écrasez à la fourchette avec une pincée de sel."
+     ]
+    ],
+    [
+     "Mélanger et servir",
+     "Ajoutez le reste et laissez les goûts se mélanger 5 min.",
+     "Pour le garder vert, posez un film directement sur le guacamole.",
+     [
+      "Ajoutez l'oignon, la coriandre, le piment et la tomate, puis mélangez doucement.",
+      "Laissez reposer 5 min, puis goûtez et ajustez le sel et le citron.",
+      "Servez avec les triangles croustillants."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Tortillas",
+       "four à 200 °C",
+       8
+      ]
+     ],
+     [],
+     [],
+     [
+      [
+       "Repos du guacamole",
+       "repos",
+       5
+      ]
+     ]
+    ],
+    "dressage": [
+     "Bol au centre d'un plateau",
+     [
+      "Faites un petit creux avec le dos d'une cuillère.",
+      "Ajoutez des feuilles de coriandre.",
+      "Rangez les triangles autour."
+     ],
+     "Des bâtonnets de carotte et de concombre changent des tortillas."
+    ]
+   },
+   "cuissonIngredients": "6:1.0;7:1.0;0:4.0;1:4.0;2:4.0;3:4.0;4:4.0;5:4.0",
+   "photosEtapes": "four oignon couper plat",
+   "country": "Mexique",
+   "countryRegion": "Amérique latine",
+   "totalMin": 23,
+   "ingredients": [
+    {
+     "product": "Avocats|pcs",
+     "name": "Avocats",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignon rouge|pcs",
+     "name": "Oignon rouge",
+     "qty": 0.5,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Coriandre fraîche|g",
+     "name": "Coriandre fraîche",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Piment vert|pcs",
+     "name": "Piment vert",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tortillas de blé|pcs",
+     "name": "Tortillas de blé",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 10,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "rouleaux-de-printemps",
+   "name": "Rouleaux de printemps",
+   "type": "entree",
+   "countryCode": "VN",
+   "region": "Sud du Viêt Nam",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Summer_roll.jpg/960px-Summer_roll.jpg",
+   "description": "Galettes de riz fraîches roulées autour de crevettes, vermicelles, menthe et crudités.",
+   "history": "Au Viêt Nam, on les appelle « gỏi cuốn », la salade roulée. Contrairement aux nems, ils ne sont pas frits. On pose souvent les ingrédients sur la table et chacun roule les siens.",
+   "difficulty": "Facile",
+   "prep": 35,
+   "cook": 10,
+   "servings": 4,
+   "diets": [
+    "poisson"
+   ],
+   "variants": [
+    [
+     "Saïgon",
+     "Avec de fines tranches de porc en plus des crevettes."
+    ],
+    [
+     "Végétarien",
+     "Au tofu grillé à la place des crevettes."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire crevettes et vermicelles",
+     "Pochez les crevettes, puis cuisez les vermicelles.",
+     "Une crevette cuite est rose et forme un C.",
+     [
+      "Portez une casserole d'eau salée à ébullition.",
+      "Plongez les 200 g de crevettes et cuisez 2 min : elles sont roses et opaques. Sortez-les avec une écumoire.",
+      "Dans la même eau, cuisez les 100 g de vermicelles 3 min, puis égouttez et rincez à l'eau froide.",
+      "Décortiquez les crevettes refroidies et coupez-les en deux dans la longueur."
+     ]
+    ],
+    [
+     "Couper les crudités",
+     "Coupez tout en fins bâtonnets et rangez en petits tas.",
+     "Tout doit être prêt avant de mouiller la première galette.",
+     [
+      "Lavez et séchez la laitue et les 20 g de menthe.",
+      "Râpez la carotte et coupez le demi-concombre en bâtonnets fins.",
+      "Rangez chaque ingrédient en petit tas devant vous."
+     ]
+    ],
+    [
+     "Rouler",
+     "Mouillez la galette, garnissez le bas et roulez serré.",
+     "Ne la laissez pas trop longtemps dans l'eau : elle continue de ramollir sur la table.",
+     [
+      "Trempez une galette 10 secondes dans un plat d'eau tiède et posez-la sur un torchon humide.",
+      "En bas, posez de la laitue, des vermicelles, de la carotte, du concombre et de la menthe.",
+      "Repliez le bas, puis les deux côtés, et roulez une fois.",
+      "Posez 3 demi-crevettes, côté rose vers l'extérieur, et finissez de rouler.",
+      "Recommencez pour 8 rouleaux, sans qu'ils se touchent."
+     ]
+    ],
+    [
+     "Faire la sauce et servir",
+     "Chauffez le beurre de cacahuètes avec la sauce hoisin.",
+     "Mangez-les vite : au réfrigérateur, la galette durcit.",
+     [
+      "Mettez les 60 g de beurre de cacahuètes, les 40 ml de sauce hoisin et 80 ml d'eau dans une petite casserole.",
+      "Chauffez 3 min à feu doux en remuant, jusqu'à une sauce lisse.",
+      "Servez deux rouleaux par personne avec la sauce tiède."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Crevettes",
+       "eau bouillante",
+       2
+      ],
+      [
+       "Vermicelles",
+       "eau bouillante",
+       3
+      ]
+     ],
+     [],
+     [],
+     [
+      [
+       "Sauce",
+       "feu doux",
+       3
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette longue",
+     [
+      "Coupez un rouleau en biais.",
+      "Gardez les crevettes visibles.",
+      "Mettez la sauce dans un petit bol."
+     ],
+     "Parsemez la sauce de cacahuètes écrasées."
+    ]
+   },
+   "cuissonIngredients": "1:1.0;2:1.1;7:4.0;8:4.0",
+   "photosEtapes": "crevette salade nouilles plat",
+   "country": "Viêt Nam",
+   "countryRegion": "Asie",
+   "totalMin": 45,
+   "ingredients": [
+    {
+     "product": "Galettes de riz|pcs",
+     "name": "Galettes de riz",
+     "qty": 8,
+     "unit": "pcs"
+    },
+    {
+     "product": "Crevettes|g",
+     "name": "Crevettes",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Vermicelles de riz|g",
+     "name": "Vermicelles de riz",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Laitue|feuilles",
+     "name": "Laitue",
+     "qty": 8,
+     "unit": "feuilles"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Concombre|pcs",
+     "name": "Concombre",
+     "qty": 0.5,
+     "unit": "pcs"
+    },
+    {
+     "product": "Menthe|g",
+     "name": "Menthe",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre de cacahuètes|g",
+     "name": "Beurre de cacahuètes",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Sauce hoisin|ml",
+     "name": "Sauce hoisin",
+     "qty": 40,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "houmous",
+   "name": "Houmous",
+   "type": "entree",
+   "countryCode": "LB",
+   "region": "Beyrouth",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Hummus_plate.jpg/960px-Hummus_plate.jpg",
+   "description": "Crème de pois chiches au tahini et au citron, avec du pain pita chaud.",
+   "history": "« Houmous » veut dire « pois chiche » en arabe. Du Caire à Damas, beaucoup de pays en revendiquent l'invention. En 2010, le Liban en a préparé plus de 10 tonnes pour battre le record du monde.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 15,
+   "servings": 6,
+   "diets": [
+    "vegan",
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Liban",
+     "Très lisse, avec des pois chiches entiers sur le dessus."
+    ],
+    [
+     "Beiteddine",
+     "Couvert de viande hachée et de pignons dorés."
+    ]
+   ],
+   "steps": [
+    [
+     "Réchauffer les pois chiches",
+     "Faites bouillir les pois chiches pour les rendre très tendres.",
+     "Des pois chiches très mous donnent une crème sans grains.",
+     [
+      "Égouttez les 500 g de pois chiches et rincez-les.",
+      "Mettez-les dans une casserole, couvrez-les d'eau et cuisez 10 min à feu moyen.",
+      "Gardez un verre d'eau de cuisson, puis égouttez-les.",
+      "Mettez une poignée de pois chiches de côté pour la décoration."
+     ]
+    ],
+    [
+     "Mixer le tahini",
+     "Mixez d'abord le tahini, le citron et l'ail.",
+     "Le mélange devient clair et mousseux : c'est le secret d'un houmous léger.",
+     [
+      "Pelez l'ail, retirez le germe et pressez le citron.",
+      "Mixez les 100 g de tahini avec le jus de citron, l'ail, les 2 g de cumin et une pincée de sel, 1 min.",
+      "Ajoutez 3 cuillères d'eau froide et mixez encore."
+     ]
+    ],
+    [
+     "Mixer les pois chiches",
+     "Ajoutez les pois chiches et mixez longtemps.",
+     "Trop épais ? Ajoutez l'eau de cuisson cuillère par cuillère.",
+     [
+      "Ajoutez les pois chiches tièdes et mixez 3 min, en raclant les bords appareil arrêté.",
+      "Versez un peu d'eau de cuisson jusqu'à une crème lisse.",
+      "Goûtez et ajustez le sel et le citron."
+     ]
+    ],
+    [
+     "Chauffer le pain et servir",
+     "Chauffez les pitas et servez le houmous tiède.",
+     "Le creux dessiné à la cuillère retient l'huile.",
+     [
+      "Chauffez les 4 pitas 1 min par face dans une poêle sèche à feu moyen.",
+      "Étalez le houmous dans une assiette et creusez un cercle avec le dos d'une cuillère.",
+      "Versez les 30 ml d'huile d'olive et ajoutez les pois chiches entiers."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pois chiches",
+       "feu moyen",
+       10
+      ]
+     ],
+     [
+      [
+       "Tahini et citron",
+       "au mixeur",
+       1
+      ]
+     ],
+     [
+      [
+       "Houmous",
+       "au mixeur",
+       3
+      ]
+     ],
+     [
+      [
+       "Pitas, par face",
+       "feu moyen",
+       1
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse",
+     [
+      "Étalez en rond.",
+      "Remplissez le creux d'huile.",
+      "Finissez par du paprika et du persil."
+     ],
+     "Se garde 3 jours au réfrigérateur, bien couvert."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,3.0;1:2.0;2:2.0;3:2.0;5:2.0;6:4.0",
+   "photosEtapes": "poischiches mixer mixer plat",
+   "country": "Liban",
+   "countryRegion": "Moyen-Orient",
+   "totalMin": 30,
+   "ingredients": [
+    {
+     "product": "Pois chiches cuits|g",
+     "name": "Pois chiches cuits",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Tahini|g",
+     "name": "Tahini",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Citron|pcs",
+     "name": "Citron",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 1,
+     "unit": "gousses"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Cumin|g",
+     "name": "Cumin",
+     "qty": 2,
+     "unit": "g"
+    },
+    {
+     "product": "Pain pita|pcs",
+     "name": "Pain pita",
+     "qty": 4,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "bruschetta",
+   "name": "Bruschetta à la tomate",
+   "type": "entree",
+   "countryCode": "IT",
+   "region": "Latium",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bruschetta_Tomate_2007_by-RaBoe_03.jpg/960px-Bruschetta_Tomate_2007_by-RaBoe_03.jpg",
+   "description": "Pain grillé frotté à l'ail, tomates fraîches, basilic et huile d'olive.",
+   "history": "Le nom vient de « bruscare », griller sur la braise. Les producteurs d'huile faisaient griller du pain près du pressoir pour goûter l'huile nouvelle. La tomate est venue bien plus tard.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 6,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Rome",
+     "Seulement ail, huile et sel : la fettunta de Toscane lui ressemble."
+    ],
+    [
+     "Naples",
+     "Avec de la mozzarella fraîche et de l'origan."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer les tomates",
+     "Coupez les tomates en dés, salez-les et laissez-les rendre leur eau.",
+     "Cette eau mouillerait le pain : jetez-la ou buvez-la !",
+     [
+      "Coupez les 500 g de tomates en dés de 1 cm et retirez les graines.",
+      "Mettez-les dans une passoire avec les 3 g de sel et laissez égoutter 10 min.",
+      "Mélangez-les avec la moitié des 40 ml d'huile et les 15 g de basilic déchirés à la main."
+     ]
+    ],
+    [
+     "Griller le pain",
+     "Grillez les tranches sous le gril du four.",
+     "Restez devant le four : le pain brûle très vite.",
+     [
+      "Coupez les 300 g de pain en 8 tranches de 1,5 cm.",
+      "Posez-les sur une plaque sous le gril du four et laissez 3 min sur la première face.",
+      "Retournez-les avec une pince et laissez 2 min de plus."
+     ]
+    ],
+    [
+     "Frotter, garnir et servir",
+     "Frottez l'ail sur le pain chaud et ajoutez les tomates.",
+     "Garnissez au dernier moment pour garder le croustillant.",
+     [
+      "Pelez la gousse d'ail et frottez-la sur le pain encore chaud.",
+      "Versez un filet du reste d'huile sur chaque tranche.",
+      "Ajoutez les tomates et servez tout de suite."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Tomates au sel",
+       "repos",
+       10
+      ]
+     ],
+     [
+      [
+       "1re face du pain",
+       "gril du four",
+       3
+      ],
+      [
+       "2e face du pain",
+       "gril du four",
+       2
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Planche en bois",
+     [
+      "Rangez les tranches côte à côte.",
+      "Ajoutez des feuilles de basilic entières."
+     ],
+     "Servez avec quelques olives."
+    ]
+   },
+   "cuissonIngredients": "1:1.0;5:1.0;0:2.0,2.1",
+   "photosEtapes": "tomate four plat",
+   "country": "Italie",
+   "countryRegion": "Europe",
+   "totalMin": 21,
+   "ingredients": [
+    {
+     "product": "Pain de campagne|g",
+     "name": "Pain de campagne",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Tomates|g",
+     "name": "Tomates",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 1,
+     "unit": "gousses"
+    },
+    {
+     "product": "Basilic|g",
+     "name": "Basilic",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 3,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "samoussas",
+   "name": "Samoussas aux légumes",
+   "type": "entree",
+   "countryCode": "IN",
+   "region": "Inde du Nord",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Samosa_with_chutney.jpg/960px-Samosa_with_chutney.jpg",
+   "description": "Triangles croustillants garnis de pommes de terre et de petits pois aux épices.",
+   "history": "Le samoussa vient d'Asie centrale, où les marchands mangeaient des « sambosas » à la viande autour du feu. L'Inde l'a adopté au XIVe siècle et l'a rempli de pommes de terre, bien plus tard.",
+   "difficulty": "Intermédiaire",
+   "prep": 45,
+   "cook": 40,
+   "servings": 5,
+   "diets": [
+    "vegan",
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Pendjab",
+     "Gros et pointus, avec une pâte maison épaisse."
+    ],
+    [
+     "Au four",
+     "Badigeonnés d'huile et cuits 20 min à 190 °C, plus légers."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire les pommes de terre",
+     "Cuisez de petits dés de pommes de terre, puis les petits pois.",
+     "De tout petits dés évitent de percer la feuille.",
+     [
+      "Épluchez les 400 g de pommes de terre et coupez-les en dés de 1 cm.",
+      "Plongez-les dans l'eau bouillante salée et cuisez 10 min.",
+      "Ajoutez les 100 g de petits pois et cuisez 2 min de plus, puis égouttez bien."
+     ]
+    ],
+    [
+     "Faire la farce",
+     "Faites revenir l'oignon et les épices, puis mélangez.",
+     "La farce doit être froide avant de plier, sinon la feuille se déchire.",
+     [
+      "Hachez l'oignon et râpez les 10 g de gingembre.",
+      "Faites revenir l'oignon 5 min à feu moyen dans 20 ml d'huile.",
+      "Ajoutez le gingembre, les 6 g de garam masala et les 3 g de cumin, puis remuez 1 min.",
+      "Ajoutez les légumes, salez, écrasez un peu à la fourchette et laissez refroidir 15 min."
+     ]
+    ],
+    [
+     "Plier les triangles",
+     "Coupez les feuilles, garnissez et pliez en triangle.",
+     "Pliez comme un drapeau : toujours en triangle, d'un côté puis de l'autre.",
+     [
+      "Mélangez les 20 g de farine avec 2 cuillères d'eau : c'est la colle.",
+      "Coupez les 10 feuilles de brick en deux et repliez chaque moitié en longue bande.",
+      "Posez une cuillère de farce en bas et pliez en triangle jusqu'au bout.",
+      "Collez le bord avec la pâte de farine et gardez-les sous un torchon."
+     ]
+    ],
+    [
+     "Frire",
+     "Faites frire quelques samoussas à la fois.",
+     "À faire avec un adulte. Pas de friteuse ? Choisissez la version au four.",
+     [
+      "Chauffez le reste des 520 ml d'huile à 170 °C dans une casserole remplie au tiers au maximum.",
+      "Posez 4 ou 5 samoussas doucement, en les lâchant loin de vous.",
+      "Faites frire 3 min en les retournant, jusqu'à ce qu'ils soient bien dorés.",
+      "Égouttez sur du papier absorbant et servez chaud, avec un chutney."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pommes de terre",
+       "eau bouillante",
+       10
+      ],
+      [
+       "Petits pois",
+       "eau bouillante",
+       2
+      ]
+     ],
+     [
+      [
+       "Oignon",
+       "feu moyen",
+       5
+      ],
+      [
+       "Épices",
+       "feu moyen",
+       1
+      ],
+      [
+       "Farce à refroidir",
+       "hors du feu",
+       15
+      ]
+     ],
+     [],
+     [
+      [
+       "Samoussas",
+       "huile à 170 °C",
+       3
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette garnie de papier",
+     [
+      "Dressez les triangles debout.",
+      "Mettez le chutney dans un petit bol.",
+      "Ajoutez des feuilles de coriandre."
+     ],
+     "Un yaourt à la menthe calme les épices."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.2;1:1.1,2.2;3:2.0;4:2.1;5:2.1;6:2.1;2:4.0;8:4.0",
+   "photosEtapes": "patate suer raviolis plat",
+   "country": "Inde",
+   "countryRegion": "Asie",
+   "totalMin": 85,
+   "ingredients": [
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Petits pois|g",
+     "name": "Petits pois",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Feuilles de brick|pcs",
+     "name": "Feuilles de brick",
+     "qty": 10,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Garam masala|g",
+     "name": "Garam masala",
+     "qty": 6,
+     "unit": "g"
+    },
+    {
+     "product": "Cumin|g",
+     "name": "Cumin",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 520,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "tom-yum",
+   "name": "Tom yum aux crevettes",
+   "type": "entree",
+   "countryCode": "TH",
+   "region": "Plaine centrale",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Tom_yum_goong_at_Thai_Orchid_Villa_Kamppi.jpg/960px-Tom_yum_goong_at_Thai_Orchid_Villa_Kamppi.jpg",
+   "description": "Soupe thaïlandaise piquante et acide, à la citronnelle, aux champignons et aux crevettes.",
+   "history": "« Tom » veut dire bouillir et « yum » mélanger des goûts acides et épicés. Cette soupe des bords du Chao Phraya se faisait avec les grosses crevettes de rivière. Elle est aujourd'hui servie dans le monde entier.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 20,
+   "servings": 4,
+   "diets": [
+    "poisson",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Tom yum nam sai",
+     "Bouillon clair, sans lait : la version de base."
+    ],
+    [
+     "Tom yum nam khon",
+     "Avec un peu de lait de coco, plus douce."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer les aromates",
+     "Écrasez la citronnelle et coupez le galanga.",
+     "Ces morceaux parfument seulement : on ne les mange pas.",
+     [
+      "Écrasez les 2 tiges de citronnelle avec le plat du couteau et coupez-les en tronçons de 5 cm.",
+      "Coupez les 20 g de galanga en rondelles et déchirez les feuilles de combava.",
+      "Coupez les 200 g de champignons et les 2 tomates en quartiers.",
+      "Décortiquez les 300 g de crevettes et gardez-les au frais."
+     ]
+    ],
+    [
+     "Parfumer le bouillon",
+     "Faites infuser les aromates dans l'eau frémissante.",
+     "Ça sent déjà très bon : c'est le signe que le bouillon est prêt.",
+     [
+      "Versez 1 l d'eau dans une casserole avec la citronnelle, le galanga, les feuilles de combava et les piments entiers.",
+      "Portez à ébullition, puis laissez frémir 8 min à feu doux."
+     ]
+    ],
+    [
+     "Cuire les légumes et les crevettes",
+     "Ajoutez champignons et tomates, puis les crevettes à la fin.",
+     "Les crevettes cuisent en 3 minutes : plus longtemps, elles deviennent dures.",
+     [
+      "Ajoutez les champignons et les tomates, et cuisez 4 min à feu moyen.",
+      "Ajoutez les crevettes et cuisez 3 min : elles deviennent roses et opaques.",
+      "Coupez le feu."
+     ]
+    ],
+    [
+     "Assaisonner et servir",
+     "Ajoutez la sauce de poisson et le citron vert hors du feu.",
+     "Le citron vert bouilli devient amer : toujours à la fin.",
+     [
+      "Versez les 40 ml de sauce de poisson et le jus des 2 citrons verts.",
+      "Goûtez : c'est acide, salé et un peu piquant. Ajustez.",
+      "Retirez la citronnelle et le galanga, et servez avec les 15 g de coriandre."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Bouillon aux aromates",
+       "frémissement",
+       8
+      ]
+     ],
+     [
+      [
+       "Champignons et tomates",
+       "feu moyen",
+       4
+      ],
+      [
+       "Crevettes",
+       "feu moyen",
+       3
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Bol profond",
+     [
+      "Répartissez d'abord les crevettes.",
+      "Versez le bouillon.",
+      "Finissez par la coriandre."
+     ],
+     "Un bol de riz à part calme le piquant."
+    ]
+   },
+   "cuissonIngredients": "2:2.0;3:2.0;4:2.0;5:2.0;1:3.0;8:3.0;0:3.1",
+   "photosEtapes": "epices casserole champignons plat",
+   "country": "Thaïlande",
+   "countryRegion": "Asie",
+   "totalMin": 40,
+   "ingredients": [
+    {
+     "product": "Crevettes|g",
+     "name": "Crevettes",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Champignons|g",
+     "name": "Champignons",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Citronnelle|tiges",
+     "name": "Citronnelle",
+     "qty": 2,
+     "unit": "tiges"
+    },
+    {
+     "product": "Galanga|g",
+     "name": "Galanga",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Feuilles de combava|pcs",
+     "name": "Feuilles de combava",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Piments thaï|pcs",
+     "name": "Piments thaï",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sauce de poisson|ml",
+     "name": "Sauce de poisson",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Coriandre fraîche|g",
+     "name": "Coriandre fraîche",
+     "qty": 15,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "ajvar",
+   "name": "Ajvar",
+   "type": "entree",
+   "countryCode": "MK",
+   "region": "Strumica",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Ajvar_toast.jpg/960px-Ajvar_toast.jpg",
+   "description": "Caviar de poivrons rouges et d'aubergine grillés, à tartiner.",
+   "history": "Chaque automne, les rues de Macédoine sentent le poivron grillé. Des familles entières en cuisent des dizaines de kilos pour remplir les bocaux de l'hiver. Le nom vient du turc « havyar », qui a aussi donné « caviar ».",
+   "difficulty": "Facile",
+   "prep": 30,
+   "cook": 90,
+   "servings": 6,
+   "diets": [
+    "vegan",
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Doux",
+     "Seulement des poivrons rouges longs."
+    ],
+    [
+     "Fort",
+     "« Ljuti », avec des piments grillés en même temps."
+    ]
+   ],
+   "steps": [
+    [
+     "Griller les légumes",
+     "Cuisez les poivrons et l'aubergine au four jusqu'à ce que la peau noircisse.",
+     "La peau doit être noire par endroits : c'est elle qui donne le goût fumé.",
+     [
+      "Préchauffez le four à 220 °C.",
+      "Piquez l'aubergine à la fourchette, sinon elle peut éclater.",
+      "Posez les 1000 g de poivrons entiers et l'aubergine sur du papier cuisson, et enfournez 40 min à 220 °C.",
+      "Retournez-les à mi-cuisson avec une pince."
+     ]
+    ],
+    [
+     "Peler",
+     "Enfermez les légumes chauds pour décoller la peau, puis pelez-les.",
+     "Ne les rincez pas : l'eau emporterait le goût.",
+     [
+      "Mettez les légumes dans un saladier, couvrez d'une assiette et laissez 15 min.",
+      "Retirez la peau des poivrons avec les doigts, puis la queue et les graines.",
+      "Coupez l'aubergine en deux et videz la chair avec une cuillère.",
+      "Laissez égoutter le tout 10 min dans une passoire."
+     ]
+    ],
+    [
+     "Hacher et cuire",
+     "Hachez les légumes et cuisez-les avec l'huile.",
+     "L'ajvar est prêt quand la cuillère laisse un trait au fond.",
+     [
+      "Hachez les poivrons, l'aubergine et l'ail au couteau, ou mixez par petites impulsions.",
+      "Versez dans une casserole avec les 60 ml d'huile et une petite cuillère de sel.",
+      "Cuisez 20 min à feu doux en remuant souvent, jusqu'à une pâte épaisse.",
+      "Hors du feu, ajoutez les 15 ml de vinaigre."
+     ]
+    ],
+    [
+     "Refroidir et servir",
+     "Laissez refroidir et servez sur du pain.",
+     "Gardez-le au réfrigérateur et mangez-le en 5 jours.",
+     [
+      "Laissez refroidir 30 min.",
+      "Goûtez et ajustez le sel.",
+      "Coupez les 300 g de pain en tranches, passez-les au grille-pain et tartinez."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Poivrons et aubergine",
+       "four à 220 °C",
+       40
+      ]
+     ],
+     [
+      [
+       "Légumes enfermés",
+       "repos",
+       15
+      ],
+      [
+       "Égouttage",
+       "repos",
+       10
+      ]
+     ],
+     [
+      [
+       "Ajvar",
+       "feu doux",
+       20
+      ]
+     ],
+     [
+      [
+       "Refroidissement",
+       "hors du feu",
+       30
+      ]
+     ]
+    ],
+    "dressage": [
+     "Petit bol et planche",
+     [
+      "Remplissez le bol.",
+      "Versez un filet d'huile.",
+      "Posez le pain grillé autour."
+     ],
+     "Un morceau de feta à côté va très bien."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0,3.0;1:1.0,2.0,3.0;2:3.0;3:3.0",
+   "photosEtapes": "aubergine couper remuer plat",
+   "country": "Macédoine du Nord",
+   "countryRegion": "Europe",
+   "totalMin": 120,
+   "ingredients": [
+    {
+     "product": "Poivrons rouges|g",
+     "name": "Poivrons rouges",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Aubergines|pcs",
+     "name": "Aubergines",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Vinaigre|ml",
+     "name": "Vinaigre",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "product": "Pain de campagne|g",
+     "name": "Pain de campagne",
+     "qty": 300,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "muhammara",
+   "name": "Muhammara",
+   "type": "entree",
+   "countryCode": "SY",
+   "region": "Alep",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Muhammara.jpg/960px-Muhammara.jpg",
+   "description": "Crème de poivrons rouges et de noix, douce, acide et un peu piquante.",
+   "history": "Son nom veut dire « rougie ». La muhammara vient d'Alep, la ville du fameux piment rouge et une grande étape de la route de la soie. La mélasse de grenade lui donne son goût aigre-doux.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 60,
+   "servings": 6,
+   "diets": [
+    "vegan",
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Alep",
+     "Avec beaucoup de piment d'Alep, fumé et fruité."
+    ],
+    [
+     "Gaziantep",
+     "Plus épaisse, avec de la pâte de piment."
+    ]
+   ],
+   "steps": [
+    [
+     "Griller les poivrons",
+     "Cuisez les poivrons entiers, puis pelez-les.",
+     "Enfermés dans un saladier, ils se pèlent tout seuls.",
+     [
+      "Préchauffez le four à 220 °C.",
+      "Posez les 600 g de poivrons sur du papier cuisson et enfournez 30 min à 220 °C, jusqu'à ce que la peau noircisse.",
+      "Mettez-les dans un saladier, couvrez d'une assiette et laissez 10 min.",
+      "Retirez la peau, la queue et les graines avec les doigts."
+     ]
+    ],
+    [
+     "Griller les noix",
+     "Grillez les noix à sec pour leur donner du goût.",
+     "Les noix brûlent vite : restez devant.",
+     [
+      "Versez les 120 g de noix dans une poêle sèche.",
+      "Remuez-les 4 min à feu doux, jusqu'à ce qu'elles sentent bon.",
+      "Gardez-en quelques-unes pour la décoration."
+     ]
+    ],
+    [
+     "Mixer",
+     "Mixez tout en gardant un peu de grain.",
+     "Trop liquide ? Ajoutez une cuillère de chapelure.",
+     [
+      "Mixez les noix et les 50 g de chapelure par petites impulsions.",
+      "Ajoutez les poivrons, l'ail, les 3 g de cumin, les 30 ml de mélasse de grenade et une pincée de sel.",
+      "Mixez 1 min en versant 40 des 50 ml d'huile en filet."
+     ]
+    ],
+    [
+     "Reposer et servir",
+     "Laissez reposer au frais, puis servez avec le pain.",
+     "Encore meilleure le lendemain.",
+     [
+      "Couvrez et laissez 30 min au réfrigérateur.",
+      "Étalez dans une assiette, versez le reste d'huile et ajoutez les noix.",
+      "Servez avec les 4 pitas réchauffées."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Poivrons",
+       "four à 220 °C",
+       30
+      ],
+      [
+       "Poivrons enfermés",
+       "repos",
+       10
+      ]
+     ],
+     [
+      [
+       "Noix",
+       "à sec, feu doux",
+       4
+      ]
+     ],
+     [
+      [
+       "Mixage",
+       "au mixeur",
+       1
+      ]
+     ],
+     [
+      [
+       "Repos",
+       "réfrigérateur",
+       30
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette plate",
+     [
+      "Étalez en rond avec le dos d'une cuillère.",
+      "Ajoutez noix et feuilles de menthe.",
+      "Finissez par l'huile."
+     ],
+     "Servez avec du houmous et des olives, en mezze."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,1.1,3.0;1:2.0,3.0;2:3.0;3:3.0;4:3.0;5:3.0;6:3.0",
+   "photosEtapes": "four noix mixer plat",
+   "country": "Syrie",
+   "countryRegion": "Moyen-Orient",
+   "totalMin": 80,
+   "ingredients": [
+    {
+     "product": "Poivrons rouges|g",
+     "name": "Poivrons rouges",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Noix|g",
+     "name": "Noix",
+     "qty": 120,
+     "unit": "g"
+    },
+    {
+     "product": "Chapelure|g",
+     "name": "Chapelure",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Mélasse de grenade|ml",
+     "name": "Mélasse de grenade",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 50,
+     "unit": "ml"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 1,
+     "unit": "gousses"
+    },
+    {
+     "product": "Cumin|g",
+     "name": "Cumin",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Pain pita|pcs",
+     "name": "Pain pita",
+     "qty": 4,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "tzatziki",
+   "name": "Tzatziki",
+   "type": "entree",
+   "countryCode": "GR",
+   "region": "Attique",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Tzatziki_meze_or_appetizer%2C_also_used_as_a_sauce.jpg/960px-Tzatziki_meze_or_appetizer%2C_also_used_as_a_sauce.jpg",
+   "description": "Yaourt grec épais au concombre, à l'ail et à l'aneth, bien frais.",
+   "history": "Le tzatziki est cousin du cacık turc et du tarator des Balkans. Dans les tavernes grecques, il ouvre le repas sur une table couverte de petits plats, les mezze, que tout le monde partage.",
+   "difficulty": "Facile",
+   "prep": 30,
+   "cook": 2,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Grèce",
+     "À l'aneth, avec un peu de vinaigre."
+    ],
+    [
+     "Chypre",
+     "Le talattouri, à la menthe séchée et au citron."
+    ]
+   ],
+   "steps": [
+    [
+     "Râper et saler le concombre",
+     "Râpez le concombre, salez-le et laissez-le rendre son eau.",
+     "C'est l'étape la plus importante : sinon, le tzatziki devient liquide.",
+     [
+      "Lavez le concombre et râpez-le à la grosse grille avec sa peau.",
+      "Mettez-le dans une passoire avec une petite cuillère de sel.",
+      "Laissez reposer 15 min, puis pressez-le très fort dans un torchon propre."
+     ]
+    ],
+    [
+     "Mélanger",
+     "Mélangez le yaourt, le concombre, l'ail et l'aneth.",
+     "L'ail devient plus fort avec le temps : une seule gousse suffit.",
+     [
+      "Pelez l'ail, retirez le germe et râpez-le très fin.",
+      "Ciselez les 15 g d'aneth.",
+      "Mélangez les 400 g de yaourt avec le concombre, l'ail, l'aneth, les 10 ml de vinaigre et la moitié des 30 ml d'huile."
+     ]
+    ],
+    [
+     "Refroidir et servir",
+     "Laissez au frais, puis servez avec des pitas chaudes.",
+     "Goûtez avant de resaler : le concombre a déjà été salé.",
+     [
+      "Couvrez et laissez 1 h (60 min) au réfrigérateur.",
+      "Chauffez les 4 pitas 1 min par face dans une poêle sèche à feu moyen.",
+      "Versez le reste de l'huile sur le tzatziki et servez."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Concombre au sel",
+       "repos",
+       15
+      ]
+     ],
+     [],
+     [
+      [
+       "Refroidissement",
+       "réfrigérateur",
+       60
+      ],
+      [
+       "Pitas, par face",
+       "feu moyen",
+       1
+      ]
+     ]
+    ],
+    "dressage": [
+     "Petit bol creux",
+     [
+      "Lissez le dessus.",
+      "Versez l'huile en rond.",
+      "Posez une olive et un brin d'aneth."
+     ],
+     "Parfait aussi avec une viande grillée."
+    ]
+   },
+   "cuissonIngredients": "1:1.0,3.0;0:3.0;2:3.0;3:3.0;6:3.1",
+   "photosEtapes": "couper herbes plat",
+   "country": "Grèce",
+   "countryRegion": "Europe",
+   "totalMin": 32,
+   "ingredients": [
+    {
+     "product": "Yaourt grec|g",
+     "name": "Yaourt grec",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Concombre|pcs",
+     "name": "Concombre",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 1,
+     "unit": "gousses"
+    },
+    {
+     "product": "Aneth|g",
+     "name": "Aneth",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Vinaigre|ml",
+     "name": "Vinaigre",
+     "qty": 10,
+     "unit": "ml"
+    },
+    {
+     "product": "Pain pita|pcs",
+     "name": "Pain pita",
+     "qty": 4,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "mango-lassi",
+   "name": "Lassi à la mangue",
+   "type": "cocktail",
+   "countryCode": "IN",
+   "region": "Pendjab",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Lassi_de_mango.JPG/960px-Lassi_de_mango.JPG",
+   "description": "Sans alcool. Boisson fraîche et mousseuse au yaourt, à la mangue et à la cardamome.",
+   "history": "Au Pendjab, on bat du yaourt avec de l'eau depuis des siècles pour supporter la chaleur. Salé, le lassi accompagne le repas. Avec de la mangue, il devient un goûter connu dans le monde entier.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 0,
+   "servings": 4,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Salé",
+     "Sans fruit, avec du sel et du cumin grillé."
+    ],
+    [
+     "À la rose",
+     "Avec un peu d'eau de rose et des pistaches."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer la mangue",
+     "Coupez la mangue et gardez toute la chair.",
+     "Une mangue surgelée marche très bien, et refroidit la boisson.",
+     [
+      "Coupez les 2 mangues de chaque côté du noyau plat.",
+      "Videz la chair avec une cuillère et coupez-la en morceaux.",
+      "Écrasez la pincée de cardamome (1 g) très fin."
+     ]
+    ],
+    [
+     "Mixer",
+     "Mixez tous les ingrédients jusqu'à ce que ce soit mousseux.",
+     "Trop épais ? Ajoutez un peu de lait.",
+     [
+      "Mettez la mangue, les 400 g de yaourt, les 200 ml de lait, les 30 g de miel et la cardamome dans le mixeur.",
+      "Mixez 1 min, jusqu'à une boisson lisse et mousseuse.",
+      "Goûtez et ajoutez un peu de miel si la mangue est acide."
+     ]
+    ],
+    [
+     "Servir bien frais",
+     "Versez sur des glaçons et buvez tout de suite.",
+     "Se garde une journée au réfrigérateur : remuez avant de servir.",
+     [
+      "Mettez 2 glaçons dans chaque verre.",
+      "Versez le lassi et servez avec une paille."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Mixage",
+       "au mixeur",
+       1
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Grand verre",
+     [
+      "Versez jusqu'à 2 cm du bord.",
+      "Ajoutez une pincée de cardamome.",
+      "Posez un petit morceau de mangue sur le bord."
+     ],
+     "Des pistaches hachées ajoutent du croquant."
+    ]
+   },
+   "cuissonIngredients": "0:2.0;1:2.0;2:2.0;3:2.0;4:2.0",
+   "photosEtapes": "mangue mixer plat",
+   "country": "Inde",
+   "countryRegion": "Asie",
+   "totalMin": 10,
+   "ingredients": [
+    {
+     "product": "Mangues|pcs",
+     "name": "Mangues",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Yaourt nature|g",
+     "name": "Yaourt nature",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Lait|ml",
+     "name": "Lait",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "product": "Miel|g",
+     "name": "Miel",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Cardamome|g",
+     "name": "Cardamome",
+     "qty": 1,
+     "unit": "g"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 8,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "bissap",
+   "name": "Bissap",
+   "type": "cocktail",
+   "countryCode": "SN",
+   "region": "Dakar",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bissap_%26_Ginger_Juice_%287558541174%29.jpg/960px-Bissap_%26_Ginger_Juice_%287558541174%29.jpg",
+   "description": "Sans alcool. Boisson rouge aux fleurs d'hibiscus, à la menthe et à la vanille.",
+   "history": "Le bissap est la boisson nationale du Sénégal. On l'offre aux invités, aux fêtes et pour rompre le jeûne du ramadan. L'hibiscus a voyagé jusqu'en Égypte, où il s'appelle karkadé, et au Mexique, sous le nom de jamaica.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 20,
+   "servings": 6,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Dakar",
+     "Très sucré, avec de la fleur d'oranger."
+    ],
+    [
+     "Côte d'Ivoire",
+     "Avec du gingembre frais râpé, plus fort."
+    ]
+   ],
+   "steps": [
+    [
+     "Infuser l'hibiscus",
+     "Versez l'eau bouillante sur les fleurs et attendez.",
+     "L'hibiscus tache beaucoup : mettez un tablier.",
+     [
+      "Rincez les 50 g de fleurs d'hibiscus à l'eau froide.",
+      "Portez 1,5 l d'eau à ébullition dans une grande casserole.",
+      "Coupez le feu, ajoutez les fleurs et la moitié des 20 g de menthe, couvrez et laissez infuser 15 min."
+     ]
+    ],
+    [
+     "Filtrer et sucrer",
+     "Filtrez, puis ajoutez le sucre tant que c'est chaud.",
+     "Le sucre fond bien mieux dans un liquide chaud.",
+     [
+      "Filtrez dans une passoire fine au-dessus d'un saladier, avec des gants si la casserole est lourde.",
+      "Ajoutez les 120 g de sucre et les 8 g de sucre vanillé, et remuez jusqu'à ce qu'ils disparaissent.",
+      "Ajoutez le jus du citron vert et goûtez."
+     ]
+    ],
+    [
+     "Refroidir et servir",
+     "Mettez au frais et servez avec glaçons et menthe.",
+     "Trop fort ? Allongez avec de l'eau fraîche.",
+     [
+      "Laissez refroidir, puis gardez 2 h (120 min) au réfrigérateur.",
+      "Mettez 2 glaçons par verre et versez le bissap.",
+      "Ajoutez une feuille de menthe dans chaque verre."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Infusion",
+       "hors du feu",
+       15
+      ]
+     ],
+     [],
+     [
+      [
+       "Refroidissement",
+       "réfrigérateur",
+       120
+      ]
+     ]
+    ],
+    "dressage": [
+     "Verre transparent",
+     [
+      "Montrez la belle couleur rouge.",
+      "Ajoutez une rondelle de citron vert et la menthe."
+     ],
+     "En glaçons, le bissap colore joliment une limonade."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;2:1.0;1:3.0;3:3.0;4:3.0",
+   "photosEtapes": "casserole menthe plat",
+   "country": "Sénégal",
+   "countryRegion": "Afrique",
+   "totalMin": 30,
+   "ingredients": [
+    {
+     "product": "Fleurs d'hibiscus séchées|g",
+     "name": "Fleurs d'hibiscus séchées",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 120,
+     "unit": "g"
+    },
+    {
+     "product": "Menthe|g",
+     "name": "Menthe",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre vanillé|g",
+     "name": "Sucre vanillé",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 12,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "limonana",
+   "name": "Limonana",
+   "type": "cocktail",
+   "countryCode": "JO",
+   "region": "Amman",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Homemade_Mint_Lemonade%2CBangladesh.jpg/960px-Homemade_Mint_Lemonade%2CBangladesh.jpg",
+   "description": "Sans alcool. Citronnade glacée mixée avec beaucoup de menthe fraîche.",
+   "history": "Le nom colle deux mots : « limon », citron, et « nana », menthe. Du Liban à la Jordanie, c'est la boisson des jours de grande chaleur. On la sert presque en granité, avec de la mousse verte sur le dessus.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 5,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Amman",
+     "Mixée avec la glace, très mousseuse."
+    ],
+    [
+     "Maison",
+     "Pas de mixeur : menthe écrasée à la cuillère, puis filtrée."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire le sirop",
+     "Faites fondre le sucre dans un peu d'eau.",
+     "Avec un sirop, pas de grains de sucre au fond du verre.",
+     [
+      "Mettez les 100 g de sucre et 100 ml d'eau dans une petite casserole.",
+      "Chauffez 3 min à feu doux, jusqu'à ce que le sucre disparaisse.",
+      "Laissez refroidir 10 min."
+     ]
+    ],
+    [
+     "Presser et effeuiller",
+     "Pressez les citrons et détachez les feuilles de menthe.",
+     "N'utilisez pas les tiges : elles sont amères.",
+     [
+      "Roulez les 4 citrons sous la main, puis pressez-les et retirez les pépins.",
+      "Lavez les 40 g de menthe et détachez les feuilles. Gardez 4 petits brins."
+     ]
+    ],
+    [
+     "Mixer et servir",
+     "Mixez avec la glace et servez aussitôt.",
+     "Mixez au dernier moment : la menthe noircit en une heure.",
+     [
+      "Mettez dans le mixeur le jus, le sirop, la menthe, les 5 ml de fleur d'oranger, les glaçons et 500 ml d'eau froide.",
+      "Mixez 1 min, jusqu'à une mousse vert clair.",
+      "Versez dans les verres et ajoutez un brin de menthe."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Sirop",
+       "feu doux",
+       3
+      ],
+      [
+       "Sirop à refroidir",
+       "hors du feu",
+       10
+      ]
+     ],
+     [],
+     [
+      [
+       "Mixage",
+       "au mixeur",
+       1
+      ]
+     ]
+    ],
+    "dressage": [
+     "Grand verre froid",
+     [
+      "Versez avec la mousse.",
+      "Ajoutez une rondelle de citron.",
+      "Plantez le brin de menthe."
+     ],
+     "Mettez les verres 10 min au congélateur avant."
+    ]
+   },
+   "cuissonIngredients": "2:1.0,3.0;0:3.0;1:3.0;3:3.0;4:3.0",
+   "photosEtapes": "casserole menthe plat",
+   "country": "Jordanie",
+   "countryRegion": "Moyen-Orient",
+   "totalMin": 20,
+   "ingredients": [
+    {
+     "product": "Citrons|pcs",
+     "name": "Citrons",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Menthe|g",
+     "name": "Menthe",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Eau de fleur d'oranger|ml",
+     "name": "Eau de fleur d'oranger",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 20,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "shirley-temple",
+   "name": "Shirley Temple",
+   "type": "cocktail",
+   "countryCode": "US",
+   "region": "Hollywood",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Canadia-style_Shirley_Temple.jpg/960px-Canadia-style_Shirley_Temple.jpg",
+   "description": "Sans alcool. Soda au gingembre, grenadine et citron vert, avec une cerise.",
+   "history": "Dans les années 1930, l'enfant star Shirley Temple accompagnait des adultes qui buvaient des cocktails. Un barman d'Hollywood lui aurait préparé celui-ci, rien que pour elle. Plus tard, elle avoua le trouver trop sucré !",
+   "difficulty": "Facile",
+   "prep": 8,
+   "cook": 0,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Roy Rogers",
+     "Au cola à la place du soda au gingembre."
+    ],
+    [
+     "Moins sucré",
+     "Moitié soda, moitié eau gazeuse."
+    ]
+   ],
+   "steps": [
+    [
+     "Refroidir les verres",
+     "Remplissez les verres de glaçons.",
+     "Un verre froid garde les bulles plus longtemps.",
+     [
+      "Mettez 4 glaçons dans chaque grand verre.",
+      "Laissez refroidir les verres 2 min.",
+      "Pressez un citron vert et coupez l'autre en rondelles."
+     ]
+    ],
+    [
+     "Verser",
+     "Versez le jus, puis le soda bien froid.",
+     "Penchez le verre et versez doucement pour garder les bulles.",
+     [
+      "Partagez le jus de citron vert dans les 4 verres.",
+      "Versez 200 ml des 800 ml de ginger ale bien froid dans chaque verre."
+     ]
+    ],
+    [
+     "Faire le dégradé",
+     "Ajoutez la grenadine sans mélanger.",
+     "La grenadine est plus lourde que le soda : elle coule au fond toute seule.",
+     [
+      "Versez doucement 15 ml des 60 ml de grenadine le long du bord de chaque verre.",
+      "Ajoutez une cerise et une rondelle de citron vert.",
+      "Servez sans mélanger, avec une paille."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Verres à refroidir",
+       "au frais",
+       2
+      ]
+     ],
+     [],
+     []
+    ],
+    "dressage": [
+     "Verre haut",
+     [
+      "Laissez le rouge au fond et le doré au-dessus.",
+      "Piquez la cerise et le citron sur un bâtonnet."
+     ],
+     "Un bord de verre sucré fait toujours plaisir."
+    ]
+   },
+   "cuissonIngredients": "4:1.0",
+   "photosEtapes": "glacons verser plat",
+   "country": "États-Unis",
+   "countryRegion": "Amérique du Nord",
+   "totalMin": 8,
+   "ingredients": [
+    {
+     "product": "Ginger ale|ml",
+     "name": "Ginger ale",
+     "qty": 800,
+     "unit": "ml"
+    },
+    {
+     "product": "Sirop de grenadine|ml",
+     "name": "Sirop de grenadine",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Cerises au sirop|pcs",
+     "name": "Cerises au sirop",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 16,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "horchata",
+   "name": "Horchata de riz",
+   "type": "cocktail",
+   "countryCode": "MX",
+   "region": "Oaxaca",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Horchata_de_arroz.jpg/960px-Horchata_de_arroz.jpg",
+   "description": "Sans alcool. Boisson blanche et douce au riz et à la cannelle. Trempage de 8 h.",
+   "history": "En Espagne, l'horchata se fait avec du souchet, un petit tubercule. Les Espagnols ont apporté l'idée au Mexique, où le riz l'a remplacé. Elle trône dans de grands bocaux de verre sur tous les marchés.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 0,
+   "servings": 6,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Oaxaca",
+     "Avec des dés de melon et des noix de pécan."
+    ],
+    [
+     "Sans lait",
+     "Au lait d'amande, pour une version végétale."
+    ]
+   ],
+   "steps": [
+    [
+     "Tremper le riz",
+     "Laissez le riz et la cannelle dans l'eau toute la nuit.",
+     "Le riz doit se casser entre les doigts avant d'être mixé.",
+     [
+      "Rincez les 200 g de riz jusqu'à ce que l'eau soit presque claire.",
+      "Mettez-le dans un saladier avec le bâton de cannelle cassé en deux et 1 l d'eau.",
+      "Couvrez et laissez tremper 8 h (480 min) au réfrigérateur."
+     ]
+    ],
+    [
+     "Mixer et filtrer",
+     "Mixez très longtemps, puis filtrez dans un linge fin.",
+     "Deux passages dans le linge : plus aucun grain sous la langue.",
+     [
+      "Mixez le riz, la cannelle et leur eau 3 min, en deux fois si le bol est petit.",
+      "Versez dans une passoire garnie d'un linge fin et propre.",
+      "Pressez bien le linge pour sortir tout le liquide, puis jetez la pâte de riz."
+     ]
+    ],
+    [
+     "Sucrer et servir",
+     "Ajoutez le lait, le sucre et la vanille, et servez glacé.",
+     "Le riz se dépose au fond : remuez toujours avant de verser.",
+     [
+      "Ajoutez les 500 ml de lait, les 100 g de sucre et les 5 ml de vanille.",
+      "Mélangez 1 min au fouet, jusqu'à ce que le sucre disparaisse.",
+      "Servez sur des glaçons et gardez le reste au réfrigérateur, 2 jours au maximum."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Trempage",
+       "réfrigérateur",
+       480
+      ]
+     ],
+     [
+      [
+       "Mixage",
+       "au mixeur",
+       3
+      ]
+     ],
+     [
+      [
+       "Mélange",
+       "au fouet",
+       1
+      ]
+     ]
+    ],
+    "dressage": [
+     "Grand verre",
+     [
+      "Remplissez de glaçons.",
+      "Versez jusqu'en haut.",
+      "Saupoudrez de cannelle."
+     ],
+     "Délicieuse avec des tacos épicés : elle calme le feu."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0;1:1.0,2.0;2:3.0;3:3.0;4:3.0",
+   "photosEtapes": "riz mixer plat",
+   "country": "Mexique",
+   "countryRegion": "Amérique latine",
+   "totalMin": 15,
+   "ingredients": [
+    {
+     "product": "Riz blanc|g",
+     "name": "Riz blanc",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Cannelle|bâton",
+     "name": "Cannelle",
+     "qty": 1,
+     "unit": "bâton"
+    },
+    {
+     "product": "Lait|ml",
+     "name": "Lait",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Extrait de vanille|ml",
+     "name": "Extrait de vanille",
+     "qty": 5,
+     "unit": "ml"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 12,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "mojito",
+   "name": "Mojito",
+   "type": "cocktail",
+   "alcool": true,
+   "countryCode": "CU",
+   "region": "La Havane",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Cocktail_Mojito.jpg/960px-Cocktail_Mojito.jpg",
+   "description": "Avec alcool. Rhum blanc, citron vert, menthe et eau gazeuse sur glace.",
+   "history": "On raconte que les marins du corsaire Francis Drake mélangeaient déjà alcool de canne, citron et menthe contre le scorbut. La Bodeguita del Medio, à La Havane, l'a rendu célèbre au XXe siècle.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 0,
+   "servings": 2,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Sans alcool",
+     "Le virgin mojito : plus d'eau gazeuse et un peu de jus de pomme."
+    ],
+    [
+     "Aux fraises",
+     "Avec trois fraises écrasées en même temps que la menthe."
+    ]
+   ],
+   "steps": [
+    [
+     "Écraser citron et menthe",
+     "Pressez doucement le citron vert, le sucre et la menthe au fond du verre.",
+     "N'arrachez pas les feuilles : trop écrasée, la menthe devient amère.",
+     [
+      "Coupez le citron vert en 8 quartiers et mettez-en 4 dans chaque verre.",
+      "Ajoutez 8 g de sucre et la moitié des 16 g de menthe par verre.",
+      "Pressez 30 secondes avec un pilon ou le manche d'une cuillère en bois."
+     ]
+    ],
+    [
+     "Ajouter le rhum et la glace",
+     "Versez le rhum, remuez, puis ajoutez les glaçons.",
+     "Remuez avant la glace : le sucre fond mieux.",
+     [
+      "Versez les 80 ml de rhum, soit 40 ml par verre, et remuez 20 secondes pour fondre le sucre.",
+      "Remplissez de glaçons, 6 par verre."
+     ]
+    ],
+    [
+     "Allonger et servir",
+     "Complétez avec l'eau gazeuse et remuez une fois.",
+     "Servez aussitôt, tant que les bulles sont là.",
+     [
+      "Versez les 200 ml d'eau gazeuse bien froide, soit 100 ml par verre.",
+      "Remuez une seule fois, de bas en haut.",
+      "Décorez d'un brin de menthe et d'une rondelle de citron vert."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Citron, sucre et menthe",
+       "à la main",
+       0.5
+      ]
+     ],
+     [
+      [
+       "Rhum et sucre",
+       "à la main",
+       0.3333
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Verre haut",
+     [
+      "Laissez la menthe dépasser.",
+      "Posez le citron vert sur le bord."
+     ],
+     "Tapez le brin de menthe dans vos mains : il sent plus fort."
+    ]
+   },
+   "cuissonIngredients": "1:1.0;2:1.0;3:1.0,2.0;0:2.0",
+   "photosEtapes": "menthe glacons plat",
+   "country": "Cuba",
+   "countryRegion": "Caraïbes",
+   "totalMin": 10,
+   "ingredients": [
+    {
+     "product": "Rhum blanc|ml",
+     "name": "Rhum blanc",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Menthe|g",
+     "name": "Menthe",
+     "qty": 16,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 16,
+     "unit": "g"
+    },
+    {
+     "product": "Eau gazeuse|ml",
+     "name": "Eau gazeuse",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 12,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "caipirinha",
+   "name": "Caïpirinha",
+   "type": "cocktail",
+   "alcool": true,
+   "countryCode": "BR",
+   "region": "São Paulo",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/15-09-26-RalfR-WLC-0048.jpg/960px-15-09-26-RalfR-WLC-0048.jpg",
+   "description": "Avec alcool. Cachaça, citron vert écrasé et sucre : le cocktail du Brésil.",
+   "history": "« Caipira » désigne les gens de la campagne de São Paulo. Vers 1918, un mélange de cachaça, citron et miel servait de remède contre la grippe. Une loi brésilienne fixe aujourd'hui sa recette officielle.",
+   "difficulty": "Facile",
+   "prep": 8,
+   "cook": 0,
+   "servings": 2,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Caïpiroska",
+     "À la vodka à la place de la cachaça."
+    ],
+    [
+     "Sans alcool",
+     "Avec de l'eau gazeuse et un peu de jus de pomme."
+    ]
+   ],
+   "steps": [
+    [
+     "Couper le citron vert",
+     "Retirez la partie blanche du milieu, puis coupez en morceaux.",
+     "Cette partie blanche rend la boisson amère.",
+     [
+      "Lavez les 2 citrons verts et coupez les deux bouts.",
+      "Coupez-les en deux dans la longueur et retirez la partie blanche du centre.",
+      "Coupez chaque moitié en 4 morceaux et mettez-en 8 par verre."
+     ]
+    ],
+    [
+     "Écraser avec le sucre",
+     "Pressez le citron et le sucre au fond du verre.",
+     "Appuyez et tournez, sans déchirer la peau.",
+     [
+      "Ajoutez les 24 g de sucre, soit 12 g par verre.",
+      "Pressez 30 secondes avec un pilon, jusqu'à ce que le jus sorte."
+     ]
+    ],
+    [
+     "Ajouter la glace et servir",
+     "Remplissez de glaçons, versez la cachaça et remuez.",
+     "Servez dans le même verre, avec les morceaux de citron.",
+     [
+      "Remplissez chaque verre avec 6 glaçons.",
+      "Versez les 100 ml de cachaça, soit 50 ml par verre.",
+      "Remuez 15 secondes et servez aussitôt."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Citron vert et sucre",
+       "à la main",
+       0.5
+      ]
+     ],
+     [
+      [
+       "Mélange final",
+       "à la main",
+       0.25
+      ]
+     ]
+    ],
+    "dressage": [
+     "Verre court et large",
+     [
+      "Gardez les morceaux de citron visibles.",
+      "Ajoutez une rondelle sur le bord."
+     ],
+     "Deux pailles courtes, comme au Brésil."
+    ]
+   },
+   "cuissonIngredients": "1:2.0;2:2.0;0:3.0;3:3.0",
+   "photosEtapes": "couper glacons plat",
+   "country": "Brésil",
+   "countryRegion": "Amérique latine",
+   "totalMin": 8,
+   "ingredients": [
+    {
+     "product": "Cachaça|ml",
+     "name": "Cachaça",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 24,
+     "unit": "g"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 12,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "spritz",
+   "name": "Spritz vénitien",
+   "type": "cocktail",
+   "alcool": true,
+   "countryCode": "IT",
+   "region": "Vénétie",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Aperol_Spritz_-_Santa_Ynez_Kitchen_-_Sarah_Stierch.jpg/960px-Aperol_Spritz_-_Santa_Ynez_Kitchen_-_Sarah_Stierch.jpg",
+   "description": "Avec alcool. Prosecco, apéritif à l'orange amère et eau gazeuse.",
+   "history": "Au XIXe siècle, les soldats autrichiens trouvaient le vin de Vénétie trop fort. Ils demandaient un « spritzen », une giclée d'eau. L'apéritif orange est arrivé dans le verre vers 1920, et l'a rendu célèbre.",
+   "difficulty": "Facile",
+   "prep": 6,
+   "cook": 0,
+   "servings": 2,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Padoue",
+     "Avec un apéritif plus amer, rouge foncé."
+    ],
+    [
+     "Sans alcool",
+     "Soda amer à l'orange et eau gazeuse."
+    ]
+   ],
+   "steps": [
+    [
+     "Refroidir les verres",
+     "Remplissez deux grands verres à pied de glaçons.",
+     "Beaucoup de glaçons fondent moins vite que deux ou trois.",
+     [
+      "Mettez 6 glaçons dans chaque verre et remuez 20 secondes pour le refroidir.",
+      "Videz l'eau qui a fondu.",
+      "Coupez la demi-orange en tranches."
+     ]
+    ],
+    [
+     "Verser dans l'ordre",
+     "Versez le prosecco, puis l'apéritif, puis l'eau gazeuse.",
+     "La règle : 3 parts, 2 parts, 1 part.",
+     [
+      "Versez doucement les 180 ml de prosecco bien froid, soit 90 ml par verre.",
+      "Ajoutez les 120 ml d'apéritif à l'orange, soit 60 ml par verre.",
+      "Finissez par les 60 ml d'eau gazeuse, soit 30 ml par verre."
+     ]
+    ],
+    [
+     "Remuer et servir",
+     "Remuez une seule fois et ajoutez l'orange.",
+     "Trop remué, le spritz perd ses bulles.",
+     [
+      "Glissez une cuillère jusqu'au fond et remontez-la une seule fois.",
+      "Ajoutez une tranche d'orange et servez tout de suite."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Verres à refroidir",
+       "à la main",
+       0.3333
+      ]
+     ],
+     [],
+     []
+    ],
+    "dressage": [
+     "Grand verre à pied",
+     [
+      "Glissez la tranche d'orange contre le verre.",
+      "Ajoutez une olive verte, comme à Venise."
+     ],
+     "Servez avec des olives ou de petites bruschettas."
+    ]
+   },
+   "cuissonIngredients": "4:1.0",
+   "photosEtapes": "glacons verser plat",
+   "country": "Italie",
+   "countryRegion": "Europe",
+   "totalMin": 6,
+   "ingredients": [
+    {
+     "product": "Prosecco|ml",
+     "name": "Prosecco",
+     "qty": 180,
+     "unit": "ml"
+    },
+    {
+     "product": "Apéritif à l'orange amère (type Aperol)|ml",
+     "name": "Apéritif à l'orange amère (type Aperol)",
+     "qty": 120,
+     "unit": "ml"
+    },
+    {
+     "product": "Eau gazeuse|ml",
+     "name": "Eau gazeuse",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Orange|pcs",
+     "name": "Orange",
+     "qty": 0.5,
+     "unit": "pcs"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 12,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "pina-colada",
+   "name": "Piña colada",
+   "type": "cocktail",
+   "alcool": true,
+   "countryCode": "PR",
+   "region": "San Juan",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Pina_Colada_at_Bonaire.jpg/960px-Pina_Colada_at_Bonaire.jpg",
+   "description": "Avec alcool. Rhum, ananas et lait de coco mixés avec de la glace.",
+   "history": "Son nom veut dire « ananas filtré ». Le barman Ramón Marrero l'aurait créée en 1954 à l'hôtel Caribe Hilton de San Juan, après trois mois d'essais. C'est la boisson officielle de Porto Rico depuis 1978.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 0,
+   "servings": 2,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Sans alcool",
+     "La virgin colada : sans rhum, avec plus de jus d'ananas."
+    ],
+    [
+     "Glacée",
+     "Avec de l'ananas surgelé, presque un sorbet."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer l'ananas",
+     "Épluchez l'ananas et coupez-le en morceaux.",
+     "Gardez une tranche et une feuille pour la décoration.",
+     [
+      "Coupez les deux bouts de l'ananas, posez-le debout et retirez la peau de haut en bas.",
+      "Retirez le cœur, trop dur, et coupez 200 g de chair en morceaux."
+     ]
+    ],
+    [
+     "Mixer",
+     "Mixez l'ananas, le coco, le rhum et les glaçons.",
+     "Secouez bien la boîte de lait de coco avant de l'ouvrir.",
+     [
+      "Mettez dans le mixeur l'ananas, les 160 ml de jus, les 100 ml de lait de coco et les 15 g de sucre.",
+      "Ajoutez les 80 ml de rhum et les 10 glaçons.",
+      "Mixez 1 min, jusqu'à une boisson épaisse et mousseuse."
+     ]
+    ],
+    [
+     "Servir",
+     "Versez dans de grands verres et décorez.",
+     "À boire tout de suite : le mélange se sépare en fondant.",
+     [
+      "Versez dans 2 grands verres.",
+      "Posez un morceau d'ananas sur le bord et servez avec une paille."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Mixage",
+       "au mixeur",
+       1
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Grand verre arrondi",
+     [
+      "Versez jusqu'au bord.",
+      "Ajoutez un morceau d'ananas et une feuille.",
+      "Finissez par une cerise."
+     ],
+     "Mettez les verres au congélateur 10 min avant."
+    ]
+   },
+   "cuissonIngredients": "0:2.0;1:2.0;2:2.0;3:2.0;4:2.0;5:2.0",
+   "photosEtapes": "couper mixer plat",
+   "country": "Porto Rico",
+   "countryRegion": "Caraïbes",
+   "totalMin": 10,
+   "ingredients": [
+    {
+     "product": "Rhum blanc|ml",
+     "name": "Rhum blanc",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "product": "Ananas|g",
+     "name": "Ananas",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Jus d'ananas|ml",
+     "name": "Jus d'ananas",
+     "qty": 160,
+     "unit": "ml"
+    },
+    {
+     "product": "Lait de coco|ml",
+     "name": "Lait de coco",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 10,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "sangria",
+   "name": "Sangria",
+   "type": "cocktail",
+   "alcool": true,
+   "countryCode": "ES",
+   "region": "Andalousie",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Sangria_001.jpg/960px-Sangria_001.jpg",
+   "description": "Avec alcool. Vin rouge, oranges, pêches et cannelle. Repos de 4 h au frais.",
+   "history": "Son nom vient de « sangre », le sang, à cause de sa couleur. On coupait déjà le vin avec de l'eau et des épices au temps des Romains. L'Exposition de New York de 1964 l'a fait connaître en Amérique.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 0,
+   "servings": 8,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Catalogne",
+     "Au cava, un vin blanc pétillant."
+    ],
+    [
+     "Sans alcool",
+     "Au jus de raisin rouge, avec moins de sucre."
+    ]
+   ],
+   "steps": [
+    [
+     "Couper les fruits",
+     "Lavez bien les fruits et coupez-les en morceaux.",
+     "On garde la peau des oranges : prenez-les non traitées.",
+     [
+      "Lavez et brossez les 2 oranges et le citron.",
+      "Coupez une orange et les 2 pêches en dés.",
+      "Pressez l'autre orange et le citron."
+     ]
+    ],
+    [
+     "Faire reposer",
+     "Mélangez le vin, les fruits, le sucre et la cannelle, et gardez au frais.",
+     "Le repos est le secret : les fruits et le vin échangent leurs goûts.",
+     [
+      "Mettez les fruits, le jus et les 60 g de sucre dans un grand pichet, et remuez 1 min.",
+      "Versez les 750 ml de vin et ajoutez le bâton de cannelle.",
+      "Couvrez et laissez 4 h (240 min) au réfrigérateur."
+     ]
+    ],
+    [
+     "Allonger et servir",
+     "Ajoutez l'eau gazeuse et les glaçons au dernier moment.",
+     "Mettez la glace dans les verres, pas dans le pichet : elle ne dilue pas tout.",
+     [
+      "Retirez la cannelle et versez les 400 ml d'eau gazeuse bien froide.",
+      "Mettez 2 glaçons par verre.",
+      "Servez à la louche, avec des morceaux de fruits."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Fruits et sucre",
+       "à la main",
+       1
+      ],
+      [
+       "Repos",
+       "réfrigérateur",
+       240
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Pichet et verres larges",
+     [
+      "Laissez voir les fruits.",
+      "Ajoutez une cuillère dans chaque verre pour les manger."
+     ],
+     "Les fruits ont bu le vin : eux aussi contiennent de l'alcool."
+    ]
+   },
+   "cuissonIngredients": "1:2.0,2.1;2:2.0,2.1;3:2.0,2.1;4:2.0,2.1;0:2.1;5:2.1",
+   "photosEtapes": "couper verser plat",
+   "country": "Espagne",
+   "countryRegion": "Europe",
+   "totalMin": 20,
+   "ingredients": [
+    {
+     "product": "Vin rouge|ml",
+     "name": "Vin rouge",
+     "qty": 750,
+     "unit": "ml"
+    },
+    {
+     "product": "Oranges|pcs",
+     "name": "Oranges",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Pêches|pcs",
+     "name": "Pêches",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Citron|pcs",
+     "name": "Citron",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Cannelle|bâton",
+     "name": "Cannelle",
+     "qty": 1,
+     "unit": "bâton"
+    },
+    {
+     "product": "Eau gazeuse|ml",
+     "name": "Eau gazeuse",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 16,
      "unit": "pcs"
     }
    ]

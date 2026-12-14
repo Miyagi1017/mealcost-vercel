@@ -1,5 +1,26 @@
 // Photos d'illustration des étapes. Elles montrent le geste, pas forcément le plat exact.
 export const STEP_PHOTOS = {
+  "glacons": {
+    "src": "https://images.unsplash.com/photo-1612924693632-b55d751457c6",
+    "label": "Glaçons bien froids",
+    "artist": "Giorgio Trovato",
+    "page": "https://unsplash.com/photos/clear-glass-container-on-white-textile-jJDgevLOoxM",
+    "source": "Unsplash"
+  },
+  "verser": {
+    "src": "https://images.unsplash.com/photo-1470337458703-46ad1756a187",
+    "label": "Verser doucement sur les glaçons",
+    "artist": "Adam Jaime",
+    "page": "https://unsplash.com/photos/amber-cocktail-pouring-over-ice-dmkmrNptMpw",
+    "source": "Unsplash"
+  },
+  "menthe": {
+    "src": "https://images.unsplash.com/photo-1588908933351-eeb8cd4c4521",
+    "label": "Menthe fraîche",
+    "artist": "Eleanor Chen",
+    "page": "https://unsplash.com/photos/green-plant-in-black-pot-IytUViSv3GQ",
+    "source": "Unsplash"
+  },
   "crepe": {
     "src": "https://images.unsplash.com/photo-1630441508966-431c08536d1b",
     "label": "Cuire la pâte dans une poêle chaude",

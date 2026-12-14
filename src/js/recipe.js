@@ -125,8 +125,10 @@ const simpleNote = (help) =>
     ? `<p data-explication class="mt-gutter-xs border-l-2 border-savings-green pl-gutter-sm font-body text-body-sm text-light-on-surface-variant"><strong class="font-title text-light-on-surface">${escapeHtml(help.title)}.</strong> ${tidy(help.text)}</p>`
     : '';
 
+const TYPE_LABELS = { entree: 'Entrée', plat: 'Plat', dessert: 'Dessert', cocktail: 'Cocktail' };
+
 const beforeYouStart = (recipe) => {
-  const dangers = adultHelp(recipe);
+  const dangers = recipe.alcool ? [] : adultHelp(recipe);
   return `
     <div id="avant-de-commencer" class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-lg font-body text-body-md text-light-on-surface-variant">
       <h3 class="font-title text-title-lg text-light-on-surface">Avant de commencer</h3>
@@ -136,6 +138,7 @@ const beforeYouStart = (recipe) => {
         <li>Pesez tous les ingrédients et posez-les devant vous.</li>
         <li>Sortez le matériel : ${escapeHtml(toolsFor(recipe).join(', ').toLowerCase())}.</li>
       </ol>
+      ${recipe.alcool ? `<p id="alcool" class="mt-gutter-sm rounded bg-amber-bg px-gutter-sm py-gutter-xs text-amber-text"><strong class="font-title">Boisson alcoolisée, réservée aux adultes.</strong> Jamais pour un mineur, une femme enceinte ou quelqu'un qui doit conduire. L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</p>` : ''}
       ${dangers.length ? `<p class="mt-gutter-sm"><strong class="font-title text-light-on-surface">Si vous êtes jeune ou débutant</strong>, gardez un adulte près de vous pour : ${escapeHtml(dangers.join(', '))}. Tournez toujours les manches des casseroles vers l'intérieur.</p>` : ''}
     </div>`;
 };
@@ -341,6 +344,7 @@ const init = async () => {
             <span class="font-mono">${escapeHtml(recipe.countryCode)}</span> · ${escapeHtml(recipe.country)}
           </span>
           <span class="font-label text-label-sm uppercase tracking-wider text-savings-green">${escapeHtml(recipe.region)}</span>
+          <span class="inline-flex items-center rounded-full border border-light-outline-variant px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface">${TYPE_LABELS[recipe.type] ?? 'Plat'}</span>
         </div>
         <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-gutter-md">
           <div class="max-w-3xl">

@@ -5,7 +5,7 @@
 export const TECHNIQUES = [
   // Sécurité d'abord
   ['friture', /faites frire(?!.*blanc)|huile[^.]*1[4-8]0 ?°?c|bain d'huile|replongez/, "Frire sans danger", "L'huile très chaude brûle gravement : faites cette étape avec un adulte. Remplissez la casserole au tiers, jamais plus. Posez les aliments bien secs, doucement, en les lâchant loin de vous. Si l'huile fume, coupez le feu. Si elle s'enflamme, ne mettez jamais d'eau : couvrez avec un couvercle."],
-  ['cru', /lavez (soigneusement )?(la planche|vos mains|mains|tout ce qui)|lavez-vous les mains|(planche|main)s? .*apres (la|les|le) (viande|poulet|poisson)s? crue?s?/, "Pourquoi se laver les mains", "La viande, le poulet et le poisson crus peuvent porter des microbes. Frottez vos mains 30 secondes au savon, puis lavez le couteau et la planche à l'eau chaude savonneuse avant de toucher autre chose."],
+  ['cru', /^(?!.*piment).*(lavez (soigneusement )?(la planche|vos mains|mains|tout ce qui)|lavez-vous les mains|(planche|main)s? .*apres (la|les|le) (viande|poulet|poisson)s? crue?s?)/, "Pourquoi se laver les mains", "La viande, le poulet et le poisson crus peuvent porter des microbes. Frottez vos mains 30 secondes au savon, puis lavez le couteau et la planche à l'eau chaude savonneuse avant de toucher autre chose."],
   ['trempage', /tremper (toute la nuit|12 h|le reste au moins)|(riz|haricots|pois chiches)[^.]*tremper|laissez(-le)? tremper (20|30) min/, "Faire tremper", "Mettez l'aliment dans un grand saladier et couvrez-le largement d'eau froide : il boit l'eau et gonfle. Il cuira ensuite plus vite et sera tendre. Jetez l'eau après."],
   ['dessaler', /dessaler/, "Dessaler", "Ce poisson est conservé dans beaucoup de sel. L'eau froide retire ce sel petit à petit, c'est pourquoi il faut la changer plusieurs fois. Gardez le tout au réfrigérateur."],
   ['haricots', /bouillir franchement|bouillir 10 min (a|pour)|(haricots[^.]*gros bouillons|gros bouillons[^.]*haricots)/, "Pourquoi bouillir fort", "De gros bouillons, c'est quand l'eau s'agite beaucoup et fait de grosses bulles. Pour les haricots secs, ces 10 minutes sont obligatoires : elles détruisent une substance qui donne mal au ventre."],
@@ -59,6 +59,14 @@ export const TECHNIQUES = [
   ['louche-crepe', /tournez aussitot la poele/, "Étaler la pâte à crêpe", "Levez la poêle du feu, versez la pâte au milieu, puis penchez la poêle en rond avec le poignet. Faites vite : la pâte prend en quelques secondes."],
   ['decoller', /la pate glisse d'un bloc|voit le fond/, "Savoir quand c'est cuit", "Tracez un trait au fond avec la spatule. Si vous voyez le fond 2 ou 3 secondes avant que la pâte revienne, c'est prêt."],
   ['rouler-beurre', /mains (beurrees|graissees)/, "Rouler des boules lisses", "Étalez une noisette de beurre sur vos paumes : la pâte ne collera plus. Roulez sans appuyer, en faisant de petits cercles."],
+
+  // Entrées et boissons
+  ['avocat', /avocats? en deux/, "Ouvrir un avocat", "Coupez jusqu'au noyau et tournez le couteau tout autour. Faites pivoter les deux moitiés en sens contraire : elles se séparent. Sortez le noyau avec une cuillère, jamais en plantant le couteau dedans."],
+  ['galette-riz', /trempez une galette/, "Mouiller une galette de riz", "Elle doit être encore un peu raide en sortant de l'eau : elle finit de ramollir sur le torchon. Trop molle, elle colle et se déchire. N'en mouillez qu'une à la fois."],
+  ['peau-poivron', /^retirez la peau[^.]*(poivron|queue)/, "Peler un poivron grillé", "La vapeur a décollé la peau : tirez dessus avec les doigts ou le bord d'un couteau. Attendez qu'il soit tiède, et gardez le jus. Quelques petits bouts noirs ne gênent pas."],
+  ['pilon', /pressez 30 secondes/, "Presser au pilon", "Appuyez et tournez doucement au fond du verre. Le but est de faire sortir le jus et le parfum, pas de tout réduire en purée. Prenez un verre épais, un verre fin peut casser."],
+  ['bulles', /(eau gazeuse|ginger ale|prosecco)/, "Garder les bulles", "Prenez une boisson très froide, penchez le verre et versez lentement le long du bord. Ne secouez pas et remuez une seule fois."],
+  ['glace', /glacons/, "Bien utiliser les glaçons", "Remplissez le verre : beaucoup de glaçons fondent moins vite que deux ou trois. Prenez-les avec une pince ou une cuillère, pas avec les doigts."],
 
   // Cuire
   ['prechauffer', /(prechauffez|allumez)[^.]*(four|gril)/, "Préchauffer le four", "Allumez le four 10 à 15 minutes avant, pour qu'il soit déjà chaud quand vous mettez le plat. Le voyant s'éteint en général quand la bonne température est atteinte."],

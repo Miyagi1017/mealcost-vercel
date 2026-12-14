@@ -6,6 +6,7 @@ import { CUISSON } from './cuisson.js';
 import { RAW_RECIPES_BATCH2 } from './recipes-batch2.js';
 import { RAW_RECIPES_BATCH3 } from './recipes-batch3.js';
 import { RAW_RECIPES_BATCH4 } from './recipes-batch4.js';
+import { RAW_RECIPES_BATCH5 } from './recipes-batch5.js';
 
 export { DIETS } from '../js/format.js';
 
@@ -105,6 +106,9 @@ export const COUNTRIES = {
   CI: { name: 'Côte d’Ivoire', region: 'Afrique' },
   SI: { name: 'Slovénie', region: 'Europe' },
   DZ: { name: 'Algérie', region: 'Afrique du Nord' },
+  MK: { name: 'Macédoine du Nord', region: 'Europe' },
+  SY: { name: 'Syrie', region: 'Moyen-Orient' },
+  PR: { name: 'Porto Rico', region: 'Caraïbes' },
 };
 
 const RAW_RECIPES = [
@@ -2053,12 +2057,19 @@ const RAW_RECIPES = [
   },
 ];
 
-export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4].map((recipe) => {
+// Onglets de l'accueil. Une recette sans « type » est un plat, sauf les entrées des premiers lots, listées ici.
+export const TYPES = ['entree', 'plat', 'dessert', 'cocktail'];
+const STARTERS = new Set([
+  'ceviche', 'chorba-frik', 'empanadas', 'falafel', 'kibbeh', 'momos', 'shopska', 'smorrebrod', 'soupe-oignon-gratinee',
+]);
+
+export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4, ...RAW_RECIPES_BATCH5].map((recipe) => {
   const ingredients = recipe.ingredients.map(([name, qty, unit, cost]) => ({ name, qty, unit, cost }));
   const totalCost = ingredients.reduce((sum, item) => sum + item.cost, 0);
   const country = COUNTRIES[recipe.countryCode];
   return {
     ...recipe,
+    type: recipe.type ?? (STARTERS.has(recipe.slug) ? 'entree' : 'plat'),
     cuisson: CUISSON[recipe.slug] ?? recipe.cuisson,
     ingredients,
     country: country.name,

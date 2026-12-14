@@ -2,7 +2,7 @@
 // Usage : npm run validate:data
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { RECIPES, COUNTRIES, DIETS } from '../src/data/recipes.js';
+import { RECIPES, COUNTRIES, DIETS, TYPES } from '../src/data/recipes.js';
 import { bestBasket, storeRanking } from '../src/data/stores.js';
 import { stepCooking } from '../src/js/cuisson-ingredients.js';
 import { RECIPE_STEP_PHOTOS, STEP_PHOTOS } from '../src/data/photos-etapes.js';
@@ -30,6 +30,7 @@ for (const recipe of RECIPES) {
   if (!['Facile', 'Intermédiaire', 'Avancé'].includes(recipe.difficulty)) {
     errors.push(`${label} : difficulté invalide (${recipe.difficulty})`);
   }
+  if (!TYPES.includes(recipe.type)) errors.push(`${label} : type invalide (${recipe.type})`);
   if (!COUNTRIES[recipe.countryCode]) errors.push(`${label} : countryCode inconnu (${recipe.countryCode})`);
   if (!Number.isFinite(recipe.prep) || recipe.prep <= 0) errors.push(`${label} : prep invalide`);
   if (!Number.isFinite(recipe.cook) || recipe.cook < 0) errors.push(`${label} : cook invalide`);
@@ -43,8 +44,8 @@ for (const recipe of RECIPES) {
     }
   }
 
-  if (!Array.isArray(recipe.ingredients) || recipe.ingredients.length < 5) {
-    errors.push(`${label} : moins de 5 ingrédients`);
+  if (!Array.isArray(recipe.ingredients) || recipe.ingredients.length < (recipe.type === 'cocktail' ? 4 : 5)) {
+    errors.push(`${label} : trop peu d'ingrédients`);
   } else {
     for (const ingredient of recipe.ingredients) {
       if (!ingredient.name || !Number.isFinite(ingredient.qty) || !ingredient.unit) {
