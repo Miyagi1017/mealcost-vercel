@@ -34,7 +34,7 @@ const packFor = ({ name, unit, max }) => {
 
 // Prix moyen pondéré par produit, décliné par enseigne avec les écarts par rayon.
 const catalogue = {
-  stores: STORES.map(({ id, name }) => ({ id, name })),
+  stores: STORES.map(({ id, name, tag }) => ({ id, name, tag })),
   products: [...products.values()].map((product) => {
     const category = ingredientCategory(product.name);
     const pack = packFor(product);

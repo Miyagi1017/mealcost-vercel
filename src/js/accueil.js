@@ -67,6 +67,7 @@ DISHES.push(
 // La fiche est sous les cartes : on y descend après le choix d'un plat.
 const reveal = (idx) => {
   document.querySelector('nav a[href^="/minuteur.html"]').href = `/minuteur.html?recette=${slugs[idx]}`;
+  document.getElementById('detail-link')?.setAttribute('href', `/recette.html?recette=${slugs[idx]}`);
   history.replaceState(null, '', `?recette=${slugs[idx]}`);
   const panel = document.getElementById('selected-dish-panel');
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;

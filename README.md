@@ -3,6 +3,7 @@
 Recettes, coût par portion et minuteur de cuisson. Mise en page exportée depuis Google Stitch.
 
 - `/` : accueil, 32 recettes, coûts, ingrédients et guide de cuisson
+- `/recette.html?recette=<slug>` : fiche complète (histoire, variantes, portions ajustables, prix par enseigne)
 - `/minuteur.html` : minuteurs par élément et conseils de dressage
 - `docs/mealcost_design_system.md` : design system
 
@@ -12,7 +13,12 @@ ajoutés par `src/js/accueil.js` et `src/js/minuteur.js`.
 
 - `src/data/recipes.js` : recettes
 - `src/data/cuisson.js` : minuteurs et dressage
-- `src/data/stores.js` : enseignes et écarts de prix (estimations)
+- `src/data/stores.js` : 6 enseignes et écarts de prix par rayon (estimations)
+
+Les enseignes comparées sont Lidl, E.Leclerc, Intermarché, Carrefour, Tang Frères et
+Paris Store. Les deux dernières sont des épiceries asiatiques, modélisées comme moins
+chères sur l'épicerie, les nouilles, le riz, les sauces, les épices et les légumes, et
+plus chères sur la crémerie, la boulangerie et la cave.
 
 Après une modification : `npm run validate:data`. `npm run build` régénère `backend/app/catalogue.json`.
 En local, l'API doit tourner sur le port 8000 : `uvicorn index:app --app-dir api --port 8000`.

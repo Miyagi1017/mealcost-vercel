@@ -24,6 +24,18 @@ export const STORES = [
     name: 'Carrefour',
     index: { produce: 1.04, meat: 1.06, fish: 1.04, dairy: 1.03, bakery: 1.02, pantry: 1.03, drinks: 1.05, spices: 1.04, other: 1.04 },
   },
+  {
+    id: 'tang-freres',
+    name: 'Tang Frères',
+    tag: 'Asiatique',
+    index: { produce: 0.78, meat: 1.02, fish: 0.94, dairy: 1.1, bakery: 1.06, pantry: 0.72, drinks: 1.12, spices: 0.74, other: 0.88 },
+  },
+  {
+    id: 'paris-store',
+    name: 'Paris Store',
+    tag: 'Asiatique',
+    index: { produce: 0.8, meat: 1.04, fish: 0.96, dairy: 1.12, bakery: 1.08, pantry: 0.75, drinks: 1.15, spices: 0.77, other: 0.9 },
+  },
 ];
 
 export const CATEGORY_LABELS = {

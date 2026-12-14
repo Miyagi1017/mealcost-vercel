@@ -6,7 +6,8 @@ const loadCatalogue = async () => {
     if (!response.ok) throw new Error(`Erreur ${response.status}`);
     return await response.json();
   } catch (error) {
-    document.querySelector('[data-api-error]').hidden = false;
+    const alert = document.querySelector('[data-api-error]');
+    if (alert) alert.hidden = false;
     throw error;
   }
 };

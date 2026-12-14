@@ -15,6 +15,16 @@
   {
    "id": "carrefour",
    "name": "Carrefour"
+  },
+  {
+   "id": "tang-freres",
+   "name": "Tang Frères",
+   "tag": "Asiatique"
+  },
+  {
+   "id": "paris-store",
+   "name": "Paris Store",
+   "tag": "Asiatique"
   }
  ],
  "products": [
@@ -28,7 +38,9 @@
     "lidl": 11.28,
     "leclerc": 10.8,
     "intermarche": 11.64,
-    "carrefour": 12.72
+    "carrefour": 12.72,
+    "tang-freres": 12.24,
+    "paris-store": 12.48
    }
   },
   {
@@ -41,7 +53,9 @@
     "lidl": 6.6,
     "leclerc": 7.11,
     "intermarche": 7.26,
-    "carrefour": 7.7
+    "carrefour": 7.7,
+    "tang-freres": 8.21,
+    "paris-store": 8.43
    }
   },
   {
@@ -54,7 +68,9 @@
     "lidl": 2.63,
     "leclerc": 2.52,
     "intermarche": 2.72,
-    "carrefour": 2.97
+    "carrefour": 2.97,
+    "tang-freres": 2.86,
+    "paris-store": 2.91
    }
   },
   {
@@ -67,7 +83,9 @@
     "lidl": 0.25,
     "leclerc": 0.28,
     "intermarche": 0.29,
-    "carrefour": 0.31
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
    }
   },
   {
@@ -80,7 +98,9 @@
     "lidl": 0.25,
     "leclerc": 0.28,
     "intermarche": 0.29,
-    "carrefour": 0.31
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
    }
   },
   {
@@ -93,7 +113,9 @@
     "lidl": 1.82,
     "leclerc": 2.06,
     "intermarche": 2.17,
-    "carrefour": 2.3
+    "carrefour": 2.3,
+    "tang-freres": 1.73,
+    "paris-store": 1.77
    }
   },
   {
@@ -106,7 +128,9 @@
     "lidl": 0.65,
     "leclerc": 0.71,
     "intermarche": 0.75,
-    "carrefour": 0.78
+    "carrefour": 0.78,
+    "tang-freres": 0.55,
+    "paris-store": 0.57
    }
   },
   {
@@ -119,7 +143,9 @@
     "lidl": 0.37,
     "leclerc": 0.42,
     "intermarche": 0.44,
-    "carrefour": 0.47
+    "carrefour": 0.47,
+    "tang-freres": 0.35,
+    "paris-store": 0.36
    }
   },
   {
@@ -132,7 +158,9 @@
     "lidl": 1,
     "leclerc": 1.1,
     "intermarche": 1.15,
-    "carrefour": 1.21
+    "carrefour": 1.21,
+    "tang-freres": 1.29,
+    "paris-store": 1.31
    }
   },
   {
@@ -145,7 +173,9 @@
     "lidl": 3.08,
     "leclerc": 3.37,
     "intermarche": 3.55,
-    "carrefour": 3.73
+    "carrefour": 3.73,
+    "tang-freres": 2.61,
+    "paris-store": 2.72
    }
   },
   {
@@ -158,7 +188,9 @@
     "lidl": 2.23,
     "leclerc": 2.44,
     "intermarche": 2.57,
-    "carrefour": 2.7
+    "carrefour": 2.7,
+    "tang-freres": 1.89,
+    "paris-store": 1.97
    }
   },
   {
@@ -171,7 +203,9 @@
     "lidl": 1.11,
     "leclerc": 1.21,
     "intermarche": 1.27,
-    "carrefour": 1.34
+    "carrefour": 1.34,
+    "tang-freres": 0.94,
+    "paris-store": 0.98
    }
   },
   {
@@ -184,7 +218,9 @@
     "lidl": 0.51,
     "leclerc": 0.56,
     "intermarche": 0.59,
-    "carrefour": 0.62
+    "carrefour": 0.62,
+    "tang-freres": 0.66,
+    "paris-store": 0.67
    }
   },
   {
@@ -197,7 +233,9 @@
     "lidl": 0.47,
     "leclerc": 0.5,
     "intermarche": 0.52,
-    "carrefour": 0.55
+    "carrefour": 0.55,
+    "tang-freres": 0.39,
+    "paris-store": 0.41
    }
   },
   {
@@ -210,7 +248,9 @@
     "lidl": 0.3,
     "leclerc": 0.33,
     "intermarche": 0.34,
-    "carrefour": 0.36
+    "carrefour": 0.36,
+    "tang-freres": 0.25,
+    "paris-store": 0.26
    }
   },
   {
@@ -223,7 +263,9 @@
     "lidl": 1.82,
     "leclerc": 2.06,
     "intermarche": 2.17,
-    "carrefour": 2.3
+    "carrefour": 2.3,
+    "tang-freres": 1.73,
+    "paris-store": 1.77
    }
   },
   {
@@ -236,7 +278,9 @@
     "lidl": 0.18,
     "leclerc": 0.2,
     "intermarche": 0.21,
-    "carrefour": 0.22
+    "carrefour": 0.22,
+    "tang-freres": 0.17,
+    "paris-store": 0.17
    }
   },
   {
@@ -249,7 +293,9 @@
     "lidl": 0.17,
     "leclerc": 0.19,
     "intermarche": 0.2,
-    "carrefour": 0.21
+    "carrefour": 0.21,
+    "tang-freres": 0.14,
+    "paris-store": 0.15
    }
   },
   {
@@ -262,7 +308,9 @@
     "lidl": 0.77,
     "leclerc": 0.84,
     "intermarche": 0.88,
-    "carrefour": 0.93
+    "carrefour": 0.93,
+    "tang-freres": 0.65,
+    "paris-store": 0.68
    }
   },
   {
@@ -275,7 +323,9 @@
     "lidl": 2.19,
     "leclerc": 2.48,
     "intermarche": 2.61,
-    "carrefour": 2.77
+    "carrefour": 2.77,
+    "tang-freres": 2.08,
+    "paris-store": 2.13
    }
   },
   {
@@ -288,7 +338,9 @@
     "lidl": 1.56,
     "leclerc": 1.71,
     "intermarche": 1.8,
-    "carrefour": 1.89
+    "carrefour": 1.89,
+    "tang-freres": 1.32,
+    "paris-store": 1.38
    }
   },
   {
@@ -301,7 +353,9 @@
     "lidl": 0.8,
     "leclerc": 0.89,
     "intermarche": 0.93,
-    "carrefour": 0.97
+    "carrefour": 0.97,
+    "tang-freres": 1.04,
+    "paris-store": 1.06
    }
   },
   {
@@ -314,7 +368,9 @@
     "lidl": 0.66,
     "leclerc": 0.75,
     "intermarche": 0.79,
-    "carrefour": 0.84
+    "carrefour": 0.84,
+    "tang-freres": 0.63,
+    "paris-store": 0.65
    }
   },
   {
@@ -327,7 +383,9 @@
     "lidl": 0.78,
     "leclerc": 0.85,
     "intermarche": 0.9,
-    "carrefour": 0.94
+    "carrefour": 0.94,
+    "tang-freres": 0.66,
+    "paris-store": 0.69
    }
   },
   {
@@ -340,7 +398,9 @@
     "lidl": 0.04,
     "leclerc": 0.05,
     "intermarche": 0.05,
-    "carrefour": 0.05
+    "carrefour": 0.05,
+    "tang-freres": 0.04,
+    "paris-store": 0.04
    }
   },
   {
@@ -353,7 +413,9 @@
     "lidl": 7.9,
     "leclerc": 7.56,
     "intermarche": 8.15,
-    "carrefour": 8.9
+    "carrefour": 8.9,
+    "tang-freres": 8.57,
+    "paris-store": 8.74
    }
   },
   {
@@ -366,7 +428,9 @@
     "lidl": 2.05,
     "leclerc": 2.25,
     "intermarche": 2.37,
-    "carrefour": 2.49
+    "carrefour": 2.49,
+    "tang-freres": 1.74,
+    "paris-store": 1.81
    }
   },
   {
@@ -379,7 +443,9 @@
     "lidl": 1.76,
     "leclerc": 1.9,
     "intermarche": 1.94,
-    "carrefour": 2.08
+    "carrefour": 2.08,
+    "tang-freres": 1.48,
+    "paris-store": 1.54
    }
   },
   {
@@ -392,7 +458,9 @@
     "lidl": 0.74,
     "leclerc": 0.84,
     "intermarche": 0.88,
-    "carrefour": 0.94
+    "carrefour": 0.94,
+    "tang-freres": 0.7,
+    "paris-store": 0.72
    }
   },
   {
@@ -405,7 +473,9 @@
     "lidl": 0.99,
     "leclerc": 1.09,
     "intermarche": 1.14,
-    "carrefour": 1.2
+    "carrefour": 1.2,
+    "tang-freres": 0.84,
+    "paris-store": 0.88
    }
   },
   {
@@ -418,7 +488,9 @@
     "lidl": 0.49,
     "leclerc": 0.53,
     "intermarche": 0.54,
-    "carrefour": 0.58
+    "carrefour": 0.58,
+    "tang-freres": 0.41,
+    "paris-store": 0.43
    }
   },
   {
@@ -431,7 +503,9 @@
     "lidl": 0.2,
     "leclerc": 0.22,
     "intermarche": 0.23,
-    "carrefour": 0.24
+    "carrefour": 0.24,
+    "tang-freres": 0.17,
+    "paris-store": 0.18
    }
   },
   {
@@ -444,7 +518,9 @@
     "lidl": 0.25,
     "leclerc": 0.28,
     "intermarche": 0.29,
-    "carrefour": 0.31
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
    }
   },
   {
@@ -457,7 +533,9 @@
     "lidl": 5.1,
     "leclerc": 5.58,
     "intermarche": 5.88,
-    "carrefour": 6.18
+    "carrefour": 6.18,
+    "tang-freres": 4.32,
+    "paris-store": 4.5
    }
   },
   {
@@ -470,7 +548,9 @@
     "lidl": 7.18,
     "leclerc": 6.87,
     "intermarche": 7.41,
-    "carrefour": 8.09
+    "carrefour": 8.09,
+    "tang-freres": 7.79,
+    "paris-store": 7.94
    }
   },
   {
@@ -483,7 +563,9 @@
     "lidl": 4.23,
     "leclerc": 4.05,
     "intermarche": 4.37,
-    "carrefour": 4.77
+    "carrefour": 4.77,
+    "tang-freres": 4.59,
+    "paris-store": 4.68
    }
   },
   {
@@ -496,7 +578,9 @@
     "lidl": 0.98,
     "leclerc": 1.12,
     "intermarche": 1.18,
-    "carrefour": 1.25
+    "carrefour": 1.25,
+    "tang-freres": 0.94,
+    "paris-store": 0.96
    }
   },
   {
@@ -509,7 +593,9 @@
     "lidl": 0.85,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.03
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
    }
   },
   {
@@ -522,7 +608,9 @@
     "lidl": 0.33,
     "leclerc": 0.37,
     "intermarche": 0.39,
-    "carrefour": 0.42
+    "carrefour": 0.42,
+    "tang-freres": 0.31,
+    "paris-store": 0.32
    }
   },
   {
@@ -535,7 +623,9 @@
     "lidl": 22,
     "leclerc": 23.75,
     "intermarche": 24.25,
-    "carrefour": 26
+    "carrefour": 26,
+    "tang-freres": 18.5,
+    "paris-store": 19.25
    }
   },
   {
@@ -548,7 +638,9 @@
     "lidl": 0.85,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.03
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
    }
   },
   {
@@ -561,7 +653,9 @@
     "lidl": 0.85,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.03
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
    }
   },
   {
@@ -574,7 +668,9 @@
     "lidl": 0.16,
     "leclerc": 0.19,
     "intermarche": 0.2,
-    "carrefour": 0.21
+    "carrefour": 0.21,
+    "tang-freres": 0.16,
+    "paris-store": 0.16
    }
   },
   {
@@ -587,7 +683,9 @@
     "lidl": 1.27,
     "leclerc": 1.4,
     "intermarche": 1.47,
-    "carrefour": 1.55
+    "carrefour": 1.55,
+    "tang-freres": 1.08,
+    "paris-store": 1.13
    }
   },
   {
@@ -600,7 +698,9 @@
     "lidl": 0.57,
     "leclerc": 0.65,
     "intermarche": 0.69,
-    "carrefour": 0.73
+    "carrefour": 0.73,
+    "tang-freres": 0.55,
+    "paris-store": 0.56
    }
   },
   {
@@ -613,7 +713,9 @@
     "lidl": 0.49,
     "leclerc": 0.56,
     "intermarche": 0.59,
-    "carrefour": 0.62
+    "carrefour": 0.62,
+    "tang-freres": 0.47,
+    "paris-store": 0.48
    }
   },
   {
@@ -626,7 +728,9 @@
     "lidl": 0.25,
     "leclerc": 0.28,
     "intermarche": 0.29,
-    "carrefour": 0.31
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
    }
   },
   {
@@ -639,7 +743,9 @@
     "lidl": 0.18,
     "leclerc": 0.19,
     "intermarche": 0.19,
-    "carrefour": 0.21
+    "carrefour": 0.21,
+    "tang-freres": 0.15,
+    "paris-store": 0.15
    }
   },
   {
@@ -652,7 +758,9 @@
     "lidl": 0.43,
     "leclerc": 0.47,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.36,
+    "paris-store": 0.38
    }
   },
   {
@@ -665,7 +773,9 @@
     "lidl": 1.53,
     "leclerc": 1.67,
     "intermarche": 1.76,
-    "carrefour": 1.85
+    "carrefour": 1.85,
+    "tang-freres": 1.3,
+    "paris-store": 1.35
    }
   },
   {
@@ -678,7 +788,9 @@
     "lidl": 0.38,
     "leclerc": 0.43,
     "intermarche": 0.45,
-    "carrefour": 0.46
+    "carrefour": 0.46,
+    "tang-freres": 0.48,
+    "paris-store": 0.49
    }
   },
   {
@@ -691,7 +803,9 @@
     "lidl": 1.02,
     "leclerc": 1.12,
     "intermarche": 1.18,
-    "carrefour": 1.24
+    "carrefour": 1.24,
+    "tang-freres": 0.86,
+    "paris-store": 0.9
    }
   },
   {
@@ -704,7 +818,9 @@
     "lidl": 0.8,
     "leclerc": 0.91,
     "intermarche": 0.96,
-    "carrefour": 1.01
+    "carrefour": 1.01,
+    "tang-freres": 0.76,
+    "paris-store": 0.78
    }
   },
   {
@@ -717,7 +833,9 @@
     "lidl": 11.28,
     "leclerc": 10.8,
     "intermarche": 11.64,
-    "carrefour": 12.72
+    "carrefour": 12.72,
+    "tang-freres": 12.24,
+    "paris-store": 12.48
    }
   },
   {
@@ -730,7 +848,9 @@
     "lidl": 1.01,
     "leclerc": 1.1,
     "intermarche": 1.16,
-    "carrefour": 1.22
+    "carrefour": 1.22,
+    "tang-freres": 0.86,
+    "paris-store": 0.89
    }
   },
   {
@@ -743,7 +863,9 @@
     "lidl": 0.13,
     "leclerc": 0.14,
     "intermarche": 0.15,
-    "carrefour": 0.16
+    "carrefour": 0.16,
+    "tang-freres": 0.11,
+    "paris-store": 0.12
    }
   },
   {
@@ -756,7 +878,9 @@
     "lidl": 0.51,
     "leclerc": 0.56,
     "intermarche": 0.59,
-    "carrefour": 0.62
+    "carrefour": 0.62,
+    "tang-freres": 0.66,
+    "paris-store": 0.67
    }
   },
   {
@@ -769,7 +893,9 @@
     "lidl": 1.27,
     "leclerc": 1.41,
     "intermarche": 1.47,
-    "carrefour": 1.55
+    "carrefour": 1.55,
+    "tang-freres": 1.65,
+    "paris-store": 1.68
    }
   },
   {
@@ -782,7 +908,9 @@
     "lidl": 11.64,
     "leclerc": 11.52,
     "intermarche": 12,
-    "carrefour": 12.48
+    "carrefour": 12.48,
+    "tang-freres": 11.28,
+    "paris-store": 11.52
    }
   },
   {
@@ -795,7 +923,9 @@
     "lidl": 1.12,
     "leclerc": 1.27,
     "intermarche": 1.34,
-    "carrefour": 1.42
+    "carrefour": 1.42,
+    "tang-freres": 1.06,
+    "paris-store": 1.09
    }
   },
   {
@@ -808,7 +938,9 @@
     "lidl": 0.72,
     "leclerc": 0.78,
     "intermarche": 0.79,
-    "carrefour": 0.84
+    "carrefour": 0.84,
+    "tang-freres": 0.9,
+    "paris-store": 0.92
    }
   },
   {
@@ -821,7 +953,9 @@
     "lidl": 1.23,
     "leclerc": 1.4,
     "intermarche": 1.47,
-    "carrefour": 1.56
+    "carrefour": 1.56,
+    "tang-freres": 1.17,
+    "paris-store": 1.2
    }
   },
   {
@@ -834,7 +968,9 @@
     "lidl": 0.25,
     "leclerc": 0.28,
     "intermarche": 0.29,
-    "carrefour": 0.31
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
    }
   },
   {
@@ -847,7 +983,9 @@
     "lidl": 1.41,
     "leclerc": 1.52,
     "intermarche": 1.55,
-    "carrefour": 1.66
+    "carrefour": 1.66,
+    "tang-freres": 1.18,
+    "paris-store": 1.23
    }
   },
   {
@@ -860,7 +998,9 @@
     "lidl": 8.15,
     "leclerc": 7.8,
     "intermarche": 8.41,
-    "carrefour": 9.19
+    "carrefour": 9.19,
+    "tang-freres": 8.84,
+    "paris-store": 9.01
    }
   },
   {
@@ -873,7 +1013,9 @@
     "lidl": 0.08,
     "leclerc": 0.1,
     "intermarche": 0.1,
-    "carrefour": 0.1
+    "carrefour": 0.1,
+    "tang-freres": 0.11,
+    "paris-store": 0.11
    }
   },
   {
@@ -886,7 +1028,9 @@
     "lidl": 0.18,
     "leclerc": 0.19,
     "intermarche": 0.19,
-    "carrefour": 0.21
+    "carrefour": 0.21,
+    "tang-freres": 0.15,
+    "paris-store": 0.15
    }
   },
   {
@@ -899,7 +1043,9 @@
     "lidl": 0.44,
     "leclerc": 0.48,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.37,
+    "paris-store": 0.39
    }
   },
   {
@@ -912,7 +1058,9 @@
     "lidl": 0.66,
     "leclerc": 0.74,
     "intermarche": 0.78,
-    "carrefour": 0.83
+    "carrefour": 0.83,
+    "tang-freres": 0.62,
+    "paris-store": 0.64
    }
   },
   {
@@ -925,7 +1073,9 @@
     "lidl": 0.49,
     "leclerc": 0.56,
     "intermarche": 0.59,
-    "carrefour": 0.62
+    "carrefour": 0.62,
+    "tang-freres": 0.47,
+    "paris-store": 0.48
    }
   },
   {
@@ -938,7 +1088,9 @@
     "lidl": 0.16,
     "leclerc": 0.19,
     "intermarche": 0.2,
-    "carrefour": 0.21
+    "carrefour": 0.21,
+    "tang-freres": 0.16,
+    "paris-store": 0.16
    }
   },
   {
@@ -951,7 +1103,9 @@
     "lidl": 0.53,
     "leclerc": 0.57,
     "intermarche": 0.58,
-    "carrefour": 0.62
+    "carrefour": 0.62,
+    "tang-freres": 0.44,
+    "paris-store": 0.46
    }
   },
   {
@@ -964,7 +1118,9 @@
     "lidl": 1.27,
     "leclerc": 1.4,
     "intermarche": 1.47,
-    "carrefour": 1.55
+    "carrefour": 1.55,
+    "tang-freres": 1.08,
+    "paris-store": 1.13
    }
   },
   {
@@ -977,7 +1133,9 @@
     "lidl": 4.7,
     "leclerc": 4.5,
     "intermarche": 4.85,
-    "carrefour": 5.3
+    "carrefour": 5.3,
+    "tang-freres": 5.1,
+    "paris-store": 5.2
    }
   },
   {
@@ -990,7 +1148,9 @@
     "lidl": 5.64,
     "leclerc": 5.4,
     "intermarche": 5.82,
-    "carrefour": 6.36
+    "carrefour": 6.36,
+    "tang-freres": 6.12,
+    "paris-store": 6.24
    }
   },
   {
@@ -1003,7 +1163,9 @@
     "lidl": 0.08,
     "leclerc": 0.09,
     "intermarche": 0.1,
-    "carrefour": 0.1
+    "carrefour": 0.1,
+    "tang-freres": 0.08,
+    "paris-store": 0.08
    }
   },
   {
@@ -1016,7 +1178,9 @@
     "lidl": 0.85,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.03
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
    }
   },
   {
@@ -1029,7 +1193,9 @@
     "lidl": 0.25,
     "leclerc": 0.28,
     "intermarche": 0.29,
-    "carrefour": 0.31
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
    }
   },
   {
@@ -1042,7 +1208,9 @@
     "lidl": 0.77,
     "leclerc": 0.84,
     "intermarche": 0.88,
-    "carrefour": 0.93
+    "carrefour": 0.93,
+    "tang-freres": 0.65,
+    "paris-store": 0.68
    }
   },
   {
@@ -1055,7 +1223,9 @@
     "lidl": 0.85,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.03
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
    }
   },
   {
@@ -1068,7 +1238,9 @@
     "lidl": 0.25,
     "leclerc": 0.28,
     "intermarche": 0.29,
-    "carrefour": 0.31
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
    }
   },
   {
@@ -1081,7 +1253,9 @@
     "lidl": 0.41,
     "leclerc": 0.47,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.39,
+    "paris-store": 0.4
    }
   },
   {
@@ -1094,7 +1268,9 @@
     "lidl": 1.15,
     "leclerc": 1.25,
     "intermarche": 1.32,
-    "carrefour": 1.39
+    "carrefour": 1.39,
+    "tang-freres": 0.97,
+    "paris-store": 1.01
    }
   },
   {
@@ -1107,7 +1283,9 @@
     "lidl": 0.25,
     "leclerc": 0.28,
     "intermarche": 0.29,
-    "carrefour": 0.31
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
    }
   },
   {
@@ -1120,7 +1298,9 @@
     "lidl": 0.43,
     "leclerc": 0.47,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.36,
+    "paris-store": 0.38
    }
   },
   {
@@ -1133,7 +1313,9 @@
     "lidl": 0.51,
     "leclerc": 0.56,
     "intermarche": 0.59,
-    "carrefour": 0.62
+    "carrefour": 0.62,
+    "tang-freres": 0.43,
+    "paris-store": 0.45
    }
   },
   {
@@ -1146,7 +1328,9 @@
     "lidl": 0.16,
     "leclerc": 0.19,
     "intermarche": 0.2,
-    "carrefour": 0.21
+    "carrefour": 0.21,
+    "tang-freres": 0.16,
+    "paris-store": 0.16
    }
   },
   {
@@ -1159,7 +1343,9 @@
     "lidl": 0.49,
     "leclerc": 0.56,
     "intermarche": 0.59,
-    "carrefour": 0.62
+    "carrefour": 0.62,
+    "tang-freres": 0.47,
+    "paris-store": 0.48
    }
   },
   {
@@ -1172,7 +1358,9 @@
     "lidl": 1.28,
     "leclerc": 1.41,
     "intermarche": 1.47,
-    "carrefour": 1.55
+    "carrefour": 1.55,
+    "tang-freres": 1.65,
+    "paris-store": 1.68
    }
   },
   {
@@ -1185,7 +1373,9 @@
     "lidl": 1.1,
     "leclerc": 1.19,
     "intermarche": 1.21,
-    "carrefour": 1.3
+    "carrefour": 1.3,
+    "tang-freres": 0.93,
+    "paris-store": 0.96
    }
   },
   {
@@ -1198,7 +1388,9 @@
     "lidl": 0.44,
     "leclerc": 0.5,
     "intermarche": 0.53,
-    "carrefour": 0.56
+    "carrefour": 0.56,
+    "tang-freres": 0.42,
+    "paris-store": 0.43
    }
   },
   {
@@ -1211,7 +1403,9 @@
     "lidl": 2.49,
     "leclerc": 2.75,
     "intermarche": 2.87,
-    "carrefour": 3.01
+    "carrefour": 3.01,
+    "tang-freres": 3.22,
+    "paris-store": 3.28
    }
   },
   {
@@ -1224,7 +1418,9 @@
     "lidl": 0.34,
     "leclerc": 0.38,
     "intermarche": 0.4,
-    "carrefour": 0.41
+    "carrefour": 0.41,
+    "tang-freres": 0.42,
+    "paris-store": 0.43
    }
   },
   {
@@ -1237,7 +1433,9 @@
     "lidl": 1.88,
     "leclerc": 1.8,
     "intermarche": 1.94,
-    "carrefour": 2.12
+    "carrefour": 2.12,
+    "tang-freres": 2.04,
+    "paris-store": 2.08
    }
   },
   {
@@ -1250,7 +1448,9 @@
     "lidl": 5.64,
     "leclerc": 5.4,
     "intermarche": 5.82,
-    "carrefour": 6.36
+    "carrefour": 6.36,
+    "tang-freres": 6.12,
+    "paris-store": 6.24
    }
   },
   {
@@ -1263,7 +1463,9 @@
     "lidl": 1.27,
     "leclerc": 1.4,
     "intermarche": 1.47,
-    "carrefour": 1.55
+    "carrefour": 1.55,
+    "tang-freres": 1.08,
+    "paris-store": 1.13
    }
   },
   {
@@ -1276,7 +1478,9 @@
     "lidl": 0.09,
     "leclerc": 0.09,
     "intermarche": 0.1,
-    "carrefour": 0.1
+    "carrefour": 0.1,
+    "tang-freres": 0.07,
+    "paris-store": 0.08
    }
   },
   {
@@ -1289,7 +1493,9 @@
     "lidl": 0.18,
     "leclerc": 0.19,
     "intermarche": 0.19,
-    "carrefour": 0.21
+    "carrefour": 0.21,
+    "tang-freres": 0.15,
+    "paris-store": 0.15
    }
   },
   {
@@ -1302,7 +1508,9 @@
     "lidl": 0.49,
     "leclerc": 0.56,
     "intermarche": 0.59,
-    "carrefour": 0.62
+    "carrefour": 0.62,
+    "tang-freres": 0.47,
+    "paris-store": 0.48
    }
   },
   {
@@ -1315,7 +1523,9 @@
     "lidl": 2.55,
     "leclerc": 2.79,
     "intermarche": 2.94,
-    "carrefour": 3.09
+    "carrefour": 3.09,
+    "tang-freres": 2.16,
+    "paris-store": 2.25
    }
   },
   {
@@ -1328,7 +1538,9 @@
     "lidl": 1.7,
     "leclerc": 1.86,
     "intermarche": 1.96,
-    "carrefour": 2.06
+    "carrefour": 2.06,
+    "tang-freres": 1.44,
+    "paris-store": 1.5
    }
   },
   {
@@ -1341,7 +1553,9 @@
     "lidl": 0.73,
     "leclerc": 0.79,
     "intermarche": 0.81,
-    "carrefour": 0.87
+    "carrefour": 0.87,
+    "tang-freres": 0.62,
+    "paris-store": 0.64
    }
   },
   {
@@ -1354,7 +1568,9 @@
     "lidl": 1.13,
     "leclerc": 1.24,
     "intermarche": 1.31,
-    "carrefour": 1.37
+    "carrefour": 1.37,
+    "tang-freres": 0.96,
+    "paris-store": 1
    }
   },
   {
@@ -1367,7 +1583,9 @@
     "lidl": 0.85,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.03
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
    }
   },
   {
@@ -1380,7 +1598,9 @@
     "lidl": 1.02,
     "leclerc": 1.13,
     "intermarche": 1.18,
-    "carrefour": 1.24
+    "carrefour": 1.24,
+    "tang-freres": 1.32,
+    "paris-store": 1.34
    }
   },
   {
@@ -1393,7 +1613,9 @@
     "lidl": 0.77,
     "leclerc": 0.85,
     "intermarche": 0.88,
-    "carrefour": 0.93
+    "carrefour": 0.93,
+    "tang-freres": 0.99,
+    "paris-store": 1.01
    }
   },
   {
@@ -1406,7 +1628,9 @@
     "lidl": 2.04,
     "leclerc": 2.26,
     "intermarche": 2.35,
-    "carrefour": 2.47
+    "carrefour": 2.47,
+    "tang-freres": 2.64,
+    "paris-store": 2.69
    }
   },
   {
@@ -1419,7 +1643,9 @@
     "lidl": 0.41,
     "leclerc": 0.47,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.39,
+    "paris-store": 0.4
    }
   },
   {
@@ -1432,7 +1658,9 @@
     "lidl": 8.46,
     "leclerc": 8.1,
     "intermarche": 8.73,
-    "carrefour": 9.54
+    "carrefour": 9.54,
+    "tang-freres": 9.18,
+    "paris-store": 9.36
    }
   },
   {
@@ -1445,7 +1673,9 @@
     "lidl": 0.88,
     "leclerc": 0.95,
     "intermarche": 0.97,
-    "carrefour": 1.04
+    "carrefour": 1.04,
+    "tang-freres": 0.74,
+    "paris-store": 0.77
    }
   },
   {
@@ -1458,7 +1688,9 @@
     "lidl": 0.41,
     "leclerc": 0.47,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.39,
+    "paris-store": 0.4
    }
   },
   {
@@ -1471,7 +1703,9 @@
     "lidl": 0.85,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.03
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
    }
   },
   {
@@ -1484,7 +1718,9 @@
     "lidl": 0.43,
     "leclerc": 0.47,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.36,
+    "paris-store": 0.38
    }
   },
   {
@@ -1497,7 +1733,9 @@
     "lidl": 0.85,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.03
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
    }
   },
   {
@@ -1510,7 +1748,9 @@
     "lidl": 4.7,
     "leclerc": 4.5,
     "intermarche": 4.85,
-    "carrefour": 5.3
+    "carrefour": 5.3,
+    "tang-freres": 5.1,
+    "paris-store": 5.2
    }
   },
   {
@@ -1523,7 +1763,9 @@
     "lidl": 4.7,
     "leclerc": 4.5,
     "intermarche": 4.85,
-    "carrefour": 5.3
+    "carrefour": 5.3,
+    "tang-freres": 5.1,
+    "paris-store": 5.2
    }
   },
   {
@@ -1536,7 +1778,9 @@
     "lidl": 0.68,
     "leclerc": 0.74,
     "intermarche": 0.78,
-    "carrefour": 0.82
+    "carrefour": 0.82,
+    "tang-freres": 0.58,
+    "paris-store": 0.6
    }
   },
   {
@@ -1549,7 +1793,9 @@
     "lidl": 0.37,
     "leclerc": 0.42,
     "intermarche": 0.44,
-    "carrefour": 0.47
+    "carrefour": 0.47,
+    "tang-freres": 0.35,
+    "paris-store": 0.36
    }
   },
   {
@@ -1562,7 +1808,9 @@
     "lidl": 0.25,
     "leclerc": 0.28,
     "intermarche": 0.29,
-    "carrefour": 0.31
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
    }
   },
   {
@@ -1575,7 +1823,9 @@
     "lidl": 0.34,
     "leclerc": 0.37,
     "intermarche": 0.39,
-    "carrefour": 0.41
+    "carrefour": 0.41,
+    "tang-freres": 0.29,
+    "paris-store": 0.3
    }
   },
   {
@@ -1588,7 +1838,9 @@
     "lidl": 0.51,
     "leclerc": 0.56,
     "intermarche": 0.59,
-    "carrefour": 0.62
+    "carrefour": 0.62,
+    "tang-freres": 0.43,
+    "paris-store": 0.45
    }
   },
   {
@@ -1601,7 +1853,9 @@
     "lidl": 0.35,
     "leclerc": 0.38,
     "intermarche": 0.39,
-    "carrefour": 0.42
+    "carrefour": 0.42,
+    "tang-freres": 0.3,
+    "paris-store": 0.31
    }
   },
   {
@@ -1614,7 +1868,9 @@
     "lidl": 0.68,
     "leclerc": 0.75,
     "intermarche": 0.78,
-    "carrefour": 0.82
+    "carrefour": 0.82,
+    "tang-freres": 0.88,
+    "paris-store": 0.9
    }
   },
   {
@@ -1627,7 +1883,9 @@
     "lidl": 0.47,
     "leclerc": 0.51,
     "intermarche": 0.52,
-    "carrefour": 0.55
+    "carrefour": 0.55,
+    "tang-freres": 0.39,
+    "paris-store": 0.41
    }
   },
   {
@@ -1640,7 +1898,9 @@
     "lidl": 1.02,
     "leclerc": 1.13,
     "intermarche": 1.18,
-    "carrefour": 1.24
+    "carrefour": 1.24,
+    "tang-freres": 1.32,
+    "paris-store": 1.34
    }
   },
   {
@@ -1653,7 +1913,9 @@
     "lidl": 1.19,
     "leclerc": 1.3,
     "intermarche": 1.37,
-    "carrefour": 1.44
+    "carrefour": 1.44,
+    "tang-freres": 1.01,
+    "paris-store": 1.05
    }
   },
   {
@@ -1666,7 +1928,9 @@
     "lidl": 0.25,
     "leclerc": 0.29,
     "intermarche": 0.3,
-    "carrefour": 0.31
+    "carrefour": 0.31,
+    "tang-freres": 0.32,
+    "paris-store": 0.32
    }
   },
   {
@@ -1679,7 +1943,9 @@
     "lidl": 6.79,
     "leclerc": 6.72,
     "intermarche": 7,
-    "carrefour": 7.28
+    "carrefour": 7.28,
+    "tang-freres": 6.58,
+    "paris-store": 6.72
    }
   },
   {
@@ -1692,7 +1958,9 @@
     "lidl": 0.55,
     "leclerc": 0.62,
     "intermarche": 0.65,
-    "carrefour": 0.69
+    "carrefour": 0.69,
+    "tang-freres": 0.52,
+    "paris-store": 0.53
    }
   },
   {
@@ -1705,7 +1973,9 @@
     "lidl": 0.43,
     "leclerc": 0.47,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.36,
+    "paris-store": 0.38
    }
   },
   {
@@ -1718,7 +1988,9 @@
     "lidl": 0.44,
     "leclerc": 0.48,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.37,
+    "paris-store": 0.39
    }
   },
   {
@@ -1731,7 +2003,9 @@
     "lidl": 11.64,
     "leclerc": 11.52,
     "intermarche": 12,
-    "carrefour": 12.48
+    "carrefour": 12.48,
+    "tang-freres": 11.28,
+    "paris-store": 11.52
    }
   },
   {
@@ -1744,7 +2018,9 @@
     "lidl": 0.27,
     "leclerc": 0.3,
     "intermarche": 0.32,
-    "carrefour": 0.34
+    "carrefour": 0.34,
+    "tang-freres": 0.25,
+    "paris-store": 0.26
    }
   },
   {
@@ -1757,7 +2033,9 @@
     "lidl": 0.41,
     "leclerc": 0.47,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.39,
+    "paris-store": 0.4
    }
   },
   {
@@ -1770,7 +2048,9 @@
     "lidl": 0.35,
     "leclerc": 0.38,
     "intermarche": 0.39,
-    "carrefour": 0.42
+    "carrefour": 0.42,
+    "tang-freres": 0.3,
+    "paris-store": 0.31
    }
   },
   {
@@ -1783,7 +2063,9 @@
     "lidl": 0.66,
     "leclerc": 0.74,
     "intermarche": 0.78,
-    "carrefour": 0.83
+    "carrefour": 0.83,
+    "tang-freres": 0.62,
+    "paris-store": 0.64
    }
   },
   {
@@ -1796,7 +2078,9 @@
     "lidl": 0.82,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.04
+    "carrefour": 1.04,
+    "tang-freres": 0.78,
+    "paris-store": 0.8
    }
   },
   {
@@ -1809,7 +2093,9 @@
     "lidl": 0.04,
     "leclerc": 0.05,
     "intermarche": 0.05,
-    "carrefour": 0.05
+    "carrefour": 0.05,
+    "tang-freres": 0.04,
+    "paris-store": 0.04
    }
   },
   {
@@ -1822,7 +2108,9 @@
     "lidl": 0.82,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.04
+    "carrefour": 1.04,
+    "tang-freres": 0.78,
+    "paris-store": 0.8
    }
   },
   {
@@ -1835,7 +2123,9 @@
     "lidl": 0.41,
     "leclerc": 0.47,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.39,
+    "paris-store": 0.4
    }
   },
   {
@@ -1848,7 +2138,9 @@
     "lidl": 0.49,
     "leclerc": 0.56,
     "intermarche": 0.59,
-    "carrefour": 0.62
+    "carrefour": 0.62,
+    "tang-freres": 0.47,
+    "paris-store": 0.48
    }
   },
   {
@@ -1861,7 +2153,9 @@
     "lidl": 0.45,
     "leclerc": 0.49,
     "intermarche": 0.5,
-    "carrefour": 0.53
+    "carrefour": 0.53,
+    "tang-freres": 0.56,
+    "paris-store": 0.57
    }
   },
   {
@@ -1874,7 +2168,9 @@
     "lidl": 0.13,
     "leclerc": 0.14,
     "intermarche": 0.15,
-    "carrefour": 0.15
+    "carrefour": 0.15,
+    "tang-freres": 0.16,
+    "paris-store": 0.16
    }
   },
   {
@@ -1887,7 +2183,9 @@
     "lidl": 2.38,
     "leclerc": 2.63,
     "intermarche": 2.74,
-    "carrefour": 2.88
+    "carrefour": 2.88,
+    "tang-freres": 3.08,
+    "paris-store": 3.14
    }
   },
   {
@@ -1900,7 +2198,9 @@
     "lidl": 0.16,
     "leclerc": 0.19,
     "intermarche": 0.2,
-    "carrefour": 0.21
+    "carrefour": 0.21,
+    "tang-freres": 0.16,
+    "paris-store": 0.16
    }
   },
   {
@@ -1913,7 +2213,9 @@
     "lidl": 5.64,
     "leclerc": 5.4,
     "intermarche": 5.82,
-    "carrefour": 6.36
+    "carrefour": 6.36,
+    "tang-freres": 6.12,
+    "paris-store": 6.24
    }
   },
   {
@@ -1926,7 +2228,9 @@
     "lidl": 0.16,
     "leclerc": 0.19,
     "intermarche": 0.2,
-    "carrefour": 0.21
+    "carrefour": 0.21,
+    "tang-freres": 0.16,
+    "paris-store": 0.16
    }
   },
   {
@@ -1939,7 +2243,9 @@
     "lidl": 0.44,
     "leclerc": 0.48,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.37,
+    "paris-store": 0.39
    }
   },
   {
@@ -1952,7 +2258,9 @@
     "lidl": 0.16,
     "leclerc": 0.19,
     "intermarche": 0.2,
-    "carrefour": 0.21
+    "carrefour": 0.21,
+    "tang-freres": 0.16,
+    "paris-store": 0.16
    }
   },
   {
@@ -1965,7 +2273,9 @@
     "lidl": 0.43,
     "leclerc": 0.47,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.36,
+    "paris-store": 0.38
    }
   },
   {
@@ -1978,7 +2288,9 @@
     "lidl": 0.82,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.04
+    "carrefour": 1.04,
+    "tang-freres": 0.78,
+    "paris-store": 0.8
    }
   },
   {
@@ -1991,7 +2303,9 @@
     "lidl": 0.26,
     "leclerc": 0.28,
     "intermarche": 0.29,
-    "carrefour": 0.31
+    "carrefour": 0.31,
+    "tang-freres": 0.22,
+    "paris-store": 0.22
    }
   },
   {
@@ -2004,7 +2318,9 @@
     "lidl": 0.7,
     "leclerc": 0.76,
     "intermarche": 0.78,
-    "carrefour": 0.83
+    "carrefour": 0.83,
+    "tang-freres": 0.59,
+    "paris-store": 0.62
    }
   },
   {
@@ -2017,7 +2333,9 @@
     "lidl": 0.66,
     "leclerc": 0.71,
     "intermarche": 0.73,
-    "carrefour": 0.78
+    "carrefour": 0.78,
+    "tang-freres": 0.55,
+    "paris-store": 0.58
    }
   },
   {
@@ -2030,7 +2348,9 @@
     "lidl": 0.49,
     "leclerc": 0.48,
     "intermarche": 0.5,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.47,
+    "paris-store": 0.48
    }
   },
   {
@@ -2043,7 +2363,9 @@
     "lidl": 4.87,
     "leclerc": 4.66,
     "intermarche": 5.03,
-    "carrefour": 5.49
+    "carrefour": 5.49,
+    "tang-freres": 5.29,
+    "paris-store": 5.39
    }
   },
   {
@@ -2056,7 +2378,9 @@
     "lidl": 1.64,
     "leclerc": 1.86,
     "intermarche": 1.96,
-    "carrefour": 2.08
+    "carrefour": 2.08,
+    "tang-freres": 1.56,
+    "paris-store": 1.6
    }
   },
   {
@@ -2069,7 +2393,9 @@
     "lidl": 0.08,
     "leclerc": 0.09,
     "intermarche": 0.1,
-    "carrefour": 0.1
+    "carrefour": 0.1,
+    "tang-freres": 0.08,
+    "paris-store": 0.08
    }
   },
   {
@@ -2082,7 +2408,9 @@
     "lidl": 0.23,
     "leclerc": 0.25,
     "intermarche": 0.26,
-    "carrefour": 0.28
+    "carrefour": 0.28,
+    "tang-freres": 0.2,
+    "paris-store": 0.21
    }
   },
   {
@@ -2095,7 +2423,9 @@
     "lidl": 0.33,
     "leclerc": 0.36,
     "intermarche": 0.38,
-    "carrefour": 0.4
+    "carrefour": 0.4,
+    "tang-freres": 0.28,
+    "paris-store": 0.29
    }
   },
   {
@@ -2108,7 +2438,9 @@
     "lidl": 7.03,
     "leclerc": 6.73,
     "intermarche": 7.25,
-    "carrefour": 7.93
+    "carrefour": 7.93,
+    "tang-freres": 7.63,
+    "paris-store": 7.78
    }
   },
   {
@@ -2121,7 +2453,9 @@
     "lidl": 3.12,
     "leclerc": 3.41,
     "intermarche": 3.59,
-    "carrefour": 3.78
+    "carrefour": 3.78,
+    "tang-freres": 2.64,
+    "paris-store": 2.75
    }
   },
   {
@@ -2134,7 +2468,9 @@
     "lidl": 0.76,
     "leclerc": 0.83,
     "intermarche": 0.87,
-    "carrefour": 0.92
+    "carrefour": 0.92,
+    "tang-freres": 0.64,
+    "paris-store": 0.67
    }
   },
   {
@@ -2147,7 +2483,9 @@
     "lidl": 1.11,
     "leclerc": 1.21,
     "intermarche": 1.27,
-    "carrefour": 1.34
+    "carrefour": 1.34,
+    "tang-freres": 0.94,
+    "paris-store": 0.98
    }
   },
   {
@@ -2160,7 +2498,9 @@
     "lidl": 6.11,
     "leclerc": 5.85,
     "intermarche": 6.31,
-    "carrefour": 6.89
+    "carrefour": 6.89,
+    "tang-freres": 6.63,
+    "paris-store": 6.76
    }
   },
   {
@@ -2173,7 +2513,9 @@
     "lidl": 0.25,
     "leclerc": 0.28,
     "intermarche": 0.29,
-    "carrefour": 0.31
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
    }
   },
   {
@@ -2186,7 +2528,9 @@
     "lidl": 0.51,
     "leclerc": 0.56,
     "intermarche": 0.59,
-    "carrefour": 0.62
+    "carrefour": 0.62,
+    "tang-freres": 0.66,
+    "paris-store": 0.67
    }
   },
   {
@@ -2199,7 +2543,9 @@
     "lidl": 2.04,
     "leclerc": 2.26,
     "intermarche": 2.35,
-    "carrefour": 2.47
+    "carrefour": 2.47,
+    "tang-freres": 2.64,
+    "paris-store": 2.69
    }
   },
   {
@@ -2212,7 +2558,9 @@
     "lidl": 2.05,
     "leclerc": 2.33,
     "intermarche": 2.45,
-    "carrefour": 2.6
+    "carrefour": 2.6,
+    "tang-freres": 1.95,
+    "paris-store": 2
    }
   },
   {
@@ -2225,7 +2573,9 @@
     "lidl": 0.74,
     "leclerc": 0.84,
     "intermarche": 0.88,
-    "carrefour": 0.94
+    "carrefour": 0.94,
+    "tang-freres": 0.7,
+    "paris-store": 0.72
    }
   },
   {
@@ -2238,7 +2588,9 @@
     "lidl": 0.16,
     "leclerc": 0.19,
     "intermarche": 0.2,
-    "carrefour": 0.21
+    "carrefour": 0.21,
+    "tang-freres": 0.16,
+    "paris-store": 0.16
    }
   },
   {
@@ -2251,7 +2603,9 @@
     "lidl": 0.18,
     "leclerc": 0.19,
     "intermarche": 0.19,
-    "carrefour": 0.21
+    "carrefour": 0.21,
+    "tang-freres": 0.15,
+    "paris-store": 0.15
    }
   },
   {
@@ -2264,7 +2618,9 @@
     "lidl": 0.49,
     "leclerc": 0.56,
     "intermarche": 0.59,
-    "carrefour": 0.62
+    "carrefour": 0.62,
+    "tang-freres": 0.47,
+    "paris-store": 0.48
    }
   },
   {
@@ -2277,7 +2633,9 @@
     "lidl": 0.94,
     "leclerc": 1.02,
     "intermarche": 1.08,
-    "carrefour": 1.13
+    "carrefour": 1.13,
+    "tang-freres": 0.79,
+    "paris-store": 0.83
    }
   },
   {
@@ -2290,7 +2648,9 @@
     "lidl": 0.49,
     "leclerc": 0.56,
     "intermarche": 0.59,
-    "carrefour": 0.62
+    "carrefour": 0.62,
+    "tang-freres": 0.47,
+    "paris-store": 0.48
    }
   },
   {
@@ -2303,7 +2663,9 @@
     "lidl": 0.13,
     "leclerc": 0.14,
     "intermarche": 0.15,
-    "carrefour": 0.16
+    "carrefour": 0.16,
+    "tang-freres": 0.11,
+    "paris-store": 0.12
    }
   },
   {
@@ -2316,7 +2678,9 @@
     "lidl": 0.85,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.03
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
    }
   },
   {
@@ -2329,7 +2693,9 @@
     "lidl": 0.16,
     "leclerc": 0.19,
     "intermarche": 0.2,
-    "carrefour": 0.21
+    "carrefour": 0.21,
+    "tang-freres": 0.16,
+    "paris-store": 0.16
    }
   },
   {
@@ -2342,7 +2708,9 @@
     "lidl": 0.66,
     "leclerc": 0.74,
     "intermarche": 0.78,
-    "carrefour": 0.83
+    "carrefour": 0.83,
+    "tang-freres": 0.62,
+    "paris-store": 0.64
    }
   },
   {
@@ -2355,7 +2723,9 @@
     "lidl": 0.2,
     "leclerc": 0.23,
     "intermarche": 0.24,
-    "carrefour": 0.26
+    "carrefour": 0.26,
+    "tang-freres": 0.19,
+    "paris-store": 0.2
    }
   },
   {
@@ -2368,7 +2738,9 @@
     "lidl": 14.55,
     "leclerc": 14.4,
     "intermarche": 15,
-    "carrefour": 15.6
+    "carrefour": 15.6,
+    "tang-freres": 14.1,
+    "paris-store": 14.4
    }
   },
   {
@@ -2381,7 +2753,9 @@
     "lidl": 1.09,
     "leclerc": 1.2,
     "intermarche": 1.26,
-    "carrefour": 1.32
+    "carrefour": 1.32,
+    "tang-freres": 0.93,
+    "paris-store": 0.96
    }
   },
   {
@@ -2394,7 +2768,9 @@
     "lidl": 0.33,
     "leclerc": 0.37,
     "intermarche": 0.39,
-    "carrefour": 0.42
+    "carrefour": 0.42,
+    "tang-freres": 0.31,
+    "paris-store": 0.32
    }
   },
   {
@@ -2407,7 +2783,9 @@
     "lidl": 0.82,
     "leclerc": 0.93,
     "intermarche": 0.98,
-    "carrefour": 1.04
+    "carrefour": 1.04,
+    "tang-freres": 0.78,
+    "paris-store": 0.8
    }
   },
   {
@@ -2420,7 +2798,9 @@
     "lidl": 0.43,
     "leclerc": 0.47,
     "intermarche": 0.49,
-    "carrefour": 0.52
+    "carrefour": 0.52,
+    "tang-freres": 0.36,
+    "paris-store": 0.38
    }
   },
   {
@@ -2433,7 +2813,9 @@
     "lidl": 1.88,
     "leclerc": 1.8,
     "intermarche": 1.94,
-    "carrefour": 2.12
+    "carrefour": 2.12,
+    "tang-freres": 2.04,
+    "paris-store": 2.08
    }
   },
   {
@@ -2446,7 +2828,9 @@
     "lidl": 0.13,
     "leclerc": 0.14,
     "intermarche": 0.15,
-    "carrefour": 0.16
+    "carrefour": 0.16,
+    "tang-freres": 0.11,
+    "paris-store": 0.12
    }
   }
  ],
