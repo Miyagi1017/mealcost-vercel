@@ -11,7 +11,7 @@ data-driven : ajouter une recette ne demande aucune nouvelle page HTML.
 - **Vite** (build multi-pages, sortie statique dans `dist/`)
 - **Tailwind CSS 3** compilé au build
 - **JavaScript vanilla** (catalogue filtrable, fiches dynamiques, calculateur de portions)
-- Aucune base de données, aucun serveur Node persistant, aucune API : le site est entièrement statique.
+- **API FastAPI** en lecture seule sous `/api` (`backend/app`, `api/index.py`) : recettes, prix et liste de courses. Sa base SQLite est recréée à chaque démarrage.
 
 ## Pages
 
@@ -33,11 +33,15 @@ Exemples de fiches :
 ```text
 src/
   data/
-    recipes.js          # 24 recettes + pays + helpers de formatage
+    recipes.js          # 32 recettes + pays + helpers de formatage
+    cuisson.js          # minuteurs et dressage de chaque recette
     stores.js           # 4 enseignes, catégories d'ingrédients, prix par magasin
     image-credits.json  # auteurs, licences et sources Wikimedia Commons
   js/
-    catalog.js          # filtres, recherche, tri, crédits
+    api.js              # chargement du catalogue et calcul des prix
+    accueil.js          # cartes, filtres, plat sélectionné, crédits
+    minuteur.js         # page Minuteur
+    minuteurs.js        # outils communs aux minuteurs
     recipe.js           # fiche dynamique, calculateur, choix de l'enseigne, JSON-LD Recipe
 ```
 
