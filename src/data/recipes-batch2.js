@@ -34,10 +34,35 @@ export const RAW_RECIPES_BATCH2 = [
       ['Souabe', 'Marinade au vinaigre de malt, sauce plus claire et sans raisins.'],
     ],
     steps: [
-      ['Mariner la viande', "Faites chauffer le vinaigre, le vin et 300 ml d'eau avec les oignons, les carottes, le céleri, le genièvre et le pain d'épices émietté. Laissez tiédir, puis immergez la viande et réservez 48 h au frais en la retournant deux fois.", "La marinade doit être froide avant d'y plonger la viande."],
-      ['Saisir et déglacer', "Égouttez la viande en réservant la marinade et les légumes. Séchez-la, farinez-la et faites-la dorer sur toutes les faces au beurre dans une cocotte. Ajoutez les légumes de la marinade et faites-les colorer 5 min.", 'Ne surchargez pas la cocotte : la viande doit dorer, pas bouillir.'],
-      ['Mijoter', 'Versez la marinade filtrée, ajoutez les raisins secs, portez à frémissement, couvrez et laissez mijoter 2 h 30 à feu très doux. Retournez la viande à mi-cuisson.', 'Un frémissement à peine visible suffit.'],
-      ['Lier la sauce', 'Retirez la viande, mixez les légumes avec un peu de sauce, versez dans la cocotte et faites réduire 10 min. Tranchez la viande et nappez de sauce. Servez avec des pommes de terre vapeur ou des knödel.', 'La sauce doit napper la cuillère.'],
+      ['Mariner la viande', "Faites chauffer le vinaigre, le vin et 300 ml d'eau avec les oignons, les carottes, le céleri, le genièvre et le pain d'épices émietté. Laissez tiédir, puis immergez la viande et réservez 48 h au frais en la retournant deux fois.", "La marinade doit être froide avant d'y plonger la viande.", [
+        "Émincez les 2 oignons ; coupez les 2 carottes et les 150 g de céleri-rave en dés de 1 cm. Émiettez les 80 g de pain d'épices.",
+        "Dans une casserole, versez 300 ml de vinaigre, 300 ml de vin rouge et 300 ml d'eau, puis ajoutez légumes, 5 g de genièvre et pain d'épices.",
+        "Chauffez à feu moyen jusqu'aux premières petites bulles, puis coupez le feu.",
+        "Laissez tiédir, puis refroidir complètement : la marinade ne doit plus être chaude au toucher avant d'accueillir la viande.",
+        "Mettez les 1200 g de bœuf dans un récipient non métallique, immergez-les et couvrez.",
+        "Gardez 48 h (2880 min) au réfrigérateur, jamais à température ambiante, en retournant la viande deux fois.",
+      ]],
+      ['Saisir et déglacer', "Égouttez la viande en réservant la marinade et les légumes. Séchez-la, farinez-la et faites-la dorer sur toutes les faces au beurre dans une cocotte. Ajoutez les légumes de la marinade et faites-les colorer 5 min.", 'Ne surchargez pas la cocotte : la viande doit dorer, pas bouillir.', [
+        "Sortez la viande et filtrez la marinade dans un saladier : gardez le liquide et les légumes à part.",
+        "Épongez la viande sur toutes ses faces avec du papier absorbant, puis enrobez-la des 20 g de farine et secouez l'excédent.",
+        "Faites mousser les 30 g de beurre dans la cocotte à feu vif.",
+        "Dorez la viande 8 min en la tournant avec une pince, jusqu'à une croûte brune sur chaque face. Attention aux éclaboussures.",
+        "Réservez la viande, baissez à feu moyen et faites colorer les légumes 5 min en grattant le fond.",
+      ]],
+      ['Mijoter', 'Versez la marinade filtrée, ajoutez les raisins secs, portez à frémissement, couvrez et laissez mijoter 2 h 30 à feu très doux. Retournez la viande à mi-cuisson.', 'Un frémissement à peine visible suffit.', [
+        "Remettez la viande dans la cocotte avec les légumes.",
+        "Versez la marinade filtrée et ajoutez les 50 g de raisins secs.",
+        "Montez à feu moyen jusqu'au frémissement, puis couvrez et passez à feu très doux.",
+        "Laissez mijoter 2 h 30 (150 min) : on doit voir à peine quelques bulles.",
+        "Retournez la viande à mi-cuisson, après 75 min ; elle est prête quand la lame d'un couteau entre sans résistance.",
+      ]],
+      ['Lier la sauce', 'Retirez la viande, mixez les légumes avec un peu de sauce, versez dans la cocotte et faites réduire 10 min. Tranchez la viande et nappez de sauce. Servez avec des pommes de terre vapeur ou des knödel.', 'La sauce doit napper la cuillère.', [
+        "Posez la viande sur une planche et couvrez-la de papier aluminium.",
+        "Mixez les légumes avec une louche de sauce ; si vous mixez chaud, entrouvrez le couvercle du mixeur et tenez-le avec un torchon.",
+        "Reversez dans la cocotte et faites réduire à feu doux 10 min en remuant, jusqu'à ce que la sauce nappe la cuillère.",
+        "Tranchez la viande en biais, contre les fibres, en tranches de 1 cm.",
+        "Nappez de sauce et servez avec des pommes de terre vapeur ou des knödel.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -79,10 +104,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Tyrol', 'Escalope de porc, plus fine et plus croustillante.'],
     ],
     steps: [
-      ['Aplatir les escalopes', 'Placez chaque escalope entre deux feuilles de papier cuisson et aplatissez-la à 4 mm au rouleau. Salez et poivrez légèrement.', 'Une escalope trop épaisse reste sèche.'],
-      ["Paner à l'anglaise", "Passez-les dans la farine, puis dans l'œuf battu, puis dans la chapelure sans la tasser. Réservez 10 min au frais pour que la panure adhère.", 'Une panure épaisse boit trop de gras.'],
-      ['Frire', "Chauffez 2 cm d'huile à 170 °C. Faites frire les escalopes 2 à 3 min par face en les secouant doucement. Égouttez sur papier absorbant.", 'La panure doit onduler, pas brunir trop vite.'],
-      ['Servir', 'Servez aussitôt avec un quartier de citron et du persil frit, accompagné de pommes de terre vapeur au beurre.', 'Ne couvrez pas : la panure ramollirait.'],
+      ['Aplatir les escalopes', 'Placez chaque escalope entre deux feuilles de papier cuisson et aplatissez-la à 4 mm au rouleau. Salez et poivrez légèrement.', 'Une escalope trop épaisse reste sèche.', [
+        "Coupez les 600 g de veau en 4 escalopes et épongez-les avec du papier absorbant.",
+        "Glissez chaque escalope entre deux feuilles de papier cuisson.",
+        "Aplatissez au rouleau pendant environ 2 min, du centre vers les bords, jusqu'à 4 mm d'épaisseur régulière.",
+        "Salez et poivrez légèrement les deux faces.",
+        "Lavez à l'eau chaude et au savon la planche, le rouleau et vos mains après la viande crue.",
+      ]],
+      ["Paner à l'anglaise", "Passez-les dans la farine, puis dans l'œuf battu, puis dans la chapelure sans la tasser. Réservez 10 min au frais pour que la panure adhère.", 'Une panure épaisse boit trop de gras.', [
+        "Préparez trois assiettes creuses : les 60 g de farine, les 2 œufs battus, puis les 120 g de chapelure.",
+        "Passez chaque escalope dans la farine et secouez l'excédent.",
+        "Plongez-la dans l'œuf en couvrant toute la surface, puis égouttez.",
+        "Posez-la dans la chapelure et recouvrez sans appuyer, pour que la panure puisse gonfler.",
+        "Placez 10 min au réfrigérateur sur un plateau, sans empiler.",
+      ]],
+      ['Frire', "Chauffez 2 cm d'huile à 170 °C. Faites frire les escalopes 2 à 3 min par face en les secouant doucement. Égouttez sur papier absorbant.", 'La panure doit onduler, pas brunir trop vite.', [
+        "Versez les 500 ml d'huile dans une grande poêle profonde sur 2 cm, sans jamais dépasser la moitié de la hauteur.",
+        "Chauffez à 170 °C (thermomètre, ou une miette de pain qui grésille aussitôt).",
+        "Glissez les escalopes loin de vous, une ou deux à la fois.",
+        "Faites frire 2 à 3 min par face, environ 5 min au total, en secouant doucement la poêle pour que la panure ondule.",
+        "Retirez quand elles sont bien dorées et égouttez sur papier absorbant. Gardez un couvercle à portée : jamais d'eau sur de l'huile en feu.",
+      ]],
+      ['Servir', 'Servez aussitôt avec un quartier de citron et du persil frit, accompagné de pommes de terre vapeur au beurre.', 'Ne couvrez pas : la panure ramollirait.', [
+        "Cuisez les 800 g de pommes de terre, épluchées et coupées en quartiers de 3 à 4 cm, 20 min à la vapeur, jusqu'à ce qu'un couteau les traverse.",
+        "Enrobez-les des 30 g de beurre et salez.",
+        "Essuyez les 10 g de persil parfaitement sec, puis plongez-le quelques secondes dans l'huile chaude : il éclabousse, reculez-vous.",
+        "Coupez le citron en 4 quartiers.",
+        "Servez aussitôt, sans couvrir les escalopes pour garder la panure croustillante.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -124,10 +173,35 @@ export const RAW_RECIPES_BATCH2 = [
       ['À la crème', 'Ajoutez 20 cl de crème fraîche en fin de cuisson.'],
     ],
     steps: [
-      ['Nettoyer les moules', "Grattez et rincez les moules à l'eau froide, retirez celles qui sont ouvertes et ne se referment pas. Émincez les échalotes et l'ail.", 'Jetez aussi les moules fêlées.'],
-      ['Ouvrir les moules', "Faites suer les échalotes au beurre 3 min, ajoutez l'ail, le vin blanc et le thym. Versez les moules, couvrez et cuisez 4 à 5 min à feu vif en secouant la casserole.", "Dès qu'elles s'ouvrent, elles sont cuites."],
-      ['Frire les frites', "Coupez les pommes de terre en bâtonnets, rincez-les et séchez-les. Faites une première friture 6 min à 140 °C, puis une seconde 3 min à 180 °C.", 'Le double bain donne des frites croustillantes.'],
-      ['Servir', 'Ajoutez le persil aux moules, poivrez et servez aussitôt avec les frites et une mayonnaise.', 'Ne salez pas les moules : elles le sont déjà.'],
+      ['Nettoyer les moules', "Grattez et rincez les moules à l'eau froide, retirez celles qui sont ouvertes et ne se referment pas. Émincez les échalotes et l'ail.", 'Jetez aussi les moules fêlées.', [
+        "Versez les 2000 g de moules dans l'évier et travaillez à l'eau froide pendant environ 10 min, sans les laisser tremper.",
+        "Grattez les coquilles avec le dos d'un couteau, lame tournée loin des doigts, et arrachez les filaments (byssus).",
+        "Tapez les moules ouvertes : jetez celles qui ne se referment pas, ainsi que les moules fêlées.",
+        "Gardez-les au frais dans une passoire jusqu'à la cuisson.",
+        "Émincez les 3 échalotes en dés de 3 mm et hachez finement les 2 gousses d'ail.",
+      ]],
+      ['Ouvrir les moules', "Faites suer les échalotes au beurre 3 min, ajoutez l'ail, le vin blanc et le thym. Versez les moules, couvrez et cuisez 4 à 5 min à feu vif en secouant la casserole.", "Dès qu'elles s'ouvrent, elles sont cuites.", [
+        "Faites fondre les 40 g de beurre dans une grande marmite à feu moyen.",
+        "Faites suer les échalotes 3 min sans les colorer, puis ajoutez l'ail et remuez.",
+        "Versez les 200 ml de vin blanc, ajoutez les 5 g de thym et portez à ébullition à feu vif.",
+        "Ajoutez les moules, couvrez et cuisez 4 à 5 min en secouant la marmite deux ou trois fois, couvercle maintenu.",
+        "Arrêtez dès que les coquilles sont ouvertes ; jetez toutes celles restées fermées.",
+      ]],
+      ['Frire les frites', "Coupez les pommes de terre en bâtonnets, rincez-les et séchez-les. Faites une première friture 6 min à 140 °C, puis une seconde 3 min à 180 °C.", 'Le double bain donne des frites croustillantes.', [
+        "Épluchez les 1000 g de pommes de terre et coupez des bâtonnets de 1 cm de côté.",
+        "Rincez à l'eau froide, puis séchez très soigneusement : l'eau fait jaillir l'huile.",
+        "Chauffez les 1000 ml d'huile à 140 °C dans une grande casserole remplie au tiers au maximum.",
+        "Premier bain : 6 min par petites quantités, les frites sont tendres mais pâles. Égouttez.",
+        "Montez à 180 °C et replongez 3 min, jusqu'à ce qu'elles soient dorées et croustillantes.",
+        "Égouttez sur papier absorbant et salez les frites ; ne laissez jamais l'huile sans surveillance.",
+      ]],
+      ['Servir', 'Ajoutez le persil aux moules, poivrez et servez aussitôt avec les frites et une mayonnaise.', 'Ne salez pas les moules : elles le sont déjà.', [
+        "Ciselez finement les 20 g de persil.",
+        "Parsemez-le sur les moules et poivrez, sans saler.",
+        "Mélangez délicatement de bas en haut à la grande cuillère.",
+        "Répartissez moules et jus dans des assiettes creuses en laissant le sable au fond de la marmite.",
+        "Servez aussitôt avec les frites et une mayonnaise, avec un bol pour les coquilles.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -168,10 +242,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Porto', 'Ajoutez des pois chiches et un peu de chouriço pour une version plus riche.'],
     ],
     steps: [
-      ['Préparer la morue', "Faites dessaler la morue 24 h au frais dans plusieurs eaux, puis pochez-la 8 min dans l'eau frémissante. Émiettez-la en retirant les arêtes.", 'Changez l’eau trois fois pendant le dessalage.'],
-      ['Cuire les pommes de terre', "Coupez les pommes de terre en allumettes et faites-les frire 6 min à 160 °C, puis égouttez. Faites revenir les oignons et l'ail dans l'huile d'olive 6 min.", 'La pomme de terre doit rester souple.'],
-      ['Mélanger', 'Ajoutez la morue, les pommes de terre et les olives. Mélangez délicatement à feu doux 5 min, sans écraser.', 'Ne remuez pas trop fort : les pommes de terre se casseraient.'],
-      ['Finir aux œufs', "Battez les œufs, versez-les sur le mélange hors du feu et remuez : ils doivent juste prendre. Parsemez de persil et servez.", 'Hors du feu, les œufs restent crémeux.'],
+      ['Préparer la morue', "Faites dessaler la morue 24 h au frais dans plusieurs eaux, puis pochez-la 8 min dans l'eau frémissante. Émiettez-la en retirant les arêtes.", 'Changez l’eau trois fois pendant le dessalage.', [
+        "Rincez les 600 g de morue et placez-la dans un grand volume d'eau froide, au réfrigérateur.",
+        "Laissez dessaler 24 h (1440 min) en changeant l'eau au moins trois fois ; goûtez un brin après cuisson pour vérifier le sel.",
+        "Portez une casserole d'eau à frémissement, sans gros bouillons.",
+        "Pochez la morue 8 min, jusqu'à ce que la chair soit opaque et se détache en lamelles.",
+        "Égouttez, laissez tiédir et émiettez avec les doigts en retirant peau et arêtes.",
+      ]],
+      ['Cuire les pommes de terre', "Coupez les pommes de terre en allumettes et faites-les frire 6 min à 160 °C, puis égouttez. Faites revenir les oignons et l'ail dans l'huile d'olive 6 min.", 'La pomme de terre doit rester souple.', [
+        "Épluchez les 600 g de pommes de terre et taillez des allumettes de 3 mm ; séchez-les bien.",
+        "Chauffez à 160 °C un bain d'huile neutre dans une casserole remplie au tiers au maximum, puis faites frire 6 min par petites quantités : dorées mais encore souples.",
+        "Égouttez sur papier absorbant.",
+        "Émincez les 2 oignons en lamelles de 3 mm et hachez les 3 gousses d'ail.",
+        "Chauffez les 100 ml d'huile d'olive à feu doux et faites revenir oignons et ail 6 min, jusqu'à ce qu'ils soient fondants et translucides.",
+      ]],
+      ['Mélanger', 'Ajoutez la morue, les pommes de terre et les olives. Mélangez délicatement à feu doux 5 min, sans écraser.', 'Ne remuez pas trop fort : les pommes de terre se casseraient.', [
+        "Ajoutez la morue émiettée aux oignons et remuez pour l'enrober d'huile.",
+        "Ajoutez les pommes de terre et les 80 g d'olives noires.",
+        "Mélangez à feu doux pendant 5 min, en soulevant avec une spatule sans écraser.",
+        "Vérifiez que le tout est bien chaud, puis goûtez avant d'ajouter le moindre sel.",
+      ]],
+      ['Finir aux œufs', "Battez les œufs, versez-les sur le mélange hors du feu et remuez : ils doivent juste prendre. Parsemez de persil et servez.", 'Hors du feu, les œufs restent crémeux.', [
+        "Cassez les 4 œufs dans un bol et battez-les brièvement à la fourchette ; poivrez.",
+        "Retirez la poêle du feu.",
+        "Versez les œufs en filet sur toute la surface.",
+        "Remuez doucement 1 à 2 min avec la chaleur de la poêle, jusqu'à une texture crémeuse, sans liquide cru ; remettez quelques secondes à feu très doux si besoin.",
+        "Ciselez les 20 g de persil, parsemez et servez aussitôt.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -212,10 +309,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Zuurkool', 'Remplacez le kale par de la choucroute cuite.'],
     ],
     steps: [
-      ['Cuire les pommes de terre', "Épluchez et coupez les pommes de terre, couvrez d'eau salée et cuisez 20 min.", 'Gardez un peu d’eau de cuisson.'],
-      ['Blanchir le chou', "Retirez les côtes du kale et émincez les feuilles. Ajoutez-les dans la casserole pour les 8 dernières minutes.", 'Le chou doit rester vert.'],
-      ['Cuire les saucisses', "Pochez les saucisses fumées 10 min dans l'eau frémissante, puis dorez-les 5 min à la poêle.", 'Piquez-les à peine pour garder leur jus.'],
-      ['Écraser et servir', 'Écrasez pommes de terre et chou avec le beurre, le lait chaud, la moutarde et la muscade. Servez avec les saucisses et leur jus.', 'Gardez un peu de liquide de cuisson pour détendre la purée.'],
+      ['Cuire les pommes de terre', "Épluchez et coupez les pommes de terre, couvrez d'eau salée et cuisez 20 min.", 'Gardez un peu d’eau de cuisson.', [
+        "Épluchez les 1000 g de pommes de terre et coupez-les en morceaux réguliers de 3 à 4 cm.",
+        "Mettez-les dans une grande marmite, couvrez d'eau froide de 2 cm au-dessus et salez.",
+        "Portez à ébullition à feu vif, puis baissez à feu moyen.",
+        "Cuisez 20 min à partir de l'ébullition, jusqu'à ce qu'un couteau entre sans résistance.",
+        "Avant d'égoutter, gardez une tasse d'eau de cuisson.",
+      ]],
+      ['Blanchir le chou', "Retirez les côtes du kale et émincez les feuilles. Ajoutez-les dans la casserole pour les 8 dernières minutes.", 'Le chou doit rester vert.', [
+        "Retirez les côtes épaisses des 400 g de chou kale au couteau.",
+        "Lavez les feuilles et émincez-les en lanières de 1 cm.",
+        "Ajoutez-les sur les pommes de terre quand il reste 8 min de cuisson.",
+        "Enfoncez-les à l'écumoire pour qu'elles soient immergées.",
+        "Le kale est prêt quand il est tendre et encore vert vif.",
+      ]],
+      ['Cuire les saucisses', "Pochez les saucisses fumées 10 min dans l'eau frémissante, puis dorez-les 5 min à la poêle.", 'Piquez-les à peine pour garder leur jus.', [
+        "Piquez à peine les 400 g de saucisse fumée.",
+        "Plongez-la dans une eau frémissante, sans gros bouillons, et pochez 10 min.",
+        "Égouttez et épongez pour éviter les éclaboussures dans la poêle.",
+        "Dorez 5 min à feu moyen en la retournant, jusqu'à une peau brune et brillante.",
+        "Coupez l'oignon en demi-rondelles de 3 mm et faites-le blondir dans le gras de la poêle, puis réservez au chaud.",
+      ]],
+      ['Écraser et servir', 'Écrasez pommes de terre et chou avec le beurre, le lait chaud, la moutarde et la muscade. Servez avec les saucisses et leur jus.', 'Gardez un peu de liquide de cuisson pour détendre la purée.', [
+        "Faites chauffer les 100 ml de lait sans le faire bouillir.",
+        "Égouttez pommes de terre et kale et remettez-les dans la marmite chaude.",
+        "Écrasez environ 3 min au presse-purée avec les 40 g de beurre et le lait, en gardant de petits morceaux.",
+        "Incorporez les 20 g de moutarde et les 2 g de muscade, puis détendez avec un peu d'eau de cuisson si besoin.",
+        "Servez avec la saucisse en tronçons de 3 cm, les oignons et le jus de la poêle.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -259,10 +380,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Finlande', 'Lihapullat : sauce brune et betterave marinée.'],
     ],
     steps: [
-      ['Tremper la chapelure', "Mélangez la chapelure et le lait, laissez gonfler 5 min. Râpez l'oignon et faites-le suer 3 min au beurre.", 'La chapelure doit être bien imbibée.'],
-      ['Façonner les boulettes', "Mélangez la viande, la chapelure, l'oignon, l'œuf, sel et poivre. Façonnez 20 boulettes de 2 cm et réservez 10 min au frais.", 'Des mains humides facilitent le façonnage.'],
-      ['Dorer et mijoter', 'Dorez les boulettes au beurre 5 min en les roulant, puis ajoutez la farine, le bouillon et la crème. Laissez mijoter 8 min.', 'Secouez la poêle plutôt que de piquer les boulettes.'],
-      ['Servir', "Servez avec la purée de pommes de terre et la confiture d'airelles.", 'Une pointe de moutarde dans la sauce relève le tout.'],
+      ['Tremper la chapelure', "Mélangez la chapelure et le lait, laissez gonfler 5 min. Râpez l'oignon et faites-le suer 3 min au beurre.", 'La chapelure doit être bien imbibée.', [
+        "Versez les 100 ml de lait sur les 60 g de chapelure dans un grand saladier.",
+        "Laissez gonfler 5 min, jusqu'à ce que le lait soit entièrement absorbé.",
+        "Râpez l'oignon à la grosse grille, en protégeant vos doigts.",
+        "Faites-le suer 3 min à feu doux dans une noix des 40 g de beurre, jusqu'à ce qu'il soit translucide.",
+        "Laissez tiédir avant de l'ajouter à la viande.",
+      ]],
+      ['Façonner les boulettes', "Mélangez la viande, la chapelure, l'oignon, l'œuf, sel et poivre. Façonnez 20 boulettes de 2 cm et réservez 10 min au frais.", 'Des mains humides facilitent le façonnage.', [
+        "Ajoutez à la chapelure les 500 g de viande, l'oignon, l'œuf, sel et poivre.",
+        "Mélangez à la main juste jusqu'à une farce homogène.",
+        "Mouillez vos mains et roulez 20 boulettes d'environ 2 cm, toutes de la même taille.",
+        "Posez-les sur un plateau et gardez 10 min au réfrigérateur pour qu'elles se tiennent.",
+        "Lavez mains, saladier et plan de travail après la viande crue.",
+      ]],
+      ['Dorer et mijoter', 'Dorez les boulettes au beurre 5 min en les roulant, puis ajoutez la farine, le bouillon et la crème. Laissez mijoter 8 min.', 'Secouez la poêle plutôt que de piquer les boulettes.', [
+        "Faites mousser le reste du beurre dans une grande poêle à feu moyen.",
+        "Dorez les boulettes 5 min en secouant la poêle, jusqu'à ce qu'elles soient brunes de tous côtés.",
+        "Saupoudrez les 20 g de farine et remuez doucement pour l'enrober de beurre.",
+        "Versez les 300 ml de bouillon puis les 100 ml de crème en remuant.",
+        "Laissez mijoter 8 min à feu doux : la sauce épaissit et les boulettes ne doivent plus être roses au centre.",
+      ]],
+      ['Servir', "Servez avec la purée de pommes de terre et la confiture d'airelles.", 'Une pointe de moutarde dans la sauce relève le tout.', [
+        "Cuisez les 800 g de pommes de terre, en morceaux de 4 cm, 20 min à la vapeur jusqu'à tendreté.",
+        "Écrasez-les en purée et assaisonnez.",
+        "Goûtez la sauce et ajustez sel et poivre.",
+        "Dressez la purée, les boulettes et la sauce dans des assiettes chaudes.",
+        "Ajoutez à côté les 100 g de confiture d'airelles.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -304,10 +449,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Kartoffelmad', 'Pommes de terre, ciboulette et mayonnaise, sans crevettes.'],
     ],
     steps: [
-      ['Beurrer le pain', 'Coupez 4 tranches épaisses de pain de seigle et beurrez-les généreusement.', 'Le beurre protège le pain de l’humidité.'],
-      ['Cuire les œufs', 'Cuisez les œufs 8 min, refroidissez-les, écalez-les et coupez-les en quartiers.', 'Un œuf trop cuit durcit le jaune.'],
-      ['Préparer les crevettes', 'Mélangez les crevettes avec la mayonnaise, un trait de citron et la ciboulette. Salez peu.', 'Égouttez bien les crevettes.'],
-      ['Dresser', "Répartissez les crevettes sur le pain, ajoutez les œufs, les radis en fines rondelles et l'aneth. Servez frais.", 'Assemblez au dernier moment pour que le pain reste croustillant.'],
+      ['Beurrer le pain', 'Coupez 4 tranches épaisses de pain de seigle et beurrez-les généreusement.', 'Le beurre protège le pain de l’humidité.', [
+        "Posez le pain de seigle sur une planche stable.",
+        "Coupez 4 tranches d'environ 1 cm d'épaisseur au couteau à pain, doigts repliés.",
+        "Sortez les 30 g de beurre un peu à l'avance pour qu'il soit souple.",
+        "Tartinez chaque tranche jusqu'aux bords, environ 2 min pour le tout.",
+        "La couche doit être continue pour isoler le pain de l'humidité.",
+      ]],
+      ['Cuire les œufs', 'Cuisez les œufs 8 min, refroidissez-les, écalez-les et coupez-les en quartiers.', 'Un œuf trop cuit durcit le jaune.', [
+        "Portez une casserole d'eau à ébullition.",
+        "Descendez les 2 œufs à la cuillère pour ne pas les fêler.",
+        "Cuisez 8 min à eau bouillante.",
+        "Plongez-les aussitôt dans l'eau froide quelques minutes.",
+        "Écalez-les et coupez chacun en quartiers : le jaune doit être pris et encore orangé.",
+      ]],
+      ['Préparer les crevettes', 'Mélangez les crevettes avec la mayonnaise, un trait de citron et la ciboulette. Salez peu.', 'Égouttez bien les crevettes.', [
+        "Égouttez les 200 g de crevettes et épongez-les sur du papier absorbant.",
+        "Ciselez les 10 g de ciboulette en tronçons de 3 mm.",
+        "Mélangez crevettes, 60 g de mayonnaise, un trait de citron et la ciboulette.",
+        "Goûtez avant de saler légèrement et poivrez.",
+        "Gardez au réfrigérateur jusqu'au dressage.",
+      ]],
+      ['Dresser', "Répartissez les crevettes sur le pain, ajoutez les œufs, les radis en fines rondelles et l'aneth. Servez frais.", 'Assemblez au dernier moment pour que le pain reste croustillant.', [
+        "Lavez les 4 radis et taillez-les en rondelles de 2 mm.",
+        "Effeuillez les 10 g d'aneth.",
+        "Répartissez les crevettes sur les tartines beurrées.",
+        "Ajoutez les quartiers d'œufs et les rondelles de radis en les chevauchant.",
+        "Terminez par l'aneth, ajoutez le reste du citron en quartiers et servez frais sans attendre.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -349,10 +518,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Scandinavie', 'Bouillon clair, sans crème, avec carottes.'],
     ],
     steps: [
-      ["Suer le poireau", "Émincez le poireau et l'oignon, faites-les suer au beurre 5 min sans colorer.", 'Le poireau doit rester tendre, pas doré.'],
-      ['Cuire les pommes de terre', 'Ajoutez les pommes de terre en dés, le bouillon et le laurier. Laissez frémir 12 min.', 'Coupez les pommes de terre en morceaux réguliers.'],
-      ['Pocher le saumon', 'Coupez le saumon en cubes, ajoutez-le et laissez frémir 5 min hors du gros bouillon.', 'Un bouillon trop fort défait le saumon.'],
-      ['Crémer', "Versez la crème, réchauffez 2 min sans bouillir, ajoutez l'aneth et servez.", 'Le saumon finit de cuire dans la soupe chaude.'],
+      ["Suer le poireau", "Émincez le poireau et l'oignon, faites-les suer au beurre 5 min sans colorer.", 'Le poireau doit rester tendre, pas doré.', [
+        "Fendez le poireau en deux et rincez bien entre les feuilles pour retirer la terre.",
+        "Émincez-le en demi-rondelles de 5 mm et coupez l'oignon en dés de 5 mm.",
+        "Faites fondre les 30 g de beurre dans une marmite à feu doux.",
+        "Ajoutez poireau et oignon, salez un peu et remuez.",
+        "Laissez suer 5 min : ils doivent être tendres et brillants, sans coloration.",
+      ]],
+      ['Cuire les pommes de terre', 'Ajoutez les pommes de terre en dés, le bouillon et le laurier. Laissez frémir 12 min.', 'Coupez les pommes de terre en morceaux réguliers.', [
+        "Épluchez les 600 g de pommes de terre et coupez-les en dés de 2 cm.",
+        "Ajoutez-les dans la marmite avec les 800 ml de bouillon et la feuille de laurier.",
+        "Portez à ébullition à feu moyen, puis baissez pour un léger frémissement.",
+        "Laissez cuire 12 min : les dés doivent être presque fondants sans se défaire.",
+      ]],
+      ['Pocher le saumon', 'Coupez le saumon en cubes, ajoutez-le et laissez frémir 5 min hors du gros bouillon.', 'Un bouillon trop fort défait le saumon.', [
+        "Retirez peau et arêtes des 500 g de saumon, avec une pince si nécessaire.",
+        "Coupez-le en cubes de 3 cm sur une planche réservée au poisson.",
+        "Glissez les cubes dans le bouillon frémissant, jamais à gros bouillons.",
+        "Laissez 5 min sans remuer fort.",
+        "Le saumon est cuit quand il devient rose pâle et opaque et s'effeuille à la fourchette.",
+      ]],
+      ['Crémer', "Versez la crème, réchauffez 2 min sans bouillir, ajoutez l'aneth et servez.", 'Le saumon finit de cuire dans la soupe chaude.', [
+        "Ciselez finement les 15 g d'aneth.",
+        "Versez les 200 ml de crème en filet et remuez doucement la marmite.",
+        "Réchauffez 2 min à feu doux sans laisser bouillir.",
+        "Retirez la feuille de laurier, goûtez et ajustez sel et poivre.",
+        "Ajoutez l'aneth et servez dans des bols chauds.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -396,10 +588,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Poltava', 'Avec haricots blancs et plus de légumes.'],
     ],
     steps: [
-      ['Cuire le bouillon', "Couvrez le bœuf de 2 l d'eau froide, portez à ébullition, écumez et laissez frémir 1 h 30 avec une carotte et un oignon.", "Écumez régulièrement pour un bouillon clair."],
-      ['Préparer les légumes', 'Râpez les betteraves, émincez le chou et coupez les pommes de terre. Faites revenir oignon, carotte et betterave 10 min avec le concentré de tomate et le vinaigre.', 'Le vinaigre fixe la couleur de la betterave.'],
-      ['Réunir', 'Ajoutez les légumes et les pommes de terre au bouillon, laissez cuire 20 min. Rectifiez le sel et le vinaigre.', 'Goûtez avant de servir.'],
-      ['Servir', "Servez avec la crème, l'aneth et l'ail écrasé.", "L'ail cru s'ajoute hors du feu."],
+      ['Cuire le bouillon', "Couvrez le bœuf de 2 l d'eau froide, portez à ébullition, écumez et laissez frémir 1 h 30 avec une carotte et un oignon.", "Écumez régulièrement pour un bouillon clair.", [
+        "Placez les 800 g de bœuf dans une grande marmite et couvrez de 2 l d'eau froide.",
+        "Portez à ébullition à feu moyen-vif, puis retirez l'écume grise à l'écumoire.",
+        "Ajoutez une carotte coupée en deux et un oignon épluché.",
+        "Baissez le feu et laissez frémir 1 h 30 (90 min), à couvert entrouvert, en écumant de temps en temps.",
+        "La viande est prête quand elle est tendre sous la fourchette ; sortez-la et coupez-la en cubes de 2 cm.",
+      ]],
+      ['Préparer les légumes', 'Râpez les betteraves, émincez le chou et coupez les pommes de terre. Faites revenir oignon, carotte et betterave 10 min avec le concentré de tomate et le vinaigre.', 'Le vinaigre fixe la couleur de la betterave.', [
+        "Épluchez les 500 g de betteraves et râpez-les à la grosse grille, avec des gants si possible.",
+        "Émincez les 400 g de chou en lanières de 5 mm et coupez les 400 g de pommes de terre en dés de 2 cm.",
+        "Coupez l'autre oignon en dés de 5 mm et râpez l'autre carotte.",
+        "Dans une poêle à feu moyen avec une louche du gras du bouillon, faites revenir oignon, carotte et betterave.",
+        "Ajoutez les 60 g de concentré et les 20 ml de vinaigre, puis comptez 10 min au total en remuant : les légumes sont fondants et rouge vif.",
+      ]],
+      ['Réunir', 'Ajoutez les légumes et les pommes de terre au bouillon, laissez cuire 20 min. Rectifiez le sel et le vinaigre.', 'Goûtez avant de servir.', [
+        "Plongez les pommes de terre et le chou dans le bouillon frémissant.",
+        "Ajoutez les légumes revenus et la viande coupée.",
+        "Maintenez un frémissement 20 min, sans gros bouillons pour garder la couleur.",
+        "Vérifiez que les pommes de terre sont tendres à la pointe du couteau.",
+        "Goûtez, puis rectifiez le sel et le vinaigre.",
+      ]],
+      ['Servir', "Servez avec la crème, l'aneth et l'ail écrasé.", "L'ail cru s'ajoute hors du feu.", [
+        "Pelez les 2 gousses d'ail et écrasez-les avec une pincée de sel.",
+        "Ciselez les 15 g d'aneth.",
+        "Coupez le feu et incorporez l'ail à la soupe ; laissez infuser quelques minutes.",
+        "Servez dans des bols chauds en répartissant viande et légumes.",
+        "Ajoutez une cuillère des 150 ml de crème et parsemez d'aneth.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -444,10 +660,35 @@ export const RAW_RECIPES_BATCH2 = [
       ['Moravie', 'Sauce plus acidulée, servie avec du pain de seigle.'],
     ],
     steps: [
-      ['Rôtir et mijoter la viande', "Salez le bœuf et faites-le rôtir 15 min à 200 °C, puis mijoter 1 h avec les légumes coupés et 500 ml d'eau.", 'Colorez la viande sur toutes les faces avant de mouiller.'],
-      ['Mixer la sauce', "Retirez la viande, mixez les légumes avec le jus, ajoutez la crème et la farine délayée. Faites épaissir 10 min et relevez d'un trait de vinaigre.", 'La sauce doit être veloutée, pas épaisse.'],
-      ['Préparer les boulettes', "Mélangez le pain de mie trempé dans le lait, l'œuf, sel et muscade. Formez des boulettes et cuisez-les 15 min à la vapeur.", 'Le pain doit être bien essoré.'],
-      ['Servir', 'Tranchez la viande, nappez de sauce et servez avec les boulettes et une tranche de citron.', 'Ajoutez une cuillère d’airelles pour l’acidité.'],
+      ['Rôtir et mijoter la viande', "Salez le bœuf et faites-le rôtir 15 min à 200 °C, puis mijoter 1 h avec les légumes coupés et 500 ml d'eau.", 'Colorez la viande sur toutes les faces avant de mouiller.', [
+        "Préchauffez le four à 200 °C. Coupez les 2 carottes, le panais, les 150 g de céleri-rave et les 2 oignons en morceaux de 3 cm.",
+        "Épongez les 1000 g de bœuf et salez toutes les faces.",
+        "Colorez-le à feu vif dans une cocotte allant au four, puis entourez-le des légumes.",
+        "Rôtissez 15 min à 200 °C, jusqu'à ce que le dessus et les légumes dorent.",
+        "Sortez la cocotte avec des gants épais, ajoutez 500 ml d'eau et les 4 g de genièvre.",
+        "Couvrez et mijotez 1 h (60 min) à feu doux ; la viande doit être tendre à la fourchette.",
+      ]],
+      ['Mixer la sauce', "Retirez la viande, mixez les légumes avec le jus, ajoutez la crème et la farine délayée. Faites épaissir 10 min et relevez d'un trait de vinaigre.", 'La sauce doit être veloutée, pas épaisse.', [
+        "Posez la viande sur une planche et couvrez-la ; retirez les baies de genièvre.",
+        "Mixez légumes et jus jusqu'à une texture lisse, en protégeant vos mains des projections chaudes.",
+        "Délayez les 30 g de farine dans les 200 ml de crème froide, sans grumeaux.",
+        "Versez dans la sauce en fouettant et faites épaissir 10 min à feu doux.",
+        "Ajoutez un trait des 15 ml de vinaigre, goûtez et ajustez : la sauce est veloutée et nappe la cuillère.",
+      ]],
+      ['Préparer les boulettes', "Mélangez le pain de mie trempé dans le lait, l'œuf, sel et muscade. Formez des boulettes et cuisez-les 15 min à la vapeur.", 'Le pain doit être bien essoré.', [
+        "Coupez les 200 g de pain de mie en dés de 1 cm et arrosez des 100 ml de lait.",
+        "Essorez l'excès de lait, puis ajoutez l'œuf, du sel et de la muscade.",
+        "Mélangez à la main et formez des boulettes de taille égale avec les paumes mouillées.",
+        "Posez-les dans un panier vapeur sans qu'elles se touchent.",
+        "Cuisez 15 min à la vapeur, couvercle fermé : elles sont gonflées et fermes. Ouvrez le couvercle loin de vous.",
+      ]],
+      ['Servir', 'Tranchez la viande, nappez de sauce et servez avec les boulettes et une tranche de citron.', 'Ajoutez une cuillère d’airelles pour l’acidité.', [
+        "Tranchez la viande contre les fibres en tranches de 1 cm.",
+        "Réchauffez la sauce à feu doux sans la faire bouillir fort.",
+        "Coupez une tranche de citron par assiette.",
+        "Nappez le fond des assiettes chaudes de sauce, posez la viande et les boulettes.",
+        "Ajoutez la tranche de citron et servez aussitôt.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -491,10 +732,35 @@ export const RAW_RECIPES_BATCH2 = [
       ['Moldavie', 'Agneau et riz, avec plus d’herbes fraîches.'],
     ],
     steps: [
-      ['Blanchir le chou', "Retirez le cœur du chou et plongez-le 5 min dans l'eau bouillante. Détachez les feuilles et retirez les grosses côtes.", 'Le chou doit être souple mais pas cuit.'],
-      ['Préparer la farce', 'Mélangez porc, riz, oignons hachés, ail, thym, paprika, sel et poivre.', 'Le riz cru gonfle pendant le mijotage.'],
-      ['Rouler les sarmale', "Garnissez chaque feuille d'une cuillère de farce, repliez les côtés et roulez serré. Tapissez une cocotte de feuilles, rangez les sarmale, ajoutez lardons, concentré de tomate et eau à hauteur.", 'Roulez sans trop serrer : le riz doit pouvoir gonfler.'],
-      ['Mijoter', 'Couvrez et laissez mijoter 2 h à feu doux. Servez avec la polenta et la crème.', 'Elles sont meilleures réchauffées le lendemain.'],
+      ['Blanchir le chou', "Retirez le cœur du chou et plongez-le 5 min dans l'eau bouillante. Détachez les feuilles et retirez les grosses côtes.", 'Le chou doit être souple mais pas cuit.', [
+        "Portez une très grande marmite d'eau salée à ébullition.",
+        "Creusez le trognon du chou blanc avec un couteau pointu, lame dirigée loin de la main.",
+        "Plongez le chou entier et laissez 5 min ; détachez les feuilles à la pince à mesure qu'elles s'assouplissent.",
+        "Égouttez-les et laissez-les tiédir : elles doivent plier sans casser et rester légèrement fermes.",
+        "Rabotez la grosse côte de chaque feuille à plat avec le couteau.",
+      ]],
+      ['Préparer la farce', 'Mélangez porc, riz, oignons hachés, ail, thym, paprika, sel et poivre.', 'Le riz cru gonfle pendant le mijotage.', [
+        "Hachez les 2 oignons en dés de 3 mm et les 3 gousses d'ail très finement.",
+        "Dans un saladier, mettez les 500 g de porc et les 100 g de riz cru.",
+        "Ajoutez oignons, ail, les 5 g de thym, les 5 g de paprika, sel et poivre.",
+        "Malaxez à la main environ 5 min, jusqu'à ce que la farce soit homogène.",
+        "Lavez mains et ustensiles après la viande crue, et ne goûtez pas la farce crue.",
+      ]],
+      ['Rouler les sarmale', "Garnissez chaque feuille d'une cuillère de farce, repliez les côtés et roulez serré. Tapissez une cocotte de feuilles, rangez les sarmale, ajoutez lardons, concentré de tomate et eau à hauteur.", 'Roulez sans trop serrer : le riz doit pouvoir gonfler.', [
+        "Posez une feuille à plat et déposez une cuillère de farce près de la base.",
+        "Rabattez la base, puis les deux côtés, et roulez sans trop serrer ; comptez environ 15 min pour tous.",
+        "Tapissez la cocotte avec les feuilles abîmées ou restantes.",
+        "Rangez les rouleaux serrés, jointure en dessous, et répartissez les 100 g de lardons.",
+        "Délayez les 100 g de concentré de tomate dans de l'eau et versez à hauteur des rouleaux.",
+      ]],
+      ['Mijoter', 'Couvrez et laissez mijoter 2 h à feu doux. Servez avec la polenta et la crème.', 'Elles sont meilleures réchauffées le lendemain.', [
+        "Portez à frémissement à feu moyen, puis couvrez et passez à feu doux.",
+        "Laissez mijoter 2 h (120 min) en ajoutant un peu d'eau si le liquide descend trop ; secouez la cocotte sans remuer.",
+        "Vérifiez un rouleau : riz tendre et farce cuite à cœur, sans rose.",
+        "En fin de cuisson, versez les 200 g de polenta en pluie dans de l'eau bouillante salée, selon la dose du paquet.",
+        "Cuisez la polenta 10 min à feu moyen en remuant avec une longue cuillère (elle éclabousse).",
+        "Servez les sarmale avec la polenta et les 200 ml de crème.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -535,10 +801,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Macédoine', 'Poivrons grillés et fromage plus doux.'],
     ],
     steps: [
-      ['Couper les légumes', "Coupez tomates et concombres en dés, les poivrons en fines lanières et l'oignon en demi-rondelles.", 'Des morceaux réguliers font une salade nette.'],
-      ['Assaisonner', "Mélangez les légumes avec l'huile d'olive, du sel et du poivre. Laissez reposer 5 min.", 'Le sel fait rendre un peu de jus aux tomates.'],
-      ['Ajouter le fromage', 'Râpez grossièrement le fromage sirene et parsemez-le sur la salade.', 'Ne mélangez pas : le fromage reste en surface.'],
-      ['Servir', 'Ajoutez les olives et le persil, servez frais.', 'Ne salez pas trop : le sirene est déjà salé.'],
+      ['Couper les légumes', "Coupez tomates et concombres en dés, les poivrons en fines lanières et l'oignon en demi-rondelles.", 'Des morceaux réguliers font une salade nette.', [
+        "Lavez les 500 g de tomates, les 2 concombres et les 2 poivrons ; comptez environ 8 min de découpe.",
+        "Coupez les tomates en dés de 2 cm, en retirant la base dure.",
+        "Coupez les concombres en dés de 1,5 cm.",
+        "Épépinez les poivrons et taillez des lanières de 5 mm.",
+        "Émincez l'oignon en demi-rondelles fines de 2 mm, doigts repliés.",
+      ]],
+      ['Assaisonner', "Mélangez les légumes avec l'huile d'olive, du sel et du poivre. Laissez reposer 5 min.", 'Le sel fait rendre un peu de jus aux tomates.', [
+        "Réunissez les légumes dans un grand saladier.",
+        "Arrosez des 50 ml d'huile d'olive.",
+        "Salez peu, le fromage l'est déjà, et poivrez.",
+        "Mélangez délicatement de bas en haut pour ne pas écraser les tomates.",
+        "Laissez 5 min au réfrigérateur : un peu de jus apparaît au fond.",
+      ]],
+      ['Ajouter le fromage', 'Râpez grossièrement le fromage sirene et parsemez-le sur la salade.', 'Ne mélangez pas : le fromage reste en surface.', [
+        "Sortez les 200 g de fromage sirene bien froid et épongez-le.",
+        "Râpez-le à la grosse grille, en gardant les doigts à distance.",
+        "Répartissez la salade et son jus dans le plat de service.",
+        "Parsemez le fromage en neige sur tout le dessus.",
+        "Ne mélangez plus.",
+      ]],
+      ['Servir', 'Ajoutez les olives et le persil, servez frais.', 'Ne salez pas trop : le sirene est déjà salé.', [
+        "Lavez, séchez et ciselez les 20 g de persil.",
+        "Égouttez les 60 g d'olives noires.",
+        "Posez les olives sur le fromage.",
+        "Parsemez de persil.",
+        "Servez frais, en prévenant si les olives ont des noyaux.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -581,10 +871,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Banja Luka', 'Porc et bœuf, plus épicé.'],
     ],
     steps: [
-      ['Mélanger la viande', "Mélangez les viandes hachées avec l'oignon râpé, l'ail, le bicarbonate, le poivre et 3 cuillères d'eau froide. Malaxez 5 min.", "L'eau et le malaxage donnent une texture moelleuse."],
-      ['Repos', 'Couvrez et réservez 2 h au frais pour que la farce se tienne.', 'Le repos est indispensable pour la tenue.'],
-      ['Façonner et griller', 'Façonnez des boudins de 8 cm et faites-les griller 10 min sur une plancha chaude en les retournant.', 'Ne les pressez pas pendant la cuisson.'],
-      ['Servir', 'Servez dans le pain somun avec kajmak, oignons rouges et paprika.', 'Le pain doit être tiède.'],
+      ['Mélanger la viande', "Mélangez les viandes hachées avec l'oignon râpé, l'ail, le bicarbonate, le poivre et 3 cuillères d'eau froide. Malaxez 5 min.", "L'eau et le malaxage donnent une texture moelleuse.", [
+        "Râpez l'oignon à la grille fine et hachez les 3 gousses d'ail.",
+        "Réunissez les 500 g de bœuf et les 200 g d'agneau dans un saladier.",
+        "Ajoutez oignon, ail, les 3 g de bicarbonate, les 3 g de poivre et du sel.",
+        "Versez 3 cuillères d'eau froide.",
+        "Malaxez 5 min à la main, jusqu'à une farce collante et lisse, puis lavez-vous les mains.",
+      ]],
+      ['Repos', 'Couvrez et réservez 2 h au frais pour que la farce se tienne.', 'Le repos est indispensable pour la tenue.', [
+        "Tassez la farce au fond du saladier pour chasser l'air.",
+        "Couvrez hermétiquement d'un film ou d'une assiette.",
+        "Placez au réfrigérateur, à 4 °C maximum.",
+        "Laissez reposer 2 h (120 min).",
+        "La farce est prête quand elle est ferme et se façonne sans s'effriter.",
+      ]],
+      ['Façonner et griller', 'Façonnez des boudins de 8 cm et faites-les griller 10 min sur une plancha chaude en les retournant.', 'Ne les pressez pas pendant la cuisson.', [
+        "Mouillez vos mains et roulez des boudins de 8 cm de long, d'environ 2 cm d'épaisseur.",
+        "Chauffez la plancha à feu vif et huilez-la très légèrement.",
+        "Posez les boudins en les espaçant.",
+        "Grillez 10 min en les tournant d'un quart de tour toutes les 2 à 3 min, sans les presser.",
+        "Vérifiez : brun doré dehors, plus aucune trace rose au centre (70 °C à cœur).",
+      ]],
+      ['Servir', 'Servez dans le pain somun avec kajmak, oignons rouges et paprika.', 'Le pain doit être tiède.', [
+        "Émincez les 2 oignons rouges en dés de 5 mm.",
+        "Réchauffez les 4 pains somun quelques instants sur la plancha.",
+        "Ouvrez chaque pain en poche au couteau à pain.",
+        "Glissez les cevapi, les oignons et une cuillère des 150 g de kajmak.",
+        "Saupoudrez des 5 g de paprika et servez chaud, sur une assiette propre (pas celle de la viande crue).",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -628,10 +942,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Istrie', 'Seiches entières et polenta à la place du riz.'],
     ],
     steps: [
-      ['Nettoyer les calamars', "Nettoyez les calamars, coupez-les en anneaux et réservez l'encre.", 'Retirez le bec et la poche d’encre avec précaution.'],
-      ['Suer oignon et riz', "Faites suer l'oignon et l'ail dans l'huile, ajoutez le riz et nacrez-le 2 min. Versez le vin blanc et laissez évaporer.", 'Le riz doit devenir translucide sur les bords.'],
-      ['Cuire au bouillon', "Ajoutez le bouillon louche par louche en remuant. À mi-cuisson, incorporez les calamars et l'encre diluée.", 'Gardez le bouillon chaud à côté.'],
-      ['Finir', 'Hors du feu, ajoutez parmesan, persil et un trait de citron. Servez aussitôt.', 'Le risotto doit rester onctueux, pas sec.'],
+      ['Nettoyer les calamars', "Nettoyez les calamars, coupez-les en anneaux et réservez l'encre.", 'Retirez le bec et la poche d’encre avec précaution.', [
+        "Rincez les 600 g de calamars à l'eau froide ; comptez environ 15 min de nettoyage.",
+        "Tirez la tête pour sortir les viscères, retirez la plume transparente et la peau.",
+        "Coupez les tentacules sous les yeux et ôtez le bec.",
+        "Coupez les blancs en anneaux de 1 cm et les tentacules en morceaux de 2 cm.",
+        "Réservez au frais avec les 2 sachets d'encre ; si une poche à encre fraîche est entière, manipulez-la sans la percer.",
+      ]],
+      ['Suer oignon et riz', "Faites suer l'oignon et l'ail dans l'huile, ajoutez le riz et nacrez-le 2 min. Versez le vin blanc et laissez évaporer.", 'Le riz doit devenir translucide sur les bords.', [
+        "Faites chauffer les 1000 ml de bouillon et maintenez-le frémissant à côté.",
+        "Hachez l'oignon en dés de 3 mm et les 2 gousses d'ail finement.",
+        "Faites-les suer à feu moyen dans les 60 ml d'huile d'olive jusqu'à transparence, sans brunir.",
+        "Ajoutez les 320 g de riz et nacrez 2 min : les bords deviennent translucides.",
+        "Versez les 150 ml de vin blanc et laissez évaporer 2 min à feu vif en remuant.",
+      ]],
+      ['Cuire au bouillon', "Ajoutez le bouillon louche par louche en remuant. À mi-cuisson, incorporez les calamars et l'encre diluée.", 'Gardez le bouillon chaud à côté.', [
+        "Passez à feu doux et ajoutez une louche de bouillon chaud.",
+        "Remuez jusqu'à absorption, puis recommencez louche après louche, 18 min au total.",
+        "Après 9 min, ajoutez les calamars.",
+        "Délayez l'encre dans un peu de bouillon et incorporez-la.",
+        "Le riz est prêt quand il est crémeux, tendre avec un cœur légèrement ferme, et les calamars opaques.",
+      ]],
+      ['Finir', 'Hors du feu, ajoutez parmesan, persil et un trait de citron. Servez aussitôt.', 'Le risotto doit rester onctueux, pas sec.', [
+        "Retirez la casserole du feu.",
+        "Ajoutez les 40 g de parmesan râpé et mélangez vivement.",
+        "Couvrez et laissez reposer 2 min.",
+        "Ciselez les 15 g de persil, puis ajoutez-le avec un trait de citron.",
+        "Goûtez, salez si besoin et servez aussitôt ; le risotto doit s'étaler doucement dans l'assiette.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -675,10 +1013,35 @@ export const RAW_RECIPES_BATCH2 = [
       ['Istanbul', 'Poulet mariné, sauce plus douce.'],
     ],
     steps: [
-      ["Mariner l'agneau", "Coupez l'agneau en fines lamelles, mélangez avec huile, cumin, paprika, sel et poivre. Réservez 30 min.", 'Des lamelles fines cuisent vite et restent tendres.'],
-      ['Griller', "Faites griller l'agneau 5 min à feu vif, en plusieurs fois.", 'Ne surchargez pas la poêle.'],
-      ['Sauce tomate', "Faites réduire tomates, poivrons et concentré 15 min avec un peu d'eau.", 'La sauce doit être nappante.'],
-      ['Dresser', 'Disposez le pain en morceaux, l’agneau, la sauce, le yaourt et le beurre fondu. Parsemez de persil.', 'Versez le beurre à table, au dernier moment.'],
+      ["Mariner l'agneau", "Coupez l'agneau en fines lamelles, mélangez avec huile, cumin, paprika, sel et poivre. Réservez 30 min.", 'Des lamelles fines cuisent vite et restent tendres.', [
+        "Raffermissez les 800 g d'agneau 20 min au congélateur pour le trancher plus facilement.",
+        "Taillez-le en lamelles de 3 mm, contre les fibres, doigts repliés.",
+        "Dans un plat, mélangez les lamelles avec les 30 ml d'huile.",
+        "Ajoutez les 4 g de cumin, les 5 g de paprika, sel et poivre.",
+        "Couvrez et laissez 30 min au réfrigérateur.",
+        "Lavez la planche et le couteau après la viande crue.",
+      ]],
+      ['Griller', "Faites griller l'agneau 5 min à feu vif, en plusieurs fois.", 'Ne surchargez pas la poêle.', [
+        "Chauffez une grande poêle ou un gril à feu vif jusqu'à ce qu'elle fume à peine.",
+        "Posez une partie des lamelles en une seule couche.",
+        "Saisissez 5 min en retournant, jusqu'à des bords bruns et une viande sans rose.",
+        "Réservez au chaud et recommencez avec le reste, en plusieurs fois.",
+        "Attention aux projections d'huile.",
+      ]],
+      ['Sauce tomate', "Faites réduire tomates, poivrons et concentré 15 min avec un peu d'eau.", 'La sauce doit être nappante.', [
+        "Coupez les 400 g de tomates en dés de 1 cm et les 2 poivrons en lanières.",
+        "Versez dans une casserole avec les 50 g de concentré et un peu d'eau.",
+        "Portez à frémissement, puis baissez à feu doux.",
+        "Laissez réduire 15 min en remuant : la sauce doit napper la cuillère.",
+        "Goûtez et salez.",
+      ]],
+      ['Dresser', 'Disposez le pain en morceaux, l’agneau, la sauce, le yaourt et le beurre fondu. Parsemez de persil.', 'Versez le beurre à table, au dernier moment.', [
+        "Coupez les 2 pains pide en carrés de 3 cm et répartissez-les dans les assiettes.",
+        "Posez l'agneau dessus, puis la sauce chaude.",
+        "Ajoutez une bonne cuillère des 300 g de yaourt sur le côté.",
+        "Faites fondre les 50 g de beurre 2 min à feu doux, jusqu'à ce qu'il mousse sans brunir.",
+        "Ciselez les 15 g de persil, parsemez et versez le beurre à table.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -722,10 +1085,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Chiraz', 'Haricots blancs et sauce plus claire.'],
     ],
     steps: [
-      ['Faire revenir les herbes', "Hachez finement persil, coriandre, ciboulette et épinards. Faites-les revenir 10 min dans l'huile à feu doux.", 'Les herbes doivent perdre leur eau sans brûler.'],
-      ['Dorer la viande', "Ajoutez l'agneau en cubes et les oignons, faites dorer 8 min avec le curcuma.", 'Le curcuma colore l’huile et la viande.'],
-      ['Mijoter', "Ajoutez les haricots trempés, les citrons séchés percés et 1 l d'eau. Laissez mijoter 1 h 30.", 'Percez les citrons pour libérer leur parfum.'],
-      ['Servir', 'Servez avec le riz basmati et le yaourt.', 'Le riz se cuit à part, en croûte si vous aimez.'],
+      ['Faire revenir les herbes', "Hachez finement persil, coriandre, ciboulette et épinards. Faites-les revenir 10 min dans l'huile à feu doux.", 'Les herbes doivent perdre leur eau sans brûler.', [
+        "Lavez les 400 g d'herbes et les 200 g d'épinards, puis séchez-les bien.",
+        "Retirez les grosses tiges et hachez le tout finement, en morceaux de 3 mm environ.",
+        "Chauffez une partie des 60 ml d'huile dans une grande poêle à feu doux.",
+        "Ajoutez les herbes et épinards.",
+        "Faites revenir 10 min en remuant souvent : ils réduisent et foncent sans devenir noirs.",
+      ]],
+      ['Dorer la viande', "Ajoutez l'agneau en cubes et les oignons, faites dorer 8 min avec le curcuma.", 'Le curcuma colore l’huile et la viande.', [
+        "Coupez les 600 g d'agneau en cubes de 3 cm et les 2 oignons en dés de 5 mm.",
+        "Chauffez le reste d'huile dans une cocotte à feu moyen.",
+        "Faites dorer les oignons avec les cubes d'agneau.",
+        "Saupoudrez les 5 g de curcuma et les 3 g de poivre.",
+        "Comptez 8 min en tout, jusqu'à ce que la viande soit colorée sur toutes les faces.",
+      ]],
+      ['Mijoter', "Ajoutez les haricots trempés, les citrons séchés percés et 1 l d'eau. Laissez mijoter 1 h 30.", 'Percez les citrons pour libérer leur parfum.', [
+        "Ajoutez les herbes dans la cocotte avec les 200 g de haricots préalablement trempés.",
+        "Percez les 2 citrons séchés de quelques trous avec la pointe d'un couteau.",
+        "Ajoutez-les avec 1 l d'eau et portez à ébullition ; laissez bouillir 10 min pour que les haricots rouges soient sans danger.",
+        "Couvrez et mijotez à feu doux 1 h 30 (90 min) au total.",
+        "La viande doit se défaire et les haricots être bien tendres ; salez à la fin.",
+      ]],
+      ['Servir', 'Servez avec le riz basmati et le yaourt.', 'Le riz se cuit à part, en croûte si vous aimez.', [
+        "Rincez les 300 g de riz basmati jusqu'à ce que l'eau soit presque claire.",
+        "Mettez-le dans une casserole avec le volume d'eau indiqué sur le paquet et du sel.",
+        "Portez à ébullition, couvrez et cuisez 15 min à feu doux sans soulever le couvercle.",
+        "Aérez le riz à la fourchette.",
+        "Servez le ragoût avec le riz et les 150 g de yaourt.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -769,10 +1156,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Jérusalem', 'Zaatar, plus de cumin et piment.'],
     ],
     steps: [
-      ['Suer les légumes', "Faites revenir oignons et poivrons 8 min dans l'huile d'olive.", 'Les poivrons doivent ramollir.'],
-      ['Sauce tomate', 'Ajoutez ail, cumin, paprika et harissa, puis les tomates concassées. Laissez compoter 12 min.', 'La sauce doit épaissir avant les œufs.'],
-      ['Pocher les œufs', 'Creusez des puits et cassez un œuf dans chacun. Couvrez et cuisez 6 min.', 'Le blanc doit être pris, le jaune coulant.'],
-      ['Servir', 'Parsemez de feta et de persil, servez avec du pain.', 'Servez directement dans la poêle.'],
+      ['Suer les légumes', "Faites revenir oignons et poivrons 8 min dans l'huile d'olive.", 'Les poivrons doivent ramollir.', [
+        "Émincez les 2 oignons et les 2 poivrons en lanières de 5 mm, graines retirées.",
+        "Chauffez une partie des 40 ml d'huile d'olive dans une grande poêle à feu moyen.",
+        "Ajoutez les oignons et les poivrons avec une pincée de sel.",
+        "Faites revenir 8 min en remuant : les légumes sont souples et légèrement dorés.",
+      ]],
+      ['Sauce tomate', 'Ajoutez ail, cumin, paprika et harissa, puis les tomates concassées. Laissez compoter 12 min.', 'La sauce doit épaissir avant les œufs.', [
+        "Hachez les 4 gousses d'ail et concassez les 800 g de tomates en morceaux de 2 cm.",
+        "Ajoutez le reste d'huile, l'ail, les 4 g de cumin, les 5 g de paprika et les 20 g de harissa ; remuez 30 secondes.",
+        "Versez les tomates et mélangez.",
+        "Laissez compoter 12 min à feu doux, sans couvrir.",
+        "La sauce est prête quand une trace de cuillère reste ouverte au fond.",
+      ]],
+      ['Pocher les œufs', 'Creusez des puits et cassez un œuf dans chacun. Couvrez et cuisez 6 min.', 'Le blanc doit être pris, le jaune coulant.', [
+        "Creusez 6 puits dans la sauce avec le dos d'une cuillère.",
+        "Cassez chaque œuf d'abord dans une tasse, puis glissez-le dans un puits.",
+        "Salez les blancs, couvrez.",
+        "Cuisez 6 min à feu doux.",
+        "Retirez quand le blanc est pris et le jaune encore coulant ; pour des personnes fragiles, cuisez le jaune jusqu'à fermeté.",
+      ]],
+      ['Servir', 'Parsemez de feta et de persil, servez avec du pain.', 'Servez directement dans la poêle.', [
+        "Hors du feu, laissez reposer 2 min.",
+        "Émiettez les 100 g de feta entre les œufs.",
+        "Ciselez les 20 g de persil et parsemez.",
+        "Posez la poêle chaude sur un dessous-de-plat, manche tourné vers l'intérieur.",
+        "Servez directement avec du pain.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -815,10 +1225,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Alep', 'Plus d’oignon et de menthe séchée, cuisson au four.'],
     ],
     steps: [
-      ['Tremper le boulgour', "Couvrez le boulgour d'eau tiède 20 min, puis pressez-le.", 'Il doit être tendre mais encore humide.'],
-      ['Préparer la farce', "Faites revenir la moitié du bœuf avec l'oignon, les pignons, la cannelle et le quatre-épices 8 min.", 'La farce doit refroidir avant le façonnage.'],
-      ['Façonner', 'Mixez le reste du bœuf avec le boulgour, la menthe et du sel. Formez des coques, garnissez de farce et fermez en pointe.', 'Mouillez vos mains pour lisser la coque.'],
-      ['Frire', 'Faites frire les kibbeh 4 min à 180 °C, égouttez et servez avec yaourt et citron.', 'Friez par petites quantités.'],
+      ['Tremper le boulgour', "Couvrez le boulgour d'eau tiède 20 min, puis pressez-le.", 'Il doit être tendre mais encore humide.', [
+        "Versez les 250 g de boulgour fin dans un saladier.",
+        "Couvrez d'eau tiède de 1 cm au-dessus.",
+        "Laissez gonfler 20 min.",
+        "Pressez-le par poignées : il doit être tendre, humide mais sans eau qui coule.",
+      ]],
+      ['Préparer la farce', "Faites revenir la moitié du bœuf avec l'oignon, les pignons, la cannelle et le quatre-épices 8 min.", 'La farce doit refroidir avant le façonnage.', [
+        "Hachez les 2 oignons en dés de 3 mm.",
+        "Faites revenir à feu moyen la moitié des 400 g de bœuf avec l'oignon, en émiettant la viande.",
+        "Ajoutez les 50 g de pignons, les 3 g de cannelle et les 4 g de quatre-épices, puis salez.",
+        "Cuisez 8 min au total : plus aucune trace rose et le jus est évaporé.",
+        "Étalez sur une assiette, laissez refroidir et gardez au frais.",
+      ]],
+      ['Façonner', 'Mixez le reste du bœuf avec le boulgour, la menthe et du sel. Formez des coques, garnissez de farce et fermez en pointe.', 'Mouillez vos mains pour lisser la coque.', [
+        "Mixez le reste du bœuf cru avec le boulgour, les 3 g de menthe et du sel jusqu'à une pâte lisse ; comptez 15 min pour tout le façonnage.",
+        "Mouillez vos mains et prenez une boule de la taille d'un œuf.",
+        "Creusez-la avec l'index en une coque d'environ 5 mm d'épaisseur.",
+        "Garnissez d'une cuillère de farce froide, refermez et pincez les bouts en pointe.",
+        "Lissez les fissures, réservez au frais et lavez-vous les mains.",
+      ]],
+      ['Frire', 'Faites frire les kibbeh 4 min à 180 °C, égouttez et servez avec yaourt et citron.', 'Friez par petites quantités.', [
+        "Chauffez les 1000 ml d'huile à 180 °C dans une casserole remplie au tiers au maximum.",
+        "Plongez quelques kibbeh à l'écumoire, loin de vous.",
+        "Faites frire 4 min en les retournant, jusqu'à un brun foncé ; la coque doit être cuite à cœur.",
+        "Égouttez sur papier absorbant et laissez revenir l'huile à 180 °C entre deux tournées.",
+        "Servez avec les 200 g de yaourt et le citron en quartiers.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -862,10 +1295,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Amman', 'Yaourt frais à la place du jameed, plus doux.'],
     ],
     steps: [
-      ["Cuire l'agneau", "Couvrez l'agneau d'eau avec l'oignon et la cardamome, faites frémir 1 h 30.", 'Écumez pour garder un bouillon clair.'],
-      ['Préparer la sauce jameed', 'Faites dissoudre le jameed dans 500 ml de bouillon chaud, filtrez et faites chauffer doucement avec le curcuma sans bouillir.', 'Le jameed ne doit jamais bouillir, il trancherait.'],
-      ['Cuire le riz', 'Cuisez le riz au beurre avec le curcuma et un peu de bouillon.', 'Le riz doit rester grainé.'],
-      ['Dresser', "Disposez le pain shrak, le riz, l'agneau et la sauce. Parsemez d'amandes et de pignons grillés.", 'Grillez les amandes à sec, sans les brûler.'],
+      ["Cuire l'agneau", "Couvrez l'agneau d'eau avec l'oignon et la cardamome, faites frémir 1 h 30.", 'Écumez pour garder un bouillon clair.', [
+        "Coupez les 1200 g d'agneau en gros morceaux et épluchez l'oignon.",
+        "Placez-les dans une marmite, couvrez d'eau et ajoutez les 4 g de cardamome.",
+        "Portez à ébullition à feu moyen-vif et écumez.",
+        "Baissez et laissez frémir 1 h 30 (90 min) en écumant de temps en temps.",
+        "La viande est prête quand elle se détache de l'os ou cède sous la fourchette ; gardez le bouillon.",
+      ]],
+      ['Préparer la sauce jameed', 'Faites dissoudre le jameed dans 500 ml de bouillon chaud, filtrez et faites chauffer doucement avec le curcuma sans bouillir.', 'Le jameed ne doit jamais bouillir, il trancherait.', [
+        "Cassez les 300 g de jameed en petits morceaux.",
+        "Faites-le dissoudre dans 500 ml de bouillon chaud en fouettant.",
+        "Filtrez à la passoire fine pour retirer les grains.",
+        "Ajoutez une partie des 5 g de curcuma.",
+        "Chauffez à feu doux 10 min en remuant toujours dans le même sens, sans laisser bouillir.",
+      ]],
+      ['Cuire le riz', 'Cuisez le riz au beurre avec le curcuma et un peu de bouillon.', 'Le riz doit rester grainé.', [
+        "Rincez les 500 g de riz basmati et égouttez-le.",
+        "Faites fondre une partie des 50 g de beurre et enrobez le riz avec le reste du curcuma.",
+        "Ajoutez du bouillon à la hauteur indiquée sur le paquet, salez.",
+        "Portez à ébullition, couvrez et cuisez 15 min à feu doux.",
+        "Aérez à la fourchette : les grains restent séparés.",
+      ]],
+      ['Dresser', "Disposez le pain shrak, le riz, l'agneau et la sauce. Parsemez d'amandes et de pignons grillés.", 'Grillez les amandes à sec, sans les brûler.', [
+        "Dans une petite poêle avec le reste du beurre, dorez les 80 g d'amandes et les 40 g de pignons 3 min à feu moyen, en remuant sans cesse.",
+        "Versez-les aussitôt sur une assiette pour qu'ils ne brûlent pas.",
+        "Ouvrez les 2 pains shrak sur un grand plat et humectez-les de sauce.",
+        "Étalez le riz, posez l'agneau et nappez de sauce au jameed.",
+        "Parsemez d'amandes, de pignons et des 20 g de persil ciselé ; servez le reste de sauce à part.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -909,10 +1366,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Alexandrie', 'Plus de pâtes et une sauce plus douce.'],
     ],
     steps: [
-      ['Cuire riz et lentilles', 'Cuisez le riz et les lentilles séparément, puis mélangez-les.', 'Les lentilles doivent rester fermes.'],
-      ['Cuire les pâtes', 'Cuisez les macaronis al dente et les pois chiches.', 'Égouttez sans rincer les pâtes.'],
-      ['Sauce tomate', 'Faites revenir ail et cumin, ajoutez tomates, vinaigre et harissa. Laissez réduire 15 min.', 'Le vinaigre équilibre le sucre des tomates.'],
-      ['Frire les oignons', 'Faites frire les oignons en lamelles 8 min, dressez en couches avec la sauce.', 'Réservez quelques oignons pour le dessus.'],
+      ['Cuire riz et lentilles', 'Cuisez le riz et les lentilles séparément, puis mélangez-les.', 'Les lentilles doivent rester fermes.', [
+        "Rincez les 200 g de lentilles et les 200 g de riz séparément.",
+        "Mettez les lentilles dans une casserole avec trois fois leur volume d'eau et faites frémir 20 min.",
+        "Cuisez le riz dans une autre casserole : portez à ébullition, couvrez et laissez 12 min à feu doux.",
+        "Égouttez les lentilles : elles sont tendres mais entières.",
+        "Mélangez-les délicatement au riz et salez.",
+      ]],
+      ['Cuire les pâtes', 'Cuisez les macaronis al dente et les pois chiches.', 'Égouttez sans rincer les pâtes.', [
+        "Portez une grande casserole d'eau salée à ébullition.",
+        "Versez les 150 g de macaronis et cuisez 8 min en remuant au début.",
+        "Goûtez : la pâte doit rester ferme sous la dent.",
+        "Réchauffez les 150 g de pois chiches, déjà cuits, quelques minutes dans de l'eau chaude.",
+        "Égouttez le tout sans rincer les pâtes, avec précaution à cause de la vapeur.",
+      ]],
+      ['Sauce tomate', 'Faites revenir ail et cumin, ajoutez tomates, vinaigre et harissa. Laissez réduire 15 min.', 'Le vinaigre équilibre le sucre des tomates.', [
+        "Hachez les 4 gousses d'ail et concassez les 500 g de tomates en dés de 1 cm.",
+        "Faites revenir l'ail avec les 5 g de cumin et les 5 g de coriandre dans un filet d'huile, 30 secondes à feu doux.",
+        "Ajoutez les tomates, les 30 ml de vinaigre et de la harissa au goût.",
+        "Laissez réduire 15 min à feu doux en remuant.",
+        "La sauce est épaisse et brillante ; salez.",
+      ]],
+      ['Frire les oignons', 'Faites frire les oignons en lamelles 8 min, dressez en couches avec la sauce.', 'Réservez quelques oignons pour le dessus.', [
+        "Émincez les 3 oignons en lamelles de 2 mm et séchez-les bien.",
+        "Chauffez les 200 ml d'huile à 170 °C dans une poêle profonde.",
+        "Faites frire les oignons en plusieurs fois, 8 min en remuant, jusqu'à un brun doré.",
+        "Égouttez sur papier absorbant : ils deviennent croustillants en refroidissant.",
+        "Dressez en couches riz-lentilles, pâtes, pois chiches et sauce, puis terminez par les oignons.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -956,10 +1437,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Sfax', 'Au poisson et aux pommes de terre, sans merguez.'],
     ],
     steps: [
-      ["Suer les poivrons", "Faites revenir l'oignon, l'ail et le poivron 6 min dans l'huile d'olive.", 'Le poivron doit ramollir.'],
-      ['Sauce tomate', 'Ajoutez les tomates, la harissa et le cumin. Laissez compoter 8 min.', 'Écrasez les tomates à la cuillère.'],
-      ['Merguez', 'Ajoutez les merguez en tronçons et faites-les dorer 5 min.', 'Piquez-les à peine.'],
-      ['Œufs', 'Cassez les œufs sur la sauce, couvrez et cuisez 5 min. Parsemez de persil et servez avec du pain.', 'Couvrez pour cuire le blanc sans durcir le jaune.'],
+      ["Suer les poivrons", "Faites revenir l'oignon, l'ail et le poivron 6 min dans l'huile d'olive.", 'Le poivron doit ramollir.', [
+        "Émincez l'oignon en dés de 5 mm, hachez les 3 gousses d'ail et coupez le poivron en lanières.",
+        "Chauffez les 30 ml d'huile d'olive à feu moyen dans une grande poêle.",
+        "Ajoutez oignon et poivron, remuez.",
+        "Ajoutez l'ail après quelques minutes pour qu'il ne brûle pas.",
+        "Comptez 6 min au total : le poivron est souple.",
+      ]],
+      ['Sauce tomate', 'Ajoutez les tomates, la harissa et le cumin. Laissez compoter 8 min.', 'Écrasez les tomates à la cuillère.', [
+        "Coupez les 400 g de tomates en dés de 1 cm.",
+        "Versez-les dans la poêle avec les 30 g de harissa et les 3 g de cumin.",
+        "Laissez compoter 8 min à feu doux.",
+        "Écrasez les morceaux à la cuillère.",
+        "La sauce est légèrement épaisse.",
+      ]],
+      ['Merguez', 'Ajoutez les merguez en tronçons et faites-les dorer 5 min.', 'Piquez-les à peine.', [
+        "Coupez les 200 g de merguez en tronçons de 3 cm.",
+        "Lavez la planche et le couteau après la viande crue.",
+        "Ajoutez les tronçons dans la poêle à feu moyen.",
+        "Laissez dorer 5 min en les retournant.",
+        "Vérifiez qu'un tronçon coupé n'est plus rose au centre.",
+      ]],
+      ['Œufs', 'Cassez les œufs sur la sauce, couvrez et cuisez 5 min. Parsemez de persil et servez avec du pain.', 'Couvrez pour cuire le blanc sans durcir le jaune.', [
+        "Creusez 4 puits dans la sauce.",
+        "Cassez chaque œuf dans une tasse puis versez-le dans un puits.",
+        "Couvrez et cuisez 5 min à feu doux.",
+        "Retirez quand le blanc est pris et le jaune encore souple.",
+        "Ciselez les 15 g de persil, parsemez et servez avec le pain.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1003,10 +1508,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Alger', 'Plus de légumes et une harissa plus douce.'],
     ],
     steps: [
-      ["Dorer l'agneau", "Faites dorer l'agneau avec les oignons 8 min.", 'Colorez la viande pour donner du goût au bouillon.'],
-      ['Légumes', "Ajoutez tomates, carottes, concentré et harissa, puis 1,5 l d'eau. Laissez frémir 30 min.", 'Le bouillon doit réduire légèrement.'],
-      ['Frik', 'Ajoutez le frik rincé et les pois chiches, cuisez 20 min.', 'Le frik épaissit la soupe.'],
-      ['Finir', 'Rectifiez, ajoutez coriandre et citron. Servez.', 'Servez avec du pain et des dattes.'],
+      ["Dorer l'agneau", "Faites dorer l'agneau avec les oignons 8 min.", 'Colorez la viande pour donner du goût au bouillon.', [
+        "Coupez les 400 g d'agneau en cubes de 2 cm et les 2 oignons en dés de 5 mm.",
+        "Chauffez les 30 ml d'huile dans une marmite à feu moyen.",
+        "Ajoutez viande et oignons.",
+        "Faites dorer 8 min en remuant, jusqu'à une viande brune de tous côtés.",
+        "Grattez les sucs au fond avec la cuillère.",
+      ]],
+      ['Légumes', "Ajoutez tomates, carottes, concentré et harissa, puis 1,5 l d'eau. Laissez frémir 30 min.", 'Le bouillon doit réduire légèrement.', [
+        "Coupez les 300 g de tomates en dés de 1 cm et les 2 carottes en dés de 1 cm.",
+        "Ajoutez-les avec les 50 g de concentré et les 15 g de harissa.",
+        "Remuez 1 min, puis versez 1,5 l d'eau et salez.",
+        "Portez à ébullition, baissez et laissez frémir 30 min.",
+        "Le bouillon réduit un peu et la viande s'attendrit.",
+      ]],
+      ['Frik', 'Ajoutez le frik rincé et les pois chiches, cuisez 20 min.', 'Le frik épaissit la soupe.', [
+        "Rincez les 150 g de frik dans une passoire et retirez les petits cailloux.",
+        "Versez-le en pluie dans la soupe.",
+        "Ajoutez les 150 g de pois chiches cuits.",
+        "Cuisez 20 min à frémissement en remuant souvent pour que rien n'attache.",
+        "Le frik est tendre et la soupe épaissie ; ajoutez un peu d'eau chaude si elle est trop dense.",
+      ]],
+      ['Finir', 'Rectifiez, ajoutez coriandre et citron. Servez.', 'Servez avec du pain et des dattes.', [
+        "Goûtez et ajustez sel et harissa.",
+        "Ciselez les 20 g de coriandre.",
+        "Coupez le feu, pressez une partie du citron et remuez environ 1 min.",
+        "Versez dans des bols et parsemez de coriandre.",
+        "Servez avec du pain, des dattes et le reste du citron.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1049,10 +1578,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Nord Ghana', 'Servi avec du fufu de manioc.'],
     ],
     steps: [
-      ['Dorer le poulet', "Faites dorer le poulet avec oignon, ail et gingembre 8 min.", 'Colorez la peau pour plus de goût.'],
-      ['Sauce arachide', 'Ajoutez tomates, piment et pâte d’arachide délayée dans le bouillon. Laissez frémir 30 min.', 'Délayez l’arachide avant de l’ajouter.'],
-      ['Gombo', 'Ajoutez le gombo émincé pour les 10 dernières minutes.', 'Le gombo ne doit pas trop cuire.'],
-      ['Servir', 'Servez avec le riz ou du fufu.', 'Ajustez le piment selon les convives.'],
+      ['Dorer le poulet', "Faites dorer le poulet avec oignon, ail et gingembre 8 min.", 'Colorez la peau pour plus de goût.', [
+        "Coupez les 800 g de poulet en morceaux et épongez-les.",
+        "Émincez les 2 oignons en dés de 5 mm, hachez les 3 gousses d'ail et les 20 g de gingembre.",
+        "Chauffez un peu d'huile dans une marmite à feu moyen.",
+        "Faites dorer le poulet avec oignon, ail et gingembre 8 min en retournant les morceaux.",
+        "Lavez mains, planche et couteau après la volaille crue.",
+      ]],
+      ['Sauce arachide', 'Ajoutez tomates, piment et pâte d’arachide délayée dans le bouillon. Laissez frémir 30 min.', 'Délayez l’arachide avant de l’ajouter.', [
+        "Délayez les 200 g de pâte d'arachide dans une louche des 1000 ml de bouillon tiède, jusqu'à une crème lisse.",
+        "Coupez les 400 g de tomates en dés et hachez le piment (sans toucher vos yeux).",
+        "Ajoutez tomates, piment, crème d'arachide et le reste du bouillon sur le poulet.",
+        "Portez à frémissement, puis laissez 30 min à feu doux.",
+        "Remuez souvent au fond : l'arachide attache vite.",
+      ]],
+      ['Gombo', 'Ajoutez le gombo émincé pour les 10 dernières minutes.', 'Le gombo ne doit pas trop cuire.', [
+        "Lavez les 200 g de gombo et retirez les queues.",
+        "Coupez-le en rondelles de 1 cm.",
+        "Ajoutez-le quand il reste 10 min de cuisson.",
+        "Cuisez à feu doux : il est tendre mais garde sa forme.",
+        "Vérifiez le poulet : jus clair, plus de rose près de l'os (74 °C à cœur).",
+      ]],
+      ['Servir', 'Servez avec le riz ou du fufu.', 'Ajustez le piment selon les convives.', [
+        "Rincez les 300 g de riz.",
+        "Mettez-le dans une casserole avec l'eau indiquée sur le paquet et du sel.",
+        "Portez à ébullition, couvrez et cuisez 12 min à feu doux.",
+        "Goûtez la sauce et ajustez le piment et le sel.",
+        "Servez le riz (ou du fufu) avec la soupe bien chaude.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1095,10 +1648,35 @@ export const RAW_RECIPES_BATCH2 = [
       ['Côte', 'Chèvre grillée, plus ferme et plus parfumée.'],
     ],
     steps: [
-      ['Mariner', "Mélangez ail, gingembre, jus de citron et huile, enduisez la viande et réservez 1 h.", 'La marinade doit pénétrer la viande.'],
-      ['Griller', 'Faites griller la viande 20 min à feu vif en la retournant, puis 15 min à feu doux.', 'Laissez la viande reposer avant de la découper.'],
-      ['Kachumbari', 'Mélangez tomates, oignon rouge, coriandre et piment.', 'Coupez finement pour une salade fraîche.'],
-      ['Servir', "Servez avec l'ugali et le kachumbari.", "L'ugali se prépare avec de l'eau bouillante et de la farine de maïs."],
+      ['Mariner', "Mélangez ail, gingembre, jus de citron et huile, enduisez la viande et réservez 1 h.", 'La marinade doit pénétrer la viande.', [
+        "Hachez finement les 3 gousses d'ail et les 15 g de gingembre.",
+        "Pressez les 2 citrons et mélangez le jus avec les 40 ml d'huile, l'ail et le gingembre.",
+        "Entaillez les 1000 g d'agneau de fentes de 1 cm de profondeur.",
+        "Enduisez-le sur toutes les faces dans un plat.",
+        "Couvrez et laissez 1 h (60 min) au réfrigérateur ; jetez la marinade crue restante.",
+      ]],
+      ['Griller', 'Faites griller la viande 20 min à feu vif en la retournant, puis 15 min à feu doux.', 'Laissez la viande reposer avant de la découper.', [
+        "Préparez un gril à feu vif, avec une zone plus douce.",
+        "Posez la viande avec une longue pince.",
+        "Grillez 20 min à feu vif en la retournant toutes les 5 min.",
+        "Passez à feu doux et poursuivez 15 min.",
+        "Vérifiez à cœur : au moins 63 °C pour une viande rosée, plus si vous la voulez à point.",
+        "Laissez reposer avant de trancher.",
+      ]],
+      ['Kachumbari', 'Mélangez tomates, oignon rouge, coriandre et piment.', 'Coupez finement pour une salade fraîche.', [
+        "Coupez les 300 g de tomates en dés de 5 mm.",
+        "Émincez l'oignon rouge très finement.",
+        "Ciselez les 20 g de coriandre et hachez le piment épépiné.",
+        "Mélangez avec du sel, sur une planche propre.",
+        "Placez 5 min au frais.",
+      ]],
+      ['Servir', "Servez avec l'ugali et le kachumbari.", "L'ugali se prépare avec de l'eau bouillante et de la farine de maïs.", [
+        "Portez de l'eau salée à ébullition (suivez la dose du paquet pour les 300 g de farine de maïs).",
+        "Versez la farine en pluie en remuant avec une solide cuillère en bois.",
+        "Baissez à feu moyen et travaillez 10 min, en écrasant les grumeaux contre la paroi.",
+        "L'ugali est prêt quand il forme une boule qui se décolle de la casserole ; attention aux éclaboussures.",
+        "Tranchez la viande et servez avec l'ugali et le kachumbari.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1142,10 +1720,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Afrique du Sud', 'Agneau et curry plus relevé.'],
     ],
     steps: [
-      ['Suer les oignons', 'Faites revenir les oignons 5 min, ajoutez le curry et le curcuma.', 'Les épices doivent griller sans brûler.'],
-      ['Farce', 'Ajoutez la viande, le pain trempé, le chutney et les raisins. Mélangez 5 min.', 'Le pain garde la farce moelleuse.'],
-      ['Appareil', 'Versez la farce dans un plat, battez les œufs avec le lait et versez dessus.', 'Ne mélangez pas : l’appareil reste en surface.'],
-      ['Cuire', 'Ajoutez les feuilles de laurier et cuisez 40 min à 180 °C. Servez avec le riz.', 'Plantez les feuilles debout dans la farce.'],
+      ['Suer les oignons', 'Faites revenir les oignons 5 min, ajoutez le curry et le curcuma.', 'Les épices doivent griller sans brûler.', [
+        "Préchauffez le four à 180 °C et émincez les 2 oignons en dés de 5 mm.",
+        "Chauffez un filet d'huile ou une noix de beurre dans une grande poêle à feu moyen.",
+        "Faites revenir les oignons en remuant, jusqu'à transparence.",
+        "Ajoutez les 8 g de curry et les 4 g de curcuma.",
+        "Comptez 5 min au total : les épices embaument sans noircir.",
+      ]],
+      ['Farce', 'Ajoutez la viande, le pain trempé, le chutney et les raisins. Mélangez 5 min.', 'Le pain garde la farce moelleuse.', [
+        "Faites tremper les 100 g de pain de mie dans une partie des 300 ml de lait, puis pressez-le en gardant le lait.",
+        "Ajoutez les 700 g de bœuf aux oignons et émiettez-le à la spatule.",
+        "Incorporez le pain, les 60 g de chutney et les 50 g de raisins, puis salez.",
+        "Cuisez 5 min à feu moyen en mélangeant, jusqu'à disparition des zones crues en surface.",
+        "Lavez vos mains et les ustensiles ayant touché la viande crue.",
+      ]],
+      ['Appareil', 'Versez la farce dans un plat, battez les œufs avec le lait et versez dessus.', 'Ne mélangez pas : l’appareil reste en surface.', [
+        "Étalez la farce dans un plat à four et tassez la surface au dos d'une cuillère.",
+        "Battez les 3 œufs avec tout le lait restant.",
+        "Salez et poivrez.",
+        "Versez doucement sur la farce, sans mélanger ; comptez 2 min.",
+      ]],
+      ['Cuire', 'Ajoutez les feuilles de laurier et cuisez 40 min à 180 °C. Servez avec le riz.', 'Plantez les feuilles debout dans la farce.', [
+        "Piquez les 2 feuilles de laurier debout dans la surface.",
+        "Enfournez 40 min à 180 °C.",
+        "Le dessus est pris et doré ; la lame d'un couteau ressort propre et la viande est brûlante au centre.",
+        "Pendant ce temps, cuisez les 300 g de riz selon le paquet.",
+        "Sortez le plat avec des gants, retirez le laurier et servez avec le riz.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1188,10 +1789,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Tucumán', 'Raisins secs et olives, farce plus sucrée.'],
     ],
     steps: [
-      ['Pâte', "Sabléz farine et beurre, ajoutez 100 ml d'eau et formez une pâte. Repos 30 min.", 'La pâte doit être souple et non collante.'],
-      ['Farce', 'Faites revenir oignons et bœuf 8 min, ajoutez cumin, paprika, olives et raisins.', 'Laissez refroidir avant de garnir.'],
-      ['Façonner', 'Étalez la pâte, découpez 12 disques, garnissez et soudez en chausson.', 'Humidifiez le bord pour souder.'],
-      ['Cuire', "Dorez à l'œuf et cuisez 20 min à 200 °C.", 'Badigeonnez deux fois pour une dorure brillante.'],
+      ['Pâte', "Sabléz farine et beurre, ajoutez 100 ml d'eau et formez une pâte. Repos 30 min.", 'La pâte doit être souple et non collante.', [
+        "Mettez les 400 g de farine et une pincée de sel dans un saladier avec les 100 g de beurre froid en dés de 1 cm.",
+        "Sablez du bout des doigts jusqu'à une texture de sable grossier.",
+        "Versez 100 ml d'eau et rassemblez.",
+        "Pétrissez 2 à 3 min, jusqu'à une boule souple et non collante.",
+        "Filmez et laissez reposer 30 min au frais.",
+      ]],
+      ['Farce', 'Faites revenir oignons et bœuf 8 min, ajoutez cumin, paprika, olives et raisins.', 'Laissez refroidir avant de garnir.', [
+        "Hachez les 2 oignons en dés de 5 mm et les 60 g d'olives.",
+        "Faites revenir les oignons dans un filet des 60 ml d'huile à feu moyen.",
+        "Ajoutez les 400 g de bœuf, les 4 g de cumin et les 5 g de paprika.",
+        "Cuisez 8 min au total en émiettant : plus de rose.",
+        "Ajoutez olives et 30 g de raisins, puis étalez sur une assiette et laissez refroidir.",
+      ]],
+      ['Façonner', 'Étalez la pâte, découpez 12 disques, garnissez et soudez en chausson.', 'Humidifiez le bord pour souder.', [
+        "Étalez la pâte sur 3 mm d'épaisseur.",
+        "Découpez 12 disques d'environ 12 cm, en rassemblant les chutes.",
+        "Posez une cuillère de farce froide au centre de chacun.",
+        "Humidifiez le bord, repliez et pressez à la fourchette.",
+        "Comptez environ 20 min ; si vous garnissez d'œuf dur, c'est le moment d'en ajouter un quartier.",
+      ]],
+      ['Cuire', "Dorez à l'œuf et cuisez 20 min à 200 °C.", 'Badigeonnez deux fois pour une dorure brillante.', [
+        "Préchauffez le four à 200 °C et garnissez une plaque de papier cuisson.",
+        "Posez les chaussons espacés de 3 cm.",
+        "Battez 1 œuf et badigeonnez-les, attendez 2 min, puis badigeonnez une seconde fois.",
+        "Cuisez 20 min à 200 °C.",
+        "La pâte est bien dorée et ferme dessous ; laissez tiédir, la farce reste brûlante.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1235,10 +1860,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Nord', 'Uniquement maïs et fromage, version végétarienne.'],
     ],
     steps: [
-      ['Farce', "Faites revenir oignons, bœuf et poulet 10 min, ajoutez olives et raisins.", 'Émiettez le poulet.'],
-      ['Purée de maïs', 'Mixez le maïs avec le lait, faites épaissir 5 min avec le beurre et la farine.', 'Gardez quelques grains entiers.'],
-      ['Montage', "Alternez farce, tranches d'œuf et purée de maïs dans un plat.", 'Terminez par la purée.'],
-      ['Cuire', 'Enfournez 30 min à 180 °C et servez avec du basilic.', 'Le dessus doit être doré.'],
+      ['Farce', "Faites revenir oignons, bœuf et poulet 10 min, ajoutez olives et raisins.", 'Émiettez le poulet.', [
+        "Émincez les 2 oignons en dés de 5 mm et coupez les 300 g de poulet en dés de 1 cm sur une planche à part.",
+        "Faites revenir les oignons à feu moyen dans un peu du beurre.",
+        "Ajoutez les 400 g de bœuf et le poulet.",
+        "Cuisez 10 min en remuant : viandes sans rose, poulet blanc à cœur.",
+        "Ajoutez les 80 g d'olives et les 40 g de raisins, puis émiettez les morceaux de poulet.",
+      ]],
+      ['Purée de maïs', 'Mixez le maïs avec le lait, faites épaissir 5 min avec le beurre et la farine.', 'Gardez quelques grains entiers.', [
+        "Mixez les 600 g de maïs avec les 200 ml de lait, en gardant quelques grains entiers.",
+        "Faites fondre le reste des 40 g de beurre dans une casserole.",
+        "Ajoutez les 40 g de farine et remuez 1 min.",
+        "Versez la purée de maïs et les 10 g de basilic haché (gardez quelques feuilles).",
+        "Faites épaissir 5 min à feu doux en remuant sans arrêt.",
+      ]],
+      ['Montage', "Alternez farce, tranches d'œuf et purée de maïs dans un plat.", 'Terminez par la purée.', [
+        "Préchauffez le four à 180 °C.",
+        "Faites durcir les 2 œufs 10 min à l'eau bouillante, refroidissez-les et coupez-les en tranches de 5 mm.",
+        "Étalez la farce au fond d'un plat à four.",
+        "Posez les tranches d'œuf dessus.",
+        "Couvrez de purée de maïs jusqu'aux bords et lissez ; comptez 5 min de montage.",
+      ]],
+      ['Cuire', 'Enfournez 30 min à 180 °C et servez avec du basilic.', 'Le dessus doit être doré.', [
+        "Posez le plat sur une plaque pour recueillir les débordements.",
+        "Enfournez 30 min à 180 °C.",
+        "Le dessus est doré et les bords bouillonnent.",
+        "Sortez avec des gants et laissez reposer quelques minutes.",
+        "Servez à la cuillère avec les feuilles de basilic réservées.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1282,10 +1931,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Bogotá', 'Poulet à la place du bœuf et du chorizo.'],
     ],
     steps: [
-      ['Haricots', 'Cuisez les haricots 40 min avec oignon et tomate.', 'Ils doivent être tendres sans se défaire.'],
-      ['Riz et plantain', 'Cuisez le riz et faites dorer le plantain 4 min par face.', 'Le plantain doit être mûr.'],
-      ['Viandes', 'Grillez le chorizo et le bœuf, cuisez les arepas et les œufs.', 'Servez chaque élément séparément.'],
-      ['Dresser', "Répartissez tout dans un grand plat avec l'avocat.", 'Le plateau doit être généreux.'],
+      ['Haricots', 'Cuisez les haricots 40 min avec oignon et tomate.', 'Ils doivent être tendres sans se défaire.', [
+        "Mettez les 300 g de haricots, trempés une nuit, dans une casserole et couvrez d'eau.",
+        "Faites bouillir franchement 10 min, indispensable pour les haricots rouges.",
+        "Ajoutez un oignon haché et la moitié des 200 g de tomates en dés.",
+        "Laissez frémir 40 min en ajoutant de l'eau si besoin.",
+        "Ils sont tendres et entiers ; prolongez si le cœur reste ferme, puis salez.",
+      ]],
+      ['Riz et plantain', 'Cuisez le riz et faites dorer le plantain 4 min par face.', 'Le plantain doit être mûr.', [
+        "Rincez les 300 g de riz et cuisez-le selon le paquet, couvert, à feu doux.",
+        "Pelez les 2 plantains mûrs et taillez-les en tranches en biais de 1 cm.",
+        "Chauffez une partie des 40 ml d'huile à feu moyen.",
+        "Dorez le plantain 4 min par face, 8 min au total.",
+        "Égouttez sur papier absorbant.",
+      ]],
+      ['Viandes', 'Grillez le chorizo et le bœuf, cuisez les arepas et les œufs.', 'Servez chaque élément séparément.', [
+        "Émincez l'autre oignon et le reste des tomates, puis faites-les fondre avec les 300 g de bœuf.",
+        "Grillez bœuf et chorizo à feu vif 8 min, jusqu'à disparition du rose.",
+        "Lavez les ustensiles ayant touché la viande crue.",
+        "Cassez les 4 œufs dans la poêle huilée et cuisez 4 min à feu moyen, blanc pris.",
+        "Gardez chaque élément à part et au chaud.",
+      ]],
+      ['Dresser', "Répartissez tout dans un grand plat avec l'avocat.", 'Le plateau doit être généreux.', [
+        "Dorez les 4 arepas 6 min à feu moyen, en les retournant à mi-cuisson.",
+        "Tranchez l'avocat juste avant de servir, sans couper dans la paume.",
+        "Répartissez riz et haricots dans 4 grandes assiettes.",
+        "Ajoutez viande, chorizo, plantain et arepa.",
+        "Posez l'œuf sur le riz et l'avocat sur le côté.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1326,10 +1999,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Andes', 'Fromage frais plus salé et avocat.'],
     ],
     steps: [
-      ['Pâte', "Mélangez farine, eau tiède salée et beurre jusqu'à une pâte souple.", 'La pâte ne doit pas coller aux mains.'],
-      ['Façonner', 'Formez 8 disques de 8 cm et laissez reposer 5 min.', 'Lissez les bords avec les doigts mouillés.'],
-      ['Cuire', 'Cuisez à sec 5 min par face sur une plancha.', 'Les arepas doivent gonfler légèrement.'],
-      ['Garnir', 'Fendez et garnissez de fromage, servez avec avocat et tomate.', 'Garnissez pendant que les arepas sont chaudes.'],
+      ['Pâte', "Mélangez farine, eau tiède salée et beurre jusqu'à une pâte souple.", 'La pâte ne doit pas coller aux mains.', [
+        "Versez 400 ml d'eau tiède avec les 5 g de sel dans un saladier.",
+        "Ajoutez en pluie les 300 g de farine de maïs précuite.",
+        "Incorporez les 30 g de beurre fondu.",
+        "Pétrissez 2 à 3 min, puis laissez reposer 5 min.",
+        "La pâte est prête quand elle ne colle plus ; ajoutez une cuillère d'eau si elle se fendille.",
+      ]],
+      ['Façonner', 'Formez 8 disques de 8 cm et laissez reposer 5 min.', 'Lissez les bords avec les doigts mouillés.', [
+        "Divisez la pâte en 8 boules égales.",
+        "Mouillez vos paumes.",
+        "Aplatissez chaque boule en disque de 8 cm, d'environ 1,5 cm d'épaisseur.",
+        "Lissez les fissures du bord avec les doigts.",
+        "Laissez reposer 5 min.",
+      ]],
+      ['Cuire', 'Cuisez à sec 5 min par face sur une plancha.', 'Les arepas doivent gonfler légèrement.', [
+        "Chauffez la plancha à feu moyen et frottez-la d'un voile des 20 ml d'huile.",
+        "Posez les disques sans les serrer.",
+        "Cuisez 5 min sans les déplacer.",
+        "Retournez et cuisez 5 min de plus, soit 10 min en tout.",
+        "Ils sont dorés, gonflés, et sonnent creux quand on les tapote.",
+      ]],
+      ['Garnir', 'Fendez et garnissez de fromage, servez avec avocat et tomate.', 'Garnissez pendant que les arepas sont chaudes.', [
+        "Fendez chaque arepa au couteau sur le côté, sur une planche (pas dans la main).",
+        "Glissez une part des 200 g de fromage blanc à l'intérieur.",
+        "Replacez 2 min à feu doux pour tiédir le fromage.",
+        "Coupez l'avocat et les 200 g de tomates en tranches de 5 mm.",
+        "Servez aussitôt avec l'avocat et la tomate.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1373,10 +2070,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Santiago', 'Porc effiloché, plus fumé.'],
     ],
     steps: [
-      ['Mijoter le bœuf', "Faites dorer le bœuf, ajoutez oignons, ail, poivrons et tomates. Versez le vin et 500 ml d'eau, couvrez et mijotez 2 h.", 'La viande doit se détacher à la fourchette.'],
-      ['Effilocher', 'Retirez la viande et effilochez-la à la fourchette.', 'Laissez-la tiédir un peu.'],
-      ['Réduire la sauce', 'Ajoutez cumin, origan, concentré et olives, faites réduire 15 min, puis remettez la viande.', 'La sauce doit enrober la viande.'],
-      ['Servir', 'Servez avec le riz.', 'Ajoutez un peu de jus de citron vert.'],
+      ['Mijoter le bœuf', "Faites dorer le bœuf, ajoutez oignons, ail, poivrons et tomates. Versez le vin et 500 ml d'eau, couvrez et mijotez 2 h.", 'La viande doit se détacher à la fourchette.', [
+        "Épongez les 1000 g de bœuf, coupez-le en 3 ou 4 morceaux et dorez-les à feu vif dans une cocotte huilée, sur toutes les faces.",
+        "Émincez les 2 oignons et les 2 poivrons en lanières de 5 mm, hachez les 4 gousses d'ail.",
+        "Ajoutez-les autour de la viande avec les 400 g de tomates en dés.",
+        "Versez les 100 ml de vin blanc, grattez le fond, puis ajoutez 500 ml d'eau et salez.",
+        "Couvrez et mijotez 2 h (120 min) à feu doux : la viande se détache à la fourchette.",
+      ]],
+      ['Effilocher', 'Retirez la viande et effilochez-la à la fourchette.', 'Laissez-la tiédir un peu.', [
+        "Sortez la viande avec une écumoire sur un grand plat.",
+        "Laissez-la tiédir quelques minutes pour ne pas vous brûler.",
+        "Tirez les fibres avec deux fourchettes pendant environ 5 min.",
+        "Retirez les gros morceaux de gras.",
+        "Obtenez des filaments de 4 à 5 cm.",
+      ]],
+      ['Réduire la sauce', 'Ajoutez cumin, origan, concentré et olives, faites réduire 15 min, puis remettez la viande.', 'La sauce doit enrober la viande.', [
+        "Dans la cocotte, ajoutez les 4 g de cumin, les 3 g d'origan, les 50 g de concentré et les 60 g d'olives.",
+        "Laissez réduire à découvert 15 min à feu doux en remuant.",
+        "La sauce épaissit et nappe la cuillère.",
+        "Remettez la viande effilochée.",
+        "Mélangez pour l'enrober et goûtez avant de saler.",
+      ]],
+      ['Servir', 'Servez avec le riz.', 'Ajoutez un peu de jus de citron vert.', [
+        "Rincez les 300 g de riz.",
+        "Mettez-le dans une casserole avec l'eau indiquée sur le paquet et du sel.",
+        "Portez à ébullition, couvrez et cuisez 12 min à feu doux.",
+        "Laissez reposer couvert quelques minutes, puis aérez.",
+        "Servez la viande en sauce à côté du riz, avec un peu de citron vert si vous en avez.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1420,10 +2141,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Portland', 'Plus de bois de piment pour un goût fumé.'],
     ],
     steps: [
-      ['Marinade', 'Mixez piment, ail, gingembre, oignon, thym, allspice, soja et citron vert. Enduisez le poulet et marinez 4 h.', 'Portez des gants pour manipuler le piment.'],
-      ['Cuire', 'Faites griller le poulet 15 min à feu moyen en le retournant.', 'Arrosez de marinade en cours de cuisson.'],
-      ['Repos', 'Laissez reposer 5 min sous une feuille de papier aluminium.', 'Le repos garde le jus.'],
-      ['Servir', 'Servez avec le riz et du citron vert.', 'Ajoutez un peu de piment frais pour les amateurs.'],
+      ['Marinade', 'Mixez piment, ail, gingembre, oignon, thym, allspice, soja et citron vert. Enduisez le poulet et marinez 4 h.', 'Portez des gants pour manipuler le piment.', [
+        "Enfilez des gants et coupez les 2 piments scotch bonnet ; retirez les graines pour moins de force. Ne touchez pas vos yeux.",
+        "Mixez-les avec les 4 gousses d'ail, les 20 g de gingembre et les 2 oignons en morceaux.",
+        "Ajoutez les 15 g de thym effeuillé, les 8 g d'allspice, les 40 ml de soja, le jus d'un citron vert et les 40 ml d'huile.",
+        "Entaillez les 1200 g de poulet sur 1 cm et frottez-le de cette pâte.",
+        "Couvrez et marinez 4 h (240 min) au réfrigérateur ; lavez tout ce qui a touché le poulet cru.",
+      ]],
+      ['Cuire', 'Faites griller le poulet 15 min à feu moyen en le retournant.', 'Arrosez de marinade en cours de cuisson.', [
+        "Chauffez le gril à feu moyen et huilez la grille.",
+        "Posez le poulet avec une pince.",
+        "Grillez 15 min en le retournant toutes les 4 à 5 min.",
+        "Arrosez de marinade seulement pendant la première moitié, pour qu'elle cuise bien.",
+        "Vérifiez à cœur : 74 °C, jus clair. Les gros morceaux avec os demandent plus de temps : prolongez à feu doux.",
+      ]],
+      ['Repos', 'Laissez reposer 5 min sous une feuille de papier aluminium.', 'Le repos garde le jus.', [
+        "Posez le poulet sur un plat propre.",
+        "Couvrez-le sans serrer d'une feuille d'aluminium.",
+        "Laissez reposer 5 min.",
+        "Le jus se répartit et la chair reste moelleuse.",
+      ]],
+      ['Servir', 'Servez avec le riz et du citron vert.', 'Ajoutez un peu de piment frais pour les amateurs.', [
+        "Cuisez les 300 g de riz avec l'eau indiquée sur le paquet, couvert, 12 min à feu doux.",
+        "Aérez-le à la fourchette.",
+        "Coupez le second citron vert en quartiers.",
+        "Servez le poulet sur le riz avec le citron.",
+        "Proposez du piment frais à part.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1466,10 +2210,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Cap-Haïtien', 'Porc rôti au four, moins gras.'],
     ],
     steps: [
-      ['Mariner', 'Faites mariner le porc 4 h avec citron, orange, ail, piment et thym.', 'Le jus d’agrume attendrit la viande.'],
-      ['Cuire', "Couvrez d'eau et faites frémir 40 min, puis égouttez.", 'Gardez le bouillon pour un riz.'],
-      ['Frire', "Faites frire le porc 5 min à 180 °C jusqu'à coloration.", 'Séchez bien avant de frire.'],
-      ['Pikliz', 'Mélangez chou, carottes, vinaigre et piment, servez avec le griot.', 'Préparez le pikliz la veille.'],
+      ['Mariner', 'Faites mariner le porc 4 h avec citron, orange, ail, piment et thym.', 'Le jus d’agrume attendrit la viande.', [
+        "Coupez les 1000 g de porc en cubes de 4 cm.",
+        "Pressez les 3 citrons et l'orange, hachez les 5 gousses d'ail.",
+        "Mélangez avec la moitié du piment haché (avec des gants) et les 10 g de thym, puis salez.",
+        "Enrobez la viande dans un récipient non métallique.",
+        "Couvrez et laissez 4 h (240 min) au réfrigérateur.",
+      ]],
+      ['Cuire', "Couvrez d'eau et faites frémir 40 min, puis égouttez.", 'Gardez le bouillon pour un riz.', [
+        "Mettez la viande et sa marinade dans une marmite.",
+        "Couvrez d'eau et portez à ébullition à feu moyen-vif, en écumant.",
+        "Baissez et laissez frémir 40 min.",
+        "La viande est tendre et cuite à cœur.",
+        "Égouttez en gardant le bouillon pour un riz.",
+      ]],
+      ['Frire', "Faites frire le porc 5 min à 180 °C jusqu'à coloration.", 'Séchez bien avant de frire.', [
+        "Séchez très bien les cubes avec du papier absorbant.",
+        "Chauffez les 1000 ml d'huile à 180 °C dans une casserole remplie au tiers au maximum.",
+        "Descendez quelques cubes à l'écumoire, loin de vous : ça éclabousse.",
+        "Faites frire 5 min jusqu'à une croûte brun doré.",
+        "Égouttez sur papier absorbant et salez.",
+      ]],
+      ['Pikliz', 'Mélangez chou, carottes, vinaigre et piment, servez avec le griot.', 'Préparez le pikliz la veille.', [
+        "Émincez les 300 g de chou en lanières de 3 mm et râpez les 2 carottes.",
+        "Hachez le reste du piment.",
+        "Mélangez avec les 60 ml de vinaigre et du sel.",
+        "Placez au moins 15 min au frais (idéalement préparé la veille).",
+        "Servez le griot bien chaud avec le pikliz bien froid.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1513,10 +2281,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Cajun', 'Sans tomate, roux plus foncé.'],
     ],
     steps: [
-      ['Roux', "Faites cuire farine et huile 20 min à feu doux en remuant jusqu'à un roux brun.", 'Le roux doit être couleur chocolat, pas brûlé.'],
-      ['Légumes', 'Ajoutez oignons, céleri, poivrons et ail, faites suer 5 min.', 'Le mélange s’appelle la sainte trinité.'],
-      ['Mijoter', "Ajoutez poulet, andouille, gombo, tomates et 1,5 l d'eau. Laissez mijoter 40 min.", 'Écumez la mousse en surface.'],
-      ['Servir', 'Servez sur le riz.', 'Ajoutez de la cébette et du piment à table.'],
+      ['Roux', "Faites cuire farine et huile 20 min à feu doux en remuant jusqu'à un roux brun.", 'Le roux doit être couleur chocolat, pas brûlé.', [
+        "Versez les 80 ml d'huile dans une grande marmite à fond épais, à feu doux.",
+        "Ajoutez les 60 g de farine et fouettez pour supprimer les grumeaux.",
+        "Remuez sans vous arrêter pendant 20 min avec une cuillère en bois, en raclant tout le fond.",
+        "La couleur passe de beige à brun chocolat au lait puis noir, avec une odeur de noisette.",
+        "Attention : le roux colle et brûle la peau. S'il sent le brûlé ou montre des points noirs, recommencez.",
+      ]],
+      ['Légumes', 'Ajoutez oignons, céleri, poivrons et ail, faites suer 5 min.', 'Le mélange s’appelle la sainte trinité.', [
+        "Coupez avant le roux les 2 oignons, les 2 branches de céleri et les 2 poivrons en dés de 5 mm, et hachez les 4 gousses d'ail.",
+        "Ajoutez les oignons, le céleri et les poivrons dans le roux, en vous tenant à distance de la vapeur.",
+        "Remuez pour enrober et montez à feu moyen.",
+        "Ajoutez l'ail en dernier.",
+        "Faites suer 5 min : les légumes deviennent souples et brillants.",
+      ]],
+      ['Mijoter', "Ajoutez poulet, andouille, gombo, tomates et 1,5 l d'eau. Laissez mijoter 40 min.", 'Écumez la mousse en surface.', [
+        "Coupez les 800 g de poulet en morceaux de 4 cm et les 300 g d'andouille en rondelles de 1 cm, puis les 300 g de gombo en rondelles et les 300 g de tomates en dés.",
+        "Versez 1,5 l d'eau chaude peu à peu en fouettant pour dissoudre le roux.",
+        "Ajoutez poulet, andouille, gombo et tomates, puis salez peu.",
+        "Portez à frémissement et laissez mijoter 40 min à feu doux, en écumant et en remuant le fond.",
+        "Le gumbo nappe la cuillère et le poulet n'est plus rose (74 °C à cœur).",
+      ]],
+      ['Servir', 'Servez sur le riz.', 'Ajoutez de la cébette et du piment à table.', [
+        "Rincez les 300 g de riz.",
+        "Cuisez-le avec l'eau indiquée sur le paquet, couvert, 12 min à feu doux.",
+        "Aérez-le à la fourchette.",
+        "Goûtez le gumbo et ajustez sel et poivre.",
+        "Mettez un dôme de riz dans chaque bol et versez le gumbo autour.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1557,10 +2349,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Québec', 'Sauce barbecue et cheddar en grains.'],
     ],
     steps: [
-      ['Frites', 'Coupez et rincez les pommes de terre, faites une première friture 6 min à 150 °C.', 'Séchez-les soigneusement.'],
-      ['Sauce', 'Faites un roux avec beurre et farine, ajoutez bouillon, ketchup et vinaigre, laissez épaissir 5 min.', 'La sauce doit être lisse.'],
-      ['Deuxième friture', 'Faites frire 3 min à 180 °C.', 'Les frites doivent être dorées.'],
-      ['Dresser', 'Disposez frites et fromage, nappez de sauce chaude.', 'Servez aussitôt, la sauce doit faire fondre le fromage.'],
+      ['Frites', 'Coupez et rincez les pommes de terre, faites une première friture 6 min à 150 °C.', 'Séchez-les soigneusement.', [
+        "Coupez les 1000 g de pommes de terre en bâtonnets de 1 cm de côté.",
+        "Rincez à l'eau froide jusqu'à ce qu'elle soit claire, puis séchez très soigneusement.",
+        "Chauffez les 1000 ml d'huile à 150 °C dans une grande casserole remplie au tiers au maximum.",
+        "Faites frire 6 min par petites quantités : tendres mais pâles.",
+        "Égouttez et étalez sur un plateau.",
+      ]],
+      ['Sauce', 'Faites un roux avec beurre et farine, ajoutez bouillon, ketchup et vinaigre, laissez épaissir 5 min.', 'La sauce doit être lisse.', [
+        "Faites fondre les 40 g de beurre dans une casserole à feu doux.",
+        "Ajoutez les 40 g de farine et remuez 1 à 2 min, jusqu'à une couleur blonde.",
+        "Versez les 400 ml de bouillon peu à peu en fouettant.",
+        "Ajoutez les 30 g de ketchup et les 10 ml de vinaigre.",
+        "Laissez épaissir 5 min à feu doux : lisse, elle nappe la cuillère. Gardez au chaud.",
+      ]],
+      ['Deuxième friture', 'Faites frire 3 min à 180 °C.', 'Les frites doivent être dorées.', [
+        "Montez l'huile à 180 °C et vérifiez au thermomètre.",
+        "Replongez les frites par petites quantités, loin de vous.",
+        "Faites frire 3 min.",
+        "Retirez quand elles sont dorées et croustillantes.",
+        "Égouttez sur papier absorbant et salez. Ne laissez jamais l'huile sans surveillance.",
+      ]],
+      ['Dresser', 'Disposez frites et fromage, nappez de sauce chaude.', 'Servez aussitôt, la sauce doit faire fondre le fromage.', [
+        "Sortez les 300 g de fromage en grains à l'avance pour qu'il soit à température ambiante, sans dépasser une heure.",
+        "Répartissez la moitié des frites dans 4 assiettes creuses.",
+        "Ajoutez du fromage, puis le reste des frites et du fromage.",
+        "Vérifiez que la sauce est bien chaude et nappez.",
+        "Servez dans la 1 min qui suit : le fromage ramollit sans disparaître.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1603,10 +2419,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Tasmanie', 'Agneau et une pointe de romarin.'],
     ],
     steps: [
-      ['Pâte', "Sabléz farine et beurre, ajoutez 80 ml d'eau froide, formez deux pâtons et réservez 30 min.", 'Ne travaillez pas trop la pâte.'],
-      ['Farce', 'Faites revenir oignons, carottes et bœuf 10 min, ajoutez concentré, Worcestershire, thym et bouillon, laissez réduire 15 min.', 'La farce doit être presque sèche.'],
-      ['Montage', 'Garnissez un moule de pâte, ajoutez la farce, couvrez et soudez.', 'Pincez bien les bords.'],
-      ['Cuire', "Dorez à l'œuf et cuisez 35 min à 190 °C.", 'Laissez tiédir avant de démouler.'],
+      ['Pâte', "Sabléz farine et beurre, ajoutez 80 ml d'eau froide, formez deux pâtons et réservez 30 min.", 'Ne travaillez pas trop la pâte.', [
+        "Mettez les 350 g de farine et une pincée de sel dans un saladier avec les 150 g de beurre froid en dés.",
+        "Sablez du bout des doigts jusqu'à une texture sableuse.",
+        "Ajoutez 80 ml d'eau froide et rassemblez sans pétrir.",
+        "Formez deux pâtons, l'un plus gros pour le fond.",
+        "Filmez et réservez 30 min au frais.",
+      ]],
+      ['Farce', 'Faites revenir oignons, carottes et bœuf 10 min, ajoutez concentré, Worcestershire, thym et bouillon, laissez réduire 15 min.', 'La farce doit être presque sèche.', [
+        "Coupez les 2 oignons et les 2 carottes en dés de 5 mm.",
+        "Faites revenir avec les 700 g de bœuf à feu moyen 10 min, en émiettant, jusqu'à disparition du rose.",
+        "Ajoutez les 50 g de concentré, les 20 ml de Worcestershire, les 5 g de thym et les 300 ml de bouillon.",
+        "Laissez réduire 15 min à feu doux : la farce est presque sèche.",
+        "Étalez-la sur un plat pour qu'elle refroidisse avant le montage.",
+      ]],
+      ['Montage', 'Garnissez un moule de pâte, ajoutez la farce, couvrez et soudez.', 'Pincez bien les bords.', [
+        "Étalez le gros pâton à 3 mm et foncez le moule beurré en laissant dépasser 1 cm.",
+        "Versez la farce froide et tassez.",
+        "Étalez le second pâton et posez-le dessus.",
+        "Humidifiez les bords, pincez-les bien pour souder et coupez l'excédent.",
+        "Faites deux entailles au centre pour la vapeur ; comptez 10 min de montage.",
+      ]],
+      ['Cuire', "Dorez à l'œuf et cuisez 35 min à 190 °C.", 'Laissez tiédir avant de démouler.', [
+        "Préchauffez le four à 190 °C.",
+        "Battez l'œuf et badigeonnez le dessus.",
+        "Enfournez 35 min, moule posé sur une plaque.",
+        "La croûte est dorée et ferme, le jus bouillonne aux entailles.",
+        "Sortez avec des gants et laissez tiédir 10 min avant de démouler.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1648,10 +2488,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Australie', 'Fraises et fruits rouges uniquement.'],
     ],
     steps: [
-      ['Meringue', 'Montez les blancs en neige, ajoutez le sucre en trois fois, puis la fécule et le vinaigre.', 'Les blancs doivent former un bec d’oiseau.'],
-      ['Cuire', 'Étalez sur une plaque et cuisez 1 h 15 à 120 °C, puis laissez refroidir dans le four.', 'Ne ouvrez pas le four pendant la cuisson.'],
-      ['Crème', 'Montez la crème avec le sucre glace.', 'La crème doit être ferme mais lisse.'],
-      ['Dresser', 'Garnissez de crème et de fruits.', 'Ajoutez les fruits au dernier moment.'],
+      ['Meringue', 'Montez les blancs en neige, ajoutez le sucre en trois fois, puis la fécule et le vinaigre.', 'Les blancs doivent former un bec d’oiseau.', [
+        "Vérifiez que le saladier est parfaitement propre et sec, sans trace de gras.",
+        "Fouettez les 6 blancs à vitesse moyenne jusqu'à une mousse ferme.",
+        "Ajoutez les 300 g de sucre en trois fois en fouettant bien entre chaque.",
+        "Incorporez les 20 g de fécule et les 10 ml de vinaigre ; comptez environ 8 min en tout.",
+        "La meringue est brillante, lisse et forme un bec qui tient.",
+      ]],
+      ['Cuire', 'Étalez sur une plaque et cuisez 1 h 15 à 120 °C, puis laissez refroidir dans le four.', 'Ne ouvrez pas le four pendant la cuisson.', [
+        "Préchauffez le four à 120 °C et dessinez un cercle d'environ 22 cm sur du papier cuisson.",
+        "Étalez la meringue dedans en creusant légèrement le centre.",
+        "Enfournez 1 h 15 (75 min) sans ouvrir la porte.",
+        "La coque est sèche, crème pâle, et sonne légèrement creux.",
+        "Éteignez le four et laissez 30 min minimum dedans, porte fermée.",
+      ]],
+      ['Crème', 'Montez la crème avec le sucre glace.', 'La crème doit être ferme mais lisse.', [
+        "Placez les 400 ml de crème entière, le bol et le fouet au froid avant de commencer.",
+        "Versez la crème dans le bol froid et fouettez à vitesse moyenne.",
+        "Ajoutez les 30 g de sucre glace.",
+        "Fouettez environ 5 min jusqu'à des pics souples et lisses.",
+        "Arrêtez avant qu'elle ne devienne granuleuse, puis gardez au frais.",
+      ]],
+      ['Dresser', 'Garnissez de crème et de fruits.', 'Ajoutez les fruits au dernier moment.', [
+        "Équeutez les 300 g de fraises et coupez-les en quartiers.",
+        "Pelez les 2 kiwis et coupez-les en rondelles de 5 mm.",
+        "Ouvrez les 2 fruits de la passion et prélevez la pulpe.",
+        "Posez la meringue sur le plat et étalez la crème au creux.",
+        "Disposez les fruits (5 min) et servez sans attendre.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1695,10 +2559,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Végétarienne', 'Champignons à la place du porc.'],
     ],
     steps: [
-      ['Blanchir le tofu', "Coupez le tofu en cubes et blanchissez-le 2 min dans l'eau salée.", 'Le blanchiment raffermit le tofu.'],
-      ['Sauce', 'Faites revenir porc, ail, gingembre et doubanjiang 4 min.', 'Le doubanjiang doit fondre dans l’huile.'],
-      ['Mijoter', "Ajoutez 200 ml d'eau, le soja et le tofu, laissez frémir 5 min. Liez à la fécule.", 'Remuez la poêle plutôt que le tofu.'],
-      ['Finir', 'Parsemez de poivre du Sichuan grillé et de cébette, servez avec le riz.', 'Grillez le poivre à sec avant de le moudre.'],
+      ['Blanchir le tofu', "Coupez le tofu en cubes et blanchissez-le 2 min dans l'eau salée.", 'Le blanchiment raffermit le tofu.', [
+        "Égouttez les 500 g de tofu soyeux et coupez-le délicatement en cubes de 2 cm.",
+        "Portez une casserole d'eau salée à frémissement.",
+        "Glissez les cubes avec une écumoire.",
+        "Laissez 2 min sans remuer, sans ébullition.",
+        "Retirez-les et égouttez : ils sont un peu plus fermes.",
+      ]],
+      ['Sauce', 'Faites revenir porc, ail, gingembre et doubanjiang 4 min.', 'Le doubanjiang doit fondre dans l’huile.', [
+        "Hachez finement les 3 gousses d'ail et les 15 g de gingembre.",
+        "Chauffez les 40 ml d'huile à feu moyen dans un wok.",
+        "Ajoutez les 150 g de porc et émiettez-le.",
+        "Quand il perd son rose, ajoutez ail, gingembre et les 30 g de doubanjiang.",
+        "Comptez 4 min au total : l'huile devient rouge et parfumée.",
+      ]],
+      ['Mijoter', "Ajoutez 200 ml d'eau, le soja et le tofu, laissez frémir 5 min. Liez à la fécule.", 'Remuez la poêle plutôt que le tofu.', [
+        "Versez 200 ml d'eau et les 20 ml de soja, puis portez à frémissement.",
+        "Glissez le tofu et laissez 5 min à feu doux, en remuant la poêle.",
+        "Délayez les 10 g de fécule dans un peu d'eau froide.",
+        "Versez en deux fois en poussant doucement avec le dos d'une spatule.",
+        "La sauce nappe et brille.",
+      ]],
+      ['Finir', 'Parsemez de poivre du Sichuan grillé et de cébette, servez avec le riz.', 'Grillez le poivre à sec avant de le moudre.', [
+        "Lancez les 300 g de riz avant le mapo : cuisez 12 min à feu doux, couvert, avec l'eau du paquet.",
+        "Grillez les 4 g de poivre du Sichuan à sec, 1 à 2 min à feu doux, jusqu'à ce qu'il embaume.",
+        "Écrasez-le au mortier.",
+        "Ciselez les 2 cébettes en rondelles de 3 mm.",
+        "Parsemez poivre et cébette et servez avec le riz.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1742,10 +2630,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Sichuan', 'Plus de piment et de poivre du Sichuan.'],
     ],
     steps: [
-      ['Blanchir le bœuf', 'Blanchissez le bœuf 5 min, rincez et réservez.', 'Le blanchiment retire les impuretés.'],
-      ['Bouillon', "Faites revenir oignons, gingembre, ail et doubanjiang, ajoutez bœuf, soja, anis étoilé, sucre et 2 l d'eau. Mijotez 2 h.", 'Le bouillon doit réduire sans être salé.'],
-      ['Nouilles', 'Cuisez les nouilles et le bok choy 3 min.', 'Gardez les nouilles fermes.'],
-      ['Dresser', 'Servez bouillon, nouilles, bœuf, cébette.', 'Ajoutez les nouilles au dernier moment.'],
+      ['Blanchir le bœuf', 'Blanchissez le bœuf 5 min, rincez et réservez.', 'Le blanchiment retire les impuretés.', [
+        "Coupez les 1000 g de jarret en cubes de 4 cm.",
+        "Portez une grande casserole d'eau à ébullition.",
+        "Plongez-y le bœuf et comptez 5 min.",
+        "Égouttez-le et rincez l'écume à l'eau chaude.",
+        "Lavez la casserole, l'évier et vos mains.",
+      ]],
+      ['Bouillon', "Faites revenir oignons, gingembre, ail et doubanjiang, ajoutez bœuf, soja, anis étoilé, sucre et 2 l d'eau. Mijotez 2 h.", 'Le bouillon doit réduire sans être salé.', [
+        "Coupez les 2 oignons en quartiers, tranchez les 30 g de gingembre en lamelles de 3 mm et écrasez les 5 gousses d'ail.",
+        "Faites-les revenir dans un filet d'huile à feu moyen avec les 30 g de doubanjiang jusqu'à ce que le parfum monte.",
+        "Ajoutez le bœuf, les 80 ml de soja, les 3 anis étoilés, les 20 g de sucre et 2 l d'eau.",
+        "Portez à ébullition, écumez, couvrez à demi.",
+        "Mijotez 2 h (120 min) à feu doux : la viande est fondante.",
+      ]],
+      ['Nouilles', 'Cuisez les nouilles et le bok choy 3 min.', 'Gardez les nouilles fermes.', [
+        "Coupez les 300 g de bok choy en deux et rincez-les bien.",
+        "Portez une grande casserole d'eau à ébullition.",
+        "Plongez les 400 g de nouilles et remuez pour les séparer.",
+        "Ajoutez le bok choy et cuisez 3 min.",
+        "Les nouilles sont fermes, le bok choy vert vif ; égouttez.",
+      ]],
+      ['Dresser', 'Servez bouillon, nouilles, bœuf, cébette.', 'Ajoutez les nouilles au dernier moment.', [
+        "Ciselez les 2 cébettes.",
+        "Goûtez le bouillon et ajustez avec un peu d'eau s'il est trop salé.",
+        "Répartissez nouilles et bok choy dans de grands bols chauds.",
+        "Ajoutez la viande et versez le bouillon brûlant à la louche, en le filtrant de l'anis.",
+        "Parsemez de cébette et servez dans la 1 min qui suit.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1788,10 +2700,33 @@ export const RAW_RECIPES_BATCH2 = [
       ['Batangas', 'Porc et vinaigre plus fort.'],
     ],
     steps: [
-      ['Mariner', "Mélangez poulet, soja, ail écrasé, laurier et poivre. Repos 30 min.", 'Le vinaigre s’ajoute après la marinade.'],
-      ['Mijoter', "Ajoutez le vinaigre et 100 ml d'eau, faites frémir 25 min.", 'Ne remuez pas avant que le vinaigre ait bouilli.'],
-      ['Dorer', "Retirez le poulet, faites-le dorer à l'huile 5 min, faites réduire la sauce avec le sucre.", 'La sauce doit devenir sirupeuse.'],
-      ['Servir', 'Servez avec le riz et les pommes de terre cuites.', 'Arrosez de sauce au moment de servir.'],
+      ['Mariner', "Mélangez poulet, soja, ail écrasé, laurier et poivre. Repos 30 min.", 'Le vinaigre s’ajoute après la marinade.', [
+        "Coupez les 1000 g de poulet en morceaux, sur une planche réservée à la viande.",
+        "Écrasez les 8 gousses d'ail avec le plat du couteau.",
+        "Dans une marmite, mélangez le poulet avec les 60 ml de soja, l'ail, les 3 feuilles de laurier et les 5 g de poivre.",
+        "Couvrez et laissez 30 min au réfrigérateur.",
+        "Lavez mains et ustensiles après la volaille crue.",
+      ]],
+      ['Mijoter', "Ajoutez le vinaigre et 100 ml d'eau, faites frémir 25 min.", 'Ne remuez pas avant que le vinaigre ait bouilli.', [
+        "Versez les 100 ml de vinaigre de coco et 100 ml d'eau.",
+        "Portez à frémissement sans remuer.",
+        "Couvrez à demi et laissez frémir 25 min, en retournant les morceaux après la première ébullition.",
+        "Le poulet est cuit quand le jus est clair et le cœur sans rose (74 °C).",
+      ]],
+      ['Dorer', "Retirez le poulet, faites-le dorer à l'huile 5 min, faites réduire la sauce avec le sucre.", 'La sauce doit devenir sirupeuse.', [
+        "Sortez le poulet et épongez-le.",
+        "Chauffez les 30 ml d'huile à feu moyen et dorez-le 5 min en le retournant ; attention aux projections.",
+        "Pendant ce temps, retirez le laurier et ajoutez les 10 g de sucre à la sauce.",
+        "Faites réduire 5 min à feu doux, jusqu'à une texture sirupeuse.",
+        "Remettez le poulet pour l'enrober.",
+      ]],
+      ['Servir', 'Servez avec le riz et les pommes de terre cuites.', 'Arrosez de sauce au moment de servir.', [
+        "Coupez les 300 g de pommes de terre en dés de 3 cm et cuisez-les dans l'eau salée, environ 15 min, jusqu'à tendreté.",
+        "Rincez les 300 g de riz.",
+        "Cuisez-le couvert, 12 min à feu doux, avec l'eau indiquée sur le paquet.",
+        "Répartissez riz, pommes de terre et poulet.",
+        "Arrosez de sauce au moment de servir.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1835,10 +2770,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Malacca', 'Sambal plus sucrée, avec poulet frit.'],
     ],
     steps: [
-      ['Riz coco', 'Cuisez le riz avec le lait de coco, le pandan et 500 ml d’eau.', 'Le riz doit être parfumé et non collant.'],
-      ['Sambal', 'Mixez piment, échalotes, ail et tamarin, faites revenir 8 min.', 'La sambal doit être rouge foncé.'],
-      ['Garnitures', 'Faites griller arachides et anchois 3 min, cuisez les œufs 8 min.', 'Les anchois doivent être croustillants.'],
-      ['Dresser', 'Servez riz, sambal, œuf, arachides, anchois et concombre.', 'Disposez chaque garniture autour du riz.'],
+      ['Riz coco', 'Cuisez le riz avec le lait de coco, le pandan et 500 ml d’eau.', 'Le riz doit être parfumé et non collant.', [
+        "Rincez les 400 g de riz jusqu'à ce que l'eau soit presque claire.",
+        "Nouez la feuille de pandan.",
+        "Mettez riz, 200 ml de lait de coco, pandan, 500 ml d'eau et du sel dans la casserole.",
+        "Portez à frémissement en remuant une fois.",
+        "Couvrez et cuisez 15 min à feu doux sans soulever le couvercle, puis retirez la feuille.",
+      ]],
+      ['Sambal', 'Mixez piment, échalotes, ail et tamarin, faites revenir 8 min.', 'La sambal doit être rouge foncé.', [
+        "Faites tremper les 20 g de tamarin dans un peu d'eau chaude et filtrez le jus.",
+        "Épluchez les 4 échalotes et les 3 gousses d'ail, et équeutez les 3 piments sans toucher vos yeux.",
+        "Mixez-les avec le jus de tamarin jusqu'à une pâte.",
+        "Faites revenir dans un peu d'huile 8 min à feu moyen en remuant.",
+        "La sambal est rouge foncé et l'huile remonte ; salez au goût.",
+      ]],
+      ['Garnitures', 'Faites griller arachides et anchois 3 min, cuisez les œufs 8 min.', 'Les anchois doivent être croustillants.', [
+        "Portez de l'eau à ébullition, ajoutez les 4 œufs à la cuillère et cuisez 8 min.",
+        "Refroidissez-les à l'eau froide et écalez-les.",
+        "Rincez les 50 g d'anchois et séchez-les bien.",
+        "Faites griller les 100 g d'arachides et les anchois 3 min à feu moyen en remuant.",
+        "Les arachides sont dorées et les anchois croustillants.",
+      ]],
+      ['Dresser', 'Servez riz, sambal, œuf, arachides, anchois et concombre.', 'Disposez chaque garniture autour du riz.', [
+        "Coupez le concombre en rondelles de 5 mm.",
+        "Moulez le riz dans un bol et retournez-le au centre de l'assiette.",
+        "Coupez les œufs en deux.",
+        "Disposez sambal, œuf, arachides, anchois et concombre autour du riz.",
+        "Servez dans la 1 min qui suit, sambal à part pour les palais sensibles.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1882,10 +2841,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Rendang ayam', 'Poulet, cuisson plus courte.'],
     ],
     steps: [
-      ['Pâte d’épices', 'Mixez citronnelle, galanga, gingembre, ail, échalotes, piments et curcuma.', 'La pâte doit être fine.'],
-      ['Saisir', 'Faites revenir la pâte 5 min, ajoutez le bœuf et faites dorer 5 min.', 'La pâte doit embaumer.'],
-      ['Mijoter', 'Versez le lait de coco et les feuilles de combava, laissez réduire 2 h 30 à feu doux sans couvrir.', 'Remuez régulièrement pour éviter d’attacher.'],
-      ['Servir', 'Servez avec le riz quand la sauce est presque sèche.', 'La viande doit être foncée et brillante.'],
+      ['Pâte d’épices', 'Mixez citronnelle, galanga, gingembre, ail, échalotes, piments et curcuma.', 'La pâte doit être fine.', [
+        "Retirez les feuilles dures des 2 tiges de citronnelle et émincez le cœur tendre.",
+        "Pelez les 30 g de galanga, les 30 g de gingembre, les 6 gousses d'ail et les 6 échalotes, puis coupez-les en morceaux de 1 cm.",
+        "Équeutez les 6 piments avec des gants.",
+        "Mixez le tout avec les 5 g de curcuma environ 3 min, en raclant les bords.",
+        "La pâte est fine et homogène ; ajoutez un peu de lait de coco si le mixeur bloque.",
+      ]],
+      ['Saisir', 'Faites revenir la pâte 5 min, ajoutez le bœuf et faites dorer 5 min.', 'La pâte doit embaumer.', [
+        "Coupez les 1200 g de bœuf en cubes de 4 cm et épongez-les.",
+        "Chauffez un peu d'huile dans une large cocotte à feu moyen.",
+        "Faites revenir la pâte 5 min en remuant, jusqu'à ce qu'elle embaume et fonce.",
+        "Montez à feu vif et ajoutez le bœuf.",
+        "Dorez 5 min en enrobant chaque cube.",
+      ]],
+      ['Mijoter', 'Versez le lait de coco et les feuilles de combava, laissez réduire 2 h 30 à feu doux sans couvrir.', 'Remuez régulièrement pour éviter d’attacher.', [
+        "Versez les 800 ml de lait de coco et ajoutez les 4 feuilles de combava froissées.",
+        "Portez à frémissement, puis baissez à feu doux.",
+        "Laissez 2 h 30 (150 min) sans couvrir, en remuant toutes les 15 min.",
+        "Sur la fin, remuez presque sans arrêt car la sauce attache.",
+        "Elle est prête quand l'huile se sépare et que la sauce devient brune et épaisse.",
+      ]],
+      ['Servir', 'Servez avec le riz quand la sauce est presque sèche.', 'La viande doit être foncée et brillante.', [
+        "Rincez les 400 g de riz.",
+        "Cuisez-le couvert, 12 min à feu doux, avec l'eau indiquée sur le paquet.",
+        "Retirez les feuilles de combava du rendang et salez au goût.",
+        "La viande est foncée, brillante et la sauce presque sèche.",
+        "Servez avec le riz aéré à la fourchette.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1929,10 +2912,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Hainan', 'Plus de gingembre et une sauce plus relevée.'],
     ],
     steps: [
-      ['Pocher le poulet', "Plongez le poulet dans l'eau frémissante avec gingembre et cébette 40 min.", 'Le poulet doit être juste cuit.'],
-      ['Riz', 'Faites revenir ail et gingembre, ajoutez le riz et le bouillon de poulet, cuisez 15 min.', 'Le riz doit absorber tout le bouillon.'],
-      ['Sauce', 'Mixez gingembre, ail, huile de sésame, soja et citron vert.', 'La sauce doit être fraîche et parfumée.'],
-      ['Dresser', 'Servez poulet tranché, riz, sauce et concombre.', 'Refroidissez le poulet dans l’eau glacée avant de le trancher.'],
+      ['Pocher le poulet', "Plongez le poulet dans l'eau frémissante avec gingembre et cébette 40 min.", 'Le poulet doit être juste cuit.', [
+        "Retirez les abats du poulet de 1400 g, sans le rincer sous le robinet (l'eau projette les bactéries).",
+        "Tranchez une partie des 60 g de gingembre et coupez les 3 cébettes en deux.",
+        "Portez une grande marmite d'eau salée à frémissement avec gingembre et cébette.",
+        "Plongez le poulet entièrement, poitrine vers le bas, et laissez frémir 40 min à feu doux.",
+        "Vérifiez la cuisse : 74 °C et jus clair ; sinon prolongez. Gardez le bouillon.",
+      ]],
+      ['Riz', 'Faites revenir ail et gingembre, ajoutez le riz et le bouillon de poulet, cuisez 15 min.', 'Le riz doit absorber tout le bouillon.', [
+        "Rincez les 400 g de riz et égouttez-le.",
+        "Hachez une partie de l'ail et du gingembre et faites-les revenir dans un peu d'huile, 1 à 2 min à feu moyen.",
+        "Ajoutez le riz et remuez pour l'enrober.",
+        "Versez le bouillon du poulet à la hauteur indiquée sur le paquet.",
+        "Couvrez et cuisez 15 min à feu doux, jusqu'à absorption.",
+      ]],
+      ['Sauce', 'Mixez gingembre, ail, huile de sésame, soja et citron vert.', 'La sauce doit être fraîche et parfumée.', [
+        "Pelez le reste du gingembre et de l'ail.",
+        "Pressez les 2 citrons verts et équeutez les 2 piments.",
+        "Mixez gingembre, ail, piments au goût, les 20 ml d'huile de sésame, les 40 ml de soja et le jus, environ 2 min.",
+        "Goûtez et ajustez avec un peu de bouillon.",
+        "Versez dans des coupelles.",
+      ]],
+      ['Dresser', 'Servez poulet tranché, riz, sauce et concombre.', 'Refroidissez le poulet dans l’eau glacée avant de le trancher.', [
+        "Sortez le poulet cuit et plongez-le quelques minutes dans de l'eau glacée, puis égouttez.",
+        "Coupez le concombre en rondelles de 5 mm et ciselez les 20 g de coriandre.",
+        "Découpez le poulet en tranches de 1 cm sur une planche propre, différente de celle du cru.",
+        "Répartissez riz, poulet et concombre.",
+        "Parsemez de coriandre et servez dans la 1 min qui suit, avec la sauce.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -1977,10 +2984,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Delta', 'Plus de poisson et un bouillon plus clair.'],
     ],
     steps: [
-      ['Bouillon', "Faites revenir citronnelle, gingembre, ail et oignons 5 min, ajoutez curcuma et 1,5 l d'eau.", 'Écrasez la citronnelle pour libérer ses arômes.'],
-      ['Poisson', "Ajoutez le poisson et laissez frémir 15 min, retirez les arêtes et émiettez.", 'Filtrez le bouillon si nécessaire.'],
-      ['Épaissir', 'Délayez la farine de riz, versez dans la soupe et cuisez 5 min.', 'La soupe doit napper la cuillère.'],
-      ['Servir', 'Servez sur les nouilles avec œuf, coriandre et citron vert.', 'Ajoutez la sauce de poisson à table.'],
+      ['Bouillon', "Faites revenir citronnelle, gingembre, ail et oignons 5 min, ajoutez curcuma et 1,5 l d'eau.", 'Écrasez la citronnelle pour libérer ses arômes.', [
+        "Écrasez les 2 tiges de citronnelle avec le plat du couteau, puis émincez le cœur tendre.",
+        "Hachez les 30 g de gingembre, les 4 gousses d'ail et les 2 oignons en dés de 5 mm.",
+        "Faites revenir le tout à feu moyen dans un filet d'huile, 5 min en remuant.",
+        "Ajoutez les 5 g de curcuma et remuez 30 secondes.",
+        "Versez 1,5 l d'eau et portez à ébullition.",
+      ]],
+      ['Poisson', "Ajoutez le poisson et laissez frémir 15 min, retirez les arêtes et émiettez.", 'Filtrez le bouillon si nécessaire.', [
+        "Videz et rincez les 500 g de poisson (ou utilisez des filets).",
+        "Glissez-le dans le bouillon et laissez frémir 15 min.",
+        "La chair est opaque et se détache à la fourchette.",
+        "Sortez-le, retirez peau et toutes les arêtes, puis émiettez-le.",
+        "Filtrez le bouillon et remettez la chair dedans.",
+      ]],
+      ['Épaissir', 'Délayez la farine de riz, versez dans la soupe et cuisez 5 min.', 'La soupe doit napper la cuillère.', [
+        "Délayez les 40 g de farine de riz dans un bol avec de l'eau froide, sans grumeaux.",
+        "Versez en filet dans la soupe frémissante en fouettant.",
+        "Ajoutez les 30 ml de sauce de poisson ou gardez-en une partie pour la table.",
+        "Laissez 5 min à feu doux en remuant.",
+        "La soupe nappe légèrement la cuillère.",
+      ]],
+      ['Servir', 'Servez sur les nouilles avec œuf, coriandre et citron vert.', 'Ajoutez la sauce de poisson à table.', [
+        "Faites durcir les 2 œufs 9 à 10 min, refroidissez-les et coupez-les en quartiers.",
+        "Cuisez les 400 g de nouilles 4 min à l'eau bouillante, puis égouttez.",
+        "Ciselez les 20 g de coriandre et coupez les 2 citrons verts en quartiers.",
+        "Mettez les nouilles dans des bols et versez la soupe brûlante.",
+        "Ajoutez œuf, coriandre et citron vert.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2023,10 +3054,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Siem Reap', 'Poulet à la place du poisson.'],
     ],
     steps: [
-      ['Pâte', 'Mélangez la pâte de kroeung avec le lait de coco, les œufs, le sucre et la sauce de poisson.', 'Fouettez jusqu’à obtenir un appareil lisse.'],
-      ['Poisson', 'Ajoutez le poisson en cubes et mélangez délicatement.', 'Ne cassez pas les cubes.'],
-      ['Cuire', 'Répartissez dans des feuilles de bananier et cuisez 20 min à la vapeur.', 'Les feuilles doivent être bien refermées.'],
-      ['Servir', 'Servez avec le riz et un trait de citron vert.', 'Ajoutez un peu de piment pour les amateurs.'],
+      ['Pâte', 'Mélangez la pâte de kroeung avec le lait de coco, les œufs, le sucre et la sauce de poisson.', 'Fouettez jusqu’à obtenir un appareil lisse.', [
+        "Versez les 60 g de pâte de kroeung dans un saladier.",
+        "Délayez-la peu à peu avec les 400 ml de lait de coco.",
+        "Ajoutez les 2 œufs, les 20 g de sucre de palme râpé et les 20 ml de sauce de poisson.",
+        "Fouettez environ 3 min.",
+        "L'appareil est lisse, sans grumeaux de sucre.",
+      ]],
+      ['Poisson', 'Ajoutez le poisson en cubes et mélangez délicatement.', 'Ne cassez pas les cubes.', [
+        "Retirez les arêtes des 600 g de poisson blanc avec une pince.",
+        "Coupez-le en cubes de 3 cm.",
+        "Glissez-les dans l'appareil.",
+        "Mélangez 3 min à la spatule, de bas en haut, sans casser les cubes.",
+        "Lavez planche, couteau et mains après le poisson cru.",
+      ]],
+      ['Cuire', 'Répartissez dans des feuilles de bananier et cuisez 20 min à la vapeur.', 'Les feuilles doivent être bien refermées.', [
+        "Passez les 4 feuilles de bananier quelques secondes au-dessus d'une flamme ou dans l'eau chaude pour les assouplir.",
+        "Façonnez des coupelles et fixez les coins avec des piques en bois.",
+        "Remplissez aux trois quarts.",
+        "Posez-les dans le panier vapeur, eau frémissante en dessous.",
+        "Cuisez 20 min à couvert : l'appareil est pris et le poisson opaque.",
+      ]],
+      ['Servir', 'Servez avec le riz et un trait de citron vert.', 'Ajoutez un peu de piment pour les amateurs.', [
+        "Rincez les 300 g de riz et cuisez-le couvert, 12 min à feu doux, avec l'eau du paquet.",
+        "Épépinez le piment et taillez-le en fines lanières.",
+        "Coupez le citron vert en quartiers.",
+        "Sortez les coupelles avec précaution, la vapeur brûle.",
+        "Servez avec le riz, le citron et le piment.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2069,10 +3124,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Tibet', 'Bœuf et bouillon clair.'],
     ],
     steps: [
-      ['Pâte', "Mélangez farine et 200 ml d'eau, pétrissez 5 min et laissez reposer 20 min.", 'La pâte doit être lisse et souple.'],
-      ['Farce', 'Mélangez poulet, oignons, ail, gingembre, coriandre et cumin.', 'Hachez finement les aromates.'],
-      ['Façonner', 'Étalez fin, découpez des disques, garnissez et plissez.', 'Ne surchargez pas la farce.'],
-      ['Cuire', 'Cuisez à la vapeur 12 min et servez avec la sauce tomate piment.', 'Huilez la marguerite du panier vapeur.'],
+      ['Pâte', "Mélangez farine et 200 ml d'eau, pétrissez 5 min et laissez reposer 20 min.", 'La pâte doit être lisse et souple.', [
+        "Mettez les 400 g de farine et une pincée de sel dans un saladier.",
+        "Versez 200 ml d'eau peu à peu en mélangeant.",
+        "Pétrissez 5 min, jusqu'à une pâte lisse et élastique.",
+        "Couvrez d'un linge humide.",
+        "Laissez reposer 20 min.",
+      ]],
+      ['Farce', 'Mélangez poulet, oignons, ail, gingembre, coriandre et cumin.', 'Hachez finement les aromates.', [
+        "Hachez très finement les 2 oignons, les 3 gousses d'ail, les 20 g de gingembre et les 20 g de coriandre.",
+        "Mettez les 400 g de poulet haché dans un saladier.",
+        "Ajoutez les aromates, les 4 g de cumin, du sel et un peu d'huile de sésame.",
+        "Mélangez à la main 5 min.",
+        "Gardez au frais et lavez-vous les mains.",
+      ]],
+      ['Façonner', 'Étalez fin, découpez des disques, garnissez et plissez.', 'Ne surchargez pas la farce.', [
+        "Divisez la pâte en boules d'environ 15 g.",
+        "Étalez chacune en disque de 8 cm, bords plus fins que le centre.",
+        "Posez une petite cuillère de farce au milieu.",
+        "Plissez les bords en rassemblant vers le haut et pincez pour fermer.",
+        "Couvrez les momos terminés ; comptez environ 20 min.",
+      ]],
+      ['Cuire', 'Cuisez à la vapeur 12 min et servez avec la sauce tomate piment.', 'Huilez la marguerite du panier vapeur.', [
+        "Coupez les 400 g de tomates en dés et les 2 piments, puis cuisez-les 8 min à feu doux.",
+        "Mixez avec le reste d'huile de sésame et salez.",
+        "Huilez le panier vapeur et posez les momos sans qu'ils se touchent.",
+        "Cuisez 12 min à couvert, sur eau bouillante.",
+        "La pâte devient translucide et le poulet est cuit à cœur, sans rose.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2118,10 +3197,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Lucknow', 'Poulet et safran, cuisson plus douce.'],
     ],
     steps: [
-      ['Mariner', 'Mélangez agneau, yaourt, ail, gingembre, épices et la moitié des herbes. Repos 1 h.', 'Le yaourt attendrit la viande.'],
-      ['Riz', 'Faites tremper le riz 30 min, puis cuisez-le 5 min dans l’eau bouillante salée avec la cardamome et les clous de girofle.', 'Le riz doit être à moitié cuit.'],
-      ['Cuire la viande', 'Faites dorer les oignons au ghee, ajoutez la viande marinée et 200 ml d’eau, mijotez 30 min.', 'Gardez les oignons frits pour le dressage.'],
-      ['Dum', 'Alternez riz et viande, ajoutez safran, herbes et ghee. Couvrez et cuisez 20 min à feu très doux.', 'Scellez le couvercle avec de la pâte si possible.'],
+      ['Mariner', 'Mélangez agneau, yaourt, ail, gingembre, épices et la moitié des herbes. Repos 1 h.', 'Le yaourt attendrit la viande.', [
+        "Coupez les 1000 g d'agneau en cubes de 4 cm.",
+        "Hachez les 6 gousses d'ail et les 30 g de gingembre en pâte, et ciselez les 30 g de menthe et les 30 g de coriandre.",
+        "Mélangez la viande avec les 300 g de yaourt, l'ail, le gingembre et la cannelle, avec une partie de la cardamome et du girofle.",
+        "Ajoutez la moitié des herbes et du sel.",
+        "Couvrez et laissez 1 h (60 min) au réfrigérateur.",
+      ]],
+      ['Riz', 'Faites tremper le riz 30 min, puis cuisez-le 5 min dans l’eau bouillante salée avec la cardamome et les clous de girofle.', 'Le riz doit être à moitié cuit.', [
+        "Rincez les 500 g de riz, puis faites-le tremper 30 min dans l'eau froide.",
+        "Faites infuser les 0,5 g de safran dans 2 cuillères d'eau chaude.",
+        "Portez une grande casserole d'eau salée à ébullition avec le reste de cardamome et de girofle.",
+        "Versez le riz égoutté et cuisez 5 min.",
+        "Égouttez : le grain est encore ferme au centre.",
+      ]],
+      ['Cuire la viande', 'Faites dorer les oignons au ghee, ajoutez la viande marinée et 200 ml d’eau, mijotez 30 min.', 'Gardez les oignons frits pour le dressage.', [
+        "Émincez les 3 oignons en lamelles de 2 mm.",
+        "Dorez-les dans une partie des 80 g de ghee à feu moyen jusqu'à un brun doré, puis réservez-en pour le dressage.",
+        "Ajoutez la viande marinée dans la cocotte et 200 ml d'eau.",
+        "Portez à frémissement et couvrez.",
+        "Mijotez 30 min à feu doux en remuant de temps en temps.",
+      ]],
+      ['Dum', 'Alternez riz et viande, ajoutez safran, herbes et ghee. Couvrez et cuisez 20 min à feu très doux.', 'Scellez le couvercle avec de la pâte si possible.', [
+        "Gardez la viande et sa sauce au fond d'une cocotte à fond épais.",
+        "Couvrez d'une couche de riz, puis des oignons et des herbes, et terminez par le riz.",
+        "Arrosez de safran et du reste de ghee.",
+        "Fermez hermétiquement (cordon de pâte ou feuille d'aluminium sous le couvercle).",
+        "Cuisez 20 min à feu très doux ; ouvrez loin de vous et servez en remontant le fond.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2165,10 +3268,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Hérat', 'Poulet et plus de raisins secs.'],
     ],
     steps: [
-      ["Cuire l'agneau", "Faites dorer l'agneau avec l'oignon, couvrez d'eau et mijotez 1 h.", 'Gardez le bouillon pour cuire le riz.'],
-      ['Carottes', 'Faites revenir les carottes en julienne avec le sucre et les raisins 5 min.', 'Les carottes doivent rester croquantes.'],
-      ['Riz', 'Cuisez le riz 5 min dans l’eau salée, égouttez.', 'Le riz doit être à moitié cuit.'],
-      ['Dressage', 'Alternez riz, agneau, carottes et amandes. Couvrez et cuisez 20 min à feu doux.', 'Ajoutez les amandes grillées au dernier moment.'],
+      ["Cuire l'agneau", "Faites dorer l'agneau avec l'oignon, couvrez d'eau et mijotez 1 h.", 'Gardez le bouillon pour cuire le riz.', [
+        "Coupez les 1000 g d'agneau en gros morceaux et émincez les 2 oignons.",
+        "Chauffez une partie des 80 ml d'huile à feu moyen-vif et dorez l'agneau avec les oignons.",
+        "Ajoutez les 5 g de cumin, les 4 g de cardamome et du sel.",
+        "Couvrez d'eau et portez à frémissement.",
+        "Mijotez 1 h (60 min) à feu doux, jusqu'à tendreté, et gardez le bouillon.",
+      ]],
+      ['Carottes', 'Faites revenir les carottes en julienne avec le sucre et les raisins 5 min.', 'Les carottes doivent rester croquantes.', [
+        "Taillez les 400 g de carottes en bâtonnets fins de 3 mm sur 4 cm.",
+        "Chauffez un peu d'huile à feu moyen.",
+        "Ajoutez les carottes et les 20 g de sucre.",
+        "Ajoutez les 100 g de raisins secs.",
+        "Faites revenir 5 min : les carottes brillent et restent croquantes, les raisins gonflent.",
+      ]],
+      ['Riz', 'Cuisez le riz 5 min dans l’eau salée, égouttez.', 'Le riz doit être à moitié cuit.', [
+        "Rincez les 500 g de riz jusqu'à ce que l'eau soit claire.",
+        "Portez une grande casserole d'eau salée à ébullition.",
+        "Versez le riz et cuisez 5 min.",
+        "Égouttez : le grain est encore ferme au centre.",
+        "Arrosez-le de quelques louches de bouillon d'agneau.",
+      ]],
+      ['Dressage', 'Alternez riz, agneau, carottes et amandes. Couvrez et cuisez 20 min à feu doux.', 'Ajoutez les amandes grillées au dernier moment.', [
+        "Faites griller les 80 g d'amandes à sec, 2 à 3 min à feu moyen, puis réservez.",
+        "Placez l'agneau au fond d'une cocotte, couvrez de riz, puis de carottes et raisins.",
+        "Arrosez du reste d'huile et d'un peu de bouillon.",
+        "Couvrez avec un linge sous le couvercle, bords rabattus loin de la flamme.",
+        "Cuisez 20 min à feu doux, parsemez d'amandes et servez avec les 200 g de yaourt.",
+      ]],
     ],
     cuisson: {
       etapes: [
@@ -2211,10 +3338,34 @@ export const RAW_RECIPES_BATCH2 = [
       ['Iméréthie', 'Disque plat, fromage uniquement.'],
     ],
     steps: [
-      ['Pâte', 'Délayez la levure dans le lait tiède avec le sucre, ajoutez farine, sel et huile. Pétrissez 8 min et laissez lever 1 h.', 'Le lait ne doit pas dépasser 35 °C.'],
-      ['Farce', 'Mélangez les fromages râpés.', 'Ajoutez un peu de fromage frais pour la texture.'],
-      ['Façonner', 'Étalez la pâte en ovale, garnissez de fromage et roulez les bords en bateau.', 'Pincez les extrémités en pointe.'],
-      ['Cuire', 'Cuisez 15 min à 240 °C, cassez un œuf au centre et remettez 3 min. Ajoutez le beurre.', 'Le jaune doit rester coulant.'],
+      ['Pâte', 'Délayez la levure dans le lait tiède avec le sucre, ajoutez farine, sel et huile. Pétrissez 8 min et laissez lever 1 h.', 'Le lait ne doit pas dépasser 35 °C.', [
+        "Tiédissez les 250 ml de lait sans dépasser 35 °C, puis délayez les 10 g de levure avec les 10 g de sucre.",
+        "Mettez les 500 g de farine et les 8 g de sel dans un saladier, sel éloigné de la levure.",
+        "Versez le lait et les 20 ml d'huile, et mélangez.",
+        "Pétrissez 8 min jusqu'à une pâte souple et élastique, en ajoutant un peu d'eau tiède si elle est sèche.",
+        "Couvrez et laissez lever 1 h (60 min) au tiède : elle double de volume.",
+      ]],
+      ['Farce', 'Mélangez les fromages râpés.', 'Ajoutez un peu de fromage frais pour la texture.', [
+        "Râpez les 400 g d'imeruli à la grosse grille.",
+        "Émiettez les 150 g de feta.",
+        "Mélangez-les à la main 3 min.",
+        "Ajoutez un peu d'eau ou de fromage frais si le mélange est sec.",
+        "Ne salez pas.",
+      ]],
+      ['Façonner', 'Étalez la pâte en ovale, garnissez de fromage et roulez les bords en bateau.', 'Pincez les extrémités en pointe.', [
+        "Préchauffez le four à 240 °C avec la plaque dedans.",
+        "Divisez la pâte en 4 et étalez chaque part en ovale sur du papier cuisson.",
+        "Répartissez le fromage en laissant 2 cm de bord.",
+        "Roulez les longs côtés vers le centre.",
+        "Pincez et tordez les deux pointes pour former un bateau ; comptez 10 min.",
+      ]],
+      ['Cuire', 'Cuisez 15 min à 240 °C, cassez un œuf au centre et remettez 3 min. Ajoutez le beurre.', 'Le jaune doit rester coulant.', [
+        "Glissez les bateaux sur la plaque chaude avec des gants.",
+        "Cuisez 15 min à 240 °C, jusqu'à une croûte dorée et un fromage bouillonnant.",
+        "Sortez, creusez un puits et cassez un œuf au centre de chacun.",
+        "Remettez 3 min : blanc pris, jaune coulant (cuisez plus longtemps pour des personnes fragiles).",
+        "Ajoutez une noix des 50 g de beurre et servez aussitôt.",
+      ]],
     ],
     cuisson: {
       etapes: [
