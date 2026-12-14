@@ -4,7 +4,7 @@ import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { RECIPES, COUNTRIES, DIETS } from '../src/data/recipes.js';
 import { bestBasket, storeRanking } from '../src/data/stores.js';
-import { ingredientCooking } from '../src/js/cuisson-ingredients.js';
+import { stepCooking } from '../src/js/cuisson-ingredients.js';
 import credits from '../src/data/image-credits.json' with { type: 'json' };
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -56,9 +56,9 @@ for (const recipe of RECIPES) {
   }
 
   try {
-    for (const { phases } of ingredientCooking(recipe)) {
-      for (const phase of phases) {
-        if (!phase.label || !phase.heat || !phase.text || !Number.isFinite(phase.minutes)) errors.push(`${label} : cuisson d'ingrédient invalide`);
+    for (const cooking of stepCooking(recipe).flat()) {
+      if (!cooking.label || !cooking.heat || !Number.isFinite(cooking.seconds) || cooking.ingredients.includes(undefined)) {
+        errors.push(`${label} : cuisson invalide (${cooking.label})`);
       }
     }
   } catch (error) {

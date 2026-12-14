@@ -1,9 +1,10 @@
 // Cuisson de chaque ingrédient, dans l'ordre. Format : « ingrédient:phase,phase; … ».
 // ingrédient = son rang dans la recette (à partir de 0).
 // phase « 2.1 » = minuteur n° 1 (à partir de 0) de l'étape 2, dans cuisson.etapes.
+// phase « -3.0 » = ce minuteur général est remplacé par des phases plus précises.
 // phase « +3.4@10@feu@nom » = geste 4 de l'étape 3, 10 minutes ; 0 minute = cuisson à l'œil, sans minuteur.
 export const INGREDIENT_COOKING = {
-  'boeuf-bourguignon': '0:1.0,2.1,3.1;2:1.1,2.1,3.1;3:1.1,2.1,3.1;4:1.1,2.1,3.1;5:3.0,3.1;1:2.1,4.0',
+  'boeuf-bourguignon': '0:1.0,2.1,3.1;2:1.1,2.1,3.1;3:1.1,2.1,3.1;4:1.1,2.1,3.1;5:3.0,3.1;1:2.1,4.0;6:2.0',
   'ramen-miso-oeuf-mollet': '2:1.0;0:2.0;3:3.0,3.1,3.2;6:4.0',
   'pates-pesto-pignons': '2:1.0;0:3.0',
   'curry-vert-thai-poulet': '2:1.0;0:2.0,3.0;3:3.0;4:4.0',
@@ -62,7 +63,7 @@ export const INGREDIENT_COOKING = {
   empanadas: '0:1.0,4.0;2:2.0,4.0;3:2.0,4.0',
   'pastel-de-choclo': "1:1.0,4.0;2:1.0,4.0;8:+2.3@1@sur le feu@Roux;0:2.0,4.0;4:+3.2@10@eau bouillante@Œufs durs;3:+1.2@0@feu moyen@Oignons revenus,1.0,4.0",
   'bandeja-paisa': "0:+1.2@10@gros bouillons@Ébullition,1.0;2:2.0;4:3.0;5:3.0;6:3.1;3:4.0;1:+2.1@0@feu doux@Cuisson du riz;8:1.0,+3.1@0@avec le bœuf@Oignon fondu;9:1.0,+3.1@0@avec le bœuf@Tomates fondues",
-  arepas: '0:1.0,+3.3@5@plancha moyenne@1re face,+3.4@5@plancha moyenne@2e face;2:4.0',
+  arepas: '0:1.0,-3.0,+3.3@5@plancha moyenne@1re face,+3.4@5@plancha moyenne@2e face;2:4.0',
   'ropa-vieja': '0:1.0,3.0;1:1.0,3.0;2:1.0,3.0;3:1.0,3.0;10:4.0',
   'jerk-chicken': '0:1.0,2.0,3.0;10:4.0',
   griot: '0:1.0,2.0,3.0',

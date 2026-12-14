@@ -2,8 +2,8 @@
 // Les données et les prix estimés viennent de l'API MealCost (/api/catalogue).
 import credits from '../data/image-credits.json';
 import { DIETS, formatEuro, formatNumber, formatTime } from './format.js';
-import { cookingSteps, formatDuration } from './minuteurs.js';
-import { ingredientCooking } from './cuisson-ingredients.js';
+import { formatDuration } from './minuteurs.js';
+import { stepCooking } from './cuisson-ingredients.js';
 
 const params = new URLSearchParams(window.location.search);
 const slug = params.get('recette') || '';
@@ -75,56 +75,33 @@ const beep = () => {
   });
 };
 
-const stepTimer = ({ label, heat, seconds }) => `
-  <div data-timer data-seconds="${seconds}" data-label="${escapeHtml(label)}" class="mt-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-sm">
-    <div class="min-w-0">
-      <p class="font-title text-title-sm text-light-on-surface">${escapeHtml(label)}</p>
-      <p class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml(heat)}</p>
-    </div>
-    <div class="flex flex-wrap items-center gap-gutter-xs">
-      <span data-time role="timer" class="font-mono text-mono-md tabular-nums text-light-on-surface">${formatCountdown(seconds)}</span>
-      <button type="button" data-toggle class="rounded bg-light-primary-container px-gutter-sm py-gutter-xs font-label text-label-sm text-white hover:bg-light-primary transition-colors"><span data-action>Démarrer</span><span class="sr-only"> : ${escapeHtml(label)}</span></button>
-      <button type="button" data-reset class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface hover:bg-mint-soft transition-colors">Réinitialiser<span class="sr-only"> : ${escapeHtml(label)}</span></button>
-    </div>
-  </div>`;
-
-const phaseHtml = (ingredient, phase, index) => `
-  <li class="border-t border-light-outline-variant pt-gutter-sm">
-    <p class="font-title text-title-sm text-light-on-surface">${index + 1}. ${escapeHtml(phase.label)}</p>
-    <p class="font-label text-label-sm text-savings-green">Cuisson : ${escapeHtml(phase.heat)} · ${phase.seconds ? formatDuration(phase.seconds) : "à l'œil"}</p>
-    <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant">${escapeHtml(phase.text)}</p>
-    ${phase.cue ? `<p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant"><span class="font-title text-title-sm text-light-on-surface">Contrôle :</span> ${escapeHtml(phase.cue)}</p>` : ''}
-    <p class="mt-gutter-xs font-body text-body-sm text-light-on-surface-variant">Étape ${phase.step} de la recette : ${escapeHtml(phase.stepTitle)}</p>
-    ${phase.seconds ? stepTimer({ label: `${ingredient.name} : ${phase.label}`, heat: phase.heat, seconds: phase.seconds }) : ''}
-  </li>`;
-
-// Un volet par ingrédient à cuire : préparation, puis chaque cuisson avec son minuteur.
-const ingredientCookingHtml = (recipe) => {
-  const items = ingredientCooking(recipe);
-  if (!items.length) return '';
+// Une cuisson sous son geste : ingrédients et quantités, feu, durée et minuteur.
+const cookingCard = ({ label, heat, seconds, ingredients }) => {
+  const title = `${label}${ingredients.length ? ` : ${ingredients.map(({ name }) => name).join(', ')}` : ''}`;
   return `
-    <section aria-labelledby="ingredient-cooking-title" class="flex flex-col gap-gutter-sm">
-      <h2 id="ingredient-cooking-title" class="font-headline text-headline-md text-light-on-surface">Cuisson ingrédient par ingrédient</h2>
-      <p class="font-body text-body-sm text-light-on-surface-variant">Ouvrez un ingrédient pour voir sa préparation, son feu et ses minuteurs. Les ingrédients cuits ensemble partagent la même durée : un seul minuteur suffit.</p>
-      ${items
-        .map(({ index, preparation, phases }, position) => {
-          const ingredient = recipe.ingredients[index];
-          const timers = phases.filter((phase) => phase.seconds).length;
-          return `
-      <details data-ingredient="${index}" ${position === 0 ? 'open' : ''} class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest">
-        <summary class="cursor-pointer p-gutter-md font-title text-title-lg text-light-on-surface">
-          ${escapeHtml(ingredient.name)}
-          <span class="font-mono text-mono-sm tabular-nums text-light-on-surface-variant">· ${formatNumber(ingredient.qty)} ${escapeHtml(ingredient.unit)} · ${timers ? `${timers} minuteur${timers > 1 ? 's' : ''}` : "à l'œil"}</span>
-          <span data-live class="font-mono text-mono-sm tabular-nums text-savings-green"></span>
-        </summary>
-        <div class="px-gutter-md pb-gutter-md">
-          ${preparation ? `<p class="mb-gutter-sm font-body text-body-md text-light-on-surface-variant"><span class="font-title text-title-sm text-light-on-surface">Préparation :</span> ${escapeHtml(preparation)}</p>` : ''}
-          <ol class="flex flex-col gap-gutter-sm">${phases.map((phase, i) => phaseHtml(ingredient, phase, i)).join('')}</ol>
-        </div>
-      </details>`;
-        })
-        .join('')}
-    </section>`;
+  <div ${seconds ? `data-timer data-seconds="${seconds}" data-label="${escapeHtml(title)}"` : 'data-no-timer'} class="mt-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-sm">
+    <div class="min-w-0 flex-1 basis-56">
+      <p class="font-title text-title-sm text-light-on-surface">${escapeHtml(label)}</p>
+      <p class="font-label text-label-sm text-savings-green">${escapeHtml(heat)} · ${seconds ? formatDuration(seconds) : "à l'œil"}</p>
+      ${ingredients.length ? `<ul class="mt-gutter-xs font-body text-body-sm text-light-on-surface-variant">${ingredients.map(({ name, qty, unit }) => `<li>${escapeHtml(name)} · <span class="font-mono text-mono-sm tabular-nums">${formatNumber(qty)} ${escapeHtml(unit)}</span></li>`).join('')}</ul>` : ''}
+    </div>
+    ${
+      seconds
+        ? `<div class="flex flex-wrap items-center gap-gutter-xs">
+      <span data-time role="timer" class="font-mono text-mono-md tabular-nums text-light-on-surface">${formatCountdown(seconds)}</span>
+      <button type="button" data-toggle class="rounded bg-light-primary-container px-gutter-sm py-gutter-xs font-label text-label-sm text-white hover:bg-light-primary transition-colors"><span data-action>Démarrer</span><span class="sr-only"> : ${escapeHtml(title)}</span></button>
+      <button type="button" data-reset class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface hover:bg-mint-soft transition-colors">Réinitialiser<span class="sr-only"> : ${escapeHtml(title)}</span></button>
+    </div>`
+        : ''
+    }
+  </div>`;
+};
+
+const gesturesHtml = (gestures, cookings) => {
+  const cards = (index) => cookings.filter(({ gesture }) => gesture === index).map(cookingCard).join('');
+  return `
+    <ol class="mt-gutter-sm list-decimal pl-5 space-y-2 font-body text-body-md text-light-on-surface-variant">${gestures.map((text, index) => `<li>${escapeHtml(text)}${cards(index)}</li>`).join('')}</ol>
+    ${cards(-1)}`;
 };
 
 // Le temps restant vient de l'heure réelle : il reste juste même si l'onglet est en veille.
@@ -134,11 +111,6 @@ const setupTimers = (announce) => {
     const { label } = timer.dataset;
     const time = timer.querySelector('[data-time]');
     const action = timer.querySelector('[data-action]');
-    // Rappel dans le titre du volet, visible même quand il est fermé.
-    const live = timer.closest('details')?.querySelector('[data-live]');
-    const remind = (text) => {
-      if (live) live.textContent = text;
-    };
     let remainingMs = duration * 1000;
     let endsAt = 0;
     let interval = null;
@@ -154,10 +126,8 @@ const setupTimers = (announce) => {
     const tick = () => {
       remainingMs = Math.max(0, endsAt - Date.now());
       show();
-      remind(`· En cours ${time.textContent}`);
       if (remainingMs > 0) return false;
       stop();
-      remind('· Terminé');
       beep();
       announce(`Minuteur terminé : ${label}.`);
       return true;
@@ -167,7 +137,6 @@ const setupTimers = (announce) => {
       if (interval) {
         if (tick()) return;
         stop();
-        remind(`· En pause ${time.textContent}`);
         announce(`Minuteur en pause : ${label}, ${time.textContent} restantes.`);
         return;
       }
@@ -183,7 +152,6 @@ const setupTimers = (announce) => {
       stop();
       remainingMs = duration * 1000;
       show();
-      remind('');
       announce(`Minuteur réinitialisé : ${label}.`);
     });
   });
@@ -311,7 +279,7 @@ const init = async () => {
       </p>`
     : '';
 
-  const timedSteps = cookingSteps(recipe);
+  const cookings = stepCooking(recipe);
 
   root.innerHTML = `
     <div class="max-w-7xl w-full mx-auto px-gutter-lg lg:px-page-margin py-gutter-lg lg:py-gutter-xl flex flex-col gap-gutter-lg lg:gap-gutter-xl">
@@ -384,8 +352,6 @@ const init = async () => {
             <p class="mt-gutter-sm font-body text-body-md text-light-on-surface-variant text-pretty">${escapeHtml(recipe.history)}</p>
           </section>
 
-          ${ingredientCookingHtml(recipe)}
-
           <section aria-labelledby="steps-title" class="flex flex-col gap-gutter-sm">
             <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
               <h2 id="steps-title" class="font-headline text-headline-md text-light-on-surface">Étapes de préparation</h2>
@@ -399,16 +365,11 @@ const init = async () => {
                 <span class="absolute left-4 top-4 inline-flex h-7 w-7 items-center justify-center rounded-full bg-light-primary-container font-mono text-mono-sm text-white">${stepIndex + 1}</span>
                 <h3 class="font-title text-title-lg text-light-on-surface">${escapeHtml(stepTitle)}</h3>
                 <p class="mt-1 font-body text-body-md text-light-on-surface-variant">${escapeHtml(text)}</p>
-                ${
-                  Array.isArray(substeps) && substeps.length
-                    ? `<ol class="mt-gutter-sm list-decimal pl-5 space-y-2 font-body text-body-md text-light-on-surface-variant">${substeps.map((substep) => `<li>${escapeHtml(substep)}</li>`).join('')}</ol>`
-                    : ''
-                }
-                ${timedSteps[stepIndex].elements.map(stepTimer).join('')}
+                ${gesturesHtml(substeps ?? [], cookings[stepIndex])}
                 ${
                   tip
                     ? `<div class="mt-gutter-sm flex items-start gap-2 rounded bg-mint-soft px-gutter-sm py-gutter-xs">
-                        <span class="material-symbols-outlined text-title-sm text-light-primary" aria-hidden="true">lightbulb</span>
+                        <span class="shrink-0 material-symbols-outlined text-title-sm text-light-primary" aria-hidden="true">lightbulb</span>
                         <p class="font-body text-body-sm text-light-on-surface-variant"><span class="font-label text-label-sm text-light-primary">Astuce · </span>${escapeHtml(tip)}</p>
                       </div>`
                     : ''
@@ -640,7 +601,7 @@ const init = async () => {
     document.getElementById('servings-label').textContent = String(servings);
     document.getElementById('steps-servings').textContent =
       servings === recipe.servings
-        ? `Quantités et temps donnés pour ${recipe.servings} portions.`
+        ? `Chaque minuteur est sous le geste concerné, avec les ingrédients qui cuisent. Quantités et temps pour ${recipe.servings} portions.`
         : `Les quantités citées ci-dessous sont pour ${recipe.servings} portions. Pour ${servings}, suivez la liste des ingrédients et surveillez la cuisson.`;
     document.getElementById('servings-copy').textContent = `${servings} portion${servings > 1 ? 's' : ''}`;
     document.getElementById('total-cost').textContent = formatEuro(total);
