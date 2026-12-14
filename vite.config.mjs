@@ -6,15 +6,21 @@ const here = (file) => fileURLToPath(new URL(file, import.meta.url));
 const PAGES = {
   '/index.html': {
     path: '/',
-    title: 'MealCost — Accueil · Recettes',
+    title: 'MealCost — Encyclopédie culinaire mondiale',
     description:
-      'Vos recettes en photo avec leur coût total, leur prix par portion et un guide de cuisson.',
+      '32 recettes traditionnelles : histoire, ingrédients authentiques, variantes locales et coût réel par personne. Filtrez par régime, pays et budget.',
   },
-  '/minuteur.html': {
-    path: '/minuteur.html',
-    title: 'MealCost — Guide & Minuteur de Cuisson',
+  '/panier.html': {
+    path: '/panier.html',
+    title: 'MealCost — Panier Optimisé',
     description:
-      'Suivez chaque étape de cuisson avec un minuteur par élément et des conseils de dressage.',
+      'Comparez les prix multi-magasins et obtenez le panier de courses le plus avantageux.',
+  },
+  '/recette.html': {
+    path: '/recette.html',
+    title: 'MealCost — Fiche recette',
+    description:
+      'Histoire, ingrédients authentiques, variantes locales et coût par personne d’une recette traditionnelle.',
   },
 };
 
@@ -73,11 +79,14 @@ export default defineConfig(({ mode }) => {
 
   return {
     plugins: [siteMetaPlugin(env)],
+    server: { proxy: { '/api': 'http://127.0.0.1:8000' } },
+    preview: { proxy: { '/api': 'http://127.0.0.1:8000' } },
     build: {
       rollupOptions: {
         input: {
           main: here('./index.html'),
-          minuteur: here('./minuteur.html'),
+          panier: here('./panier.html'),
+          recette: here('./recette.html'),
         },
       },
     },

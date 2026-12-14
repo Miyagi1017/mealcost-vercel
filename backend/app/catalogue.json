@@ -1,0 +1,5903 @@
+{
+ "stores": [
+  {
+   "id": "lidl",
+   "name": "Lidl"
+  },
+  {
+   "id": "leclerc",
+   "name": "E.Leclerc"
+  },
+  {
+   "id": "intermarche",
+   "name": "Intermarché"
+  },
+  {
+   "id": "carrefour",
+   "name": "Carrefour"
+  }
+ ],
+ "products": [
+  {
+   "key": "Bœuf à braiser (joue ou paleron)|g",
+   "name": "Bœuf à braiser (joue ou paleron)",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 11.28,
+    "leclerc": 10.8,
+    "intermarche": 11.64,
+    "carrefour": 12.72
+   }
+  },
+  {
+   "key": "Vin rouge de Bourgogne|ml",
+   "name": "Vin rouge de Bourgogne",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 1000,
+   "prices": {
+    "lidl": 6.6,
+    "leclerc": 7.11,
+    "intermarche": 7.26,
+    "carrefour": 7.7
+   }
+  },
+  {
+   "key": "Lardons fumés|g",
+   "name": "Lardons fumés",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 200,
+   "prices": {
+    "lidl": 2.63,
+    "leclerc": 2.52,
+    "intermarche": 2.72,
+    "carrefour": 2.97
+   }
+  },
+  {
+   "key": "Carottes|pcs",
+   "name": "Carottes",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31
+   }
+  },
+  {
+   "key": "Oignons|pcs",
+   "name": "Oignons",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31
+   }
+  },
+  {
+   "key": "Champignons de Paris|g",
+   "name": "Champignons de Paris",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 250,
+   "prices": {
+    "lidl": 1.82,
+    "leclerc": 2.06,
+    "intermarche": 2.17,
+    "carrefour": 2.3
+   }
+  },
+  {
+   "key": "Farine|g",
+   "name": "Farine",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.65,
+    "leclerc": 0.71,
+    "intermarche": 0.75,
+    "carrefour": 0.78
+   }
+  },
+  {
+   "key": "Bouquet garni|pcs",
+   "name": "Bouquet garni",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.37,
+    "leclerc": 0.42,
+    "intermarche": 0.44,
+    "carrefour": 0.47
+   }
+  },
+  {
+   "key": "Beurre|g",
+   "name": "Beurre",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 1,
+    "leclerc": 1.1,
+    "intermarche": 1.15,
+    "carrefour": 1.21
+   }
+  },
+  {
+   "key": "Nouilles udon fraîches|g",
+   "name": "Nouilles udon fraîches",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 3.08,
+    "leclerc": 3.37,
+    "intermarche": 3.55,
+    "carrefour": 3.73
+   }
+  },
+  {
+   "key": "Miso blanc|g",
+   "name": "Miso blanc",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 2.23,
+    "leclerc": 2.44,
+    "intermarche": 2.57,
+    "carrefour": 2.7
+   }
+  },
+  {
+   "key": "Dashi (bouillon japonais)|ml",
+   "name": "Dashi (bouillon japonais)",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 1.11,
+    "leclerc": 1.21,
+    "intermarche": 1.27,
+    "carrefour": 1.34
+   }
+  },
+  {
+   "key": "Œufs plein air|pcs",
+   "name": "Œufs plein air",
+   "unit": "pcs",
+   "category": "Crémerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.51,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62
+   }
+  },
+  {
+   "key": "Sauce soja|ml",
+   "name": "Sauce soja",
+   "unit": "ml",
+   "category": "Épices & condiments",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.47,
+    "leclerc": 0.5,
+    "intermarche": 0.52,
+    "carrefour": 0.55
+   }
+  },
+  {
+   "key": "Mirin|ml",
+   "name": "Mirin",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.3,
+    "leclerc": 0.33,
+    "intermarche": 0.34,
+    "carrefour": 0.36
+   }
+  },
+  {
+   "key": "Pak choï|g",
+   "name": "Pak choï",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 250,
+   "prices": {
+    "lidl": 1.82,
+    "leclerc": 2.06,
+    "intermarche": 2.17,
+    "carrefour": 2.3
+   }
+  },
+  {
+   "key": "Cébettes|pcs",
+   "name": "Cébettes",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.18,
+    "leclerc": 0.2,
+    "intermarche": 0.21,
+    "carrefour": 0.22
+   }
+  },
+  {
+   "key": "Nori|feuilles",
+   "name": "Nori",
+   "unit": "feuilles",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.17,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21
+   }
+  },
+  {
+   "key": "Rigatoni|g",
+   "name": "Rigatoni",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.77,
+    "leclerc": 0.84,
+    "intermarche": 0.88,
+    "carrefour": 0.93
+   }
+  },
+  {
+   "key": "Basilic frais|g",
+   "name": "Basilic frais",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 100,
+   "prices": {
+    "lidl": 2.19,
+    "leclerc": 2.48,
+    "intermarche": 2.61,
+    "carrefour": 2.77
+   }
+  },
+  {
+   "key": "Pignons de pin|g",
+   "name": "Pignons de pin",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 1.56,
+    "leclerc": 1.71,
+    "intermarche": 1.8,
+    "carrefour": 1.89
+   }
+  },
+  {
+   "key": "Parmesan|g",
+   "name": "Parmesan",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.8,
+    "leclerc": 0.89,
+    "intermarche": 0.93,
+    "carrefour": 0.97
+   }
+  },
+  {
+   "key": "Ail|gousses",
+   "name": "Ail",
+   "unit": "gousses",
+   "category": "Fruits & légumes",
+   "pack": 10,
+   "prices": {
+    "lidl": 0.66,
+    "leclerc": 0.75,
+    "intermarche": 0.79,
+    "carrefour": 0.84
+   }
+  },
+  {
+   "key": "Huile d'olive vierge extra|ml",
+   "name": "Huile d'olive vierge extra",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.78,
+    "leclerc": 0.85,
+    "intermarche": 0.9,
+    "carrefour": 0.94
+   }
+  },
+  {
+   "key": "Sel et poivre|pincée",
+   "name": "Sel et poivre",
+   "unit": "pincée",
+   "category": "Épices & condiments",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.04,
+    "leclerc": 0.05,
+    "intermarche": 0.05,
+    "carrefour": 0.05
+   }
+  },
+  {
+   "key": "Poulet (cuisses)|g",
+   "name": "Poulet (cuisses)",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 7.9,
+    "leclerc": 7.56,
+    "intermarche": 8.15,
+    "carrefour": 8.9
+   }
+  },
+  {
+   "key": "Lait de coco|ml",
+   "name": "Lait de coco",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.05,
+    "leclerc": 2.25,
+    "intermarche": 2.37,
+    "carrefour": 2.49
+   }
+  },
+  {
+   "key": "Pâte de curry vert|g",
+   "name": "Pâte de curry vert",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 100,
+   "prices": {
+    "lidl": 1.76,
+    "leclerc": 1.9,
+    "intermarche": 1.94,
+    "carrefour": 2.08
+   }
+  },
+  {
+   "key": "Aubergines thaï|g",
+   "name": "Aubergines thaï",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.74,
+    "leclerc": 0.84,
+    "intermarche": 0.88,
+    "carrefour": 0.94
+   }
+  },
+  {
+   "key": "Riz jasmin|g",
+   "name": "Riz jasmin",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.99,
+    "leclerc": 1.09,
+    "intermarche": 1.14,
+    "carrefour": 1.2
+   }
+  },
+  {
+   "key": "Sauce de poisson|ml",
+   "name": "Sauce de poisson",
+   "unit": "ml",
+   "category": "Épices & condiments",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.49,
+    "leclerc": 0.53,
+    "intermarche": 0.54,
+    "carrefour": 0.58
+   }
+  },
+  {
+   "key": "Sucre de palme|g",
+   "name": "Sucre de palme",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.2,
+    "leclerc": 0.22,
+    "intermarche": 0.23,
+    "carrefour": 0.24
+   }
+  },
+  {
+   "key": "Basilic thaï|bouquet",
+   "name": "Basilic thaï",
+   "unit": "bouquet",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31
+   }
+  },
+  {
+   "key": "Riz bomba|g",
+   "name": "Riz bomba",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 5.1,
+    "leclerc": 5.58,
+    "intermarche": 5.88,
+    "carrefour": 6.18
+   }
+  },
+  {
+   "key": "Poulet|g",
+   "name": "Poulet",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 7.18,
+    "leclerc": 6.87,
+    "intermarche": 7.41,
+    "carrefour": 8.09
+   }
+  },
+  {
+   "key": "Lapin|g",
+   "name": "Lapin",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 500,
+   "prices": {
+    "lidl": 4.23,
+    "leclerc": 4.05,
+    "intermarche": 4.37,
+    "carrefour": 4.77
+   }
+  },
+  {
+   "key": "Haricots verts|g",
+   "name": "Haricots verts",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.98,
+    "leclerc": 1.12,
+    "intermarche": 1.18,
+    "carrefour": 1.25
+   }
+  },
+  {
+   "key": "Haricots blancs|g",
+   "name": "Haricots blancs",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03
+   }
+  },
+  {
+   "key": "Tomates mûres|pcs",
+   "name": "Tomates mûres",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.33,
+    "leclerc": 0.37,
+    "intermarche": 0.39,
+    "carrefour": 0.42
+   }
+  },
+  {
+   "key": "Safran|g",
+   "name": "Safran",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 5,
+   "prices": {
+    "lidl": 22,
+    "leclerc": 23.75,
+    "intermarche": 24.25,
+    "carrefour": 26
+   }
+  },
+  {
+   "key": "Bouillon de volaille|ml",
+   "name": "Bouillon de volaille",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03
+   }
+  },
+  {
+   "key": "Huile d'olive|ml",
+   "name": "Huile d'olive",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03
+   }
+  },
+  {
+   "key": "Romarin|branche",
+   "name": "Romarin",
+   "unit": "branche",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.16,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21
+   }
+  },
+  {
+   "key": "Pois chiches secs|g",
+   "name": "Pois chiches secs",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.27,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.55
+   }
+  },
+  {
+   "key": "Persil plat|bouquet",
+   "name": "Persil plat",
+   "unit": "bouquet",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.57,
+    "leclerc": 0.65,
+    "intermarche": 0.69,
+    "carrefour": 0.73
+   }
+  },
+  {
+   "key": "Coriandre fraîche|bouquet",
+   "name": "Coriandre fraîche",
+   "unit": "bouquet",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.49,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62
+   }
+  },
+  {
+   "key": "Oignon|pcs",
+   "name": "Oignon",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31
+   }
+  },
+  {
+   "key": "Cumin moulu|g",
+   "name": "Cumin moulu",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 10,
+   "prices": {
+    "lidl": 0.18,
+    "leclerc": 0.19,
+    "intermarche": 0.19,
+    "carrefour": 0.21
+   }
+  },
+  {
+   "key": "Farine de pois chiches|g",
+   "name": "Farine de pois chiches",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.43,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Huile de friture|l",
+   "name": "Huile de friture",
+   "unit": "l",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 1.53,
+    "leclerc": 1.67,
+    "intermarche": 1.76,
+    "carrefour": 1.85
+   }
+  },
+  {
+   "key": "Pita et crudités|pcs",
+   "name": "Pita et crudités",
+   "unit": "pcs",
+   "category": "Boulangerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.38,
+    "leclerc": 0.43,
+    "intermarche": 0.45,
+    "carrefour": 0.46
+   }
+  },
+  {
+   "key": "Tahini|g",
+   "name": "Tahini",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 1.02,
+    "leclerc": 1.12,
+    "intermarche": 1.18,
+    "carrefour": 1.24
+   }
+  },
+  {
+   "key": "Aubergines|pcs",
+   "name": "Aubergines",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.8,
+    "leclerc": 0.91,
+    "intermarche": 0.96,
+    "carrefour": 1.01
+   }
+  },
+  {
+   "key": "Viande hachée d'agneau|g",
+   "name": "Viande hachée d'agneau",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 11.28,
+    "leclerc": 10.8,
+    "intermarche": 11.64,
+    "carrefour": 12.72
+   }
+  },
+  {
+   "key": "Tomates concassées|g",
+   "name": "Tomates concassées",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.01,
+    "leclerc": 1.1,
+    "intermarche": 1.16,
+    "carrefour": 1.22
+   }
+  },
+  {
+   "key": "Cannelle|g",
+   "name": "Cannelle",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.13,
+    "leclerc": 0.14,
+    "intermarche": 0.15,
+    "carrefour": 0.16
+   }
+  },
+  {
+   "key": "Lait|ml",
+   "name": "Lait",
+   "unit": "ml",
+   "category": "Crémerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.51,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62
+   }
+  },
+  {
+   "key": "Fromage kefalotyri|g",
+   "name": "Fromage kefalotyri",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 1.27,
+    "leclerc": 1.41,
+    "intermarche": 1.47,
+    "carrefour": 1.55
+   }
+  },
+  {
+   "key": "Cabillaud|g",
+   "name": "Cabillaud",
+   "unit": "g",
+   "category": "Poissonnerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 11.64,
+    "leclerc": 11.52,
+    "intermarche": 12,
+    "carrefour": 12.48
+   }
+  },
+  {
+   "key": "Pommes de terre|g",
+   "name": "Pommes de terre",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 1000,
+   "prices": {
+    "lidl": 1.12,
+    "leclerc": 1.27,
+    "intermarche": 1.34,
+    "carrefour": 1.42
+   }
+  },
+  {
+   "key": "Bière blonde|ml",
+   "name": "Bière blonde",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 250,
+   "prices": {
+    "lidl": 0.72,
+    "leclerc": 0.78,
+    "intermarche": 0.79,
+    "carrefour": 0.84
+   }
+  },
+  {
+   "key": "Petits pois|g",
+   "name": "Petits pois",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.23,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.56
+   }
+  },
+  {
+   "key": "Citron|pcs",
+   "name": "Citron",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31
+   }
+  },
+  {
+   "key": "Sauce tartare|g",
+   "name": "Sauce tartare",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 200,
+   "prices": {
+    "lidl": 1.41,
+    "leclerc": 1.52,
+    "intermarche": 1.55,
+    "carrefour": 1.66
+   }
+  },
+  {
+   "key": "Échine de porc|g",
+   "name": "Échine de porc",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 8.15,
+    "leclerc": 7.8,
+    "intermarche": 8.41,
+    "carrefour": 9.19
+   }
+  },
+  {
+   "key": "Tortillas de maïs|pcs",
+   "name": "Tortillas de maïs",
+   "unit": "pcs",
+   "category": "Boulangerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.08,
+    "leclerc": 0.1,
+    "intermarche": 0.1,
+    "carrefour": 0.1
+   }
+  },
+  {
+   "key": "Piments guajillo|pcs",
+   "name": "Piments guajillo",
+   "unit": "pcs",
+   "category": "Épices & condiments",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.18,
+    "leclerc": 0.19,
+    "intermarche": 0.19,
+    "carrefour": 0.21
+   }
+  },
+  {
+   "key": "Achiote|g",
+   "name": "Achiote",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.44,
+    "leclerc": 0.48,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Ananas|g",
+   "name": "Ananas",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.66,
+    "leclerc": 0.74,
+    "intermarche": 0.78,
+    "carrefour": 0.83
+   }
+  },
+  {
+   "key": "Coriandre|bouquet",
+   "name": "Coriandre",
+   "unit": "bouquet",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.49,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62
+   }
+  },
+  {
+   "key": "Citron vert|pcs",
+   "name": "Citron vert",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.16,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21
+   }
+  },
+  {
+   "key": "Sauce salsa|g",
+   "name": "Sauce salsa",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.53,
+    "leclerc": 0.57,
+    "intermarche": 0.58,
+    "carrefour": 0.62
+   }
+  },
+  {
+   "key": "Haricots noirs secs|g",
+   "name": "Haricots noirs secs",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.27,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.55
+   }
+  },
+  {
+   "key": "Poitrine de porc|g",
+   "name": "Poitrine de porc",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 500,
+   "prices": {
+    "lidl": 4.7,
+    "leclerc": 4.5,
+    "intermarche": 4.85,
+    "carrefour": 5.3
+   }
+  },
+  {
+   "key": "Saucisse fumée|g",
+   "name": "Saucisse fumée",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 500,
+   "prices": {
+    "lidl": 5.64,
+    "leclerc": 5.4,
+    "intermarche": 5.82,
+    "carrefour": 6.36
+   }
+  },
+  {
+   "key": "Laurier|feuilles",
+   "name": "Laurier",
+   "unit": "feuilles",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.08,
+    "leclerc": 0.09,
+    "intermarche": 0.1,
+    "carrefour": 0.1
+   }
+  },
+  {
+   "key": "Riz blanc|g",
+   "name": "Riz blanc",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03
+   }
+  },
+  {
+   "key": "Oranges|pcs",
+   "name": "Oranges",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31
+   }
+  },
+  {
+   "key": "Farofa|g",
+   "name": "Farofa",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.77,
+    "leclerc": 0.84,
+    "intermarche": 0.88,
+    "carrefour": 0.93
+   }
+  },
+  {
+   "key": "Riz long grain|g",
+   "name": "Riz long grain",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03
+   }
+  },
+  {
+   "key": "Tomates|pcs",
+   "name": "Tomates",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31
+   }
+  },
+  {
+   "key": "Poivrons rouges|pcs",
+   "name": "Poivrons rouges",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.41,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Concentré de tomate|g",
+   "name": "Concentré de tomate",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 1.15,
+    "leclerc": 1.25,
+    "intermarche": 1.32,
+    "carrefour": 1.39
+   }
+  },
+  {
+   "key": "Piment scotch bonnet|pcs",
+   "name": "Piment scotch bonnet",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31
+   }
+  },
+  {
+   "key": "Huile végétale|ml",
+   "name": "Huile végétale",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.43,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Bouillon de légumes|ml",
+   "name": "Bouillon de légumes",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.51,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62
+   }
+  },
+  {
+   "key": "Thym et laurier|pcs",
+   "name": "Thym et laurier",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.16,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21
+   }
+  },
+  {
+   "key": "Bananes plantain|pcs",
+   "name": "Bananes plantain",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.49,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62
+   }
+  },
+  {
+   "key": "Beurre clarifié|g",
+   "name": "Beurre clarifié",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 1.28,
+    "leclerc": 1.41,
+    "intermarche": 1.47,
+    "carrefour": 1.55
+   }
+  },
+  {
+   "key": "Berbere|g",
+   "name": "Berbere",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 50,
+   "prices": {
+    "lidl": 1.1,
+    "leclerc": 1.19,
+    "intermarche": 1.21,
+    "carrefour": 1.3
+   }
+  },
+  {
+   "key": "Gingembre|g",
+   "name": "Gingembre",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.44,
+    "leclerc": 0.5,
+    "intermarche": 0.53,
+    "carrefour": 0.56
+   }
+  },
+  {
+   "key": "Œufs|pcs",
+   "name": "Œufs",
+   "unit": "pcs",
+   "category": "Crémerie",
+   "pack": 6,
+   "prices": {
+    "lidl": 2.49,
+    "leclerc": 2.75,
+    "intermarche": 2.87,
+    "carrefour": 3.01
+   }
+  },
+  {
+   "key": "Injera|pcs",
+   "name": "Injera",
+   "unit": "pcs",
+   "category": "Boulangerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.34,
+    "leclerc": 0.38,
+    "intermarche": 0.4,
+    "carrefour": 0.41
+   }
+  },
+  {
+   "key": "Os de bœuf|g",
+   "name": "Os de bœuf",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 1.88,
+    "leclerc": 1.8,
+    "intermarche": 1.94,
+    "carrefour": 2.12
+   }
+  },
+  {
+   "key": "Bœuf (bavette)|g",
+   "name": "Bœuf (bavette)",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 500,
+   "prices": {
+    "lidl": 5.64,
+    "leclerc": 5.4,
+    "intermarche": 5.82,
+    "carrefour": 6.36
+   }
+  },
+  {
+   "key": "Nouilles de riz|g",
+   "name": "Nouilles de riz",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.27,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.55
+   }
+  },
+  {
+   "key": "Anis étoilé|pcs",
+   "name": "Anis étoilé",
+   "unit": "pcs",
+   "category": "Épices & condiments",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.09,
+    "leclerc": 0.09,
+    "intermarche": 0.1,
+    "carrefour": 0.1
+   }
+  },
+  {
+   "key": "Cannelle|bâton",
+   "name": "Cannelle",
+   "unit": "bâton",
+   "category": "Épices & condiments",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.18,
+    "leclerc": 0.19,
+    "intermarche": 0.19,
+    "carrefour": 0.21
+   }
+  },
+  {
+   "key": "Herbes fraîches|bouquet",
+   "name": "Herbes fraîches",
+   "unit": "bouquet",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.49,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62
+   }
+  },
+  {
+   "key": "Kimchi fermenté|g",
+   "name": "Kimchi fermenté",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.55,
+    "leclerc": 2.79,
+    "intermarche": 2.94,
+    "carrefour": 3.09
+   }
+  },
+  {
+   "key": "Tofu ferme|g",
+   "name": "Tofu ferme",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.7,
+    "leclerc": 1.86,
+    "intermarche": 1.96,
+    "carrefour": 2.06
+   }
+  },
+  {
+   "key": "Pâte de piment gochujang|g",
+   "name": "Pâte de piment gochujang",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.73,
+    "leclerc": 0.79,
+    "intermarche": 0.81,
+    "carrefour": 0.87
+   }
+  },
+  {
+   "key": "Bouillon d'anchois|ml",
+   "name": "Bouillon d'anchois",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 1.13,
+    "leclerc": 1.24,
+    "intermarche": 1.31,
+    "carrefour": 1.37
+   }
+  },
+  {
+   "key": "Riz|g",
+   "name": "Riz",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03
+   }
+  },
+  {
+   "key": "Fromage blanc|g",
+   "name": "Fromage blanc",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 250,
+   "prices": {
+    "lidl": 1.02,
+    "leclerc": 1.13,
+    "intermarche": 1.18,
+    "carrefour": 1.24
+   }
+  },
+  {
+   "key": "Crème épaisse|ml",
+   "name": "Crème épaisse",
+   "unit": "ml",
+   "category": "Crémerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.77,
+    "leclerc": 0.85,
+    "intermarche": 0.88,
+    "carrefour": 0.93
+   }
+  },
+  {
+   "key": "Œuf|pcs",
+   "name": "Œuf",
+   "unit": "pcs",
+   "category": "Crémerie",
+   "pack": 6,
+   "prices": {
+    "lidl": 2.04,
+    "leclerc": 2.26,
+    "intermarche": 2.35,
+    "carrefour": 2.47
+   }
+  },
+  {
+   "key": "Ciboulette|bouquet",
+   "name": "Ciboulette",
+   "unit": "bouquet",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.41,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Bœuf à braiser|g",
+   "name": "Bœuf à braiser",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 8.46,
+    "leclerc": 8.1,
+    "intermarche": 8.73,
+    "carrefour": 9.54
+   }
+  },
+  {
+   "key": "Paprika doux|g",
+   "name": "Paprika doux",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.88,
+    "leclerc": 0.95,
+    "intermarche": 0.97,
+    "carrefour": 1.04
+   }
+  },
+  {
+   "key": "Poivron rouge|pcs",
+   "name": "Poivron rouge",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.41,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Bouillon de bœuf|ml",
+   "name": "Bouillon de bœuf",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03
+   }
+  },
+  {
+   "key": "Huile|ml",
+   "name": "Huile",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.43,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Semoule de couscous|g",
+   "name": "Semoule de couscous",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03
+   }
+  },
+  {
+   "key": "Épaule d'agneau|g",
+   "name": "Épaule d'agneau",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 500,
+   "prices": {
+    "lidl": 4.7,
+    "leclerc": 4.5,
+    "intermarche": 4.85,
+    "carrefour": 5.3
+   }
+  },
+  {
+   "key": "Merguez|g",
+   "name": "Merguez",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 500,
+   "prices": {
+    "lidl": 4.7,
+    "leclerc": 4.5,
+    "intermarche": 4.85,
+    "carrefour": 5.3
+   }
+  },
+  {
+   "key": "Pois chiches|g",
+   "name": "Pois chiches",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.68,
+    "leclerc": 0.74,
+    "intermarche": 0.78,
+    "carrefour": 0.82
+   }
+  },
+  {
+   "key": "Courgettes|pcs",
+   "name": "Courgettes",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.37,
+    "leclerc": 0.42,
+    "intermarche": 0.44,
+    "carrefour": 0.47
+   }
+  },
+  {
+   "key": "Navets|pcs",
+   "name": "Navets",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31
+   }
+  },
+  {
+   "key": "Raisins secs|g",
+   "name": "Raisins secs",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.34,
+    "leclerc": 0.37,
+    "intermarche": 0.39,
+    "carrefour": 0.41
+   }
+  },
+  {
+   "key": "Amandes|g",
+   "name": "Amandes",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.51,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62
+   }
+  },
+  {
+   "key": "Ras el-hanout|g",
+   "name": "Ras el-hanout",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.35,
+    "leclerc": 0.38,
+    "intermarche": 0.39,
+    "carrefour": 0.42
+   }
+  },
+  {
+   "key": "Yaourt nature|g",
+   "name": "Yaourt nature",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.68,
+    "leclerc": 0.75,
+    "intermarche": 0.78,
+    "carrefour": 0.82
+   }
+  },
+  {
+   "key": "Garam masala|g",
+   "name": "Garam masala",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.47,
+    "leclerc": 0.51,
+    "intermarche": 0.52,
+    "carrefour": 0.55
+   }
+  },
+  {
+   "key": "Crème fraîche|ml",
+   "name": "Crème fraîche",
+   "unit": "ml",
+   "category": "Crémerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 1.02,
+    "leclerc": 1.13,
+    "intermarche": 1.18,
+    "carrefour": 1.24
+   }
+  },
+  {
+   "key": "Riz basmati|g",
+   "name": "Riz basmati",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.19,
+    "leclerc": 1.3,
+    "intermarche": 1.37,
+    "carrefour": 1.44
+   }
+  },
+  {
+   "key": "Naan|pcs",
+   "name": "Naan",
+   "unit": "pcs",
+   "category": "Boulangerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.25,
+    "leclerc": 0.29,
+    "intermarche": 0.3,
+    "carrefour": 0.31
+   }
+  },
+  {
+   "key": "Crevettes|g",
+   "name": "Crevettes",
+   "unit": "g",
+   "category": "Poissonnerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 6.79,
+    "leclerc": 6.72,
+    "intermarche": 7,
+    "carrefour": 7.28
+   }
+  },
+  {
+   "key": "Pousses de soja|g",
+   "name": "Pousses de soja",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.55,
+    "leclerc": 0.62,
+    "intermarche": 0.65,
+    "carrefour": 0.69
+   }
+  },
+  {
+   "key": "Cacahuètes|g",
+   "name": "Cacahuètes",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.43,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Tamarin|ml",
+   "name": "Tamarin",
+   "unit": "ml",
+   "category": "Épices & condiments",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.44,
+    "leclerc": 0.48,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Filet de corvina ou cabillaud|g",
+   "name": "Filet de corvina ou cabillaud",
+   "unit": "g",
+   "category": "Poissonnerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 11.64,
+    "leclerc": 11.52,
+    "intermarche": 12,
+    "carrefour": 12.48
+   }
+  },
+  {
+   "key": "Citrons verts|pcs",
+   "name": "Citrons verts",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.27,
+    "leclerc": 0.3,
+    "intermarche": 0.32,
+    "carrefour": 0.34
+   }
+  },
+  {
+   "key": "Oignon rouge|pcs",
+   "name": "Oignon rouge",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.41,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Piment aji amarillo|pcs",
+   "name": "Piment aji amarillo",
+   "unit": "pcs",
+   "category": "Épices & condiments",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.35,
+    "leclerc": 0.38,
+    "intermarche": 0.39,
+    "carrefour": 0.42
+   }
+  },
+  {
+   "key": "Maïs choclo|g",
+   "name": "Maïs choclo",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.66,
+    "leclerc": 0.74,
+    "intermarche": 0.78,
+    "carrefour": 0.83
+   }
+  },
+  {
+   "key": "Patate douce|g",
+   "name": "Patate douce",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.82,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.04
+   }
+  },
+  {
+   "key": "Sel|g",
+   "name": "Sel",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.04,
+    "leclerc": 0.05,
+    "intermarche": 0.05,
+    "carrefour": 0.05
+   }
+  },
+  {
+   "key": "Aubergine|pcs",
+   "name": "Aubergine",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.82,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.04
+   }
+  },
+  {
+   "key": "Poivrons|pcs",
+   "name": "Poivrons",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.41,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Basilic|bouquet",
+   "name": "Basilic",
+   "unit": "bouquet",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.49,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62
+   }
+  },
+  {
+   "key": "Vin blanc|ml",
+   "name": "Vin blanc",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.45,
+    "leclerc": 0.49,
+    "intermarche": 0.5,
+    "carrefour": 0.53
+   }
+  },
+  {
+   "key": "Baguette|tranches",
+   "name": "Baguette",
+   "unit": "tranches",
+   "category": "Boulangerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.13,
+    "leclerc": 0.14,
+    "intermarche": 0.15,
+    "carrefour": 0.15
+   }
+  },
+  {
+   "key": "Gruyère râpé|g",
+   "name": "Gruyère râpé",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 2.38,
+    "leclerc": 2.63,
+    "intermarche": 2.74,
+    "carrefour": 2.88
+   }
+  },
+  {
+   "key": "Thym|branche",
+   "name": "Thym",
+   "unit": "branche",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.16,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21
+   }
+  },
+  {
+   "key": "Poulet|pcs",
+   "name": "Poulet",
+   "unit": "pcs",
+   "category": "Boucherie",
+   "pack": 1,
+   "prices": {
+    "lidl": 5.64,
+    "leclerc": 5.4,
+    "intermarche": 5.82,
+    "carrefour": 6.36
+   }
+  },
+  {
+   "key": "Citrons|pcs",
+   "name": "Citrons",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.16,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21
+   }
+  },
+  {
+   "key": "Moutarde|g",
+   "name": "Moutarde",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.44,
+    "leclerc": 0.48,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Piment|pcs",
+   "name": "Piment",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.16,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21
+   }
+  },
+  {
+   "key": "Bouillon|ml",
+   "name": "Bouillon",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.43,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Chou blanc|g",
+   "name": "Chou blanc",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.82,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.04
+   }
+  },
+  {
+   "key": "Dashi|ml",
+   "name": "Dashi",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.26,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31
+   }
+  },
+  {
+   "key": "Sauce okonomiyaki|g",
+   "name": "Sauce okonomiyaki",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.7,
+    "leclerc": 0.76,
+    "intermarche": 0.78,
+    "carrefour": 0.83
+   }
+  },
+  {
+   "key": "Mayonnaise japonaise|g",
+   "name": "Mayonnaise japonaise",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.66,
+    "leclerc": 0.71,
+    "intermarche": 0.73,
+    "carrefour": 0.78
+   }
+  },
+  {
+   "key": "Flocons de bonite|g",
+   "name": "Flocons de bonite",
+   "unit": "g",
+   "category": "Poissonnerie",
+   "pack": 10,
+   "prices": {
+    "lidl": 0.49,
+    "leclerc": 0.48,
+    "intermarche": 0.5,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Poulet haché|g",
+   "name": "Poulet haché",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 500,
+   "prices": {
+    "lidl": 4.87,
+    "leclerc": 4.66,
+    "intermarche": 5.03,
+    "carrefour": 5.49
+   }
+  },
+  {
+   "key": "Basilic sacré (ou thaï)|g",
+   "name": "Basilic sacré (ou thaï)",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 50,
+   "prices": {
+    "lidl": 1.64,
+    "leclerc": 1.86,
+    "intermarche": 1.96,
+    "carrefour": 2.08
+   }
+  },
+  {
+   "key": "Piments oiseau|pcs",
+   "name": "Piments oiseau",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.08,
+    "leclerc": 0.09,
+    "intermarche": 0.1,
+    "carrefour": 0.1
+   }
+  },
+  {
+   "key": "Sauce d'huître|ml",
+   "name": "Sauce d'huître",
+   "unit": "ml",
+   "category": "Épices & condiments",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.23,
+    "leclerc": 0.25,
+    "intermarche": 0.26,
+    "carrefour": 0.28
+   }
+  },
+  {
+   "key": "Huile neutre|ml",
+   "name": "Huile neutre",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.33,
+    "leclerc": 0.36,
+    "intermarche": 0.38,
+    "carrefour": 0.4
+   }
+  },
+  {
+   "key": "Cuisses de poulet|g",
+   "name": "Cuisses de poulet",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 7.03,
+    "leclerc": 6.73,
+    "intermarche": 7.25,
+    "carrefour": 7.93
+   }
+  },
+  {
+   "key": "Nouilles ramen|g",
+   "name": "Nouilles ramen",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 3.12,
+    "leclerc": 3.41,
+    "intermarche": 3.59,
+    "carrefour": 3.78
+   }
+  },
+  {
+   "key": "Bouillon de poulet|ml",
+   "name": "Bouillon de poulet",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 0.76,
+    "leclerc": 0.83,
+    "intermarche": 0.87,
+    "carrefour": 0.92
+   }
+  },
+  {
+   "key": "Pâtes à lasagne|g",
+   "name": "Pâtes à lasagne",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 250,
+   "prices": {
+    "lidl": 1.11,
+    "leclerc": 1.21,
+    "intermarche": 1.27,
+    "carrefour": 1.34
+   }
+  },
+  {
+   "key": "Bœuf haché|g",
+   "name": "Bœuf haché",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 500,
+   "prices": {
+    "lidl": 6.11,
+    "leclerc": 5.85,
+    "intermarche": 6.31,
+    "carrefour": 6.89
+   }
+  },
+  {
+   "key": "Céleri branche|pcs",
+   "name": "Céleri branche",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31
+   }
+  },
+  {
+   "key": "Lait entier|ml",
+   "name": "Lait entier",
+   "unit": "ml",
+   "category": "Crémerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.51,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62
+   }
+  },
+  {
+   "key": "Parmesan râpé|g",
+   "name": "Parmesan râpé",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 2.04,
+    "leclerc": 2.26,
+    "intermarche": 2.35,
+    "carrefour": 2.47
+   }
+  },
+  {
+   "key": "Olives vertes|g",
+   "name": "Olives vertes",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 200,
+   "prices": {
+    "lidl": 2.05,
+    "leclerc": 2.33,
+    "intermarche": 2.45,
+    "carrefour": 2.6
+   }
+  },
+  {
+   "key": "Citron confit|pcs",
+   "name": "Citron confit",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.74,
+    "leclerc": 0.84,
+    "intermarche": 0.88,
+    "carrefour": 0.94
+   }
+  },
+  {
+   "key": "Gingembre moulu|g",
+   "name": "Gingembre moulu",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.16,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21
+   }
+  },
+  {
+   "key": "Curcuma|g",
+   "name": "Curcuma",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.18,
+    "leclerc": 0.19,
+    "intermarche": 0.19,
+    "carrefour": 0.21
+   }
+  },
+  {
+   "key": "Coriandre fraîche|g",
+   "name": "Coriandre fraîche",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.49,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62
+   }
+  },
+  {
+   "key": "Lentilles corail|g",
+   "name": "Lentilles corail",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 250,
+   "prices": {
+    "lidl": 0.94,
+    "leclerc": 1.02,
+    "intermarche": 1.08,
+    "carrefour": 1.13
+   }
+  },
+  {
+   "key": "Tomates|g",
+   "name": "Tomates",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.49,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62
+   }
+  },
+  {
+   "key": "Cumin|g",
+   "name": "Cumin",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.13,
+    "leclerc": 0.14,
+    "intermarche": 0.15,
+    "carrefour": 0.16
+   }
+  },
+  {
+   "key": "Riz gluant|g",
+   "name": "Riz gluant",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03
+   }
+  },
+  {
+   "key": "Échalotes|pcs",
+   "name": "Échalotes",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.16,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21
+   }
+  },
+  {
+   "key": "Menthe fraîche|g",
+   "name": "Menthe fraîche",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.66,
+    "leclerc": 0.74,
+    "intermarche": 0.78,
+    "carrefour": 0.83
+   }
+  },
+  {
+   "key": "Piment en flocons|g",
+   "name": "Piment en flocons",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.2,
+    "leclerc": 0.23,
+    "intermarche": 0.24,
+    "carrefour": 0.26
+   }
+  },
+  {
+   "key": "Poisson blanc (dorade ou cabillaud)|g",
+   "name": "Poisson blanc (dorade ou cabillaud)",
+   "unit": "g",
+   "category": "Poissonnerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 14.55,
+    "leclerc": 14.4,
+    "intermarche": 15,
+    "carrefour": 15.6
+   }
+  },
+  {
+   "key": "Riz brisé|g",
+   "name": "Riz brisé",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.09,
+    "leclerc": 1.2,
+    "intermarche": 1.26,
+    "carrefour": 1.32
+   }
+  },
+  {
+   "key": "Carottes|g",
+   "name": "Carottes",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.33,
+    "leclerc": 0.37,
+    "intermarche": 0.39,
+    "carrefour": 0.42
+   }
+  },
+  {
+   "key": "Persil|g",
+   "name": "Persil",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.82,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.04
+   }
+  },
+  {
+   "key": "Pâtes (spaghetti)|g",
+   "name": "Pâtes (spaghetti)",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 250,
+   "prices": {
+    "lidl": 0.43,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52
+   }
+  },
+  {
+   "key": "Lardons|g",
+   "name": "Lardons",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 200,
+   "prices": {
+    "lidl": 1.88,
+    "leclerc": 1.8,
+    "intermarche": 1.94,
+    "carrefour": 2.12
+   }
+  },
+  {
+   "key": "Poivre noir|g",
+   "name": "Poivre noir",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.13,
+    "leclerc": 0.14,
+    "intermarche": 0.15,
+    "carrefour": 0.16
+   }
+  }
+ ],
+ "recipes": [
+  {
+   "slug": "boeuf-bourguignon",
+   "name": "Bœuf Bourguignon",
+   "countryCode": "FR",
+   "region": "Bourgogne",
+   "image": "/images/recipes/boeuf-bourguignon.jpg",
+   "description": "Bœuf mijoté au vin rouge, carottes, lardons et champignons.",
+   "history": "Plat paysan de Bourgogne, le bœuf bourguignon est né de la tradition du mijotage lent dans le vin rouge local. Auguste Escoffier le codifie au début du XXe siècle, puis Julia Child le fait entrer dans les cuisines américaines. C'est aujourd'hui l'un des emblèmes de la cuisine française.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 180,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Bourgogne",
+     "Version traditionnelle au vin rouge et aux lardons, servie avec des pommes de terre vapeur."
+    ],
+    [
+     "Provence",
+     "Sans lardons, avec olives noires, tomates séchées et herbes de Provence."
+    ]
+   ],
+   "steps": [
+    [
+     "Saisir la viande et les lardons",
+     "Épongez la viande, coupez-la en cubes de 4 cm et faites-la dorer en plusieurs fois dans une cocotte en fonte. Ajoutez les lardons, puis les oignons et les carottes émincés ; laissez colorer 5 min.",
+     "Ne surchargez pas la cocotte : une viande trop serrée rend de l'eau et bout au lieu de dorer."
+    ],
+    [
+     "Déglacer et mijoter",
+     "Saupoudrez de farine, mélangez 1 min, puis versez le vin rouge en grattant le fond. Ajoutez le bouquet garni, portez à frémissement, couvrez et laissez mijoter 2 h 30 à feu très doux.",
+     "Le liquide doit frémir à peine : un bouillon fort ferait durcir la viande."
+    ],
+    [
+     "Ajouter les champignons",
+     "Poêlez les champignons au beurre 5 min, salez, puis ajoutez-les dans la cocotte pour les 30 dernières minutes. Retirez le bouquet garni en fin de cuisson.",
+     "Ajoutez les champignons tard pour qu'ils gardent leur texture."
+    ],
+    [
+     "Réduire la sauce et servir",
+     "Découvrez, laissez réduire 10 min si la sauce est trop liquide, goûtez et rectifiez le sel. Servez avec des pommes de terre vapeur, des pâtes fraîches ou du pain de campagne.",
+     "Préparez-le la veille : réchauffé, il est encore meilleur."
+    ]
+   ],
+   "country": "France",
+   "countryRegion": "Europe",
+   "totalMin": 210,
+   "ingredients": [
+    {
+     "product": "Bœuf à braiser (joue ou paleron)|g",
+     "name": "Bœuf à braiser (joue ou paleron)",
+     "qty": 1200,
+     "unit": "g"
+    },
+    {
+     "product": "Vin rouge de Bourgogne|ml",
+     "name": "Vin rouge de Bourgogne",
+     "qty": 750,
+     "unit": "ml"
+    },
+    {
+     "product": "Lardons fumés|g",
+     "name": "Lardons fumés",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Champignons de Paris|g",
+     "name": "Champignons de Paris",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Bouquet garni|pcs",
+     "name": "Bouquet garni",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 30,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "ramen-miso-oeuf-mollet",
+   "name": "Ramen Miso & Œuf Mollet",
+   "countryCode": "JP",
+   "region": "Sapporo, Hokkaidō",
+   "image": "/images/recipes/ramen-miso-oeuf-mollet.jpg",
+   "description": "Bouillon miso blanc, nouilles udon, œuf mariné, cébette et nori.",
+   "history": "Le ramen arrive au Japon avec les immigrants chinois à la fin du XIXe siècle. Le miso ramen naît à Sapporo dans les années 1950, quand le chef Morito Omiya ajoute du miso au bouillon. Il devient l'un des trois grands styles de ramen avec le shoyu et le shio.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 20,
+   "servings": 4,
+   "diets": [
+    "poisson"
+   ],
+   "variants": [
+    [
+     "Sapporo",
+     "Ajoutez une noix de beurre et du maïs doux, comme dans la version originale de Hokkaidō."
+    ],
+    [
+     "Tokyo",
+     "Remplacez le miso par un mélange soja-mirin et ajoutez des menma (pousses de bambou)."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer le bouillon miso & dashi",
+     "Versez 1 L de dashi dans une casserole avec 2 cm de gingembre râpé. Chauffez à 80 °C : de petites bulles doivent apparaître sur les bords. Laissez infuser 5 min à couvert, puis retirez du feu. Délayez 80 g de miso blanc dans une louche de bouillon chaud, reversez et mélangez sans faire bouillir.",
+     "Un frémissement léger, jamais un gros bouillon : une ébullition franche rend le miso âcre."
+    ],
+    [
+     "Cuire et déposer les nouilles udon",
+     "Portez une grande casserole d'eau non salée à ébullition. Plongez 400 g d'udon fraîches, remuez et cuisez 3 min. Égouttez, rincez à l'eau chaude pour retirer l'amidon, puis répartissez-les dans 4 bols préchauffés en formant un nid.",
+     "Ne les cuisez pas à l'avance : les udon durcissent en refroidissant."
+    ],
+    [
+     "Cuire et trancher l’œuf mollet mariné",
+     "Sortez 4 œufs du réfrigérateur 10 min avant. Plongez-les dans l'eau bouillante et cuisez 6 min 30 en maintenant un frémissement. Transférez aussitôt dans un bain d'eau glacée 3 min, écalez, puis marinez 15 min dans 40 ml de soja et 20 ml de mirin. Coupez en deux.",
+     "Le blanc doit être pris et le jaune encore coulant. Si un œuf se fêle, plongez-le immédiatement dans l’eau glacée."
+    ],
+    [
+     "Dressage pak choï, cébette & sésame",
+     "Blanchissez 220 g de pak choï 1 min 30, rafraîchissez à l'eau glacée et égouttez. Émincez 2 cébettes et coupez 2 feuilles de nori en lanières. Disposez le pak choï et les œufs sur les nouilles, parsemez de cébette et de nori, arrosez d'huile de sésame et servez aussitôt.",
+     "Ajoutez le nori au dernier moment pour qu’il reste croustillant."
+    ]
+   ],
+   "country": "Japon",
+   "countryRegion": "Asie",
+   "totalMin": 40,
+   "ingredients": [
+    {
+     "product": "Nouilles udon fraîches|g",
+     "name": "Nouilles udon fraîches",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Miso blanc|g",
+     "name": "Miso blanc",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Dashi (bouillon japonais)|ml",
+     "name": "Dashi (bouillon japonais)",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "product": "Œufs plein air|pcs",
+     "name": "Œufs plein air",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sauce soja|ml",
+     "name": "Sauce soja",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Mirin|ml",
+     "name": "Mirin",
+     "qty": 20,
+     "unit": "ml"
+    },
+    {
+     "product": "Pak choï|g",
+     "name": "Pak choï",
+     "qty": 220,
+     "unit": "g"
+    },
+    {
+     "product": "Cébettes|pcs",
+     "name": "Cébettes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Nori|feuilles",
+     "name": "Nori",
+     "qty": 2,
+     "unit": "feuilles"
+    }
+   ]
+  },
+  {
+   "slug": "pates-pesto-pignons",
+   "name": "Pâtes au Pesto & Pignons",
+   "countryCode": "IT",
+   "region": "Ligurie",
+   "image": "/images/recipes/pates-pesto-pignons.jpg",
+   "description": "Rigatoni al dente, basilic frais, parmesan, ail et pignons grillés.",
+   "history": "Le pesto alla genovese est originaire de Ligurie, où le basilic pousse en abondance. Sa recette moderne apparaît au XIXe siècle, avec basilic, pignons, ail et fromage de brebis. Il est traditionnellement pilé au mortier, ce qui donne une texture plus rustique que le mixeur.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 10,
+   "servings": 2,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Gênes",
+     "Version au mortier avec pecorino et une pointe de gros sel, sans mixeur."
+    ],
+    [
+     "Sicile",
+     "Pesto à la pistache et au citron, plus doux et fruité."
+    ]
+   ],
+   "steps": [
+    [
+     "Torréfier les pignons",
+     "Faites griller 30 g de pignons à sec dans une poêle, en remuant, jusqu'à ce qu'ils soient dorés. Réservez-en quelques-uns pour le dressage.",
+     "Surveillez attentivement : les pignons brûlent en moins de 30 secondes."
+    ],
+    [
+     "Piler le pesto",
+     "Pilez 60 g de basilic, 1 gousse d'ail et une pincée de sel dans un mortier. Ajoutez les pignons, puis 40 g de parmesan râpé et versez 60 ml d'huile d'olive en filet en continuant de piler jusqu'à obtenir une pâte onctueuse.",
+     "Le mortier donne une texture irrégulière ; au mixeur, pulsez par à-coups pour éviter de chauffer le basilic."
+    ],
+    [
+     "Cuire les pâtes",
+     "Portez une grande casserole d'eau salée à ébullition et cuisez 200 g de rigatoni 1 min de moins que le temps indiqué. Réservez une louche d'eau de cuisson avant d'égoutter.",
+     "L'eau de cuisson, riche en amidon, aidera le pesto à adhérer aux pâtes."
+    ],
+    [
+     "Mélanger et servir",
+     "Hors du feu, mélangez les pâtes avec le pesto et 2 à 3 c. à soupe d'eau de cuisson. Ajoutez le parmesan restant, les pignons réservés et un tour de moulin à poivre. Servez immédiatement.",
+     "Ne cuisez jamais le pesto : la chaleur directe noircit le basilic et rend le pesto amer."
+    ]
+   ],
+   "country": "Italie",
+   "countryRegion": "Europe",
+   "totalMin": 25,
+   "ingredients": [
+    {
+     "product": "Rigatoni|g",
+     "name": "Rigatoni",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Basilic frais|g",
+     "name": "Basilic frais",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Pignons de pin|g",
+     "name": "Pignons de pin",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Parmesan|g",
+     "name": "Parmesan",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 1,
+     "unit": "gousses"
+    },
+    {
+     "product": "Huile d'olive vierge extra|ml",
+     "name": "Huile d'olive vierge extra",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Sel et poivre|pincée",
+     "name": "Sel et poivre",
+     "qty": 1,
+     "unit": "pincée"
+    }
+   ]
+  },
+  {
+   "slug": "curry-vert-thai-poulet",
+   "name": "Curry Vert Thaï au Poulet",
+   "countryCode": "TH",
+   "region": "Thaïlande centrale",
+   "image": "/images/recipes/curry-vert-thai-poulet.jpg",
+   "description": "Poulet, lait de coco, pâte de curry vert, aubergines thaï et riz jasmin.",
+   "history": "Le kaeng khiao wan, littéralement « curry vert doux », est un curry du centre de la Thaïlande. Sa couleur vient du piment vert frais, et non des feuilles de basilic. Il est traditionnellement préparé avec du lait de coco et servi avec du riz jasmin.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 20,
+   "servings": 4,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Bangkok",
+     "Version crémeuse avec lait de coco entier et piments verts frais."
+    ],
+    [
+     "Nord",
+     "Curry plus sec, parfumé au galanga et servi avec des nouilles de riz."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire revenir la pâte de curry",
+     "Faites chauffer la partie épaisse du lait de coco dans un wok jusqu'à ce qu'elle frémisse. Ajoutez 60 g de pâte de curry vert et remuez 1 min : les arômes doivent s'ouvrir.",
+     "La pâte doit grésiller dans la crème de coco avant d’ajouter le reste du lait."
+    ],
+    [
+     "Cuire le poulet",
+     "Ajoutez 600 g de poulet coupé en morceaux et enrobez-le de pâte. Versez le reste du lait de coco, portez à frémissement et laissez cuire 10 min.",
+     "Ne faites pas bouillir fort : le lait de coco peut trancher."
+    ],
+    [
+     "Ajouter les légumes",
+     "Ajoutez 200 g d'aubergines thaï coupées en quartiers, 20 ml de sauce de poisson et 10 g de sucre de palme. Cuisez 6 min, jusqu'à ce que les aubergines soient tendres.",
+     "Goûtez avant de saler : la sauce de poisson est déjà très salée."
+    ],
+    [
+     "Dresser avec le riz jasmin",
+     "Cuisez 300 g de riz jasmin selon les indications, puis servez le curry sur le riz. Parsemez de basilic thaï et de quelques lamelles de piment vert.",
+     "Ajoutez le basilic hors du feu pour préserver son parfum."
+    ]
+   ],
+   "country": "Thaïlande",
+   "countryRegion": "Asie",
+   "totalMin": 35,
+   "ingredients": [
+    {
+     "product": "Poulet (cuisses)|g",
+     "name": "Poulet (cuisses)",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Lait de coco|ml",
+     "name": "Lait de coco",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "product": "Pâte de curry vert|g",
+     "name": "Pâte de curry vert",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Aubergines thaï|g",
+     "name": "Aubergines thaï",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Riz jasmin|g",
+     "name": "Riz jasmin",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Sauce de poisson|ml",
+     "name": "Sauce de poisson",
+     "qty": 20,
+     "unit": "ml"
+    },
+    {
+     "product": "Sucre de palme|g",
+     "name": "Sucre de palme",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Basilic thaï|bouquet",
+     "name": "Basilic thaï",
+     "qty": 1,
+     "unit": "bouquet"
+    }
+   ]
+  },
+  {
+   "slug": "paella-valenciana",
+   "name": "Paella Valenciana",
+   "countryCode": "ES",
+   "region": "Valence",
+   "image": "/images/recipes/paella-valenciana.jpg",
+   "description": "Riz safrané, poulet, lapin, haricots verts et romarin.",
+   "history": "La paella valenciana est née dans les rizières de la région de Valence, où les paysans cuisinaient riz, poulet, lapin et haricots dans une grande poêle peu profonde. Le safran lui donne sa couleur et son parfum. Elle est aujourd'hui protégée par une appellation et se prépare traditionnellement sur un feu de bois.",
+   "difficulty": "Intermédiaire",
+   "prep": 20,
+   "cook": 45,
+   "servings": 6,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Valenciana",
+     "La version originale : poulet, lapin, haricots et safran, sans fruits de mer."
+    ],
+    [
+     "Marisco",
+     "Version maritime avec crevettes, moules et calmars, très répandue sur la côte."
+    ]
+   ],
+   "steps": [
+    [
+     "Colorer les viandes",
+     "Dans une paella de 40 cm, faites dorer 600 g de poulet et 400 g de lapin dans 80 ml d'huile d'olive, 8 à 10 min. Poussez les viandes sur les bords.",
+     "La paella doit être assez large pour que le riz forme une couche fine."
+    ],
+    [
+     "Faire le sofrito",
+     "Ajoutez les haricots verts et blancs, puis 2 tomates râpées. Laissez réduire 5 min jusqu'à obtenir une pâte épaisse. Ajoutez 1,5 L de bouillon, le safran et le romarin, puis portez à ébullition.",
+     "Le sofrito est la base du goût : il doit être confit, pas liquide."
+    ],
+    [
+     "Cuire le riz",
+     "Répartissez 600 g de riz bomba en croix sur le bouillon. Ne remuez plus. Laissez cuire 18 min à feu moyen, en tournant la paella régulièrement.",
+     "On ne remue jamais le riz après l’avoir ajouté : c’est ce qui forme la couche croustillante du fond."
+    ],
+    [
+     "Repos et socarrat",
+     "Coupez le feu et couvrez d'un torchon 5 min. Remettez 1 min à feu vif pour former le socarrat, cette fine croûte caramélisée au fond. Servez directement dans la paella.",
+     "Écoutez le grésillement : il doit être régulier, pas violent, pour ne pas brûler le riz."
+    ]
+   ],
+   "country": "Espagne",
+   "countryRegion": "Europe",
+   "totalMin": 65,
+   "ingredients": [
+    {
+     "product": "Riz bomba|g",
+     "name": "Riz bomba",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Poulet|g",
+     "name": "Poulet",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Lapin|g",
+     "name": "Lapin",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Haricots verts|g",
+     "name": "Haricots verts",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Haricots blancs|g",
+     "name": "Haricots blancs",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Tomates mûres|pcs",
+     "name": "Tomates mûres",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Safran|g",
+     "name": "Safran",
+     "qty": 0.5,
+     "unit": "g"
+    },
+    {
+     "product": "Bouillon de volaille|ml",
+     "name": "Bouillon de volaille",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "product": "Romarin|branche",
+     "name": "Romarin",
+     "qty": 1,
+     "unit": "branche"
+    }
+   ]
+  },
+  {
+   "slug": "falafel",
+   "name": "Falafel",
+   "countryCode": "LB",
+   "region": "Levant",
+   "image": "/images/recipes/falafel.jpg",
+   "description": "Beignets de pois chiches, persil, coriandre et cumin, sauce tahini.",
+   "history": "Le falafel est un beignet de pois chiches ou de fèves, dont l'origine est disputée entre l'Égypte et le Levant. Les Coptes d'Égypte le préparaient pour le Carême, et il s'est répandu avec la diaspora levantine. Au Liban, il est servi avec houmous, pickles et pain pita.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 15,
+   "servings": 4,
+   "diets": [
+    "vegetarien",
+    "vegan"
+   ],
+   "variants": [
+    [
+     "Liban",
+     "Falafel de pois chiches, servi avec houmous, pickles de navet et pita."
+    ],
+    [
+     "Égypte",
+     "Ta'ameya à base de fèves, plus verte et plus dense, parfumée à la coriandre."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire tremper les pois chiches",
+     "La veille, faites tremper 300 g de pois chiches secs dans un grand volume d'eau froide. Égouttez-les bien le lendemain : ils doivent être gonflés mais encore fermes.",
+     "N’utilisez jamais de pois chiches cuits : la pâte ne tiendrait pas."
+    ],
+    [
+     "Mixer la pâte",
+     "Mixez les pois chiches avec 1 oignon, 3 gousses d'ail, les bouquets de persil et de coriandre, 10 g de cumin, du sel et du poivre. Ajoutez 30 g de farine de pois chiches et mixez jusqu'à obtenir une pâte granuleuse qui se tient.",
+     "Travaillez par pulses : une pâte trop lisse donne des falafels secs."
+    ],
+    [
+     "Façonner et frire",
+     "Formez des boules de la taille d'une noix avec les mains humides. Faites chauffer 1 L d'huile à 170 °C et frire les falafels 3 à 4 min, jusqu'à ce qu'ils soient bien dorés. Égouttez sur papier absorbant.",
+     "Testez un falafel : s'il se défait, ajoutez une cuillère de farine de pois chiches."
+    ],
+    [
+     "Préparer la sauce et servir",
+     "Mélangez 100 g de tahini avec le jus d'un citron, un peu d'eau froide et une pincée de sel jusqu'à obtenir une sauce lisse. Servez les falafels avec le tahini, les crudités et le pain pita.",
+     "La sauce tahini épaissit au contact de l’eau : ajoutez-la cuillère par cuillère."
+    ]
+   ],
+   "country": "Liban",
+   "countryRegion": "Moyen-Orient",
+   "totalMin": 35,
+   "ingredients": [
+    {
+     "product": "Pois chiches secs|g",
+     "name": "Pois chiches secs",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Persil plat|bouquet",
+     "name": "Persil plat",
+     "qty": 1,
+     "unit": "bouquet"
+    },
+    {
+     "product": "Coriandre fraîche|bouquet",
+     "name": "Coriandre fraîche",
+     "qty": 1,
+     "unit": "bouquet"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Cumin moulu|g",
+     "name": "Cumin moulu",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Farine de pois chiches|g",
+     "name": "Farine de pois chiches",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Huile de friture|l",
+     "name": "Huile de friture",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "product": "Pita et crudités|pcs",
+     "name": "Pita et crudités",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tahini|g",
+     "name": "Tahini",
+     "qty": 100,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "moussaka",
+   "name": "Moussaka",
+   "countryCode": "GR",
+   "region": "Grèce",
+   "image": "/images/recipes/moussaka.jpg",
+   "description": "Couches d’aubergines, viande d’agneau, tomate et béchamel gratinée.",
+   "history": "La moussaka grecque moderne, avec ses couches d'aubergines, de viande hachée et de béchamel, est codifiée dans les années 1920 par le chef Nikolaos Tselementes. Elle s'inspire de plats levantins, mais la béchamel est une marque de l'influence française. Le plat est aujourd'hui un classique des tables grecques.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 60,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Athènes",
+     "Version classique à la béchamel, avec agneau haché et cannelle."
+    ],
+    [
+     "Levant",
+     "Musaqqa’a végétarienne, à base de tomates, pois chiches et aubergines, sans béchamel."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer les aubergines",
+     "Coupez 3 aubergines en tranches de 1 cm, salez-les et laissez dégorger 20 min. Rincez, séchez et faites-les dorer à l'huile d'olive sur une plaque, 4 min par face.",
+     "Le dégorgement retire l’amertume et évite que la moussaka rende de l’eau."
+    ],
+    [
+     "Préparer la farce",
+     "Faites revenir 1 oignon et 2 gousses d'ail, ajoutez 600 g d'agneau haché et faites colorer. Ajoutez 400 g de tomates concassées, 5 g de cannelle, du sel et du poivre. Laissez mijoter 20 min.",
+     "La cannelle doit être perceptible mais discrète : une pincée suffit."
+    ],
+    [
+     "Monter la moussaka",
+     "Alternez dans un plat des couches d'aubergines et de farce, en terminant par les aubergines. Préparez une béchamel avec 50 g de beurre, 50 g de farine et 500 ml de lait, puis versez-la sur le plat et parsemez de 80 g de kefalotyri râpé.",
+     "Tassez légèrement chaque couche pour éviter les bulles d’air."
+    ],
+    [
+     "Gratiner et reposer",
+     "Enfournez 35 min à 180 °C, jusqu'à ce que la surface soit dorée. Laissez reposer 15 min avant de découper : les couches doivent se tenir.",
+     "La moussaka est meilleure réchauffée le lendemain."
+    ]
+   ],
+   "country": "Grèce",
+   "countryRegion": "Europe",
+   "totalMin": 90,
+   "ingredients": [
+    {
+     "product": "Aubergines|pcs",
+     "name": "Aubergines",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Viande hachée d'agneau|g",
+     "name": "Viande hachée d'agneau",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Tomates concassées|g",
+     "name": "Tomates concassées",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Cannelle|g",
+     "name": "Cannelle",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Lait|ml",
+     "name": "Lait",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Fromage kefalotyri|g",
+     "name": "Fromage kefalotyri",
+     "qty": 80,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "fish-and-chips",
+   "name": "Fish and Chips",
+   "countryCode": "GB",
+   "region": "Angleterre",
+   "image": "/images/recipes/fish-and-chips.jpg",
+   "description": "Cabillaud en beignure de bière, frites épaisses et petits pois.",
+   "history": "Le fish and chips naît au XIXe siècle de la rencontre entre le poisson frit des immigrés juifs de l'East End londonien et les frites du nord industriel de l'Angleterre. Les deux spécialités se rejoignent dans les fish and chips shops à la fin du siècle. Pendant la Seconde Guerre mondiale, le plat n'a jamais été rationné.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 25,
+   "servings": 4,
+   "diets": [
+    "poisson"
+   ],
+   "variants": [
+    [
+     "Londres",
+     "Cabillaud ou haddock, frites épaisses et sauce tartare."
+    ],
+    [
+     "Écosse",
+     "Haddock fumé et beignure plus croustillante, servie avec du vinaigre malté."
+    ]
+   ],
+   "steps": [
+    [
+     "Précuire les frites",
+     "Coupez 1 kg de pommes de terre en bâtonnets épais et rincez-les. Blanchissez-les 6 min dans l'huile à 140 °C, puis égouttez et laissez refroidir.",
+     "La double cuisson donne des frites croustillantes à l’extérieur et fondantes à l’intérieur."
+    ],
+    [
+     "Préparer la beignure",
+     "Mélangez 200 g de farine avec 250 ml de bière blonde et une pincée de sel jusqu'à obtenir une pâte lisse, légèrement épaisse. Laissez reposer 10 min.",
+     "Une bière bien froide et une pâte reposée donnent une beignure plus légère."
+    ],
+    [
+     "Frire le poisson",
+     "Séchez 600 g de cabillaud, salez, puis trempez chaque filet dans la beignure. Faites frire 4 à 5 min dans l'huile à 180 °C, jusqu'à ce que la beignure soit dorée. Égouttez.",
+     "Égouttez sur une grille, pas sur du papier posé à plat, pour éviter la vapeur."
+    ],
+    [
+     "Finir les frites et servir",
+     "Faites frire les frites une seconde fois 3 min à 180 °C. Servez avec les petits pois, des quartiers de citron et la sauce tartare.",
+     "Salez les frites dès la sortie de l’huile pour que le sel adhère."
+    ]
+   ],
+   "country": "Royaume-Uni",
+   "countryRegion": "Europe",
+   "totalMin": 45,
+   "ingredients": [
+    {
+     "product": "Cabillaud|g",
+     "name": "Cabillaud",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Bière blonde|ml",
+     "name": "Bière blonde",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile de friture|l",
+     "name": "Huile de friture",
+     "qty": 1,
+     "unit": "l"
+    },
+    {
+     "product": "Petits pois|g",
+     "name": "Petits pois",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Citron|pcs",
+     "name": "Citron",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sauce tartare|g",
+     "name": "Sauce tartare",
+     "qty": 150,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "tacos-al-pastor",
+   "name": "Tacos al Pastor",
+   "countryCode": "MX",
+   "region": "Mexico",
+   "image": "/images/recipes/tacos-al-pastor.jpg",
+   "description": "Porc mariné aux piments et à l’ananas, tortillas de maïs, coriandre.",
+   "history": "Les tacos al pastor sont nés au Mexique au début du XXe siècle, avec l'arrivée de migrants libanais qui apportent la technique du chawarma à la broche. Les cuisiniers mexicains remplacent l'agneau par du porc mariné aux piments et à l'achiote, et ajoutent l'ananas. C'est aujourd'hui l'un des tacos les plus populaires du pays.",
+   "difficulty": "Facile",
+   "prep": 30,
+   "cook": 20,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Mexico",
+     "Porc mariné à l’achiote et aux piments, cuit à la broche, avec ananas."
+    ],
+    [
+     "Puebla",
+     "Version au poulet ou au chorizo, souvent servie avec fromage frais."
+    ]
+   ],
+   "steps": [
+    [
+     "Mariner le porc",
+     "Réhydratez 4 piments guajillo dans l'eau chaude 15 min, puis mixez-les avec 20 g d'achiote, de l'ail, du vinaigre et des épices. Coupez 600 g d'échine en tranches fines et laissez mariner au moins 4 h, idéalement une nuit.",
+     "Plus la marinade est longue, plus la viande est tendre et parfumée."
+    ],
+    [
+     "Cuire la viande",
+     "Faites chauffer une grande poêle ou une plancha à feu vif. Cuisez les tranches de porc 2 à 3 min par face, puis coupez-les en petits morceaux. Ajoutez 200 g d'ananas en dés et faites-le dorer 2 min.",
+     "Travaillez en petites quantités pour obtenir une belle coloration, pas une viande qui bout."
+    ],
+    [
+     "Chauffer les tortillas",
+     "Réchauffez 12 tortillas de maïs à la poêle sèche, 20 secondes par face, puis gardez-les au chaud dans un torchon propre.",
+     "Une tortilla chaude et souple se plie sans casser."
+    ],
+    [
+     "Dresser les tacos",
+     "Garnissez chaque tortilla de porc et d'ananas, puis ajoutez oignon finement émincé, coriandre, un trait de citron vert et un peu de salsa. Servez immédiatement.",
+     "Préparez les garnitures avant de chauffer les tortillas : les tacos se mangent brûlants."
+    ]
+   ],
+   "country": "Mexique",
+   "countryRegion": "Amérique latine",
+   "totalMin": 50,
+   "ingredients": [
+    {
+     "product": "Échine de porc|g",
+     "name": "Échine de porc",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Tortillas de maïs|pcs",
+     "name": "Tortillas de maïs",
+     "qty": 12,
+     "unit": "pcs"
+    },
+    {
+     "product": "Piments guajillo|pcs",
+     "name": "Piments guajillo",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Achiote|g",
+     "name": "Achiote",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Ananas|g",
+     "name": "Ananas",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Coriandre|bouquet",
+     "name": "Coriandre",
+     "qty": 1,
+     "unit": "bouquet"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sauce salsa|g",
+     "name": "Sauce salsa",
+     "qty": 100,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "feijoada",
+   "name": "Feijoada",
+   "countryCode": "BR",
+   "region": "Rio de Janeiro",
+   "image": "/images/recipes/feijoada.jpg",
+   "description": "Ragoût de haricots noirs et de porc, riz, orange et farofa.",
+   "history": "La feijoada est un ragoût de haricots noirs et de viandes de porc, considéré comme le plat national du Brésil. Elle trouve ses racines dans les cuisines portugaises du cozido et dans l'histoire afro-brésilienne de Rio de Janeiro. On la sert traditionnellement le samedi, avec riz, farofa et oranges.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 120,
+   "servings": 6,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Rio",
+     "Version carioca avec haricots noirs, porc et saucisse fumée, servie avec farofa."
+    ],
+    [
+     "Bahia",
+     "Version plus épicée, avec piment malagueta et viande séchée."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire tremper les haricots",
+     "La veille, faites tremper 500 g de haricots noirs dans un grand volume d'eau. Le lendemain, égouttez et rincez.",
+     "Le trempage réduit le temps de cuisson et rend les haricots plus digestes."
+    ],
+    [
+     "Blanchir les viandes",
+     "Coupez 300 g de poitrine, 300 g de saucisse et 300 g d'échine en morceaux. Plongez-les 5 min dans l'eau bouillante, puis égouttez.",
+     "Ce blanchiment retire l’excès de sel et de gras des viandes fumées."
+    ],
+    [
+     "Mijoter la feijoada",
+     "Faites revenir 2 oignons et 4 gousses d'ail, ajoutez les viandes, les haricots, 2 feuilles de laurier et de l'eau à hauteur. Laissez mijoter 1 h 30 à feu doux, en ajoutant de l'eau si nécessaire.",
+     "La feijoada doit être épaisse mais pas sèche : gardez toujours un peu de liquide."
+    ],
+    [
+     "Préparer les accompagnements",
+     "Cuisez 400 g de riz blanc. Coupez 2 oranges en quartiers et faites griller 100 g de farofa à sec 2 min. Servez la feijoada avec le riz, les oranges et la farofa.",
+     "L’orange apporte l’acidité qui équilibre le gras du ragoût."
+    ]
+   ],
+   "country": "Brésil",
+   "countryRegion": "Amérique latine",
+   "totalMin": 150,
+   "ingredients": [
+    {
+     "product": "Haricots noirs secs|g",
+     "name": "Haricots noirs secs",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Poitrine de porc|g",
+     "name": "Poitrine de porc",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Saucisse fumée|g",
+     "name": "Saucisse fumée",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Échine de porc|g",
+     "name": "Échine de porc",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 4,
+     "unit": "gousses"
+    },
+    {
+     "product": "Laurier|feuilles",
+     "name": "Laurier",
+     "qty": 2,
+     "unit": "feuilles"
+    },
+    {
+     "product": "Riz blanc|g",
+     "name": "Riz blanc",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Oranges|pcs",
+     "name": "Oranges",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Farofa|g",
+     "name": "Farofa",
+     "qty": 100,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "jollof-rice",
+   "name": "Jollof Rice",
+   "countryCode": "NG",
+   "region": "Afrique de l’Ouest",
+   "image": "/images/recipes/jollof-rice.jpg",
+   "description": "Riz mijoté dans une sauce tomate-poivron, plantain et épices.",
+   "history": "Le jollof rice est originaire de l'empire wolof, dans la région du Sénégal et de la Gambie. Il s'est répandu dans toute l'Afrique de l'Ouest, où chaque pays revendique sa version. Au Nigeria, le « party jollof » cuit au feu de bois est un incontournable des fêtes.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 40,
+   "servings": 4,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Nigeria",
+     "Party jollof cuit au feu de bois, avec piment scotch bonnet et plantain frit."
+    ],
+    [
+     "Sénégal",
+     "Version plus douce, souvent servie avec du poisson et des légumes."
+    ]
+   ],
+   "steps": [
+    [
+     "Mixer la base tomate",
+     "Mixez 4 tomates, 2 poivrons rouges, 1 oignon et 1 piment scotch bonnet jusqu'à obtenir une purée lisse.",
+     "Retirez les graines du piment si vous voulez une version moins forte."
+    ],
+    [
+     "Faire réduire la sauce",
+     "Dans une casserole, chauffez 60 ml d'huile et faites revenir 70 g de concentré de tomate 2 min. Ajoutez la purée, le thym, le laurier et laissez réduire 10 min à feu moyen.",
+     "La sauce doit épaissir et perdre son goût cru avant d’ajouter le riz."
+    ],
+    [
+     "Cuire le riz",
+     "Ajoutez 400 g de riz rincé et mélangez. Versez 500 ml de bouillon, portez à ébullition, puis couvrez et cuisez 25 min à feu doux sans remuer.",
+     "Un couvercle bien fermé garde la vapeur : c’est la clé d’un riz bien cuit."
+    ],
+    [
+     "Frire le plantain et servir",
+     "Coupez 2 bananes plantain en rondelles et faites-les dorer 2 min par face. Égrenez le riz à la fourchette et servez avec le plantain.",
+     "Le plantain doit être doré à l’extérieur et tendre à l’intérieur."
+    ]
+   ],
+   "country": "Nigeria",
+   "countryRegion": "Afrique",
+   "totalMin": 55,
+   "ingredients": [
+    {
+     "product": "Riz long grain|g",
+     "name": "Riz long grain",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Poivrons rouges|pcs",
+     "name": "Poivrons rouges",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 70,
+     "unit": "g"
+    },
+    {
+     "product": "Piment scotch bonnet|pcs",
+     "name": "Piment scotch bonnet",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Huile végétale|ml",
+     "name": "Huile végétale",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Bouillon de légumes|ml",
+     "name": "Bouillon de légumes",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "product": "Thym et laurier|pcs",
+     "name": "Thym et laurier",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Bananes plantain|pcs",
+     "name": "Bananes plantain",
+     "qty": 2,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "injera-doro-wat",
+   "name": "Injera & Doro Wat",
+   "countryCode": "ET",
+   "region": "Éthiopie",
+   "image": "/images/recipes/injera-doro-wat.jpg",
+   "description": "Ragoût de poulet au berbere et œuf dur, servi sur une galette d’injera.",
+   "history": "Le doro wat est le plat de fête éthiopien par excellence : un ragoût de poulet au berbere, servi avec un œuf dur sur une grande galette d'injera. L'injera, pain plat fermenté à base de teff, sert à la fois d'assiette et de couvert. Le plat est traditionnellement partagé autour d'un même plateau.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 90,
+   "servings": 4,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Addis-Abeba",
+     "Doro wat au poulet et œuf dur, servi avec injera et salade de lentilles."
+    ],
+    [
+     "Tigray",
+     "Version plus épicée, avec davantage de berbere et du niter kibbeh parfumé."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire fondre les oignons",
+     "Émincez 4 oignons et faites-les cuire à sec dans une cocotte 15 min, en remuant, jusqu'à ce qu'ils soient fondants et dorés.",
+     "Les oignons cuits sans matière grasse donnent la base sucrée du doro wat."
+    ],
+    [
+     "Ajouter les épices",
+     "Ajoutez 60 g de beurre clarifié, 40 g de berbere, 4 gousses d'ail et 20 g de gingembre râpés. Remuez 3 min, puis ajoutez 30 g de concentré de tomate.",
+     "Le berbere doit griller doucement pour libérer ses arômes sans brûler."
+    ],
+    [
+     "Mijoter le poulet",
+     "Ajoutez 800 g de cuisses de poulet, enrobez-les de sauce, puis versez 400 ml d'eau. Couvrez et laissez mijoter 45 min à feu doux.",
+     "Le poulet doit être tendre et se détacher facilement à la cuillère."
+    ],
+    [
+     "Ajouter les œufs et servir",
+     "Cuisez 4 œufs 9 min, écalez-les et ajoutez-les au ragoût pour les 10 dernières minutes. Servez sur l'injera, avec des lentilles et des légumes verts.",
+     "Piquez légèrement les œufs pour qu’ils s’imprègnent de la sauce."
+    ]
+   ],
+   "country": "Éthiopie",
+   "countryRegion": "Afrique",
+   "totalMin": 120,
+   "ingredients": [
+    {
+     "product": "Poulet (cuisses)|g",
+     "name": "Poulet (cuisses)",
+     "qty": 800,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Beurre clarifié|g",
+     "name": "Beurre clarifié",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Berbere|g",
+     "name": "Berbere",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 4,
+     "unit": "gousses"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Injera|pcs",
+     "name": "Injera",
+     "qty": 4,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "pho-bo",
+   "name": "Phở Bò",
+   "countryCode": "VN",
+   "region": "Hanoï",
+   "image": "/images/recipes/pho-bo.jpg",
+   "description": "Bouillon de bœuf parfumé, nouilles de riz, bœuf finement tranché et herbes.",
+   "history": "Le phở apparaît à Hanoï au début du XXe siècle, à la croisée de la soupe française pot-au-feu et des nouilles de riz chinoises. Le bouillon de bœuf parfumé à l'anis étoilé, à la cannelle et au gingembre grillé est la signature du phở bò. Il se mange traditionnellement au petit-déjeuner.",
+   "difficulty": "Intermédiaire",
+   "prep": 20,
+   "cook": 180,
+   "servings": 4,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Hanoï",
+     "Bouillon clair, bœuf cru finement tranché et peu de garnitures."
+    ],
+    [
+     "Saigon",
+     "Version plus sucrée et plus garnie, avec basilic thaï, pousses de soja et hoisin."
+    ]
+   ],
+   "steps": [
+    [
+     "Griller les aromates",
+     "Faites griller 50 g de gingembre et 2 oignons coupés en deux à sec dans une poêle, jusqu'à ce qu'ils soient noircis sur les bords.",
+     "Les aromates grillés donnent au bouillon sa profondeur fumée."
+    ],
+    [
+     "Faire le bouillon",
+     "Blanchissez 1,5 kg d'os de bœuf 5 min, rincez-les, puis remettez-les dans une grande casserole avec 3 L d'eau, le gingembre, l'oignon, 3 anis étoilés et 1 bâton de cannelle. Laissez mijoter 2 h 30 à feu très doux, en écumant régulièrement.",
+     "Un bouillon clair demande un frémissement constant, jamais une ébullition franche."
+    ],
+    [
+     "Préparer les nouilles et le bœuf",
+     "Cuisez 300 g de nouilles de riz selon les indications, rincez-les et répartissez-les dans 4 bols. Coupez 400 g de bavette en tranches très fines.",
+     "Un bœuf légèrement congelé se tranche plus facilement."
+    ],
+    [
+     "Dresser et servir",
+     "Portez le bouillon à ébullition, assaisonnez avec 30 ml de sauce de poisson. Versez-le brûlant sur les nouilles et le bœuf cru, puis servez avec les herbes, le citron vert et les pousses de soja.",
+     "Le bouillon doit être versé bouillant pour cuire le bœuf cru en quelques secondes."
+    ]
+   ],
+   "country": "Viêt Nam",
+   "countryRegion": "Asie",
+   "totalMin": 200,
+   "ingredients": [
+    {
+     "product": "Os de bœuf|g",
+     "name": "Os de bœuf",
+     "qty": 1500,
+     "unit": "g"
+    },
+    {
+     "product": "Bœuf (bavette)|g",
+     "name": "Bœuf (bavette)",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Nouilles de riz|g",
+     "name": "Nouilles de riz",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Anis étoilé|pcs",
+     "name": "Anis étoilé",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Cannelle|bâton",
+     "name": "Cannelle",
+     "qty": 1,
+     "unit": "bâton"
+    },
+    {
+     "product": "Sauce de poisson|ml",
+     "name": "Sauce de poisson",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Herbes fraîches|bouquet",
+     "name": "Herbes fraîches",
+     "qty": 1,
+     "unit": "bouquet"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "kimchi-jjigae",
+   "name": "Kimchi Jjigae",
+   "countryCode": "KR",
+   "region": "Corée du Sud",
+   "image": "/images/recipes/kimchi-jjigae.jpg",
+   "description": "Ragoût de kimchi fermenté, porc et tofu, servi avec du riz.",
+   "history": "Le kimchi-jjigae est un ragoût de kimchi fermenté, de porc et de tofu, devenu un plat quotidien en Corée du Sud après la guerre. Il se prépare dans un pot en pierre et doit bouillonner à table. Plus le kimchi est acide et fermenté, plus le goût est profond.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 25,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Séoul",
+     "Version au porc et au tofu, avec un bouillon d’anchois."
+    ],
+    [
+     "Busan",
+     "Version plus marine, avec du thon en conserve et des palourdes."
+    ]
+   ],
+   "steps": [
+    [
+     "Saisir le porc",
+     "Coupez 300 g de poitrine de porc en morceaux et faites-les dorer dans une casserole, sans matière grasse, 5 min.",
+     "Le gras du porc suffit : inutile d’ajouter de l’huile."
+    ],
+    [
+     "Ajouter le kimchi",
+     "Ajoutez 400 g de kimchi coupé en morceaux et 30 g de gochujang. Faites revenir 3 min, puis versez 600 ml de bouillon d'anchois.",
+     "Un kimchi bien acide donne un ragoût plus profond ; ajoutez une pincée de sucre si besoin."
+    ],
+    [
+     "Mijoter",
+     "Portez à frémissement et laissez cuire 15 min. Ajoutez 300 g de tofu coupé en cubes et 1 oignon émincé, puis cuisez encore 5 min.",
+     "Ne remuez pas trop après l’ajout du tofu pour ne pas le casser."
+    ],
+    [
+     "Servir avec le riz",
+     "Parsemez de 3 cébettes émincées et servez directement dans le pot, avec du riz blanc chaud.",
+     "Le riz blanc tempère le piquant du kimchi."
+    ]
+   ],
+   "country": "Corée du Sud",
+   "countryRegion": "Asie",
+   "totalMin": 35,
+   "ingredients": [
+    {
+     "product": "Kimchi fermenté|g",
+     "name": "Kimchi fermenté",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Poitrine de porc|g",
+     "name": "Poitrine de porc",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Tofu ferme|g",
+     "name": "Tofu ferme",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Cébettes|pcs",
+     "name": "Cébettes",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Pâte de piment gochujang|g",
+     "name": "Pâte de piment gochujang",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Bouillon d'anchois|ml",
+     "name": "Bouillon d'anchois",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "product": "Riz|g",
+     "name": "Riz",
+     "qty": 400,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "pierogi-ruskie",
+   "name": "Pierogi Ruskie",
+   "countryCode": "PL",
+   "region": "Pologne",
+   "image": "/images/recipes/pierogi-ruskie.jpg",
+   "description": "Raviolis à la pomme de terre et au fromage blanc, oignons caramélisés.",
+   "history": "Les pierogi sont des raviolis d'Europe centrale, dont les premières traces remontent au XIIIe siècle. La version ruskie, farcie de pommes de terre et de fromage blanc, vient de la Ruthénie, une région historique à cheval entre la Pologne et l'Ukraine — son nom ne fait pas référence à la Russie. Elles sont servies avec des oignons caramélisés et de la crème.",
+   "difficulty": "Intermédiaire",
+   "prep": 40,
+   "cook": 15,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Pologne",
+     "Farcies au fromage blanc et aux pommes de terre, servies avec oignons frits."
+    ],
+    [
+     "Ukraine",
+     "Varenyky plus fins, parfois farcis aux cerises ou au chou."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer la pâte",
+     "Mélangez 400 g de farine, 1 œuf, une pincée de sel et environ 150 ml d'eau tiède. Pétrissez 8 min jusqu'à obtenir une pâte souple, puis laissez reposer 30 min sous un torchon.",
+     "La pâte doit être souple mais non collante : ajoutez de l’eau ou de la farine par petites touches."
+    ],
+    [
+     "Préparer la farce",
+     "Cuisez 600 g de pommes de terre, écrasez-les et mélangez avec 250 g de fromage blanc, un oignon frit et du sel. Laissez refroidir.",
+     "La farce doit être bien froide pour ne pas détremper la pâte."
+    ],
+    [
+     "Façonner les pierogi",
+     "Abaissez la pâte finement, découpez des disques de 8 cm, déposez une cuillère de farce et refermez en pinçant les bords. Disposez-les sur un torchon fariné.",
+     "Soudez bien les bords : c’est là que les pierogi s’ouvrent à la cuisson."
+    ],
+    [
+     "Cuire et servir",
+     "Plongez les pierogi dans l'eau bouillante salée et cuisez 2 min après qu'ils remontent. Faites revenir 2 oignons au beurre, ajoutez les pierogi et faites-les dorer. Servez avec la crème et la ciboulette.",
+     "Ne les surchargez pas dans la casserole : ils doivent flotter librement."
+    ]
+   ],
+   "country": "Pologne",
+   "countryRegion": "Europe",
+   "totalMin": 55,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Fromage blanc|g",
+     "name": "Fromage blanc",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Crème épaisse|ml",
+     "name": "Crème épaisse",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "product": "Œuf|pcs",
+     "name": "Œuf",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ciboulette|bouquet",
+     "name": "Ciboulette",
+     "qty": 1,
+     "unit": "bouquet"
+    }
+   ]
+  },
+  {
+   "slug": "goulash",
+   "name": "Goulash",
+   "countryCode": "HU",
+   "region": "Hongrie",
+   "image": "/images/recipes/goulash.jpg",
+   "description": "Ragoût de bœuf au paprika, pommes de terre, carottes et poivron.",
+   "history": "Le goulash est un ragoût de bœuf au paprika, hérité de la cuisine des bergers hongrois. Le paprika, arrivé d'Amérique via l'Empire ottoman, devient un ingrédient national au XIXe siècle. Le nom vient de gulyás, « bouvier », et désigne à l'origine un plat mijoté en plein air.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 120,
+   "servings": 6,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Hongrie",
+     "Gulyás en ragoût, avec bœuf, paprika et pommes de terre."
+    ],
+    [
+     "Autriche",
+     "Version plus liquide, servie comme soupe avec des quenelles."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire revenir les oignons",
+     "Faites revenir 3 oignons émincés dans 40 ml d'huile 8 min, jusqu'à ce qu'ils soient translucides. Retirez la casserole du feu et ajoutez 30 g de paprika doux.",
+     "Le paprika brûle vite : ajoutez-le hors du feu."
+    ],
+    [
+     "Saisir la viande",
+     "Remettez sur le feu, ajoutez 1 kg de bœuf en cubes et faites-le colorer 5 min. Ajoutez 1 poivron et 2 carottes en morceaux, 30 g de concentré de tomate et mélangez.",
+     "La viande doit dorer avant que le liquide ne soit ajouté."
+    ],
+    [
+     "Mijoter",
+     "Versez 1 L de bouillon, portez à frémissement, couvrez et laissez mijoter 1 h 30 à feu doux. Ajoutez 600 g de pommes de terre en cubes pour les 30 dernières minutes.",
+     "Le goulash est prêt quand la viande se coupe à la cuillère."
+    ],
+    [
+     "Servir",
+     "Rectifiez le sel et le poivre, puis servez avec du pain de campagne ou des nouilles fraîches. Parsemez de persil frais.",
+     "Laissez reposer 10 min avant de servir pour que les saveurs se mêlent."
+    ]
+   ],
+   "country": "Hongrie",
+   "countryRegion": "Europe",
+   "totalMin": 140,
+   "ingredients": [
+    {
+     "product": "Bœuf à braiser|g",
+     "name": "Bœuf à braiser",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Paprika doux|g",
+     "name": "Paprika doux",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Poivron rouge|pcs",
+     "name": "Poivron rouge",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Bouillon de bœuf|ml",
+     "name": "Bouillon de bœuf",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile|ml",
+     "name": "Huile",
+     "qty": 40,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "couscous-royal",
+   "name": "Couscous Royal",
+   "countryCode": "MA",
+   "region": "Maroc",
+   "image": "/images/recipes/couscous-royal.jpg",
+   "description": "Semoule, agneau, poulet, merguez, pois chiches et légumes de saison.",
+   "history": "Le couscous est un plat berbère d'Afrique du Nord, inscrit au patrimoine immatériel de l'UNESCO en 2020. La version royale réunit agneau, poulet, merguez et légumes de saison sur une semoule roulée à la main. Il est traditionnellement servi le vendredi, après la prière.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 90,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Maroc",
+     "Couscous royal avec agneau, poulet, merguez et sept légumes."
+    ],
+    [
+     "Algérie",
+     "Version plus épicée, avec harissa et légumes de saison."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire revenir les viandes",
+     "Dans une grande marmite, faites dorer 500 g d'agneau et 500 g de poulet dans un peu d'huile. Ajoutez 20 g de ras el-hanout et remuez 2 min.",
+     "Faites dorer les viandes en plusieurs fois pour ne pas les faire bouillir."
+    ],
+    [
+     "Mijoter le bouillon",
+     "Ajoutez 200 g de pois chiches, 3 carottes, 2 navets, 2 courgettes et de l'eau à hauteur. Laissez mijoter 1 h à feu doux. Ajoutez 300 g de merguez pour les 20 dernières minutes.",
+     "Ajoutez les courgettes en dernier pour qu’elles restent fermes."
+    ],
+    [
+     "Préparer la semoule",
+     "Humidifiez 500 g de semoule avec un peu d'eau salée, puis faites-la cuire à la vapeur 20 min. Égrenez à la fourchette et ajoutez 50 g de raisins secs et 50 g d'amandes grillées.",
+     "La semoule doit être légère et détachée : égrenez-la dès la sortie du couscoussier."
+    ],
+    [
+     "Dresser",
+     "Formez un dôme de semoule, disposez les viandes et les légumes autour, puis arrosez de bouillon. Servez avec de la harissa à part.",
+     "Servez le bouillon à part pour que la semoule ne s’alourdisse pas."
+    ]
+   ],
+   "country": "Maroc",
+   "countryRegion": "Afrique du Nord",
+   "totalMin": 120,
+   "ingredients": [
+    {
+     "product": "Semoule de couscous|g",
+     "name": "Semoule de couscous",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Épaule d'agneau|g",
+     "name": "Épaule d'agneau",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Poulet|g",
+     "name": "Poulet",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Merguez|g",
+     "name": "Merguez",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Pois chiches|g",
+     "name": "Pois chiches",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Courgettes|pcs",
+     "name": "Courgettes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Navets|pcs",
+     "name": "Navets",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Raisins secs|g",
+     "name": "Raisins secs",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Amandes|g",
+     "name": "Amandes",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Ras el-hanout|g",
+     "name": "Ras el-hanout",
+     "qty": 20,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "butter-chicken",
+   "name": "Butter Chicken",
+   "countryCode": "IN",
+   "region": "Delhi",
+   "image": "/images/recipes/butter-chicken.jpg",
+   "description": "Poulet tandoori dans une sauce tomate, beurre et crème, riz basmati.",
+   "history": "Le butter chicken, ou murgh makhani, serait né à Delhi dans les années 1950, au restaurant Moti Mahal. Pour ne pas jeter les restes de poulet tandoori, les cuisiniers les ont réchauffés dans une sauce tomate au beurre et à la crème. Le plat est aujourd'hui l'un des plus connus de la cuisine indienne à l'étranger.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 30,
+   "servings": 4,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Delhi",
+     "Sauce tomate-beurre liée à la crème, avec poulet tandoori."
+    ],
+    [
+     "Punjab",
+     "Version plus épicée, avec piment de Cayenne et fenugrec."
+    ]
+   ],
+   "steps": [
+    [
+     "Mariner le poulet",
+     "Mélangez 600 g de poulet avec 150 g de yaourt, 10 g de garam masala, de l'ail et du gingembre râpés. Laissez mariner 30 min, ou une nuit au réfrigérateur.",
+     "Le yaourt attendrit la viande et aide les épices à pénétrer."
+    ],
+    [
+     "Cuire le poulet",
+     "Faites dorer le poulet dans une poêle chaude 5 min par face, puis réservez. Il finira de cuire dans la sauce.",
+     "Ne cuisez pas le poulet complètement à cette étape : il serait sec."
+    ],
+    [
+     "Préparer la sauce",
+     "Faites fondre 60 g de beurre, ajoutez 200 g de concentré de tomate, le reste du garam masala et 100 ml d'eau. Laissez mijoter 10 min, puis ajoutez 150 ml de crème et le poulet. Cuisez 10 min.",
+     "La sauce doit être lisse et brillante ; ajoutez un peu d’eau si elle épaissit trop."
+    ],
+    [
+     "Servir avec riz et naan",
+     "Cuisez 300 g de riz basmati et réchauffez 2 naan. Servez le butter chicken avec le riz et le naan, parsemé de coriandre fraîche.",
+     "Un trait de crème au moment de servir donne une sauce plus onctueuse."
+    ]
+   ],
+   "country": "Inde",
+   "countryRegion": "Asie",
+   "totalMin": 50,
+   "ingredients": [
+    {
+     "product": "Poulet (cuisses)|g",
+     "name": "Poulet (cuisses)",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Yaourt nature|g",
+     "name": "Yaourt nature",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Garam masala|g",
+     "name": "Garam masala",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Crème fraîche|ml",
+     "name": "Crème fraîche",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Riz basmati|g",
+     "name": "Riz basmati",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Naan|pcs",
+     "name": "Naan",
+     "qty": 2,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "pad-thai",
+   "name": "Pad Thaï",
+   "countryCode": "TH",
+   "region": "Bangkok",
+   "image": "/images/recipes/pad-thai.jpg",
+   "description": "Nouilles de riz, crevettes, tofu, tamarin, cacahuètes et citron vert.",
+   "history": "Le pad thaï est devenu un plat national dans les années 1930-1940, sous le gouvernement de Plaek Phibunsongkhram, qui cherchait à créer une identité culinaire thaïe. La recette mêle nouilles de riz, tamarin, sauce de poisson, cacahuètes et légumes. Il est aujourd'hui vendu dans les rues de Bangkok comme à l'étranger.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 10,
+   "servings": 4,
+   "diets": [
+    "poisson"
+   ],
+   "variants": [
+    [
+     "Bangkok",
+     "Version classique aux crevettes, tofu et tamarin, avec cacahuètes concassées."
+    ],
+    [
+     "Chiang Mai",
+     "Version plus sèche, avec porc haché et piments verts."
+    ]
+   ],
+   "steps": [
+    [
+     "Réhydrater les nouilles",
+     "Faites tremper 300 g de nouilles de riz dans l'eau tiède 15 min, jusqu'à ce qu'elles soient souples mais encore fermes. Égouttez.",
+     "Ne les faites pas bouillir : elles finiraient de cuire dans le wok."
+    ],
+    [
+     "Préparer la sauce",
+     "Mélangez 40 ml de tamarin, 30 ml de sauce de poisson et 20 g de sucre de palme. Goûtez : la sauce doit être acide, salée et légèrement sucrée.",
+     "Équilibrez les trois saveurs avant de cuisiner : le wok va vite."
+    ],
+    [
+     "Sauter au wok",
+     "Faites chauffer un wok, ajoutez les crevettes et le tofu en dés, puis poussez sur le côté. Cassez 2 œufs, brouillez-les, ajoutez les nouilles et la sauce. Sauté 2 à 3 min à feu vif.",
+     "Préparez tous les ingrédients à portée de main : la cuisson dure moins de 5 minutes."
+    ],
+    [
+     "Dresser",
+     "Ajoutez les pousses de soja, mélangez et servez avec les cacahuètes concassées, un quartier de citron vert et du piment en poudre.",
+     "Ajoutez les pousses de soja en dernier pour qu’elles restent croquantes."
+    ]
+   ],
+   "country": "Thaïlande",
+   "countryRegion": "Asie",
+   "totalMin": 25,
+   "ingredients": [
+    {
+     "product": "Nouilles de riz|g",
+     "name": "Nouilles de riz",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Crevettes|g",
+     "name": "Crevettes",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Tofu ferme|g",
+     "name": "Tofu ferme",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Pousses de soja|g",
+     "name": "Pousses de soja",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Cacahuètes|g",
+     "name": "Cacahuètes",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Tamarin|ml",
+     "name": "Tamarin",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Sauce de poisson|ml",
+     "name": "Sauce de poisson",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Sucre de palme|g",
+     "name": "Sucre de palme",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "ceviche",
+   "name": "Ceviche",
+   "countryCode": "PE",
+   "region": "Côte péruvienne",
+   "image": "/images/recipes/ceviche.jpg",
+   "description": "Poisson cru mariné au citron vert, oignon rouge, maïs et patate douce.",
+   "history": "Le ceviche est un plat de poisson cru mariné au citron vert, originaire des côtes du Pérou. Les civilisations précolombiennes le préparaient avec du jus de fruits acides, avant l'arrivée du citron. Le « ceviche peruano » est inscrit au patrimoine culturel immatériel du Pérou et se sert avec maïs, patate douce et oignon rouge.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 0,
+   "servings": 4,
+   "diets": [
+    "poisson",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Lima",
+     "Poisson blanc, citron vert, oignon rouge et piment aji amarillo."
+    ],
+    [
+     "Équateur",
+     "Version avec tomate, poivron et sauce tomate, plus douce."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer le poisson",
+     "Coupez 600 g de poisson très frais en cubes de 2 cm. Gardez-le au réfrigérateur jusqu'au dernier moment.",
+     "Le poisson doit être d’une fraîcheur irréprochable : demandez-le au poissonnier pour la consommation crue."
+    ],
+    [
+     "Préparer la leche de tigre",
+     "Pressez 6 citrons verts, ajoutez le jus d'un demi-oignon rouge, 1 piment aji amarillo épépiné, une pincée de sel et quelques feuilles de coriandre. Mixez et filtrez.",
+     "La leche de tigre doit être vive et parfumée, pas amère : ne pressez pas trop fort les citrons."
+    ],
+    [
+     "Mariner le poisson",
+     "Mélangez le poisson avec la leche de tigre et laissez mariner 3 à 5 min seulement. Le poisson doit devenir opaque en surface mais rester tendre.",
+     "Au-delà de 10 minutes, le poisson devient sec et caoutchouteux."
+    ],
+    [
+     "Dresser",
+     "Servez avec l'oignon rouge émincé, le maïs cuit, la patate douce cuite et coupée en rondelles, et quelques feuilles de coriandre.",
+     "Servez immédiatement, dans des assiettes froides."
+    ]
+   ],
+   "country": "Pérou",
+   "countryRegion": "Amérique latine",
+   "totalMin": 20,
+   "ingredients": [
+    {
+     "product": "Filet de corvina ou cabillaud|g",
+     "name": "Filet de corvina ou cabillaud",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Citrons verts|pcs",
+     "name": "Citrons verts",
+     "qty": 6,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignon rouge|pcs",
+     "name": "Oignon rouge",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Piment aji amarillo|pcs",
+     "name": "Piment aji amarillo",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Coriandre|bouquet",
+     "name": "Coriandre",
+     "qty": 1,
+     "unit": "bouquet"
+    },
+    {
+     "product": "Maïs choclo|g",
+     "name": "Maïs choclo",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Patate douce|g",
+     "name": "Patate douce",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 5,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "ratatouille",
+   "name": "Ratatouille",
+   "countryCode": "FR",
+   "region": "Provence",
+   "image": "/images/recipes/ratatouille.jpg",
+   "description": "Légumes provençaux mijotés : aubergine, courgette, poivron et tomate.",
+   "history": "La ratatouille est un ragoût de légumes provençal, à base de tomates, courgettes, aubergines et poivrons. Le nom vient de « ratouiller » et « touiller », qui évoquent le mélange remué. La version en tranches alignées, plus graphique, a été popularisée par la cuisine moderne, notamment par Michel Guérard.",
+   "difficulty": "Facile",
+   "prep": 25,
+   "cook": 45,
+   "servings": 4,
+   "diets": [
+    "vegetarien",
+    "vegan",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Nice",
+     "Version traditionnelle mijotée, avec chaque légume cuit séparément."
+    ],
+    [
+     "Provence",
+     "Version en tranches alignées et cuite au four, plus graphique."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer les légumes",
+     "Coupez 1 aubergine, 2 courgettes, 2 poivrons et 4 tomates en dés réguliers. Émincez 1 oignon et 3 gousses d'ail.",
+     "Des morceaux de taille homogène cuisent en même temps."
+    ],
+    [
+     "Cuire les légumes séparément",
+     "Faites dorer l'aubergine 5 min dans 2 c. à soupe d'huile d'olive, puis réservez. Répétez avec les courgettes et les poivrons. Faites revenir l'oignon et l'ail 3 min.",
+     "Cuire chaque légume séparément garde leur texture et leur goût."
+    ],
+    [
+     "Mijoter ensemble",
+     "Réunissez tous les légumes dans une cocotte avec les tomates, le thym, le laurier et le reste d'huile. Salez, poivrez et laissez mijoter 25 min à feu doux.",
+     "La ratatouille doit compoter doucement, sans attacher au fond."
+    ],
+    [
+     "Ajouter le basilic et servir",
+     "Retirez le thym et le laurier, ajoutez le basilic ciselé et laissez reposer 10 min. Servez tiède ou froid, avec du pain de campagne.",
+     "La ratatouille est encore meilleure le lendemain, froide ou réchauffée."
+    ]
+   ],
+   "country": "France",
+   "countryRegion": "Europe",
+   "totalMin": 70,
+   "ingredients": [
+    {
+     "product": "Aubergine|pcs",
+     "name": "Aubergine",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Courgettes|pcs",
+     "name": "Courgettes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Poivrons|pcs",
+     "name": "Poivrons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "product": "Thym et laurier|pcs",
+     "name": "Thym et laurier",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Basilic|bouquet",
+     "name": "Basilic",
+     "qty": 1,
+     "unit": "bouquet"
+    }
+   ]
+  },
+  {
+   "slug": "soupe-oignon-gratinee",
+   "name": "Soupe à l’Oignon Gratinée",
+   "countryCode": "FR",
+   "region": "Paris",
+   "image": "/images/recipes/soupe-oignon-gratinee.jpg",
+   "description": "Oignons caramélisés, bouillon, baguette grillée et gruyère fondu.",
+   "history": "La soupe à l'oignon est une spécialité parisienne, longtemps servie dans les halles de Paris aux travailleurs de nuit. La version gratinée, recouverte de pain et de fromage, se répand au XIXe siècle. Le bouillon de bœuf, les oignons longuement caramélisés et le gruyère sont ses trois piliers.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 60,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Paris",
+     "Soupe gratinée au gruyère, servie dans des bols en céramique."
+    ],
+    [
+     "Lyon",
+     "Version plus rustique, avec du pain de campagne et du comté."
+    ]
+   ],
+   "steps": [
+    [
+     "Caraméliser les oignons",
+     "Émincez 6 oignons et faites-les fondre dans 50 g de beurre à feu doux 25 min, en remuant régulièrement, jusqu'à ce qu'ils soient bien dorés.",
+     "La patience est la clé : des oignons à peine dorés donneront une soupe fade."
+    ],
+    [
+     "Déglacer et mijoter",
+     "Saupoudrez 20 g de farine, mélangez 1 min, puis versez 100 ml de vin blanc. Ajoutez 1 L de bouillon et la branche de thym, puis laissez mijoter 20 min.",
+     "Grattez bien le fond après le vin : c’est là que se trouve le goût caramélisé."
+    ],
+    [
+     "Gratiner le pain",
+     "Répartissez la soupe dans 4 bols, posez une tranche de baguette grillée sur chaque bol et couvrez de 150 g de gruyère râpé. Passez sous le gril 5 min, jusqu'à ce que le fromage soit doré et bouillonnant.",
+     "Surveillez le gril : le fromage passe de doré à brûlé en quelques secondes."
+    ],
+    [
+     "Servir",
+     "Laissez tiédir 2 min et servez avec un tour de moulin à poivre. La soupe doit être brûlante sous la croûte de fromage.",
+     "Préchauffez les bols pour que la soupe reste chaude plus longtemps."
+    ]
+   ],
+   "country": "France",
+   "countryRegion": "Europe",
+   "totalMin": 75,
+   "ingredients": [
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 6,
+     "unit": "pcs"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Bouillon de bœuf|ml",
+     "name": "Bouillon de bœuf",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "product": "Vin blanc|ml",
+     "name": "Vin blanc",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "product": "Baguette|tranches",
+     "name": "Baguette",
+     "qty": 4,
+     "unit": "tranches"
+    },
+    {
+     "product": "Gruyère râpé|g",
+     "name": "Gruyère râpé",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Thym|branche",
+     "name": "Thym",
+     "qty": 1,
+     "unit": "branche"
+    }
+   ]
+  },
+  {
+   "slug": "poulet-yassa",
+   "name": "Poulet Yassa",
+   "countryCode": "SN",
+   "region": "Casamance",
+   "image": "/images/recipes/poulet-yassa.jpg",
+   "description": "Poulet mariné au citron et à la moutarde, oignons fondants, riz blanc.",
+   "history": "Le poulet yassa est originaire de Casamance, dans le sud du Sénégal, et se retrouve aussi en Gambie. Le poulet est mariné au citron, à l'oignon et à la moutarde, puis mijoté avec une grande quantité d'oignons fondants. Il se sert avec du riz blanc et se prépare souvent pour les grandes occasions.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 40,
+   "servings": 4,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Casamance",
+     "Poulet mariné au citron et à la moutarde, avec beaucoup d’oignons."
+    ],
+    [
+     "Gambie",
+     "Version au poisson (yassa au thiof), très répandue sur la côte."
+    ]
+   ],
+   "steps": [
+    [
+     "Mariner le poulet",
+     "Faites mariner 1 poulet découpé avec le jus de 3 citrons, 4 oignons émincés, 30 g de moutarde, 3 gousses d'ail et du piment, au moins 2 h au frais.",
+     "La marinade acide attendrit le poulet : ne raccourcissez pas le temps."
+    ],
+    [
+     "Dorer le poulet",
+     "Égouttez le poulet en gardant la marinade. Faites-le dorer dans 60 ml d'huile, 5 min par face, puis réservez.",
+     "Réservez les oignons de la marinade : ils serviront à la sauce."
+    ],
+    [
+     "Mijoter avec les oignons",
+     "Faites fondre les oignons de la marinade 10 min, ajoutez 300 ml de bouillon et le poulet. Couvrez et laissez mijoter 30 min à feu doux.",
+     "La sauce doit réduire et les oignons devenir confits, presque confiture."
+    ],
+    [
+     "Servir avec le riz",
+     "Cuisez 400 g de riz blanc et servez le poulet yassa avec sa sauce et un quartier de citron.",
+     "Un peu de citron frais au moment de servir ravive l’acidité."
+    ]
+   ],
+   "country": "Sénégal",
+   "countryRegion": "Afrique",
+   "totalMin": 60,
+   "ingredients": [
+    {
+     "product": "Poulet|pcs",
+     "name": "Poulet",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Citrons|pcs",
+     "name": "Citrons",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Moutarde|g",
+     "name": "Moutarde",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Huile|ml",
+     "name": "Huile",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Riz blanc|g",
+     "name": "Riz blanc",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Piment|pcs",
+     "name": "Piment",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Bouillon|ml",
+     "name": "Bouillon",
+     "qty": 300,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "okonomiyaki",
+   "name": "Okonomiyaki",
+   "countryCode": "JP",
+   "region": "Osaka",
+   "image": "/images/recipes/okonomiyaki.jpg",
+   "description": "Galette de chou et de porc, sauce okonomiyaki, mayonnaise et bonite.",
+   "history": "L'okonomiyaki est une galette salée japonaise dont le nom signifie « grillé comme vous voulez ». La version d'Osaka, à base de chou et de pâte, s'est développée après la Seconde Guerre mondiale, quand le riz manquait. À Hiroshima, la recette superpose les ingrédients au lieu de les mélanger.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 15,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Osaka",
+     "Tous les ingrédients mélangés dans la pâte, cuits en galette épaisse."
+    ],
+    [
+     "Hiroshima",
+     "Couches superposées de pâte, chou, porc et nouilles, cuites plus longuement."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer la pâte",
+     "Mélangez 200 g de farine, 200 ml de dashi, 4 œufs et une pincée de sel. Ajoutez 400 g de chou blanc finement émincé et 3 cébettes.",
+     "La pâte doit être juste liée : le chou apporte l’essentiel du volume."
+    ],
+    [
+     "Cuire la première face",
+     "Faites chauffer un peu d'huile dans une poêle, versez un quart de la pâte et aplatissez en galette de 2 cm. Posez quelques tranches de porc sur le dessus et couvrez 5 min.",
+     "Couvrez pour que le chou cuise à la vapeur sans brûler le dessous."
+    ],
+    [
+     "Retourner et finir",
+     "Retournez la galette et cuisez 5 min à découvert. Répétez avec le reste de pâte. Badigeonnez de sauce okonomiyaki et tracez des zigzags de mayonnaise.",
+     "Retournez délicatement avec deux spatules pour ne pas casser la galette."
+    ],
+    [
+     "Garnir et servir",
+     "Parsemez de flocons de bonite et de cébettes, puis servez immédiatement. Les flocons doivent « danser » sous la chaleur.",
+     "Servez dans une assiette chaude : la galette refroidit vite."
+    ]
+   ],
+   "country": "Japon",
+   "countryRegion": "Asie",
+   "totalMin": 30,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Chou blanc|g",
+     "name": "Chou blanc",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Poitrine de porc|g",
+     "name": "Poitrine de porc",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Dashi|ml",
+     "name": "Dashi",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "product": "Sauce okonomiyaki|g",
+     "name": "Sauce okonomiyaki",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Mayonnaise japonaise|g",
+     "name": "Mayonnaise japonaise",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Cébettes|pcs",
+     "name": "Cébettes",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Flocons de bonite|g",
+     "name": "Flocons de bonite",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Huile|ml",
+     "name": "Huile",
+     "qty": 30,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "pad-kra-pao-poulet",
+   "name": "Pad Kra Pao au Poulet",
+   "countryCode": "TH",
+   "region": "Thaïlande centrale",
+   "image": "/images/recipes/pad-kra-pao-poulet.jpg",
+   "description": "Sauté de poulet au basilic sacré, ail et piment, servi avec du riz et un œuf frit.",
+   "history": "Le pad kra pao est l'un des plats de rue les plus commandés de Thaïlande. Il doit son nom au basilic sacré, le kra pao, jeté dans le wok en toute fin de cuisson. Servi sur du riz avec un œuf frit aux bords croustillants, il se mange à toute heure.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 15,
+   "servings": 2,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Bangkok",
+     "Version au porc haché (moo), la plus courante dans les échoppes de rue."
+    ],
+    [
+     "Version végétarienne",
+     "Tofu ferme émietté et sauce soja à la place du poulet et de la sauce de poisson."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire le riz",
+     "Rincez le riz, puis faites-le cuire à couvert avec 1,2 fois son volume d'eau pendant 12 min. Laissez reposer 5 min hors du feu.",
+     "Commencez par le riz : le sauté ne prend que quelques minutes."
+    ],
+    [
+     "Saisir ail, piments et poulet",
+     "Pilez l'ail et les piments. Faites-les revenir 20 s dans l'huile chaude, ajoutez le poulet et sautez à feu vif 4 à 5 min, jusqu'à cuisson complète.",
+     "Gardez le feu vif pour que la viande dore au lieu de bouillir."
+    ],
+    [
+     "Assaisonner et ajouter le basilic",
+     "Versez la sauce de poisson et la sauce d'huître, mélangez 30 s, coupez le feu puis incorporez les feuilles de basilic.",
+     "Le basilic doit juste tomber : trop cuit, il perd son parfum."
+    ],
+    [
+     "Frire les œufs et servir",
+     "Faites frire les œufs dans un fond d'huile bien chaude, puis posez-les sur le riz et le poulet.",
+     "Un jaune coulant adoucit le piment."
+    ]
+   ],
+   "country": "Thaïlande",
+   "countryRegion": "Asie",
+   "totalMin": 25,
+   "ingredients": [
+    {
+     "product": "Poulet haché|g",
+     "name": "Poulet haché",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Riz jasmin|g",
+     "name": "Riz jasmin",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Basilic sacré (ou thaï)|g",
+     "name": "Basilic sacré (ou thaï)",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 4,
+     "unit": "gousses"
+    },
+    {
+     "product": "Piments oiseau|pcs",
+     "name": "Piments oiseau",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sauce de poisson|ml",
+     "name": "Sauce de poisson",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "product": "Sauce d'huître|ml",
+     "name": "Sauce d'huître",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 30,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "ramen-poulet",
+   "name": "Ramen au Poulet",
+   "countryCode": "JP",
+   "region": "Tokyo",
+   "image": "/images/recipes/ramen-poulet.jpg",
+   "description": "Bouillon de poulet au soja, nouilles de blé, champignons et œuf mollet.",
+   "history": "Les ramen descendent des nouilles de blé apportées au Japon par des cuisiniers chinois. Le style shoyu, un bouillon clair relevé de sauce soja, s'est développé à Tokyo au début du XXe siècle. Chaque maison y compose son propre bouillon, souvent à base de poulet.",
+   "difficulty": "Intermédiaire",
+   "prep": 20,
+   "cook": 40,
+   "servings": 2,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Tokyo",
+     "Bouillon clair au soja (shoyu), nouilles fines et légèrement ondulées."
+    ],
+    [
+     "Hakodate",
+     "Bouillon clair au sel (shio), plus léger."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer le bouillon",
+     "Portez le bouillon à frémissement avec le gingembre émincé. Ajoutez le poulet et laissez pocher 25 à 30 min, jusqu'à cuisson à cœur (74 °C).",
+     "Écumez la surface pour garder un bouillon clair."
+    ],
+    [
+     "Cuire les œufs",
+     "Plongez les œufs 6 min 30 dans l'eau bouillante, puis refroidissez-les aussitôt dans l'eau glacée avant de les écaler.",
+     "Le choc froid arrête la cuisson et garde le jaune crémeux."
+    ],
+    [
+     "Finir la garniture",
+     "Retirez le poulet et effilochez-le. Ajoutez les champignons émincés et la sauce soja au bouillon, puis laissez frémir 5 min.",
+     "Goûtez avant de saler : le soja suffit souvent."
+    ],
+    [
+     "Cuire les nouilles et dresser",
+     "Cuisez les nouilles à part selon le paquet, égouttez-les et répartissez-les dans les bols. Versez le bouillon brûlant, puis ajoutez poulet, œuf et cébettes.",
+     "Servez tout de suite, car les nouilles ramollissent vite."
+    ]
+   ],
+   "country": "Japon",
+   "countryRegion": "Asie",
+   "totalMin": 60,
+   "ingredients": [
+    {
+     "product": "Cuisses de poulet|g",
+     "name": "Cuisses de poulet",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Nouilles ramen|g",
+     "name": "Nouilles ramen",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Bouillon de poulet|ml",
+     "name": "Bouillon de poulet",
+     "qty": 900,
+     "unit": "ml"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Champignons de Paris|g",
+     "name": "Champignons de Paris",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Sauce soja|ml",
+     "name": "Sauce soja",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Cébettes|pcs",
+     "name": "Cébettes",
+     "qty": 2,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "lasagnes-bolognaise",
+   "name": "Lasagnes à la Bolognaise",
+   "countryCode": "IT",
+   "region": "Émilie-Romagne",
+   "image": "/images/recipes/lasagnes-bolognaise.jpg",
+   "description": "Couches de pâtes, ragù mijoté, béchamel et parmesan gratiné.",
+   "history": "Les lasagnes au ragù sont une spécialité de Bologne, en Émilie-Romagne. La version locale superpose des feuilles de pâte aux œufs, souvent verdies aux épinards, un ragù longuement mijoté, de la béchamel et du parmesan. Elles restent un plat de fête et de repas dominical.",
+   "difficulty": "Intermédiaire",
+   "prep": 35,
+   "cook": 100,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Bologne",
+     "Pâte verte aux épinards, sans mozzarella."
+    ],
+    [
+     "Naples",
+     "Lasagnes de carnaval avec ricotta, mozzarella et petites boulettes de viande."
+    ]
+   ],
+   "steps": [
+    [
+     "Mijoter le ragù",
+     "Faites suer oignon, carotte et céleri finement hachés. Ajoutez le bœuf, colorez-le, versez les tomates et laissez mijoter 1 h à feu doux.",
+     "Ajoutez un peu d'eau si la sauce accroche."
+    ],
+    [
+     "Préparer la béchamel",
+     "Faites fondre le beurre, ajoutez la farine et cuisez 1 min en remuant. Versez le lait petit à petit et fouettez jusqu’à épaississement.",
+     "Un lait tiède limite les grumeaux."
+    ],
+    [
+     "Monter le plat",
+     "Alternez ragù, béchamel, parmesan et feuilles de pâte sur 4 à 5 couches. Terminez par la béchamel et le parmesan.",
+     "Couvrez bien les bords des pâtes pour éviter qu’ils sèchent."
+    ],
+    [
+     "Gratiner",
+     "Enfournez 35 min à 180 °C, jusqu'à ce que le dessus soit doré. Laissez reposer 10 min avant de couper.",
+     "Le repos permet aux couches de se tenir."
+    ]
+   ],
+   "country": "Italie",
+   "countryRegion": "Europe",
+   "totalMin": 135,
+   "ingredients": [
+    {
+     "product": "Pâtes à lasagne|g",
+     "name": "Pâtes à lasagne",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Bœuf haché|g",
+     "name": "Bœuf haché",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Tomates concassées|g",
+     "name": "Tomates concassées",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Céleri branche|pcs",
+     "name": "Céleri branche",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Lait entier|ml",
+     "name": "Lait entier",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Parmesan râpé|g",
+     "name": "Parmesan râpé",
+     "qty": 100,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "tajine-poulet-olives",
+   "name": "Tajine de Poulet aux Olives",
+   "countryCode": "MA",
+   "region": "Fès et Marrakech",
+   "image": "/images/recipes/tajine-poulet-olives.jpg",
+   "description": "Poulet mijoté au citron confit, olives vertes et épices douces.",
+   "history": "Le tajine désigne à la fois le plat en terre cuite à couvercle conique et la recette qui y mijote. L'accord du poulet, du citron confit et des olives est l'un des grands classiques marocains, servi en famille comme lors des fêtes. On le partage au centre de la table avec du pain.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 55,
+   "servings": 4,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Fès",
+     "Sauce réduite et relevée au safran."
+    ],
+    [
+     "Version aux légumes",
+     "Pommes de terre et carottes ajoutées à mi-cuisson."
+    ]
+   ],
+   "steps": [
+    [
+     "Enrober le poulet",
+     "Mélangez huile, ail écrasé, gingembre et curcuma, puis enrobez-en le poulet. Laissez reposer 15 min si possible.",
+     "Une nuit au frais donne encore plus de goût."
+    ],
+    [
+     "Colorer",
+     "Faites dorer le poulet de tous côtés, puis ajoutez les oignons émincés et laissez-les fondre 5 min.",
+     "Dans un tajine en terre, chauffez toujours doucement."
+    ],
+    [
+     "Mijoter",
+     "Versez 200 ml d'eau, couvrez et laissez mijoter 35 min à feu doux, jusqu'à ce que la chair se détache.",
+     "Retournez les morceaux à mi-cuisson."
+    ],
+    [
+     "Ajouter citron et olives",
+     "Ajoutez l'écorce du citron confit en lanières et les olives rincées. Poursuivez 10 min à découvert, puis parsemez de coriandre.",
+     "Goûtez avant de saler : olives et citron le sont déjà."
+    ]
+   ],
+   "country": "Maroc",
+   "countryRegion": "Afrique du Nord",
+   "totalMin": 75,
+   "ingredients": [
+    {
+     "product": "Cuisses de poulet|g",
+     "name": "Cuisses de poulet",
+     "qty": 900,
+     "unit": "g"
+    },
+    {
+     "product": "Olives vertes|g",
+     "name": "Olives vertes",
+     "qty": 120,
+     "unit": "g"
+    },
+    {
+     "product": "Citron confit|pcs",
+     "name": "Citron confit",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Gingembre moulu|g",
+     "name": "Gingembre moulu",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Curcuma|g",
+     "name": "Curcuma",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Coriandre fraîche|g",
+     "name": "Coriandre fraîche",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 40,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "dal-lentilles-corail",
+   "name": "Dal de Lentilles Corail",
+   "countryCode": "IN",
+   "region": "Inde du Nord",
+   "image": "/images/recipes/dal-lentilles-corail.jpg",
+   "description": "Lentilles corail fondantes au lait de coco, tomate et épices grillées.",
+   "history": "Le mot dal désigne à la fois les légumineuses décortiquées et le plat qu'on en tire, base de l'alimentation quotidienne dans toute l'Asie du Sud. Chaque région a sa version. Les épices grillées dans un corps gras, le tadka, sont versées dessus juste avant de servir.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 25,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Pendjab",
+     "Dal makhani : lentilles noires, beurre et crème."
+    ],
+    [
+     "Inde du Sud",
+     "Sambar : pois cassés, tamarin et légumes."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire les lentilles",
+     "Rincez les lentilles jusqu'à ce que l'eau soit claire. Couvrez-les de 750 ml d'eau avec le curcuma et laissez frémir 15 min.",
+     "Écumez en début de cuisson."
+    ],
+    [
+     "Préparer la base",
+     "Faites revenir l'oignon, l'ail et le gingembre hachés 5 min, ajoutez les tomates en dés et laissez compoter.",
+     "Les tomates doivent se défaire complètement."
+    ],
+    [
+     "Réunir et adoucir",
+     "Mélangez la base aux lentilles, versez le lait de coco, salez et laissez épaissir 5 min. Cuisez le riz en parallèle.",
+     "Détendez avec un peu d'eau chaude si besoin."
+    ],
+    [
+     "Verser le tadka",
+     "Faites crépiter le cumin 30 s dans l'huile chaude, puis versez-le aussitôt sur le dal. Servez avec le riz.",
+     "Retirez du feu dès que le cumin embaume : il brûle vite."
+    ]
+   ],
+   "country": "Inde",
+   "countryRegion": "Asie",
+   "totalMin": 35,
+   "ingredients": [
+    {
+     "product": "Lentilles corail|g",
+     "name": "Lentilles corail",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Lait de coco|ml",
+     "name": "Lait de coco",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "product": "Tomates|g",
+     "name": "Tomates",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Cumin|g",
+     "name": "Cumin",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Curcuma|g",
+     "name": "Curcuma",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Riz basmati|g",
+     "name": "Riz basmati",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 30,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "larb-poulet",
+   "name": "Larb de Poulet",
+   "countryCode": "LA",
+   "region": "Vientiane",
+   "image": "/images/recipes/larb-poulet.jpg",
+   "description": "Salade tiède de poulet haché, citron vert, menthe et riz gluant grillé.",
+   "history": "Souvent présenté comme le plat national du Laos, le larb est une salade de viande hachée relevée de citron vert, d'herbes et de poudre de riz grillé. Il est tout aussi populaire en Isan, la région voisine du nord-est de la Thaïlande. Il se mange à la main avec du riz gluant.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 30,
+   "servings": 2,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Luang Prabang",
+     "Herbes plus nombreuses et touche d'amertume."
+    ],
+    [
+     "Isan (Thaïlande)",
+     "Version plus acide et plus pimentée."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire le riz gluant",
+     "Faites tremper le riz au moins 4 h à l'avance, en gardant 2 cuillères à soupe de riz sec. Égouttez, puis cuisez 25 min à la vapeur.",
+     "Le trempage est indispensable ; il n’est pas compté dans le temps total."
+    ],
+    [
+     "Griller le riz en poudre",
+     "Faites griller à sec le riz réservé 8 à 10 min, jusqu’à ce qu’il soit bien doré, puis pilez-le en poudre grossière.",
+     "C'est lui qui donne au larb son croquant et son goût de noisette."
+    ],
+    [
+     "Cuire le poulet",
+     "Cuisez le poulet haché 5 à 6 min avec 3 cuillères à soupe d'eau, en l'émiettant, jusqu'à cuisson complète.",
+     "L'eau garde la viande moelleuse."
+    ],
+    [
+     "Assaisonner",
+     "Hors du feu, ajoutez jus de citron vert, sauce de poisson, piment, échalotes, herbes et poudre de riz. Mélangez et servez tiède avec le riz gluant.",
+     "Ajoutez les herbes au dernier moment."
+    ]
+   ],
+   "country": "Laos",
+   "countryRegion": "Asie",
+   "totalMin": 50,
+   "ingredients": [
+    {
+     "product": "Poulet haché|g",
+     "name": "Poulet haché",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Riz gluant|g",
+     "name": "Riz gluant",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Citrons verts|pcs",
+     "name": "Citrons verts",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Échalotes|pcs",
+     "name": "Échalotes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Menthe fraîche|g",
+     "name": "Menthe fraîche",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Coriandre fraîche|g",
+     "name": "Coriandre fraîche",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Sauce de poisson|ml",
+     "name": "Sauce de poisson",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Piment en flocons|g",
+     "name": "Piment en flocons",
+     "qty": 3,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "thieboudiene",
+   "name": "Thiéboudiène",
+   "countryCode": "SN",
+   "region": "Saint-Louis",
+   "image": "/images/recipes/thieboudiene.jpg",
+   "description": "Riz cuit dans un bouillon de poisson et de tomate, avec ses légumes.",
+   "history": "Né à Saint-Louis, le thiéboudiène (« riz au poisson » en wolof) est le plat national du Sénégal. La tradition attribue sa création à la cuisinière Penda Mbaye. Le ceebu jën est inscrit depuis 2021 au patrimoine culturel immatériel de l'UNESCO.",
+   "difficulty": "Avancé",
+   "prep": 35,
+   "cook": 75,
+   "servings": 4,
+   "diets": [
+    "poisson",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Saint-Louis",
+     "Version rouge à la tomate, dite « Penda Mbaye »."
+    ],
+    [
+     "Version blanche",
+     "Sans tomate, avec un bouillon clair et du tamarin."
+    ]
+   ],
+   "steps": [
+    [
+     "Farcir le poisson",
+     "Pilez persil, ail et sel. Entaillez le poisson et glissez cette farce, le rof, dans les fentes. Dorez-le 3 min par face, puis réservez.",
+     "Choisissez un poisson à chair ferme."
+    ],
+    [
+     "Préparer le bouillon",
+     "Faites revenir les oignons et le concentré de tomate 10 min dans l'huile, en remuant. Versez 1,5 l d'eau et portez à ébullition.",
+     "La tomate doit foncer sans brûler pour perdre son acidité."
+    ],
+    [
+     "Cuire légumes et poisson",
+     "Cuisez les légumes en gros morceaux 30 min dans le bouillon. Ajoutez le poisson pour les 10 dernières minutes, puis réservez le tout au chaud.",
+     "Retirez chaque légume dès qu’il est tendre."
+    ],
+    [
+     "Cuire le riz",
+     "Versez le riz rincé dans le bouillon, qui doit juste le couvrir, et cuisez 20 min à feu doux et à couvert. Servez dans un grand plat avec poisson et légumes.",
+     "La croûte dorée du fond, le xooñ, est très appréciée."
+    ]
+   ],
+   "country": "Sénégal",
+   "countryRegion": "Afrique",
+   "totalMin": 110,
+   "ingredients": [
+    {
+     "product": "Poisson blanc (dorade ou cabillaud)|g",
+     "name": "Poisson blanc (dorade ou cabillaud)",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Riz brisé|g",
+     "name": "Riz brisé",
+     "qty": 350,
+     "unit": "g"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Carottes|g",
+     "name": "Carottes",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Chou blanc|g",
+     "name": "Chou blanc",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Aubergines|pcs",
+     "name": "Aubergines",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 4,
+     "unit": "gousses"
+    },
+    {
+     "product": "Persil|g",
+     "name": "Persil",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 80,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "pates-carbonara",
+   "name": "Pâtes façon Carbonara",
+   "countryCode": "IT",
+   "region": "Latium",
+   "image": "/images/recipes/pates-carbonara.jpg",
+   "description": "Pâtes aux lardons, œufs, parmesan et crème : la version rapide à la française.",
+   "history": "La carbonara est une recette romaine popularisée après la Seconde Guerre mondiale. La version de Rome ne contient que guanciale, œufs, pecorino et poivre. Cette fiche suit l'adaptation française, avec lardons et un peu de crème, plus simple à trouver au supermarché.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 10,
+   "servings": 2,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Rome",
+     "Guanciale, pecorino romano, œufs et poivre, sans crème."
+    ],
+    [
+     "France",
+     "Lardons et crème fraîche, parfois un jaune cru posé dessus."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire les pâtes",
+     "Cuisez les pâtes dans une grande casserole d'eau salée. Gardez une louche d'eau de cuisson avant d'égoutter.",
+     "Arrêtez 1 min avant le temps indiqué."
+    ],
+    [
+     "Dorer les lardons",
+     "Faites dorer les lardons à sec 5 min, puis coupez le feu.",
+     "Inutile d’ajouter de l’huile."
+    ],
+    [
+     "Lier la sauce",
+     "Fouettez œufs, crème, parmesan et poivre. Hors du feu, mélangez les pâtes aux lardons, puis versez la sauce en remuant vite.",
+     "Hors du feu, la sauce devient crémeuse ; sur le feu, l'œuf coagule."
+    ],
+    [
+     "Ajuster et servir",
+     "Détendez avec un peu d'eau de cuisson et servez aussitôt.",
+     "Les personnes fragiles éviteront les œufs peu cuits."
+    ]
+   ],
+   "country": "Italie",
+   "countryRegion": "Europe",
+   "totalMin": 20,
+   "ingredients": [
+    {
+     "product": "Pâtes (spaghetti)|g",
+     "name": "Pâtes (spaghetti)",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Lardons|g",
+     "name": "Lardons",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Parmesan|g",
+     "name": "Parmesan",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Crème fraîche|ml",
+     "name": "Crème fraîche",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "product": "Poivre noir|g",
+     "name": "Poivre noir",
+     "qty": 2,
+     "unit": "g"
+    }
+   ]
+  }
+ ]
+}

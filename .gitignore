@@ -33,3 +33,7 @@ coverage/
 *.tsbuildinfo
 
 .vercel
+
+# Python
+__pycache__/
+*.db
