@@ -8,7 +8,7 @@ const PAGES = {
     path: '/',
     title: 'MealCost — Recettes & coût par portion',
     description:
-      '32 plats du monde avec leur coût par portion, leurs ingrédients, un guide de cuisson et des minuteurs.',
+      '80 plats du monde avec leur coût par portion, leurs ingrédients, un guide de cuisson et des minuteurs.',
   },
   '/minuteur.html': {
     path: '/minuteur.html',
