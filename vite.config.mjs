@@ -15,18 +15,6 @@ const PAGES = {
     title: 'MealCost — Guide & minuteur de cuisson',
     description: 'Minuteurs, étapes et conseils de dressage pour 32 recettes du monde.',
   },
-  '/panier.html': {
-    path: '/panier.html',
-    title: 'MealCost — Panier Optimisé',
-    description:
-      'Comparez les prix multi-magasins et obtenez le panier de courses le plus avantageux.',
-  },
-  '/recette.html': {
-    path: '/recette.html',
-    title: 'MealCost — Fiche recette',
-    description:
-      'Histoire, ingrédients authentiques, variantes locales et coût par personne d’une recette traditionnelle.',
-  },
 };
 
 const escapeHtml = (value) =>
@@ -91,8 +79,6 @@ export default defineConfig(({ mode }) => {
         input: {
           main: here('./index.html'),
           minuteur: here('./minuteur.html'),
-          panier: here('./panier.html'),
-          recette: here('./recette.html'),
         },
       },
     },

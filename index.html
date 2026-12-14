@@ -15,7 +15,6 @@
     }
     .dish-photo-motion { animation: dishMotion 10s ease-in-out infinite; will-change: transform; }
     .dish-card:hover .dish-photo-motion { animation-duration: 4.5s; }
-    @media (prefers-reduced-motion: reduce) { .dish-photo-motion { animation: none; } }
   </style>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/src/styles.css">
@@ -63,11 +62,6 @@
           <span class="material-symbols-outlined text-title-lg" aria-hidden="true">timer</span>
           <span class="font-label text-label-lg" data-design-text-token="label-lg">Minuteur cuisson</span>
         </a>
-        <a href="/panier.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-surface hover:text-mint-accent transition-colors duration-state-change ease-state-change whitespace-nowrap">
-          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_basket</span>
-          <span class="font-label text-label-lg flex-1">Liste de courses</span>
-          <span data-basket-count hidden class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-mint-accent font-mono text-mono-sm tabular-nums"></span>
-        </a>
       </nav>
 
       <!-- Sidebar Footer -->
@@ -78,12 +72,12 @@
           </div>
           <p class="font-title text-title-sm text-light-on-primary mb-gutter-xs" data-design-text-token="title-sm">Cuisinez au juste prix.</p>
           <p class="font-body text-body-sm text-sidebar-muted mb-gutter-md" data-design-text-token="body-sm">
-            Ajoutez vos plats à la liste et comparez les enseignes.
+            Calculez le coût exact de chaque assiette selon vos ingrédients.
           </p>
-          <a href="/panier.html" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-mint-accent text-light-primary font-label text-label-sm hover:bg-light-on-primary-container transition-colors duration-state-change ease-state-change">
-            <span data-design-text-token="label-sm">Ma liste de courses</span>
+          <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded bg-mint-accent text-light-primary font-label text-label-sm hover:bg-light-on-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">Nouvelle recette</span>
             <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
-          </a>
+          </button>
         </div>
 
         <div class="flex items-center gap-gutter-sm pt-gutter-md border-t border-sidebar-border">
@@ -92,7 +86,7 @@
           </div>
           <div class="min-w-0 flex-1">
             <p class="font-title text-title-sm text-light-on-primary" data-design-text-token="title-sm">Camille Laurent</p>
-            <p class="font-body text-body-sm text-sidebar-muted" data-design-text-token="body-sm">32 recettes</p>
+            <p class="font-body text-body-sm text-sidebar-muted" data-design-text-token="body-sm">32 recettes actives</p>
           </div>
         </div>
       </div>
@@ -111,12 +105,12 @@
         <div class="flex items-center gap-gutter-sm">
           <span data-component-id="badge-status-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-label text-label-sm">
             <span class="inline-block w-2 h-2 rounded-full bg-savings-green" aria-hidden="true"></span>
-            <span data-design-text-token="label-sm"><span id="recipe-total">32</span> recettes chiffrées</span>
+            <span data-design-text-token="label-sm">32 recettes chiffrées</span>
           </span>
-          <a href="/panier.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
-            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_basket</span>
-            <span>Liste de courses</span>
-          </a>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Nouvelle recette</span>
+          </button>
         </div>
       </header>
 
@@ -132,52 +126,123 @@
               Vos Recettes &amp; Coût par Portion
             </h1>
             <p class="font-body text-body-md text-light-on-surface-variant max-w-prose mt-gutter-xs text-pretty" data-design-text-token="body-md">
-              32 plats du monde. Choisissez-en un pour voir sa recette et son coût par assiette.
+              Retrouvez vos plats favoris en photo avec leur coût total et leur prix exact par assiette.
             </p>
           </div>
         </section>
 
         <!-- Recipe Cards with Cost per Serving -->
-        <section id="recipes" class="scroll-mt-24 flex flex-col gap-gutter-md">
+        <section class="flex flex-col gap-gutter-md">
           <div class="flex flex-wrap items-end justify-between gap-gutter-sm">
             <div>
-              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Toutes les recettes</h2>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Recettes du moment</h2>
               <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
-                Choisissez un plat : sa recette et son coût s’affichent juste en dessous.
+                Coût total et prix par portion calculés selon les quantités de chaque plat.
               </p>
             </div>
-            <span class="font-mono text-mono-sm text-savings-green tabular-nums" id="result-count" role="status" data-design-text-token="mono-sm">32 recettes</span>
+            <span class="font-mono text-mono-sm text-savings-green tabular-nums" id="average-cost" data-design-text-token="mono-sm">Coût moyen : 2,80 € / portion</span>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-sm">
-            <label><span class="sr-only">Rechercher une recette</span>
-              <input id="search-input" type="search" placeholder="Plat ou ingrédient…" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2.5 font-body text-body-sm text-light-on-surface"></label>
-            <label><span class="sr-only">Filtrer par pays</span>
-              <select id="country-filter" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2.5 font-body text-body-sm text-light-on-surface"><option value="">Tous les pays</option></select></label>
-            <label><span class="sr-only">Trier les recettes</span>
-              <select id="sort-filter" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2.5 font-body text-body-sm text-light-on-surface">
-                <option value="name">Trier : A → Z</option>
-                <option value="cost">Prix par portion croissant</option>
-                <option value="time">Temps croissant</option>
-              </select></label>
-          </div>
+          <div id="dish-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+            <!-- Recipe 1 -->
+            <div role="button" tabindex="0" id="dish-card-0" onclick="selectDish(0)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;)selectDish(0)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="dish-card h-full bg-light-surface-container-lowest border-2 border-savings-green rounded-md overflow-hidden flex flex-col justify-between cursor-pointer transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="relative h-44 overflow-hidden bg-sidebar-bg">
+                <img src="/images/ramen-miso.jpg" alt="Ramen Miso et Œuf Mollet" class="dish-photo-motion w-full h-full object-cover">
+                <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Japon · 35 min</span>
+                <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-sidebar-bg text-mint-accent font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">4 portions</span>
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Ramen Miso &amp; Œuf Mollet</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    Bouillon miso blanc, nouilles udon, œuf mariné, cébette et huile de sésame.
+                  </p>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-baseline justify-between">
+                  <div>
+                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Coût total</span>
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">12,40 €</span>
+                  </div>
+                  <div class="text-right">
+                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Par portion</span>
+                    <span class="font-headline text-headline-md text-savings-green tabular-nums" data-design-text-token="headline-md">3,10 €</span>
+                  </div>
+                </div>
+              </div>
+            </div>
 
-          <div id="dish-grid" data-api-root class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter-md items-stretch">
+            <!-- Recipe 2 -->
+            <div role="button" tabindex="0" id="dish-card-1" onclick="selectDish(1)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;)selectDish(1)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="dish-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green cursor-pointer transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="relative h-44 overflow-hidden bg-sidebar-bg">
+                <img src="/images/pates-pesto.jpg" alt="Pâtes au Pesto et Pignons" class="dish-photo-motion w-full h-full object-cover" style="animation-delay: -3.5s;">
+                <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Italie · 20 min</span>
+                <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-sidebar-bg text-mint-accent font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">2 portions</span>
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pâtes au Pesto &amp; Pignons</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    Rigatoni al dente, basilic frais mixé, parmesan affiné, ail et pignons grillés.
+                  </p>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-baseline justify-between">
+                  <div>
+                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Coût total</span>
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">4,90 €</span>
+                  </div>
+                  <div class="text-right">
+                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Par portion</span>
+                    <span class="font-headline text-headline-md text-savings-green tabular-nums" data-design-text-token="headline-md">2,45 €</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Recipe 3 -->
+            <div role="button" tabindex="0" id="dish-card-2" onclick="selectDish(2)" onkeydown="if(event.key===&#39;Enter&#39;||event.key===&#39; &#39;)selectDish(2)" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="dish-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green cursor-pointer transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <div class="relative h-44 overflow-hidden bg-sidebar-bg">
+                <img src="/images/curry-thai.jpg" alt="Curry Vert Thaï au Poulet" class="dish-photo-motion w-full h-full object-cover" style="animation-delay: -7s;">
+                <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-amber-bg text-amber-text font-label text-label-sm" data-design-text-token="label-sm">Thaïlande · 30 min</span>
+                <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-sidebar-bg text-mint-accent font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">4 portions</span>
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Curry Vert Thaï au Poulet</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    Filet de poulet, lait de coco, pâte de curry vert, gingembre et riz jasmin parfumé.
+                  </p>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline-variant flex items-baseline justify-between">
+                  <div>
+                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Coût total</span>
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">11,40 €</span>
+                  </div>
+                  <div class="text-right">
+                    <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Par portion</span>
+                    <span class="font-headline text-headline-md text-savings-green tabular-nums" data-design-text-token="headline-md">2,85 €</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p data-api-error hidden role="alert" class="rounded-md bg-amber-bg px-gutter-md py-gutter-sm font-body text-body-sm text-amber-text">Les autres recettes n’ont pas pu être chargées. Rechargez la page pour réessayer.</p>
+        </section>
+
         <!-- Selected Dish: Ingredients, Cooking Guide, Timer & Plating Advice -->
-        <section id="selected-dish-panel" hidden aria-labelledby="detail-title" class="col-span-full min-w-0 scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+        <section id="selected-dish-panel" class="scroll-mt-24 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg" aria-live="polite">
           <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
             <div>
               <span class="font-label text-label-sm uppercase tracking-wider text-savings-green block mb-gutter-xs" id="detail-eyebrow" data-design-text-token="label-sm">
                 PLAT SÉLECTIONNÉ · JAPON · 35 MIN
               </span>
-              <h2 class="font-headline text-headline-md text-light-on-surface" id="detail-title" tabindex="-1" data-design-text-token="headline-md">
+              <h2 class="font-headline text-headline-md text-light-on-surface" id="detail-title" data-design-text-token="headline-md">
                 Ramen Miso &amp; Œuf Mollet
               </h2>
             </div>
-            <div class="flex flex-wrap items-center gap-gutter-md">
-              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-mono text-mono-sm tabular-nums" id="detail-cost-pill" data-design-text-token="mono-sm"></span>
-              <button type="button" id="basket-toggle" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary font-label text-label-sm hover:bg-light-primary transition-colors"></button>
-              <button type="button" id="detail-close" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-mint-soft transition-colors"><span class="material-symbols-outlined text-title-sm" aria-hidden="true">close</span>Fermer</button>
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-mono text-mono-sm tabular-nums" id="detail-cost-pill" data-design-text-token="mono-sm">
+                12,40 € · 3,10 € / portion
+              </span>
             </div>
           </div>
 
@@ -222,8 +287,6 @@
                 <span class="font-mono text-mono-sm text-savings-green tabular-nums" id="detail-servings" data-design-text-token="mono-sm">4 portions</span>
               </div>
               <div id="detail-ingredients" class="divide-y divide-light-outline-variant"></div>
-              <p class="font-body text-body-sm text-light-on-surface-variant">Prix estimés dans l’enseigne la moins chère pour chaque ingrédient.</p>
-              <a id="detail-link" href="/recette.html" class="font-label text-label-sm text-light-primary underline">Histoire, variantes et prix par enseigne</a>
             </div>
 
             <!-- Detailed Recipe Steps with Element Cooking Times -->
@@ -232,7 +295,6 @@
               <div id="detail-steps" class="flex flex-col gap-gutter-sm"></div>
             </div>
           </div>
-          <a id="timer-link" href="/minuteur.html" class="self-start font-label text-label-sm text-light-primary underline">Ouvrir le minuteur en grand</a>
 
           <!-- Plating Advice (Conseils de dressage) -->
           <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
@@ -252,17 +314,462 @@
             </div>
           </div>
         </section>
-          </div>
-          <p id="empty-state" hidden class="rounded-md border border-dashed border-light-outline-variant bg-light-surface-container-low p-gutter-xl text-center font-body text-body-md text-light-on-surface">Aucune recette ne correspond. Essayez un autre mot ou un autre pays.</p>
-        </section>
 
-        <details id="credits" class="scroll-mt-24 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
-          <summary class="cursor-pointer font-title text-title-sm text-light-on-surface">Crédits photos — Wikimedia Commons</summary>
-          <div id="credits-list" class="mt-gutter-md grid grid-cols-1 md:grid-cols-2 gap-x-gutter-lg gap-y-gutter-xs"></div>
+        <details class="font-body text-body-sm text-light-on-surface-variant">
+          <summary class="cursor-pointer">Crédits photos — Wikimedia Commons</summary>
+          <div id="credits-list" class="mt-gutter-sm grid grid-cols-1 md:grid-cols-2 gap-x-gutter-lg gap-y-gutter-xs"></div>
         </details>
       </main>
     </div>
   </div>
+
+  <script>
+    (function () {
+      const DISHES = [
+        {
+          title: 'Ramen Miso & Œuf Mollet',
+          eyebrow: 'PLAT SÉLECTIONNÉ · JAPON · 35 MIN',
+          servings: 4,
+          costSummary: '12,40 € · 3,10 € / portion',
+          plating: {
+            vessel: 'Bol préchauffé',
+            steps: [
+              'Réchauffez les bols à l’eau chaude 1 min puis essuyez-les.',
+              'Formez un nid de nouilles udon au centre sans les tasser.',
+              'Versez le bouillon dashi-miso brûlant sur le bord du bol.',
+              'Disposez les 2 demi-œufs mollets, le pak choï, le nori et les graines de sésame.'
+            ],
+            note: 'Servez aussitôt avec un filet d’huile de sésame grillé et des oignons cébette.'
+          },
+          ingredients: [
+            { name: 'Bouillon dashi & gingembre', qty: '1000 ml', cook: '4 min · Feu moyen', price: '1,30 €' },
+            { name: 'Pâte miso blanc', qty: '80 g', cook: '2 min · Hors du feu', price: '2,10 €' },
+            { name: 'Nouilles udon fraîches', qty: '400 g', cook: '3 min · Eau bouillante', price: '2,90 €' },
+            { name: 'Œufs plein air', qty: '4 pcs', cook: '6 min 30 · Frémissement', price: '2,40 €' },
+            { name: 'Sauce soja & mirin', qty: '60 ml', cook: '3 min · Marinade', price: '0,80 €' },
+            { name: 'Pak choï & cébette', qty: '220 g', cook: '2 min · Blanchi', price: '1,95 €' },
+            { name: 'Nori & huile de sésame', qty: '20 g', cook: '0 min · Dressage', price: '0,95 €' }
+          ],
+          steps: [
+            {
+              title: '1. Préparer le bouillon dashi & miso',
+              total: '7 min',
+              seconds: 420,
+              detail: 'Faites chauffer le dashi avec l’ail et le gingembre râpé, puis coupez le feu avant de délayer le miso blanc.',
+              elements: [
+                { label: 'Dashi', heat: 'feu moyen', seconds: 240 },
+                { label: 'Ail & gingembre', heat: 'infusion', seconds: 60 },
+                { label: 'Miso blanc', heat: 'hors du feu', seconds: 120 }
+              ]
+            },
+            {
+              title: '2. Cuire les œufs mollets & mariner',
+              total: '11 min',
+              seconds: 660,
+              detail: 'Plongez les œufs à température ambiante dans l’eau frémissante, stoppez la cuisson dans l’eau glacée et nappez de soja-mirin.',
+              elements: [
+                { label: 'Œufs mollets', heat: 'frémissement', seconds: 390 },
+                { label: 'Bain glacé', heat: 'choc thermique', seconds: 120 },
+                { label: 'Marinade soja-mirin', heat: 'repos', seconds: 150 }
+              ]
+            },
+            {
+              title: '3. Cuire les nouilles udon & blanchir le pak choï',
+              total: '5 min',
+              seconds: 300,
+              detail: 'Cuisez les nouilles udon dans une eau bouillante salée, puis plongez les feuilles de pak choï en fin de cuisson.',
+              elements: [
+                { label: 'Nouilles udon', heat: 'eau bouillante', seconds: 180 },
+                { label: 'Pak choï', heat: 'blanchi', seconds: 120 }
+              ]
+            },
+            {
+              title: '4. Dressage du bol',
+              total: '2 min',
+              seconds: 120,
+              detail: 'Déposez les nouilles au centre, versez le bouillon chaud, ajoutez les demi-œufs, la cébette, le nori et l’huile de sésame.',
+              elements: [
+                { label: 'Assemblage final', heat: 'service chaud', seconds: 120 }
+              ]
+            }
+          ]
+        },
+        {
+          title: 'Pâtes au Pesto & Pignons',
+          eyebrow: 'PLAT SÉLECTIONNÉ · ITALIE · 20 MIN',
+          servings: 2,
+          costSummary: '4,90 € · 2,45 € / portion',
+          plating: {
+            vessel: 'Assiette creuse tiède',
+            steps: [
+              'Enroulez les rigatoni nappés de pesto à l’aide d’une pince pour créer du volume.',
+              'Parsemez de pignons de pin dorés et de copeaux de parmesan affiné.',
+              'Ajoutez 3 à 4 feuilles de basilic frais au sommet pour la fraîcheur.',
+              'Terminez par un tour de moulin à poivre et un filet d’huile d’olive.'
+            ],
+            note: 'Servez immédiatement dans des assiettes creuses tièdes pour garder l’émulsion souple.'
+          },
+          ingredients: [
+            { name: 'Pâtes rigatoni', qty: '240 g', cook: '11 min · Eau bouillante', price: '1,10 €' },
+            { name: 'Basilic frais', qty: '50 g', cook: '2 min · Mixé à froid', price: '1,20 €' },
+            { name: 'Pignons de pin', qty: '30 g', cook: '3 min · Poêle à sec', price: '1,15 €' },
+            { name: 'Parmesan affiné', qty: '45 g', cook: '0 min · Râpé fin', price: '0,95 €' },
+            { name: 'Ail & huile d’olive vierge', qty: '45 ml', cook: '1 min · Émulsion', price: '0,50 €' }
+          ],
+          steps: [
+            {
+              title: '1. Torréfier les pignons de pin',
+              total: '3 min',
+              seconds: 180,
+              detail: 'Faites dorer les pignons dans une poêle sèche à feu doux en remuant sans cesse pour éviter qu’ils ne brunissent.',
+              elements: [
+                { label: 'Pignons de pin', heat: 'feu doux à sec', seconds: 180 }
+              ]
+            },
+            {
+              title: '2. Cuire les rigatoni al dente',
+              total: '11 min',
+              seconds: 660,
+              detail: 'Plongez les pâtes dans un grand volume d’eau bouillante salée et réservez une louche d’eau de cuisson.',
+              elements: [
+                { label: 'Rigatoni', heat: 'eau bouillante', seconds: 660 }
+              ]
+            },
+            {
+              title: '3. Mixer le pesto & émulsionner',
+              total: '4 min',
+              seconds: 240,
+              detail: 'Mixez le basilic, l’ail, la moitié des pignons, le parmesan et l’huile d’olive, puis liez hors du feu avec les pâtes.',
+              elements: [
+                { label: 'Mixage pesto', heat: 'à froid', seconds: 180 },
+                { label: 'Liaison eau de cuisson', heat: 'hors du feu', seconds: 60 }
+              ]
+            }
+          ]
+        },
+        {
+          title: 'Curry Vert Thaï au Poulet',
+          eyebrow: 'PLAT SÉLECTIONNÉ · THAÏLANDE · 30 MIN',
+          servings: 4,
+          costSummary: '11,40 € · 2,85 € / portion',
+          plating: {
+            vessel: 'Bol large ou assiette creuse',
+            steps: [
+              'Moulez le riz jasmin en dôme sur un côté de l’assiette creuse.',
+              'Nappez l’autre moitié avec le curry vert, le poulet et les pois gourmands.',
+              'Décorez avec des feuilles de coriandre fraîche et un quartier de citron vert.',
+              'Ajoutez quelques fines rondelles de piment doux pour le contraste.'
+            ],
+            note: 'Pressez le citron vert au moment de déguster pour réveiller les épices du curry.'
+          },
+          ingredients: [
+            { name: 'Riz jasmin parfumé', qty: '320 g', cook: '12 min · Couvert feu doux', price: '1,80 €' },
+            { name: 'Filet de poulet fermier', qty: '500 g', cook: '7 min · Saisi puis mijoté', price: '5,40 €' },
+            { name: 'Pâte de curry vert & gingembre', qty: '55 g', cook: '2 min · Feu vif', price: '1,35 €' },
+            { name: 'Lait de coco', qty: '400 ml', cook: '8 min · Mijotage doux', price: '1,95 €' },
+            { name: 'Pois gourmands & coriandre', qty: '150 g', cook: '3 min · Croquant', price: '0,90 €' }
+          ],
+          steps: [
+            {
+              title: '1. Cuire le riz jasmin par absorption',
+              total: '15 min',
+              seconds: 900,
+              detail: 'Rincez le riz, portez à ébullition puis laissez cuire à couvert à feu très doux et reposer 3 minutes.',
+              elements: [
+                { label: 'Ébullition riz', heat: 'feu vif', seconds: 120 },
+                { label: 'Cuisson couverte', heat: 'feu doux', seconds: 600 },
+                { label: 'Repos couvert', heat: 'hors du feu', seconds: 180 }
+              ]
+            },
+            {
+              title: '2. Torréfier la pâte de curry & saisir le poulet',
+              total: '6 min',
+              seconds: 360,
+              detail: 'Faites revenir la pâte de curry vert et le gingembre dans une cuillère de crème de coco, puis saisissez les dés de poulet.',
+              elements: [
+                { label: 'Curry & gingembre', heat: 'feu vif', seconds: 120 },
+                { label: 'Poulet fermier', heat: 'saisie rapide', seconds: 240 }
+              ]
+            },
+            {
+              title: '3. Mijoter au lait de coco & légumes croquants',
+              total: '8 min',
+              seconds: 480,
+              detail: 'Versez le lait de coco, laissez frémir à feu doux puis ajoutez les pois gourmands en fin de cuisson.',
+              elements: [
+                { label: 'Mijotage coco-poulet', heat: 'feu doux', seconds: 300 },
+                { label: 'Pois gourmands', heat: 'croquant', seconds: 180 }
+              ]
+            }
+          ]
+        }
+      ];
+
+      let activeDishIdx = 0;
+      let activeStepIdx = 0;
+      let timerTotal = 420;
+      let timerRemaining = 420;
+      let timerRunning = false;
+      const elementTimers = {};
+
+      function getElKey(dishIdx, stepIdx, elIdx) {
+        return `${dishIdx}-${stepIdx}-${elIdx}`;
+      }
+
+      function initDishElementTimers(dishIdx) {
+        const dish = DISHES[dishIdx];
+        dish.steps.forEach((st, stepIdx) => {
+          st.elements.forEach((el, elIdx) => {
+            const key = getElKey(dishIdx, stepIdx, elIdx);
+            if (!elementTimers[key]) {
+              elementTimers[key] = {
+                total: el.seconds,
+                remaining: el.seconds,
+                running: false,
+                completed: false
+              };
+            }
+          });
+        });
+      }
+
+      function formatMMSS(sec) {
+        const s = Math.max(0, Math.floor(sec));
+        return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+      }
+
+      function renderTimerBar() {
+        const dish = DISHES[activeDishIdx];
+        const step = dish.steps[activeStepIdx] || dish.steps[0];
+        document.getElementById('home-timer-step-label').textContent = step.title;
+        document.getElementById('home-timer-display').textContent = formatMMSS(timerRemaining);
+
+        const pct = timerTotal > 0 ? Math.min(100, Math.max(0, ((timerTotal - timerRemaining) / timerTotal) * 100)) : 100;
+        document.getElementById('home-timer-progress').style.width = `${pct}%`;
+
+        const statusEl = document.getElementById('home-timer-status');
+        const iconEl = document.getElementById('home-timer-icon');
+        const labelEl = document.getElementById('home-timer-btn-label');
+
+        if (timerRemaining === 0) {
+          statusEl.textContent = 'Terminé';
+          statusEl.className = 'px-gutter-sm py-0.5 rounded-full bg-mint-soft text-savings-green font-label text-label-sm';
+          iconEl.textContent = 'replay';
+          labelEl.textContent = 'Relancer';
+        } else if (timerRunning) {
+          statusEl.textContent = 'En cours';
+          statusEl.className = 'px-gutter-sm py-0.5 rounded-full bg-mint-soft text-savings-green font-label text-label-sm';
+          iconEl.textContent = 'pause';
+          labelEl.textContent = 'Pause';
+        } else if (timerRemaining < timerTotal) {
+          statusEl.textContent = 'En pause';
+          statusEl.className = 'px-gutter-sm py-0.5 rounded-full bg-amber-bg text-amber-text font-label text-label-sm';
+          iconEl.textContent = 'play_arrow';
+          labelEl.textContent = 'Reprendre';
+        } else {
+          statusEl.textContent = 'Prêt';
+          statusEl.className = 'px-gutter-sm py-0.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm';
+          iconEl.textContent = 'play_arrow';
+          labelEl.textContent = 'Démarrer';
+        }
+      }
+
+      function renderSteps() {
+        const dish = DISHES[activeDishIdx];
+        document.getElementById('detail-steps').innerHTML = dish.steps.map((st, stepIdx) => `
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-title text-title-sm text-light-on-surface">${st.title}</span>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span class="font-mono text-mono-sm text-savings-green tabular-nums">${st.total}</span>
+                ${st.seconds ? `<button
+                  type="button"
+                  onclick="startStepTimer(${stepIdx})"
+                  class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded bg-mint-soft text-light-primary font-label text-label-sm hover:bg-mint-accent transition-colors duration-state-change"
+                >
+                  <span class="material-symbols-outlined text-title-sm" aria-hidden="true">timer</span>
+                  <span>Étape</span>
+                </button>` : ''}
+              </div>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">${st.detail}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-xs pt-gutter-xs">
+              ${st.elements.map((el, elIdx) => {
+                const key = getElKey(activeDishIdx, stepIdx, elIdx);
+                const et = elementTimers[key];
+                const isRunning = et.running;
+                const isDone = et.completed;
+                const cardCls = isRunning
+                  ? 'border-savings-green bg-mint-soft/70'
+                  : (isDone ? 'border-savings-green/40 bg-mint-soft/40' : 'border-light-outline-variant bg-light-surface-container-lowest');
+                const btnCls = isRunning
+                  ? 'bg-amber-bg text-amber-text'
+                  : (isDone ? 'bg-mint-soft text-savings-green' : 'bg-light-primary text-light-on-primary');
+                const icon = isRunning ? 'pause' : (isDone ? 'replay' : 'play_arrow');
+                return `
+                  <div class="rounded border ${cardCls} px-gutter-sm py-gutter-xs flex items-center justify-between gap-gutter-xs">
+                    <div class="min-w-0 flex-1">
+                      <p class="font-title text-title-sm text-light-on-surface truncate">${el.label}</p>
+                      <p class="font-mono text-mono-sm text-light-on-surface-variant truncate">${el.heat}</p>
+                    </div>
+                    <div class="flex items-center gap-gutter-xs shrink-0">
+                      <span class="font-mono text-mono-md text-light-on-surface tabular-nums">${formatMMSS(et.remaining)}</span>
+                      <button
+                        type="button"
+                        onclick="toggleElementTimer(${stepIdx}, ${elIdx})"
+                        aria-label="${isRunning ? 'Pause' : 'Démarrer'} ${el.label}"
+                        class="w-7 h-7 rounded flex items-center justify-center ${btnCls} hover:opacity-90 transition-opacity duration-state-change"
+                      >
+                        <span class="material-symbols-outlined text-title-sm" aria-hidden="true">${icon}</span>
+                      </button>
+                      <button
+                        type="button"
+                        onclick="resetElementTimer(${stepIdx}, ${elIdx})"
+                        aria-label="Réinitialiser ${el.label}"
+                        class="w-7 h-7 rounded bg-light-surface-container-low text-light-on-surface-variant flex items-center justify-center hover:bg-mint-soft transition-colors duration-state-change"
+                      >
+                        <span class="material-symbols-outlined text-title-sm" aria-hidden="true">restart_alt</span>
+                      </button>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `).join('');
+      }
+
+      window.toggleElementTimer = function (stepIdx, elIdx) {
+        const key = getElKey(activeDishIdx, stepIdx, elIdx);
+        const et = elementTimers[key];
+        if (!et) return;
+        if (et.completed || et.remaining === 0) {
+          et.remaining = et.total;
+          et.completed = false;
+        }
+        et.running = !et.running;
+        renderSteps();
+      };
+
+      window.resetElementTimer = function (stepIdx, elIdx) {
+        const key = getElKey(activeDishIdx, stepIdx, elIdx);
+        const et = elementTimers[key];
+        if (!et) return;
+        et.remaining = et.total;
+        et.running = false;
+        et.completed = false;
+        renderSteps();
+      };
+
+      window.toggleHomeTimer = function () {
+        if (timerRemaining === 0) {
+          timerRemaining = timerTotal;
+        }
+        timerRunning = !timerRunning;
+        renderTimerBar();
+      };
+
+      window.addHomeTimerMinute = function () {
+        timerRemaining += 60;
+        timerTotal = Math.max(timerTotal, timerRemaining);
+        renderTimerBar();
+      };
+
+      window.resetHomeTimer = function () {
+        const step = DISHES[activeDishIdx].steps[activeStepIdx] || DISHES[activeDishIdx].steps[0];
+        timerTotal = step.seconds;
+        timerRemaining = step.seconds;
+        timerRunning = false;
+        renderTimerBar();
+      };
+
+      window.startStepTimer = function (stepIdx) {
+        const step = DISHES[activeDishIdx].steps[stepIdx];
+        if (!step) return;
+        activeStepIdx = stepIdx;
+        timerTotal = step.seconds;
+        timerRemaining = step.seconds;
+        timerRunning = true;
+        renderTimerBar();
+      };
+
+      window.selectDish = function (idx) {
+        const dish = DISHES[idx];
+        if (!dish) return;
+        activeDishIdx = idx;
+        activeStepIdx = Math.max(0, dish.steps.findIndex((step) => step.seconds));
+        timerTotal = dish.steps[activeStepIdx].seconds;
+        timerRemaining = dish.steps[activeStepIdx].seconds;
+        timerRunning = false;
+        initDishElementTimers(idx);
+
+        for (let i = 0; i < DISHES.length; i++) {
+          const card = document.getElementById('dish-card-' + i);
+          if (!card) continue;
+          card.className = i === idx
+            ? 'dish-card h-full bg-light-surface-container-lowest border-2 border-savings-green rounded-md overflow-hidden flex flex-col justify-between cursor-pointer transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary'
+            : 'dish-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green cursor-pointer transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+        }
+
+        document.getElementById('detail-eyebrow').textContent = dish.eyebrow;
+        document.getElementById('detail-title').textContent = dish.title;
+        document.getElementById('detail-cost-pill').textContent = dish.costSummary;
+        document.getElementById('detail-servings').textContent = `${dish.servings} portions`;
+
+        document.getElementById('detail-ingredients').innerHTML = dish.ingredients.map((ing) => `
+          <div class="py-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div>
+              <p class="font-title text-title-sm text-light-on-surface">${ing.name}</p>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${ing.qty} · ${ing.cook}</p>
+            </div>
+            <span class="font-mono text-mono-sm text-savings-green tabular-nums shrink-0">${ing.price}</span>
+          </div>
+        `).join('');
+
+        renderSteps();
+
+        document.getElementById('detail-plating-vessel').textContent = dish.plating.vessel;
+        document.getElementById('detail-plating-note').textContent = dish.plating.note;
+        document.getElementById('detail-plating-steps').innerHTML = dish.plating.steps.map((stepText, i) => `
+          <li class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-sm flex items-start gap-gutter-sm">
+            <span class="w-5 h-5 rounded-full bg-mint-soft text-light-primary font-mono text-mono-sm flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
+            <span class="font-body text-body-sm text-light-on-surface text-pretty">${stepText}</span>
+          </li>
+        `).join('');
+
+        renderTimerBar();
+      };
+
+      setInterval(() => {
+        if (timerRunning && timerRemaining > 0) {
+          timerRemaining -= 1;
+          if (timerRemaining === 0) {
+            timerRunning = false;
+          }
+          renderTimerBar();
+        }
+        let elChanged = false;
+        Object.keys(elementTimers).forEach((key) => {
+          const et = elementTimers[key];
+          if (et.running && et.remaining > 0) {
+            et.remaining -= 1;
+            elChanged = true;
+            if (et.remaining === 0) {
+              et.running = false;
+              et.completed = true;
+            }
+          }
+        });
+        if (elChanged) {
+          renderSteps();
+        }
+      }, 1000);
+
+      window.selectDish(0);
+    window.MEALCOST_DISHES = DISHES;
+    })();
+  </script>
+
 
   <script type="module" src="/src/js/accueil.js"></script>
 </body></html>

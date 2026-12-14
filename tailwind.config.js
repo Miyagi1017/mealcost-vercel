@@ -1,6 +1,8 @@
+import forms from '@tailwindcss/forms';
+
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: ['./index.html', './panier.html', './minuteur.html', './recette.html', './src/**/*.{js,html}'],
+  content: ['./index.html', './minuteur.html', './src/js/*.js'],
   darkMode: 'class',
   theme: {
     extend: {
@@ -141,4 +143,5 @@ export default {
       },
     },
   },
+  plugins: [forms],
 };
