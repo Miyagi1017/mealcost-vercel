@@ -10,7 +10,7 @@ const slugs = [...Object.keys(BUILT_IN), ...ADDED.map((recipe) => recipe.slug)];
 const cardClass = document.getElementById('dish-card-1').className;
 
 const cardHtml = (recipe, idx) => `
-  <div role="button" tabindex="0" id="dish-card-${idx}" onclick="selectDish(${idx})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" class="${cardClass}">
+  <div role="link" tabindex="0" id="dish-card-${idx}" onclick="location.href='/recette.html?recette=${recipe.slug}'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" class="${cardClass}">
     <div class="relative h-44 overflow-hidden bg-sidebar-bg">
       <img src="${recipe.image}" alt="${recipe.name}" loading="lazy" class="dish-photo-motion w-full h-full object-cover" style="animation-delay: ${(idx % 3) * -3.5}s;">
       <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm">${recipe.country} · ${formatTime(recipe.totalMin)}</span>
@@ -64,7 +64,8 @@ DISHES.push(
   }),
 );
 
-// La fiche est sous les cartes : on y descend après le choix d'un plat.
+// Un clic sur une carte ouvre la fiche complète (recette.html).
+// Avec ?recette=<slug> dans l'adresse, l'accueil montre ce plat et descend à son détail.
 const reveal = (idx) => {
   document.querySelector('nav a[href^="/minuteur.html"]').href = `/minuteur.html?recette=${slugs[idx]}`;
   document.getElementById('detail-link')?.setAttribute('href', `/recette.html?recette=${slugs[idx]}`);
@@ -74,10 +75,6 @@ const reveal = (idx) => {
   const far = panel.getBoundingClientRect().top > window.innerHeight * 2;
   panel.scrollIntoView({ behavior: calm || far ? 'instant' : 'smooth' });
 };
-grid.addEventListener('click', (event) => {
-  const card = event.target.closest('[id^="dish-card-"]');
-  if (card) reveal(Number(card.id.slice('dish-card-'.length)));
-});
 
 const requested = slugs.indexOf(new URLSearchParams(window.location.search).get('recette'));
 if (requested >= 0) {

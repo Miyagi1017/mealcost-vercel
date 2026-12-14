@@ -7,6 +7,8 @@ const params = new URLSearchParams(window.location.search);
 const slug = params.get('recette') || '';
 const root = document.getElementById('recipe-root');
 const breadcrumb = document.getElementById('breadcrumb-name');
+const timerHref = `/minuteur.html${slug ? `?recette=${encodeURIComponent(slug)}` : ''}`;
+document.getElementById('nav-minuteur')?.setAttribute('href', timerHref);
 
 const escapeHtml = (value) =>
   String(value)
@@ -191,6 +193,10 @@ const init = async () => {
           <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Temps total</p>
           <p class="mt-1 font-headline text-headline-md text-light-on-surface tabular-nums">${formatTime(recipe.totalMin)}</p>
           <p class="font-body text-[11px] text-light-on-surface-variant">${recipe.prep} min préparation · ${recipe.cook} min cuisson</p>
+          <a href="${timerHref}" class="mt-1 inline-flex items-center gap-1 font-label text-label-sm text-light-primary underline hover:text-savings-green">
+            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">timer</span>
+            Ouvrir le minuteur
+          </a>
         </div>
         <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
           <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Difficulté</p>
