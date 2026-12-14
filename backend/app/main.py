@@ -256,7 +256,7 @@ def catalogue():
                     prices[slug] = min(prices.get(slug, float("inf")), round(unit_cost * q, 4))
             total += min(prices.values()) if prices else 0
             ingredients.append({"product_id": item.product_id, "name": item.product.name, "qty": item.quantity, "unit": item.unit, "prices": prices})
-        out.append({**fiche, "id": r.id, "ingredients": ingredients, "totalCost": round(total, 2), "costPerServing": round(total / r.servings, 4)})
+        out.append({**fiche, "id": r.id, "ingredients": ingredients, "totalCost": round(total, 4), "costPerServing": round(total / r.servings, 4)})
     db.close()
     return {"stores": CATALOGUE["stores"], "recipes": out, "price_source": ESTIMATE_SOURCE}
 

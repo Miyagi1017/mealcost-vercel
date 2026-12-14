@@ -125,12 +125,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 0.69,
+    "lidl": 0.68,
     "leclerc": 0.75,
     "intermarche": 0.79,
     "carrefour": 0.83,
     "tang-freres": 0.58,
-    "paris-store": 0.61
+    "paris-store": 0.6
    }
   },
   {
@@ -155,12 +155,12 @@
    "category": "Crémerie",
    "pack": 250,
    "prices": {
-    "lidl": 2.39,
-    "leclerc": 2.64,
-    "intermarche": 2.75,
-    "carrefour": 2.89,
-    "tang-freres": 3.09,
-    "paris-store": 3.15
+    "lidl": 2.41,
+    "leclerc": 2.67,
+    "intermarche": 2.78,
+    "carrefour": 2.92,
+    "tang-freres": 3.12,
+    "paris-store": 3.18
    }
   },
   {
@@ -230,12 +230,12 @@
    "category": "Épices & condiments",
    "pack": 100,
    "prices": {
-    "lidl": 0.97,
-    "leclerc": 1.05,
-    "intermarche": 1.07,
-    "carrefour": 1.15,
-    "tang-freres": 0.82,
-    "paris-store": 0.85
+    "lidl": 0.94,
+    "leclerc": 1.01,
+    "intermarche": 1.03,
+    "carrefour": 1.11,
+    "tang-freres": 0.79,
+    "paris-store": 0.82
    }
   },
   {
@@ -275,12 +275,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.17,
-    "leclerc": 0.2,
-    "intermarche": 0.21,
-    "carrefour": 0.22,
+    "lidl": 0.18,
+    "leclerc": 0.21,
+    "intermarche": 0.22,
+    "carrefour": 0.23,
     "tang-freres": 0.17,
-    "paris-store": 0.17
+    "paris-store": 0.18
    }
   },
   {
@@ -350,12 +350,12 @@
    "category": "Crémerie",
    "pack": 50,
    "prices": {
-    "lidl": 0.78,
-    "leclerc": 0.87,
-    "intermarche": 0.9,
-    "carrefour": 0.95,
-    "tang-freres": 1.02,
-    "paris-store": 1.03
+    "lidl": 0.8,
+    "leclerc": 0.88,
+    "intermarche": 0.92,
+    "carrefour": 0.97,
+    "tang-freres": 1.04,
+    "paris-store": 1.05
    }
   },
   {
@@ -367,10 +367,10 @@
    "prices": {
     "lidl": 0.6,
     "leclerc": 0.68,
-    "intermarche": 0.71,
+    "intermarche": 0.72,
     "carrefour": 0.76,
     "tang-freres": 0.57,
-    "paris-store": 0.58
+    "paris-store": 0.59
    }
   },
   {
@@ -655,7 +655,7 @@
     "intermarche": 0.95,
     "carrefour": 1,
     "tang-freres": 0.7,
-    "paris-store": 0.72
+    "paris-store": 0.73
    }
   },
   {
@@ -845,12 +845,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.01,
-    "leclerc": 1.1,
-    "intermarche": 1.16,
-    "carrefour": 1.22,
-    "tang-freres": 0.86,
-    "paris-store": 0.89
+    "lidl": 1.02,
+    "leclerc": 1.12,
+    "intermarche": 1.18,
+    "carrefour": 1.24,
+    "tang-freres": 0.87,
+    "paris-store": 0.9
    }
   },
   {
@@ -920,12 +920,12 @@
    "category": "Fruits & légumes",
    "pack": 1000,
    "prices": {
-    "lidl": 1.25,
-    "leclerc": 1.42,
+    "lidl": 1.26,
+    "leclerc": 1.43,
     "intermarche": 1.5,
     "carrefour": 1.59,
-    "tang-freres": 1.19,
-    "paris-store": 1.22
+    "tang-freres": 1.2,
+    "paris-store": 1.23
    }
   },
   {
@@ -968,7 +968,7 @@
     "lidl": 0.35,
     "leclerc": 0.4,
     "intermarche": 0.42,
-    "carrefour": 0.44,
+    "carrefour": 0.45,
     "tang-freres": 0.33,
     "paris-store": 0.34
    }
@@ -1085,12 +1085,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.3,
-    "leclerc": 0.33,
-    "intermarche": 0.35,
-    "carrefour": 0.37,
-    "tang-freres": 0.28,
-    "paris-store": 0.29
+    "lidl": 0.31,
+    "leclerc": 0.35,
+    "intermarche": 0.36,
+    "carrefour": 0.39,
+    "tang-freres": 0.29,
+    "paris-store": 0.3
    }
   },
   {
@@ -1269,8 +1269,8 @@
     "leclerc": 1.27,
     "intermarche": 1.34,
     "carrefour": 1.41,
-    "tang-freres": 0.98,
-    "paris-store": 1.02
+    "tang-freres": 0.99,
+    "paris-store": 1.03
    }
   },
   {
@@ -1383,14 +1383,14 @@
    "name": "Gingembre",
    "unit": "g",
    "category": "Fruits & légumes",
-   "pack": 100,
+   "pack": 250,
    "prices": {
-    "lidl": 0.84,
-    "leclerc": 0.95,
-    "intermarche": 1,
-    "carrefour": 1.06,
-    "tang-freres": 0.79,
-    "paris-store": 0.82
+    "lidl": 2.08,
+    "leclerc": 2.35,
+    "intermarche": 2.48,
+    "carrefour": 2.63,
+    "tang-freres": 1.97,
+    "paris-store": 2.03
    }
   },
   {
@@ -1400,12 +1400,12 @@
    "category": "Crémerie",
    "pack": 6,
    "prices": {
-    "lidl": 2.28,
-    "leclerc": 2.52,
-    "intermarche": 2.63,
-    "carrefour": 2.76,
-    "tang-freres": 2.95,
-    "paris-store": 3
+    "lidl": 2.25,
+    "leclerc": 2.48,
+    "intermarche": 2.59,
+    "carrefour": 2.72,
+    "tang-freres": 2.91,
+    "paris-store": 2.96
    }
   },
   {
@@ -1625,12 +1625,12 @@
    "category": "Crémerie",
    "pack": 6,
    "prices": {
-    "lidl": 2.38,
-    "leclerc": 2.63,
-    "intermarche": 2.74,
-    "carrefour": 2.88,
-    "tang-freres": 3.08,
-    "paris-store": 3.14
+    "lidl": 2.26,
+    "leclerc": 2.5,
+    "intermarche": 2.6,
+    "carrefour": 2.74,
+    "tang-freres": 2.92,
+    "paris-store": 2.98
    }
   },
   {
@@ -1700,12 +1700,12 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 0.84,
-    "leclerc": 0.92,
-    "intermarche": 0.97,
-    "carrefour": 1.02,
-    "tang-freres": 0.71,
-    "paris-store": 0.74
+    "lidl": 0.82,
+    "leclerc": 0.9,
+    "intermarche": 0.95,
+    "carrefour": 0.99,
+    "tang-freres": 0.7,
+    "paris-store": 0.72
    }
   },
   {
@@ -1865,12 +1865,12 @@
    "category": "Crémerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.25,
-    "leclerc": 1.38,
-    "intermarche": 1.44,
-    "carrefour": 1.51,
-    "tang-freres": 1.62,
-    "paris-store": 1.64
+    "lidl": 1.17,
+    "leclerc": 1.29,
+    "intermarche": 1.35,
+    "carrefour": 1.42,
+    "tang-freres": 1.51,
+    "paris-store": 1.54
    }
   },
   {
@@ -2090,10 +2090,10 @@
    "category": "Épices & condiments",
    "pack": 20,
    "prices": {
-    "lidl": 0.06,
+    "lidl": 0.05,
     "leclerc": 0.06,
     "intermarche": 0.06,
-    "carrefour": 0.07,
+    "carrefour": 0.06,
     "tang-freres": 0.05,
     "paris-store": 0.05
    }
@@ -2225,12 +2225,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.32,
-    "leclerc": 0.36,
-    "intermarche": 0.38,
-    "carrefour": 0.4,
-    "tang-freres": 0.3,
-    "paris-store": 0.31
+    "lidl": 0.35,
+    "leclerc": 0.39,
+    "intermarche": 0.41,
+    "carrefour": 0.44,
+    "tang-freres": 0.33,
+    "paris-store": 0.34
    }
   },
   {
@@ -2420,7 +2420,7 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 3.39,
+    "lidl": 3.4,
     "leclerc": 3.71,
     "intermarche": 3.91,
     "carrefour": 4.11,
@@ -2495,12 +2495,12 @@
    "category": "Boucherie",
    "pack": 1000,
    "prices": {
-    "lidl": 11.26,
-    "leclerc": 10.78,
-    "intermarche": 11.62,
-    "carrefour": 12.7,
-    "tang-freres": 12.22,
-    "paris-store": 12.46
+    "lidl": 11.16,
+    "leclerc": 10.69,
+    "intermarche": 11.52,
+    "carrefour": 12.59,
+    "tang-freres": 12.11,
+    "paris-store": 12.35
    }
   },
   {
@@ -2646,9 +2646,9 @@
    "pack": 1000,
    "prices": {
     "lidl": 2.55,
-    "leclerc": 2.9,
+    "leclerc": 2.89,
     "intermarche": 3.05,
-    "carrefour": 3.24,
+    "carrefour": 3.23,
     "tang-freres": 2.43,
     "paris-store": 2.49
    }
@@ -2778,14 +2778,14 @@
    "name": "Persil",
    "unit": "g",
    "category": "Fruits & légumes",
-   "pack": 50,
+   "pack": 200,
    "prices": {
-    "lidl": 1.03,
-    "leclerc": 1.17,
-    "intermarche": 1.24,
-    "carrefour": 1.31,
-    "tang-freres": 0.98,
-    "paris-store": 1.01
+    "lidl": 3.75,
+    "leclerc": 4.25,
+    "intermarche": 4.48,
+    "carrefour": 4.75,
+    "tang-freres": 3.57,
+    "paris-store": 3.66
    }
   },
   {
@@ -3140,12 +3140,12 @@
    "category": "Fruits & légumes",
    "pack": 20,
    "prices": {
-    "lidl": 0.63,
-    "leclerc": 0.71,
-    "intermarche": 0.75,
-    "carrefour": 0.79,
-    "tang-freres": 0.6,
-    "paris-store": 0.61
+    "lidl": 0.61,
+    "leclerc": 0.69,
+    "intermarche": 0.73,
+    "carrefour": 0.77,
+    "tang-freres": 0.58,
+    "paris-store": 0.59
    }
   },
   {
@@ -3275,11 +3275,11 @@
    "category": "Épicerie",
    "pack": 100,
    "prices": {
-    "lidl": 0.33,
-    "leclerc": 0.36,
-    "intermarche": 0.38,
+    "lidl": 0.32,
+    "leclerc": 0.35,
+    "intermarche": 0.37,
     "carrefour": 0.39,
-    "tang-freres": 0.28,
+    "tang-freres": 0.27,
     "paris-store": 0.29
    }
   },
@@ -3680,12 +3680,12 @@
    "category": "Épicerie",
    "pack": 250,
    "prices": {
-    "lidl": 0.68,
-    "leclerc": 0.74,
-    "intermarche": 0.78,
-    "carrefour": 0.82,
-    "tang-freres": 0.58,
-    "paris-store": 0.6
+    "lidl": 0.71,
+    "leclerc": 0.78,
+    "intermarche": 0.82,
+    "carrefour": 0.86,
+    "tang-freres": 0.6,
+    "paris-store": 0.63
    }
   },
   {
@@ -3755,12 +3755,12 @@
    "category": "Épices & condiments",
    "pack": 5,
    "prices": {
-    "lidl": 0.4,
-    "leclerc": 0.43,
-    "intermarche": 0.44,
-    "carrefour": 0.47,
-    "tang-freres": 0.34,
-    "paris-store": 0.35
+    "lidl": 0.43,
+    "leclerc": 0.46,
+    "intermarche": 0.47,
+    "carrefour": 0.51,
+    "tang-freres": 0.36,
+    "paris-store": 0.38
    }
   },
   {
@@ -4235,12 +4235,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.19,
-    "leclerc": 1.3,
-    "intermarche": 1.37,
-    "carrefour": 1.44,
-    "tang-freres": 1,
-    "paris-store": 1.05
+    "lidl": 1.21,
+    "leclerc": 1.33,
+    "intermarche": 1.4,
+    "carrefour": 1.47,
+    "tang-freres": 1.03,
+    "paris-store": 1.07
    }
   },
   {
@@ -4248,14 +4248,14 @@
    "name": "Fécule de maïs",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 20,
+   "pack": 200,
    "prices": {
-    "lidl": 0.09,
-    "leclerc": 0.09,
-    "intermarche": 0.1,
-    "carrefour": 0.1,
-    "tang-freres": 0.07,
-    "paris-store": 0.08
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
    }
   },
   {
@@ -4323,14 +4323,14 @@
    "name": "Sucre glace",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 50,
+   "pack": 500,
    "prices": {
-    "lidl": 0.14,
-    "leclerc": 0.16,
-    "intermarche": 0.16,
-    "carrefour": 0.17,
-    "tang-freres": 0.12,
-    "paris-store": 0.13
+    "lidl": 1.42,
+    "leclerc": 1.55,
+    "intermarche": 1.63,
+    "carrefour": 1.72,
+    "tang-freres": 1.2,
+    "paris-store": 1.25
    }
   },
   {
@@ -4640,12 +4640,12 @@
    "category": "Épicerie",
    "pack": 20,
    "prices": {
-    "lidl": 0.3,
+    "lidl": 0.31,
     "leclerc": 0.33,
-    "intermarche": 0.34,
-    "carrefour": 0.36,
-    "tang-freres": 0.25,
-    "paris-store": 0.26
+    "intermarche": 0.35,
+    "carrefour": 0.37,
+    "tang-freres": 0.26,
+    "paris-store": 0.27
    }
   },
   {
@@ -4760,12 +4760,12 @@
    "category": "Fruits & légumes",
    "pack": 50,
    "prices": {
-    "lidl": 1.17,
-    "leclerc": 1.33,
-    "intermarche": 1.4,
-    "carrefour": 1.49,
-    "tang-freres": 1.11,
-    "paris-store": 1.14
+    "lidl": 1.2,
+    "leclerc": 1.36,
+    "intermarche": 1.43,
+    "carrefour": 1.52,
+    "tang-freres": 1.14,
+    "paris-store": 1.17
    }
   },
   {
@@ -5358,14 +5358,14 @@
    "name": "Levure de boulanger sèche",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 5,
+   "pack": 10,
    "prices": {
-    "lidl": 0.26,
-    "leclerc": 0.28,
-    "intermarche": 0.29,
-    "carrefour": 0.31,
-    "tang-freres": 0.22,
-    "paris-store": 0.22
+    "lidl": 0.51,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62,
+    "tang-freres": 0.43,
+    "paris-store": 0.45
    }
   },
   {
@@ -5523,14 +5523,14 @@
    "name": "Pâte feuilletée",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 250,
+   "pack": 500,
    "prices": {
-    "lidl": 1.27,
-    "leclerc": 1.4,
-    "intermarche": 1.47,
-    "carrefour": 1.55,
-    "tang-freres": 1.08,
-    "paris-store": 1.13
+    "lidl": 2.55,
+    "leclerc": 2.79,
+    "intermarche": 2.94,
+    "carrefour": 3.09,
+    "tang-freres": 2.16,
+    "paris-store": 2.25
    }
   },
   {
@@ -5688,14 +5688,14 @@
    "name": "Crème entière",
    "unit": "ml",
    "category": "Crémerie",
-   "pack": 500,
+   "pack": 1000,
    "prices": {
-    "lidl": 2.98,
-    "leclerc": 3.29,
-    "intermarche": 3.43,
-    "carrefour": 3.61,
-    "tang-freres": 3.85,
-    "paris-store": 3.92
+    "lidl": 5.95,
+    "leclerc": 6.58,
+    "intermarche": 6.86,
+    "carrefour": 7.21,
+    "tang-freres": 7.7,
+    "paris-store": 7.84
    }
   },
   {
@@ -5703,14 +5703,14 @@
    "name": "Cannelle en poudre",
    "unit": "g",
    "category": "Épices & condiments",
-   "pack": 5,
+   "pack": 20,
    "prices": {
-    "lidl": 0.22,
-    "leclerc": 0.24,
-    "intermarche": 0.24,
-    "carrefour": 0.26,
-    "tang-freres": 0.18,
-    "paris-store": 0.19
+    "lidl": 0.88,
+    "leclerc": 0.95,
+    "intermarche": 0.97,
+    "carrefour": 1.04,
+    "tang-freres": 0.74,
+    "paris-store": 0.77
    }
   },
   {
@@ -6003,14 +6003,14 @@
    "name": "Eau de fleur d'oranger",
    "unit": "ml",
    "category": "Épicerie",
-   "pack": 5,
+   "pack": 10,
    "prices": {
-    "lidl": 0.09,
-    "leclerc": 0.09,
-    "intermarche": 0.1,
-    "carrefour": 0.1,
-    "tang-freres": 0.07,
-    "paris-store": 0.08
+    "lidl": 0.17,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21,
+    "tang-freres": 0.14,
+    "paris-store": 0.15
    }
   },
   {
@@ -6153,14 +6153,14 @@
    "name": "Jus d'ananas",
    "unit": "ml",
    "category": "Cave",
-   "pack": 200,
+   "pack": 500,
    "prices": {
-    "lidl": 0.39,
-    "leclerc": 0.42,
-    "intermarche": 0.43,
-    "carrefour": 0.46,
-    "tang-freres": 0.49,
-    "paris-store": 0.5
+    "lidl": 0.98,
+    "leclerc": 1.05,
+    "intermarche": 1.08,
+    "carrefour": 1.14,
+    "tang-freres": 1.22,
+    "paris-store": 1.25
    }
   },
   {
@@ -6176,6 +6176,441 @@
     "carrefour": 0.62,
     "tang-freres": 0.47,
     "paris-store": 0.48
+   }
+  },
+  {
+   "key": "Thé vert gunpowder|g",
+   "name": "Thé vert gunpowder",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 10,
+   "prices": {
+    "lidl": 0.34,
+    "leclerc": 0.37,
+    "intermarche": 0.39,
+    "carrefour": 0.41,
+    "tang-freres": 0.29,
+    "paris-store": 0.3
+   }
+  },
+  {
+   "key": "Perles de tapioca noires|g",
+   "name": "Perles de tapioca noires",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 1.7,
+    "leclerc": 1.86,
+    "intermarche": 1.96,
+    "carrefour": 2.06,
+    "tang-freres": 1.44,
+    "paris-store": 1.5
+   }
+  },
+  {
+   "key": "Thé noir|g",
+   "name": "Thé noir",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.71,
+    "leclerc": 0.78,
+    "intermarche": 0.82,
+    "carrefour": 0.86,
+    "tang-freres": 0.6,
+    "paris-store": 0.63
+   }
+  },
+  {
+   "key": "Sucre brun|g",
+   "name": "Sucre brun",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.32,
+    "leclerc": 0.35,
+    "intermarche": 0.37,
+    "carrefour": 0.39,
+    "tang-freres": 0.27,
+    "paris-store": 0.28
+   }
+  },
+  {
+   "key": "Café moulu|g",
+   "name": "Café moulu",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.75,
+    "leclerc": 0.82,
+    "intermarche": 0.87,
+    "carrefour": 0.91,
+    "tang-freres": 0.64,
+    "paris-store": 0.66
+   }
+  },
+  {
+   "key": "Pastèque|g",
+   "name": "Pastèque",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 1000,
+   "prices": {
+    "lidl": 1.64,
+    "leclerc": 1.86,
+    "intermarche": 1.96,
+    "carrefour": 2.08,
+    "tang-freres": 1.56,
+    "paris-store": 1.6
+   }
+  },
+  {
+   "key": "Miel ou sirop d'agave|g",
+   "name": "Miel ou sirop d'agave",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.21,
+    "leclerc": 0.23,
+    "intermarche": 0.25,
+    "carrefour": 0.26,
+    "tang-freres": 0.18,
+    "paris-store": 0.19
+   }
+  },
+  {
+   "key": "Tequila|ml",
+   "name": "Tequila",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 100,
+   "prices": {
+    "lidl": 2.7,
+    "leclerc": 2.91,
+    "intermarche": 2.97,
+    "carrefour": 3.15,
+    "tang-freres": 3.36,
+    "paris-store": 3.45
+   }
+  },
+  {
+   "key": "Triple sec|ml",
+   "name": "Triple sec",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.9,
+    "leclerc": 0.97,
+    "intermarche": 0.99,
+    "carrefour": 1.05,
+    "tang-freres": 1.12,
+    "paris-store": 1.15
+   }
+  },
+  {
+   "key": "Whiskey irlandais|ml",
+   "name": "Whiskey irlandais",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 100,
+   "prices": {
+    "lidl": 2.7,
+    "leclerc": 2.91,
+    "intermarche": 2.97,
+    "carrefour": 3.15,
+    "tang-freres": 3.36,
+    "paris-store": 3.45
+   }
+  },
+  {
+   "key": "Rhum agricole blanc|ml",
+   "name": "Rhum agricole blanc",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 100,
+   "prices": {
+    "lidl": 2.25,
+    "leclerc": 2.42,
+    "intermarche": 2.48,
+    "carrefour": 2.63,
+    "tang-freres": 2.8,
+    "paris-store": 2.88
+   }
+  },
+  {
+   "key": "Sirop de canne|ml",
+   "name": "Sirop de canne",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.32,
+    "leclerc": 0.35,
+    "intermarche": 0.37,
+    "carrefour": 0.39,
+    "tang-freres": 0.27,
+    "paris-store": 0.28
+   }
+  },
+  {
+   "key": "Rhum brun|ml",
+   "name": "Rhum brun",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 100,
+   "prices": {
+    "lidl": 2.25,
+    "leclerc": 2.42,
+    "intermarche": 2.48,
+    "carrefour": 2.63,
+    "tang-freres": 2.8,
+    "paris-store": 2.88
+   }
+  },
+  {
+   "key": "Bière de gingembre sans alcool|ml",
+   "name": "Bière de gingembre sans alcool",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.1,
+    "leclerc": 2.26,
+    "intermarche": 2.31,
+    "carrefour": 2.45,
+    "tang-freres": 2.61,
+    "paris-store": 2.68
+   }
+  },
+  {
+   "key": "Pisco|ml",
+   "name": "Pisco",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 100,
+   "prices": {
+    "lidl": 2.7,
+    "leclerc": 2.91,
+    "intermarche": 2.97,
+    "carrefour": 3.15,
+    "tang-freres": 3.36,
+    "paris-store": 3.45
+   }
+  },
+  {
+   "key": "Jus de pois chiches en boîte (aquafaba)|ml",
+   "name": "Jus de pois chiches en boîte (aquafaba)",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.11,
+    "leclerc": 0.12,
+    "intermarche": 0.12,
+    "carrefour": 0.13,
+    "tang-freres": 0.09,
+    "paris-store": 0.09
+   }
+  },
+  {
+   "key": "Feuilles à gyoza|pcs",
+   "name": "Feuilles à gyoza",
+   "unit": "pcs",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.05,
+    "leclerc": 0.06,
+    "intermarche": 0.06,
+    "carrefour": 0.06,
+    "tang-freres": 0.04,
+    "paris-store": 0.05
+   }
+  },
+  {
+   "key": "Vinaigre de riz|ml",
+   "name": "Vinaigre de riz",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.28,
+    "leclerc": 0.31,
+    "intermarche": 0.33,
+    "carrefour": 0.34,
+    "tang-freres": 0.24,
+    "paris-store": 0.25
+   }
+  },
+  {
+   "key": "Paprika fumé|g",
+   "name": "Paprika fumé",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 10,
+   "prices": {
+    "lidl": 0.44,
+    "leclerc": 0.47,
+    "intermarche": 0.48,
+    "carrefour": 0.52,
+    "tang-freres": 0.37,
+    "paris-store": 0.38
+   }
+  },
+  {
+   "key": "Feuilles de vigne en saumure|g",
+   "name": "Feuilles de vigne en saumure",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 250,
+   "prices": {
+    "lidl": 2.62,
+    "leclerc": 2.98,
+    "intermarche": 3.14,
+    "carrefour": 3.33,
+    "tang-freres": 2.5,
+    "paris-store": 2.56
+   }
+  },
+  {
+   "key": "Ricotta|g",
+   "name": "Ricotta",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.97,
+    "leclerc": 3.29,
+    "intermarche": 3.43,
+    "carrefour": 3.6,
+    "tang-freres": 3.85,
+    "paris-store": 3.92
+   }
+  },
+  {
+   "key": "Sucre perlé|g",
+   "name": "Sucre perlé",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.13,
+    "leclerc": 0.14,
+    "intermarche": 0.15,
+    "carrefour": 0.15,
+    "tang-freres": 0.11,
+    "paris-store": 0.11
+   }
+  },
+  {
+   "key": "Semoule moyenne|g",
+   "name": "Semoule moyenne",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
+   }
+  },
+  {
+   "key": "Noix de coco râpée|g",
+   "name": "Noix de coco râpée",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 1.96,
+    "leclerc": 2.15,
+    "intermarche": 2.26,
+    "carrefour": 2.38,
+    "tang-freres": 1.66,
+    "paris-store": 1.73
+   }
+  },
+  {
+   "key": "Amandes|pcs",
+   "name": "Amandes",
+   "unit": "pcs",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.02,
+    "leclerc": 0.02,
+    "intermarche": 0.02,
+    "carrefour": 0.03,
+    "tang-freres": 0.02,
+    "paris-store": 0.02
+   }
+  },
+  {
+   "key": "Gélatine en feuilles|g",
+   "name": "Gélatine en feuilles",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 10,
+   "prices": {
+    "lidl": 0.53,
+    "leclerc": 0.58,
+    "intermarche": 0.61,
+    "carrefour": 0.64,
+    "tang-freres": 0.45,
+    "paris-store": 0.47
+   }
+  },
+  {
+   "key": "Vanille|gousses",
+   "name": "Vanille",
+   "unit": "gousses",
+   "category": "Épicerie",
+   "pack": 10,
+   "prices": {
+    "lidl": 12.75,
+    "leclerc": 13.95,
+    "intermarche": 14.7,
+    "carrefour": 15.45,
+    "tang-freres": 10.8,
+    "paris-store": 11.25
+   }
+  },
+  {
+   "key": "Fruits rouges surgelés|g",
+   "name": "Fruits rouges surgelés",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 500,
+   "prices": {
+    "lidl": 3.28,
+    "leclerc": 3.72,
+    "intermarche": 3.92,
+    "carrefour": 4.16,
+    "tang-freres": 3.12,
+    "paris-store": 3.2
+   }
+  },
+  {
+   "key": "Confiture de lait (dulce de leche)|g",
+   "name": "Confiture de lait (dulce de leche)",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 3.64,
+    "leclerc": 3.99,
+    "intermarche": 4.2,
+    "carrefour": 4.41,
+    "tang-freres": 3.09,
+    "paris-store": 3.21
    }
   }
  ],
@@ -30762,6 +31197,2900 @@
      "name": "Glaçons",
      "qty": 16,
      "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "the-a-la-menthe",
+   "name": "Thé à la menthe",
+   "type": "cocktail",
+   "countryCode": "MA",
+   "region": "Fès",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Moroccan_mint_tea_served_in_a_metal_teapot_with_glass_and_tray.jpg/960px-Moroccan_mint_tea_served_in_a_metal_teapot_with_glass_and_tray.jpg",
+   "description": "Sans alcool. Thé vert, menthe fraîche et sucre, versé de haut pour faire de la mousse.",
+   "history": "Le thé vert est arrivé au Maroc par les marchands anglais, au XIXe siècle. Les Marocains y ont ajouté de la menthe et beaucoup de sucre. Servir le thé est un geste d'accueil : refuser un verre peut vexer.",
+   "difficulty": "Facile",
+   "prep": 5,
+   "cook": 12,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Fès",
+     "Très sucré, avec de la menthe nanah."
+    ],
+    [
+     "Hiver",
+     "Avec de l'absinthe (chiba), une plante amère, à la place de la menthe."
+    ]
+   ],
+   "steps": [
+    [
+     "Rincer le thé",
+     "Versez un peu d'eau bouillante sur le thé, puis jetez-la.",
+     "Ce rinçage enlève l'amertume.",
+     [
+      "Portez 1 l d'eau à ébullition dans une casserole.",
+      "Mettez les 10 g de thé dans une théière qui va sur le feu et versez un petit verre d'eau bouillante.",
+      "Remuez 30 secondes, puis jetez cette eau en gardant le thé."
+     ]
+    ],
+    [
+     "Infuser",
+     "Versez le reste de l'eau, puis ajoutez la menthe et le sucre.",
+     "Enfoncez bien la menthe sous l'eau : à l'air, elle noircit et devient amère.",
+     [
+      "Versez le reste de l'eau bouillante sur le thé et laissez infuser 3 min.",
+      "Lavez les 40 g de menthe, gardez 4 brins, et mettez le reste dans la théière avec les 60 g de sucre.",
+      "Chauffez 2 min à feu doux, sans faire bouillir, puis coupez le feu."
+     ]
+    ],
+    [
+     "Verser de haut",
+     "Mélangez en versant, puis servez avec de la mousse.",
+     "Commencez tout près du verre, puis montez petit à petit. Tenez la poignée avec un torchon.",
+     [
+      "Versez un verre de thé et remettez-le dans la théière, 3 fois, pour mélanger le sucre.",
+      "Ajoutez les 5 ml de fleur d'oranger.",
+      "Versez en filet dans les verres, en levant doucement la théière, et ajoutez un brin de menthe."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Rinçage du thé",
+       "eau bouillante",
+       0.5
+      ]
+     ],
+     [
+      [
+       "Infusion",
+       "hors du feu",
+       3
+      ],
+      [
+       "Thé à la menthe",
+       "feu doux",
+       2
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Petit verre décoré",
+     [
+      "Versez aux trois quarts.",
+      "Laissez la mousse sur le dessus.",
+      "Posez un brin de menthe."
+     ],
+     "Servez avec des dattes ou des petits gâteaux aux amandes."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0,2.1;1:2.1;2:2.1",
+   "photosEtapes": "casserole menthe plat",
+   "country": "Maroc",
+   "countryRegion": "Afrique du Nord",
+   "totalMin": 17,
+   "ingredients": [
+    {
+     "product": "Thé vert gunpowder|g",
+     "name": "Thé vert gunpowder",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Menthe|g",
+     "name": "Menthe",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Eau de fleur d'oranger|ml",
+     "name": "Eau de fleur d'oranger",
+     "qty": 5,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "bubble-tea",
+   "name": "Bubble tea",
+   "type": "cocktail",
+   "countryCode": "TW",
+   "region": "Taichung",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pearl_Milk_Tea_in_Chun_Shui_Tang.jpg/960px-Pearl_Milk_Tea_in_Chun_Shui_Tang.jpg",
+   "description": "Sans alcool. Thé noir au lait glacé, avec des perles de tapioca au sucre brun.",
+   "history": "Dans les années 1980, à Taichung, une employée du salon Chun Shui Tang a versé ses perles de tapioca dans son thé glacé, pour s'amuser, pendant une réunion. Tout le monde a adoré. Le monde entier en boit aujourd'hui.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 30,
+   "servings": 4,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au taro",
+     "Avec de la poudre de taro, violet et doux."
+    ],
+    [
+     "Aux fruits",
+     "Thé vert et jus de fruit, sans lait."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire le thé",
+     "Préparez un thé fort, puis laissez-le refroidir.",
+     "Il doit être plus fort que d'habitude : le lait et la glace l'adoucissent.",
+     [
+      "Portez 600 ml d'eau à ébullition, puis coupez le feu.",
+      "Ajoutez les 12 g de thé et laissez infuser 5 min.",
+      "Filtrez et laissez refroidir."
+     ]
+    ],
+    [
+     "Cuire les perles",
+     "Cuisez les perles dans beaucoup d'eau, puis laissez-les gonfler.",
+     "Suivez le temps du paquet s'il est différent : il existe plusieurs sortes de perles.",
+     [
+      "Portez 1,5 l d'eau à ébullition dans une grande casserole.",
+      "Versez les 150 g de perles en pluie et remuez pour qu'elles ne collent pas au fond.",
+      "Cuisez 10 min à feu moyen : elles remontent et deviennent brillantes.",
+      "Coupez le feu, couvrez et laissez gonfler 10 min, puis égouttez et rincez à l'eau froide."
+     ]
+    ],
+    [
+     "Sucrer les perles",
+     "Faites un sirop au sucre brun et enrobez les perles.",
+     "Mangez les perles dans les 4 heures : après, elles durcissent.",
+     [
+      "Mettez les 80 g de sucre brun et 60 ml d'eau dans une petite casserole.",
+      "Chauffez 3 min à feu doux, jusqu'à un sirop brillant.",
+      "Ajoutez les perles et mélangez doucement."
+     ]
+    ],
+    [
+     "Monter les verres",
+     "Perles, glaçons, thé, puis lait.",
+     "Donnez une grosse paille, et mâchez bien les perles : elles ne conviennent pas aux enfants de moins de 5 ans.",
+     [
+      "Partagez les perles et leur sirop dans 4 grands verres.",
+      "Ajoutez 4 glaçons par verre.",
+      "Versez le thé, puis les 400 ml de lait, soit 100 ml par verre.",
+      "Remuez au moment de boire."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Infusion du thé",
+       "hors du feu",
+       5
+      ]
+     ],
+     [
+      [
+       "Perles de tapioca",
+       "feu moyen",
+       10
+      ],
+      [
+       "Perles à gonfler",
+       "hors du feu",
+       10
+      ]
+     ],
+     [
+      [
+       "Sirop",
+       "feu doux",
+       3
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Grand verre transparent",
+     [
+      "Faites couler le sirop le long du verre.",
+      "Versez le lait doucement pour voir les couches.",
+      "Plantez une grosse paille."
+     ],
+     "Le dessin du sirop sur le verre s'appelle « tiger stripes »."
+    ]
+   },
+   "cuissonIngredients": "1:1.0;0:2.0,2.1;3:3.0",
+   "photosEtapes": "casserole casserole glacons plat",
+   "country": "Taïwan",
+   "countryRegion": "Asie",
+   "totalMin": 40,
+   "ingredients": [
+    {
+     "product": "Perles de tapioca noires|g",
+     "name": "Perles de tapioca noires",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Thé noir|g",
+     "name": "Thé noir",
+     "qty": 12,
+     "unit": "g"
+    },
+    {
+     "product": "Lait|ml",
+     "name": "Lait",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "product": "Sucre brun|g",
+     "name": "Sucre brun",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 16,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "cafe-glace-vietnamien",
+   "name": "Café glacé vietnamien",
+   "type": "cocktail",
+   "countryCode": "VN",
+   "region": "Hô Chi Minh-Ville",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Ca_Phe_Sua_Da.jpg/960px-Ca_Phe_Sua_Da.jpg",
+   "description": "Sans alcool. Café très fort sur lait concentré sucré et glaçons. Contient de la caféine.",
+   "history": "Les Français ont planté du café au Viêt Nam au XIXe siècle, mais le lait frais était rare. On l'a remplacé par du lait concentré en boîte. Le pays est devenu le deuxième producteur de café au monde.",
+   "difficulty": "Facile",
+   "prep": 5,
+   "cook": 5,
+   "servings": 2,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Hanoï",
+     "Au jaune d'œuf battu et sucré, chaud : le cà phê trứng."
+    ],
+    [
+     "Enfants",
+     "Avec du chocolat froid à la place du café."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer le café",
+     "Faites un café très fort, au filtre vietnamien ou à la cafetière.",
+     "Le filtre vietnamien, le phin, se pose directement sur le verre.",
+     [
+      "Portez 250 ml d'eau à ébullition, puis attendez 1 min.",
+      "Mettez les 40 g de café dans le filtre et versez un peu d'eau pour le mouiller.",
+      "Versez le reste de l'eau et laissez couler 4 min."
+     ]
+    ],
+    [
+     "Verser le lait concentré",
+     "Mettez le lait concentré au fond des verres et versez le café chaud.",
+     "Le café chaud fait fondre le lait concentré, trop épais pour se mélanger à froid.",
+     [
+      "Versez les 80 g de lait concentré, soit 40 g par verre.",
+      "Versez le café chaud dessus et remuez jusqu'à une couleur caramel."
+     ]
+    ],
+    [
+     "Ajouter la glace",
+     "Remplissez un grand verre de glaçons et versez.",
+     "Une boisson très concentrée : un seul verre suffit.",
+     [
+      "Remplissez 2 grands verres avec 6 glaçons chacun.",
+      "Versez le café au lait dessus.",
+      "Saupoudrez une pincée de cacao et servez avec une paille."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Eau à reposer",
+       "hors du feu",
+       1
+      ],
+      [
+       "Café qui coule",
+       "hors du feu",
+       4
+      ]
+     ],
+     [],
+     []
+    ],
+    "dressage": [
+     "Verre haut",
+     [
+      "Laissez voir le blanc au fond et le noir au-dessus.",
+      "Remuez devant la personne qui boit."
+     ],
+     "Servez un thé léger à côté, comme dans les cafés de Saïgon."
+    ]
+   },
+   "cuissonIngredients": "0:1.1",
+   "photosEtapes": "casserole glacons plat",
+   "country": "Viêt Nam",
+   "countryRegion": "Asie",
+   "totalMin": 10,
+   "ingredients": [
+    {
+     "product": "Café moulu|g",
+     "name": "Café moulu",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Lait concentré sucré|g",
+     "name": "Lait concentré sucré",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 12,
+     "unit": "pcs"
+    },
+    {
+     "product": "Cacao en poudre|g",
+     "name": "Cacao en poudre",
+     "qty": 2,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "jus-de-gingembre",
+   "name": "Jus de gingembre",
+   "type": "cocktail",
+   "countryCode": "GN",
+   "region": "Conakry",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Jus_de_bouye%2C_gingembre_et_bissap_01.jpg/960px-Jus_de_bouye%2C_gingembre_et_bissap_01.jpg",
+   "description": "Sans alcool. Gingembre frais, citron et ananas : une boisson qui réveille.",
+   "history": "En Guinée et au Mali, on l'appelle « gnamakoudji », l'eau de gingembre. On le vend dans la rue dans de petits sachets glacés. Sur les tables de fête, il va toujours avec le bissap rouge et le bouye blanc.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 0,
+   "servings": 6,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Guinée",
+     "Très piquant, avec un peu de clou de girofle."
+    ],
+    [
+     "Doux",
+     "Moitié gingembre, et plus de jus d'ananas."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer le gingembre",
+     "Pelez le gingembre et coupez-le en morceaux.",
+     "Lavez-vous les mains après : le gingembre pique les yeux.",
+     [
+      "Pelez les 250 g de gingembre avec le bord d'une cuillère.",
+      "Coupez-le en rondelles fines.",
+      "Pressez les 2 citrons."
+     ]
+    ],
+    [
+     "Mixer et reposer",
+     "Mixez avec de l'eau, puis laissez le goût sortir.",
+     "Plus il repose, plus il pique.",
+     [
+      "Mixez le gingembre avec 500 ml d'eau 2 min.",
+      "Versez dans un saladier, ajoutez 500 ml d'eau et laissez reposer 15 min."
+     ]
+    ],
+    [
+     "Filtrer et sucrer",
+     "Pressez dans un linge, puis ajoutez le sucre, le citron et l'ananas.",
+     "Versez sans remuer le fond : une poudre blanche s'y dépose.",
+     [
+      "Filtrez dans un linge fin et pressez très fort.",
+      "Ajoutez les 100 g de sucre, le jus de citron et les 300 ml de jus d'ananas.",
+      "Mélangez jusqu'à ce que le sucre disparaisse, puis goûtez : trop fort ? Ajoutez de l'eau."
+     ]
+    ],
+    [
+     "Servir glacé",
+     "Mettez au frais et servez avec de la menthe.",
+     "Se garde 3 jours au réfrigérateur, dans une bouteille propre.",
+     [
+      "Couvrez et laissez 1 h (60 min) au réfrigérateur.",
+      "Mettez 2 glaçons par verre, versez et ajoutez une feuille des 10 g de menthe."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Mixage",
+       "au mixeur",
+       2
+      ],
+      [
+       "Repos",
+       "repos",
+       15
+      ]
+     ],
+     [],
+     [
+      [
+       "Refroidissement",
+       "réfrigérateur",
+       60
+      ]
+     ]
+    ],
+    "dressage": [
+     "Bouteille en verre et petits verres",
+     [
+      "Secouez la bouteille.",
+      "Versez sur les glaçons.",
+      "Ajoutez une rondelle de citron."
+     ],
+     "Servez-le à côté d'un bissap : le jaune et le rouge sont très beaux ensemble."
+    ]
+   },
+   "cuissonIngredients": "0:2.0,2.1;1:4.0;2:4.0;3:4.0",
+   "photosEtapes": "couper mixer glacons plat",
+   "country": "Guinée",
+   "countryRegion": "Afrique",
+   "totalMin": 20,
+   "ingredients": [
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Citrons|pcs",
+     "name": "Citrons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Jus d'ananas|ml",
+     "name": "Jus d'ananas",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Menthe|g",
+     "name": "Menthe",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 12,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "agua-fresca-pasteque",
+   "name": "Agua fresca à la pastèque",
+   "type": "cocktail",
+   "countryCode": "MX",
+   "region": "Mexico",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tow_Glass_of_Watermelon_Juice.jpg/960px-Tow_Glass_of_Watermelon_Juice.jpg",
+   "description": "Sans alcool. Pastèque mixée, citron vert et menthe, presque sans sucre ajouté.",
+   "history": "« Agua fresca » veut dire « eau fraîche ». Sur les marchés mexicains, de grands bocaux colorés alignent melon, tamarin, hibiscus et pastèque. Les Aztèques mélangeaient déjà des fruits à l'eau des canaux de Xochimilco.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 0,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au melon",
+     "Avec les graines du melon mixées, puis filtrées."
+    ],
+    [
+     "Pimentée",
+     "Avec du sel au piment sur le bord du verre."
+    ]
+   ],
+   "steps": [
+    [
+     "Couper la pastèque",
+     "Coupez la pastèque en gros dés, sans la peau.",
+     "Une pastèque mûre sonne creux quand on la tape.",
+     [
+      "Coupez une tranche aux deux bouts de la pastèque pour qu'elle tienne debout, puis retirez la peau de haut en bas.",
+      "Coupez les 1200 g de chair en dés et retirez les grosses graines noires.",
+      "Pressez les 2 citrons verts."
+     ]
+    ],
+    [
+     "Mixer et filtrer",
+     "Mixez très peu, puis filtrez.",
+     "Mixer trop longtemps casse les graines blanches et donne un goût amer.",
+     [
+      "Mixez la pastèque 1 min avec 300 ml d'eau froide.",
+      "Passez-la dans une passoire fine, en appuyant avec une cuillère.",
+      "Ajoutez le jus de citron vert et les 20 g de miel, puis goûtez."
+     ]
+    ],
+    [
+     "Servir",
+     "Versez sur des glaçons avec la menthe.",
+     "À boire dans la journée : remuez, car la pulpe descend au fond.",
+     [
+      "Mettez 3 glaçons par verre et versez.",
+      "Ajoutez les 10 g de menthe en feuilles et servez."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Mixage",
+       "au mixeur",
+       1
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Grand verre",
+     [
+      "Versez jusqu'en haut.",
+      "Posez un petit triangle de pastèque sur le bord."
+     ],
+     "Des dés de pastèque surgelés remplacent très bien les glaçons."
+    ]
+   },
+   "cuissonIngredients": "0:2.0",
+   "photosEtapes": "couper mixer plat",
+   "country": "Mexique",
+   "countryRegion": "Amérique latine",
+   "totalMin": 15,
+   "ingredients": [
+    {
+     "product": "Pastèque|g",
+     "name": "Pastèque",
+     "qty": 1200,
+     "unit": "g"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Miel ou sirop d'agave|g",
+     "name": "Miel ou sirop d'agave",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Menthe|g",
+     "name": "Menthe",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 12,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "margarita",
+   "name": "Margarita",
+   "type": "cocktail",
+   "alcool": true,
+   "countryCode": "MX",
+   "region": "Tijuana",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/MargaritaReal.jpg/960px-MargaritaReal.jpg",
+   "description": "Avec alcool. Tequila, liqueur d'orange et citron vert, dans un verre au bord salé.",
+   "history": "Plusieurs barmans jurent l'avoir inventée vers 1940, chacun pour une cliente différente : Marjorie, Margarita, Margaret… « Margarita » veut aussi dire marguerite, et un cocktail plus ancien s'appelait déjà « daisy », la même fleur en anglais.",
+   "difficulty": "Facile",
+   "prep": 8,
+   "cook": 0,
+   "servings": 2,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Sans alcool",
+     "Jus de citron vert, jus d'orange et eau gazeuse, avec le bord salé."
+    ],
+    [
+     "Frozen",
+     "Mixée avec la glace, comme un granité."
+    ]
+   ],
+   "steps": [
+    [
+     "Saler le bord du verre",
+     "Mouillez le bord au citron, puis passez-le dans le sel.",
+     "Salez seulement la moitié du bord : chacun choisit.",
+     [
+      "Pressez 2 citrons verts et coupez le troisième en quartiers.",
+      "Frottez un quartier sur le bord des 2 verres.",
+      "Versez les 10 g de sel dans une assiette et tournez le bord des verres dedans."
+     ]
+    ],
+    [
+     "Secouer",
+     "Secouez tous les liquides avec la moitié des glaçons.",
+     "Pas de shaker ? Un bocal bien fermé marche aussi.",
+     [
+      "Mettez 8 glaçons dans un shaker.",
+      "Ajoutez les 80 ml de tequila, les 40 ml de triple sec et le jus de citron vert.",
+      "Fermez bien et secouez 15 secondes : le shaker devient glacé."
+     ]
+    ],
+    [
+     "Filtrer et servir",
+     "Versez sur des glaçons neufs.",
+     "La glace du shaker est déjà fondue : ne la servez pas.",
+     [
+      "Mettez 4 glaçons dans chaque verre, sans toucher le sel.",
+      "Versez en retenant la glace du shaker et ajoutez un quartier de citron vert."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Margarita",
+       "à la main",
+       0.25
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Verre à margarita ou verre court",
+     [
+      "Gardez le bord de sel bien net.",
+      "Fendez le quartier de citron vert et posez-le sur le bord."
+     ],
+     "Servez avec du guacamole et des tortillas."
+    ]
+   },
+   "cuissonIngredients": "0:2.0;1:2.0;2:2.0",
+   "photosEtapes": "couper glacons plat",
+   "country": "Mexique",
+   "countryRegion": "Amérique latine",
+   "totalMin": 8,
+   "ingredients": [
+    {
+     "product": "Tequila|ml",
+     "name": "Tequila",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "product": "Triple sec|ml",
+     "name": "Triple sec",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 16,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "irish-coffee",
+   "name": "Irish coffee",
+   "type": "cocktail",
+   "alcool": true,
+   "countryCode": "IE",
+   "region": "Foynes",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Irish_coffee_glass.jpg/960px-Irish_coffee_glass.jpg",
+   "description": "Avec alcool. Café chaud, whiskey irlandais et sucre brun, sous une couche de crème.",
+   "history": "Un soir glacial de 1943, un hydravion fit demi-tour vers Foynes. Pour réchauffer les passagers, le chef Joe Sheridan mit du whiskey dans leur café. « C'est du café brésilien ? » demanda l'un d'eux. « Non, irlandais ! »",
+   "difficulty": "Facile",
+   "prep": 8,
+   "cook": 5,
+   "servings": 2,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Sans alcool",
+     "Café, sucre brun et crème, avec quelques gouttes de vanille."
+    ],
+    [
+     "Français",
+     "Au calvados, sous le nom de café normand."
+    ]
+   ],
+   "steps": [
+    [
+     "Fouetter la crème",
+     "Fouettez la crème très peu : elle doit encore couler.",
+     "Trop ferme, elle tombe au fond du café.",
+     [
+      "Fouettez les 80 ml de crème entière bien froide 1 min, jusqu'à ce qu'elle épaississe à peine.",
+      "Gardez-la au frais."
+     ]
+    ],
+    [
+     "Préparer le café",
+     "Faites le café et chauffez les verres.",
+     "Un verre froid peut casser avec un liquide bouillant : réchauffez-le d'abord.",
+     [
+      "Portez 300 ml d'eau à ébullition et préparez le café avec les 25 g de café moulu, 4 min.",
+      "Remplissez 2 verres épais d'eau chaude, attendez un peu, puis videz-les."
+     ]
+    ],
+    [
+     "Mélanger",
+     "Faites fondre le sucre dans le café, puis ajoutez le whiskey.",
+     "Le sucre n'est pas seulement là pour le goût : il aide la crème à flotter.",
+     [
+      "Mettez les 15 g de sucre dans les verres et versez le café chaud.",
+      "Remuez jusqu'à ce que le sucre disparaisse.",
+      "Ajoutez les 80 ml de whiskey, soit 40 ml par verre."
+     ]
+    ],
+    [
+     "Poser la crème",
+     "Versez la crème sur le dos d'une cuillère.",
+     "Ne remuez plus : on boit le café chaud à travers la crème froide.",
+     [
+      "Tenez une cuillère retournée juste au-dessus du café.",
+      "Versez doucement la crème dessus pour former une couche de 1 cm.",
+      "Servez aussitôt."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Crème",
+       "au fouet",
+       1
+      ]
+     ],
+     [
+      [
+       "Café",
+       "hors du feu",
+       4
+      ]
+     ],
+     [],
+     []
+    ],
+    "dressage": [
+     "Verre à pied épais",
+     [
+      "Laissez une ligne bien nette entre le noir et le blanc.",
+      "N'ajoutez rien sur la crème."
+     ],
+     "Un peu de chocolat râpé si vous y tenez, mais pas à Dublin !"
+    ]
+   },
+   "cuissonIngredients": "3:1.0;1:2.0",
+   "photosEtapes": "creme casserole verser plat",
+   "country": "Irlande",
+   "countryRegion": "Europe",
+   "totalMin": 13,
+   "ingredients": [
+    {
+     "product": "Whiskey irlandais|ml",
+     "name": "Whiskey irlandais",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "product": "Café moulu|g",
+     "name": "Café moulu",
+     "qty": 25,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre brun|g",
+     "name": "Sucre brun",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Crème entière|ml",
+     "name": "Crème entière",
+     "qty": 80,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "ti-punch",
+   "name": "Ti'punch",
+   "type": "cocktail",
+   "alcool": true,
+   "countryCode": "FR",
+   "region": "Martinique et Guadeloupe",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ti-punch_009.jpg/960px-Ti-punch_009.jpg",
+   "description": "Avec alcool. Rhum agricole, citron vert et sucre de canne, sans rien d'autre.",
+   "history": "« Ti » veut dire « petit » en créole. Aux Antilles, on pose sur la table le rhum, le sucre et les citrons, et chacun prépare son verre. On dit : « chacun prépare sa propre mort » !",
+   "difficulty": "Facile",
+   "prep": 5,
+   "cook": 0,
+   "servings": 2,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au rhum vieux",
+     "Plus doux, avec très peu de sucre."
+    ],
+    [
+     "Sans alcool",
+     "Eau gazeuse, citron vert, sirop de canne et vanille."
+    ]
+   ],
+   "steps": [
+    [
+     "Couper le citron vert",
+     "Coupez deux petites rondelles sur le côté du citron.",
+     "On prend surtout la peau, pleine de parfum, avec un peu de chair.",
+     [
+      "Lavez et séchez le citron vert.",
+      "Coupez 2 petits disques sur les côtés, avec un peu de chair."
+     ]
+    ],
+    [
+     "Mélanger sucre et citron",
+     "Pressez le citron au-dessus du verre et ajoutez le sirop.",
+     "La peau pressée libère une huile très parfumée.",
+     [
+      "Pressez un disque de citron dans chaque verre et laissez-le tomber dedans.",
+      "Ajoutez les 20 ml de sirop de canne, soit 10 ml par verre.",
+      "Remuez 15 secondes."
+     ]
+    ],
+    [
+     "Ajouter le rhum",
+     "Versez le rhum et remuez.",
+     "Une boisson très forte : on la boit lentement, et jamais à jeun.",
+     [
+      "Versez les 80 ml de rhum, soit 40 ml par verre.",
+      "Remuez, puis ajoutez 2 glaçons par verre si vous voulez l'adoucir."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Sirop et citron",
+       "à la main",
+       0.25
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Petit verre",
+     [
+      "Laissez le citron au fond.",
+      "Posez le bâton qui sert à remuer, le bois lélé, à côté."
+     ],
+     "Servez avec des accras de morue."
+    ]
+   },
+   "cuissonIngredients": "1:2.0;2:2.0",
+   "photosEtapes": "couper glacons plat",
+   "country": "France",
+   "countryRegion": "Europe",
+   "totalMin": 5,
+   "ingredients": [
+    {
+     "product": "Rhum agricole blanc|ml",
+     "name": "Rhum agricole blanc",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sirop de canne|ml",
+     "name": "Sirop de canne",
+     "qty": 20,
+     "unit": "ml"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 4,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "dark-n-stormy",
+   "name": "Dark 'n' stormy",
+   "type": "cocktail",
+   "alcool": true,
+   "countryCode": "BM",
+   "region": "Hamilton",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Dark_%27N%27_Stormy.jpg/960px-Dark_%27N%27_Stormy.jpg",
+   "description": "Avec alcool. Rhum brun versé sur une bière de gingembre bien piquante.",
+   "history": "Aux Bermudes, les marins de la Royal Navy fabriquaient leur propre bière de gingembre. Quelqu'un y ajouta du rhum local. En voyant ce nuage noir, un marin aurait dit : « la couleur d'un ciel où seul un fou prendrait la mer ».",
+   "difficulty": "Facile",
+   "prep": 5,
+   "cook": 0,
+   "servings": 2,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Moscow mule",
+     "À la vodka, dans une tasse en cuivre."
+    ],
+    [
+     "Sans alcool",
+     "Bière de gingembre, citron vert et un trait de thé noir pour la couleur."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer les verres",
+     "Remplissez de glaçons et ajoutez le citron vert.",
+     "Utilisez un grand verre droit : le nuage se voit mieux.",
+     [
+      "Mettez 6 glaçons dans chaque verre et remuez 15 secondes pour refroidir le verre, puis videz l'eau.",
+      "Coupez le citron vert en quartiers et pressez-en un dans chaque verre."
+     ]
+    ],
+    [
+     "Verser le gingembre",
+     "Versez la bière de gingembre doucement.",
+     "Laissez 3 cm en haut pour le rhum.",
+     [
+      "Penchez le verre et versez les 300 ml de bière de gingembre bien froide, soit 150 ml par verre."
+     ]
+    ],
+    [
+     "Faire l'orage",
+     "Versez le rhum tout doucement sur le dessus.",
+     "Le rhum flotte parce que le soda sucré est plus lourd que lui.",
+     [
+      "Versez les 80 ml de rhum, soit 40 ml par verre, sur le dos d'une cuillère.",
+      "Ajoutez une rondelle de citron vert et servez sans remuer."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Verres à refroidir",
+       "à la main",
+       0.25
+      ]
+     ],
+     [],
+     []
+    ],
+    "dressage": [
+     "Grand verre droit",
+     [
+      "Gardez le nuage brun au-dessus.",
+      "Posez la rondelle de citron vert sur le bord."
+     ],
+     "On remue avec la paille, juste avant de boire."
+    ]
+   },
+   "cuissonIngredients": "3:1.0",
+   "photosEtapes": "glacons verser plat",
+   "country": "Bermudes",
+   "countryRegion": "Amérique du Nord",
+   "totalMin": 5,
+   "ingredients": [
+    {
+     "product": "Rhum brun|ml",
+     "name": "Rhum brun",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "product": "Bière de gingembre sans alcool|ml",
+     "name": "Bière de gingembre sans alcool",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 12,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "pisco-sour",
+   "name": "Pisco sour",
+   "type": "cocktail",
+   "alcool": true,
+   "countryCode": "PE",
+   "region": "Lima",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Pisco_sour_20100613b.JPG/960px-Pisco_sour_20100613b.JPG",
+   "description": "Avec alcool. Pisco, citron vert et sucre, sous une mousse blanche épaisse.",
+   "history": "Le barman américain Victor Morris l'a servi dans son bar de Lima vers 1920. Le Pérou et le Chili se disputent le pisco depuis toujours. Au Pérou, ce cocktail a même sa fête nationale, le premier samedi de février.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 0,
+   "servings": 2,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Lima",
+     "La recette classique utilise un blanc d'œuf cru à la place du jus de pois chiches."
+    ],
+    [
+     "Sans alcool",
+     "Jus de raisin blanc, citron vert et la même mousse."
+    ]
+   ],
+   "steps": [
+    [
+     "Mesurer",
+     "Pressez les citrons et mettez tout dans le shaker.",
+     "Le jus de pois chiches mousse comme un blanc d'œuf, sans le risque de l'œuf cru. On ne sent pas son goût.",
+     [
+      "Pressez les 2 citrons verts.",
+      "Mettez dans un shaker les 100 ml de pisco, le jus, les 40 ml de sirop et les 40 ml de jus de pois chiches."
+     ]
+    ],
+    [
+     "Secouer deux fois",
+     "Secouez d'abord sans glace, puis avec.",
+     "Sans glace, la mousse monte. Avec la glace, la boisson refroidit.",
+     [
+      "Fermez bien et secouez 30 secondes sans glace.",
+      "Ajoutez les 8 glaçons et secouez 15 secondes de plus."
+     ]
+    ],
+    [
+     "Servir",
+     "Filtrez dans les verres et laissez la mousse monter.",
+     "Attendez un peu : la mousse se sépare toute seule du liquide.",
+     [
+      "Versez dans 2 verres froids en retenant la glace.",
+      "Laissez reposer 1 min, puis râpez un peu de zeste de citron vert dessus et servez."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Mousse sans glace",
+       "à la main",
+       0.5
+      ],
+      [
+       "Avec les glaçons",
+       "à la main",
+       0.25
+      ]
+     ],
+     [
+      [
+       "Mousse qui monte",
+       "repos",
+       1
+      ]
+     ]
+    ],
+    "dressage": [
+     "Petit verre à pied",
+     [
+      "Gardez 2 cm de mousse.",
+      "Ajoutez 3 gouttes d'amer brun en triangle, si vous en avez."
+     ],
+     "Servez avec un ceviche, comme à Lima."
+    ]
+   },
+   "cuissonIngredients": "0:2.0,2.1;1:2.0,2.1;2:2.0,2.1;3:2.0,2.1;4:2.1",
+   "photosEtapes": "couper glacons plat",
+   "country": "Pérou",
+   "countryRegion": "Amérique latine",
+   "totalMin": 10,
+   "ingredients": [
+    {
+     "product": "Pisco|ml",
+     "name": "Pisco",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sirop de canne|ml",
+     "name": "Sirop de canne",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Jus de pois chiches en boîte (aquafaba)|ml",
+     "name": "Jus de pois chiches en boîte (aquafaba)",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 8,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "gyoza",
+   "name": "Gyoza",
+   "type": "entree",
+   "countryCode": "JP",
+   "region": "Utsunomiya",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Gyoza_%2852769973678%29.jpg/960px-Gyoza_%2852769973678%29.jpg",
+   "description": "Raviolis au porc et au chou, croustillants dessous et moelleux dessus.",
+   "history": "Des soldats japonais ont découvert les jiaozi en Chine dans les années 1940 et en ont rapporté la recette. Les Japonais ont choisi une pâte plus fine et une cuisson grillée. Utsunomiya leur a même élevé une statue.",
+   "difficulty": "Intermédiaire",
+   "prep": 45,
+   "cook": 20,
+   "servings": 5,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Utsunomiya",
+     "Avec beaucoup de chou, très légers."
+    ],
+    [
+     "Végétarien",
+     "Au tofu et aux champignons shiitaké."
+    ]
+   ],
+   "steps": [
+    [
+     "Saler le chou",
+     "Hachez le chou, salez-le, puis pressez-le.",
+     "Sans cette étape, l'eau du chou perce la pâte.",
+     [
+      "Hachez très finement les 200 g de chou et mélangez-le avec une petite cuillère de sel.",
+      "Laissez reposer 10 min, puis pressez-le fort dans un torchon."
+     ]
+    ],
+    [
+     "Faire la farce",
+     "Mélangez le porc, le chou et les aromates.",
+     "Remuez toujours dans le même sens : la farce devient collante et reste juteuse.",
+     [
+      "Hachez les 2 cébettes et l'ail, et râpez les 10 g de gingembre.",
+      "Mélangez à la main les 250 g de porc, le chou, les aromates, 20 ml des 60 ml de sauce soja et les 10 ml d'huile de sésame, 3 min.",
+      "Lavez-vous les mains après la viande crue, et ne goûtez pas la farce."
+     ]
+    ],
+    [
+     "Plier",
+     "Garnissez les feuilles et fermez-les en faisant des petits plis.",
+     "Pas de plis réussis ? Fermez en demi-lune : le goût est le même.",
+     [
+      "Posez une petite cuillère de farce au centre d'une feuille.",
+      "Mouillez le bord avec le doigt, pliez en deux et pincez en faisant 5 petits plis.",
+      "Posez les 30 gyoza debout sur une assiette farinée, sans qu'ils se touchent."
+     ]
+    ],
+    [
+     "Griller puis cuire à la vapeur",
+     "Dorez le dessous, ajoutez de l'eau et couvrez.",
+     "L'eau dans l'huile chaude éclabousse : tenez le couvercle prêt, comme un bouclier.",
+     [
+      "Chauffez la moitié des 30 ml d'huile neutre à feu moyen dans une poêle antiadhésive avec couvercle.",
+      "Posez la moitié des gyoza et dorez le dessous 3 min, sans les bouger.",
+      "Versez 60 ml d'eau, couvrez aussitôt et cuisez 5 min à feu moyen.",
+      "Retirez le couvercle et laissez 1 min pour que le dessous redevienne croustillant.",
+      "Coupez un gyoza : la farce ne doit plus être rose. Recommencez avec le reste.",
+      "Servez avec le reste de sauce soja mélangé aux 30 ml de vinaigre de riz."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Chou au sel",
+       "repos",
+       10
+      ]
+     ],
+     [
+      [
+       "Farce",
+       "à la main",
+       3
+      ]
+     ],
+     [],
+     [
+      [
+       "Dessous des gyoza",
+       "feu moyen",
+       3
+      ],
+      [
+       "Gyoza à couvert",
+       "feu moyen, couvert",
+       5
+      ],
+      [
+       "Gyoza à découvert",
+       "feu moyen",
+       1
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette plate",
+     [
+      "Servez le côté doré vers le haut.",
+      "Alignez-les bien serrés.",
+      "Mettez la sauce dans une coupelle."
+     ],
+     "Une goutte d'huile pimentée dans la sauce, si vous aimez."
+    ]
+   },
+   "cuissonIngredients": "2:1.0,2.0;1:2.0;3:2.0;4:2.0;5:2.0;7:2.0;0:4.0,4.1,4.2;8:4.0",
+   "photosEtapes": "chou hache raviolis plat",
+   "country": "Japon",
+   "countryRegion": "Asie",
+   "totalMin": 65,
+   "ingredients": [
+    {
+     "product": "Feuilles à gyoza|pcs",
+     "name": "Feuilles à gyoza",
+     "qty": 30,
+     "unit": "pcs"
+    },
+    {
+     "product": "Porc haché|g",
+     "name": "Porc haché",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Chou|g",
+     "name": "Chou",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Cébettes|pcs",
+     "name": "Cébettes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Sauce soja|ml",
+     "name": "Sauce soja",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile de sésame|ml",
+     "name": "Huile de sésame",
+     "qty": 10,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Vinaigre de riz|ml",
+     "name": "Vinaigre de riz",
+     "qty": 30,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "patatas-bravas",
+   "name": "Patatas bravas",
+   "type": "entree",
+   "countryCode": "ES",
+   "region": "Madrid",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Patatas_bravas._Tapa_de_bar_%28Espa%C3%B1a%29.jpg/960px-Patatas_bravas._Tapa_de_bar_%28Espa%C3%B1a%29.jpg",
+   "description": "Pommes de terre croustillantes au four et sauce tomate au paprika fumé.",
+   "history": "Dans les années 1950, deux bars de Madrid se disputaient les clients avec leur sauce « brave », un peu piquante. C'est aujourd'hui la tapa que l'on trouve partout en Espagne, et personne n'est d'accord sur la vraie sauce.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 50,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Madrid",
+     "Sauce au paprika sans tomate, faite avec du bouillon."
+    ],
+    [
+     "Barcelone",
+     "Avec de l'aïoli en plus de la sauce rouge."
+    ]
+   ],
+   "steps": [
+    [
+     "Précuire les pommes de terre",
+     "Faites bouillir les cubes quelques minutes.",
+     "Les bords un peu abîmés deviennent les plus croustillants.",
+     [
+      "Épluchez les 800 g de pommes de terre et coupez-les en cubes de 3 cm.",
+      "Plongez-les dans l'eau bouillante salée et cuisez 6 min.",
+      "Égouttez-les, puis secouez la passoire pour abîmer un peu les bords."
+     ]
+    ],
+    [
+     "Rôtir au four",
+     "Enrobez d'huile et cuisez à four très chaud.",
+     "Laissez de la place entre les cubes : serrés, ils ramollissent.",
+     [
+      "Préchauffez le four à 220 °C avec la plaque dedans.",
+      "Mélangez les cubes avec 40 ml des 60 ml d'huile et du sel.",
+      "Étalez-les sur la plaque chaude avec des gants et enfournez 35 min à 220 °C, en les retournant à mi-cuisson."
+     ]
+    ],
+    [
+     "Faire la sauce",
+     "Faites fondre l'oignon, ajoutez paprika, farine et tomates.",
+     "Retirez du feu avant de mettre le paprika : il brûle en quelques secondes.",
+     [
+      "Hachez l'oignon et les 2 gousses d'ail.",
+      "Faites revenir l'oignon 6 min à feu moyen dans le reste de l'huile, puis ajoutez l'ail.",
+      "Hors du feu, ajoutez les 6 g de paprika et les 10 g de farine, et remuez.",
+      "Ajoutez les 300 g de tomates et mijotez 10 min à feu doux.",
+      "Mixez avec les 10 ml de vinaigre, puis goûtez et salez."
+     ]
+    ],
+    [
+     "Servir",
+     "Versez la sauce au dernier moment.",
+     "Servez un peu de sauce à part pour garder le croustillant.",
+     [
+      "Mettez les pommes de terre dans un plat chaud.",
+      "Versez la sauce dessus et servez avec des piques en bois."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pommes de terre",
+       "eau bouillante",
+       6
+      ]
+     ],
+     [
+      [
+       "Pommes de terre au four",
+       "four à 220 °C",
+       35
+      ]
+     ],
+     [
+      [
+       "Oignon",
+       "feu moyen",
+       6
+      ],
+      [
+       "Sauce",
+       "feu doux",
+       10
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Petit plat à tapas",
+     [
+      "Faites un tas.",
+      "Versez la sauce en ruban.",
+      "Ajoutez un peu de persil."
+     ],
+     "Avec une cuillère de mayonnaise à l'ail, c'est encore meilleur."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0;1:2.0;3:3.0;2:3.1;4:3.1;5:3.1;6:3.1",
+   "photosEtapes": "patate four tomate plat",
+   "country": "Espagne",
+   "countryRegion": "Europe",
+   "totalMin": 70,
+   "ingredients": [
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 800,
+     "unit": "g"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Tomates concassées|g",
+     "name": "Tomates concassées",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Paprika fumé|g",
+     "name": "Paprika fumé",
+     "qty": 6,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Vinaigre|ml",
+     "name": "Vinaigre",
+     "qty": 10,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "dolma",
+   "name": "Dolmas d'Arménie",
+   "type": "entree",
+   "countryCode": "AM",
+   "region": "Plaine de l'Ararat",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Dolma_with_Grape_Leaves.jpg/960px-Dolma_with_Grape_Leaves.jpg",
+   "description": "Feuilles de vigne roulées, farcies au bœuf, au riz et aux herbes.",
+   "history": "En Arménie, la dolma a son festival, où les villages comparent leurs recettes. L'UNESCO a classé sa préparation au patrimoine mondial en 2017 pour l'Azerbaïdjan : des Balkans au Caucase, chacun la revendique.",
+   "difficulty": "Intermédiaire",
+   "prep": 60,
+   "cook": 60,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Arménie",
+     "Aussi avec des feuilles de chou, en hiver."
+    ],
+    [
+     "De carême",
+     "Pasuts tolma : sans viande, avec sept sortes de légumes secs."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer les feuilles",
+     "Rincez les feuilles, puis trempez-les dans l'eau chaude.",
+     "Elles sont très salées : ne salez presque pas la farce.",
+     [
+      "Rincez les 250 g de feuilles de vigne à l'eau froide.",
+      "Couvrez-les d'eau chaude et laissez 10 min, puis égouttez.",
+      "Coupez les petites queues dures."
+     ]
+    ],
+    [
+     "Faire la farce",
+     "Mélangez la viande, le riz cru et les herbes.",
+     "Le riz est cru : il va gonfler en cuisant, alors ne serrez pas trop les rouleaux.",
+     [
+      "Rincez les 80 g de riz et hachez finement l'oignon, les 15 g de menthe et les 15 g d'aneth.",
+      "Mélangez à la main les 500 g de bœuf, le riz, l'oignon, les herbes, les 40 g de concentré et du poivre, 3 min.",
+      "Lavez-vous les mains après la viande crue."
+     ]
+    ],
+    [
+     "Rouler",
+     "Garnissez chaque feuille et roulez-la comme un petit cigare.",
+     "Côté lisse de la feuille dehors, côté avec les nervures dedans.",
+     [
+      "Posez une feuille à plat, nervures vers vous, avec une petite cuillère de farce en bas.",
+      "Rabattez le bas, puis les deux côtés, et roulez sans trop serrer.",
+      "Tapissez le fond d'une cocotte avec les feuilles abîmées et rangez les rouleaux serrés dessus."
+     ]
+    ],
+    [
+     "Cuire et servir",
+     "Couvrez de bouillon et d'une assiette, puis cuisez doucement.",
+     "L'assiette empêche les rouleaux de s'ouvrir en flottant.",
+     [
+      "Versez les 600 ml de bouillon et posez une assiette retournée sur les dolmas.",
+      "Portez à frémissement, couvrez et cuisez 50 min à feu doux.",
+      "Ouvrez un rouleau : le riz est tendre et la viande cuite à cœur, sans rose.",
+      "Râpez l'ail dans les 250 g de yaourt, salez un peu et servez avec les dolmas tièdes."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Feuilles de vigne",
+       "eau chaude",
+       10
+      ]
+     ],
+     [
+      [
+       "Farce",
+       "à la main",
+       3
+      ]
+     ],
+     [],
+     [
+      [
+       "Dolmas",
+       "feu doux, couvert",
+       50
+      ]
+     ]
+    ],
+    "dressage": [
+     "Grand plat plat",
+     [
+      "Rangez les dolmas côte à côte.",
+      "Versez un peu de bouillon.",
+      "Mettez le yaourt à l'ail dans un bol."
+     ],
+     "Une rondelle de citron pour ceux qui aiment l'acide."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,4.0;1:2.0,4.0;2:2.0,4.0;3:2.0;4:2.0;5:2.0;6:2.0;7:4.0",
+   "photosEtapes": "herbes hache rouler plat",
+   "country": "Arménie",
+   "countryRegion": "Asie",
+   "totalMin": 120,
+   "ingredients": [
+    {
+     "product": "Feuilles de vigne en saumure|g",
+     "name": "Feuilles de vigne en saumure",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Bœuf haché|g",
+     "name": "Bœuf haché",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Riz rond|g",
+     "name": "Riz rond",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Menthe|g",
+     "name": "Menthe",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Aneth|g",
+     "name": "Aneth",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Bouillon de bœuf|ml",
+     "name": "Bouillon de bœuf",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "product": "Yaourt nature|g",
+     "name": "Yaourt nature",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 1,
+     "unit": "gousses"
+    }
+   ]
+  },
+  {
+   "slug": "pastizzi",
+   "name": "Pastizzi",
+   "type": "entree",
+   "countryCode": "MT",
+   "region": "Rabat",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Pastizzi_%28185043231%29.jpeg",
+   "description": "Petits chaussons feuilletés maltais, fourrés à la ricotta.",
+   "history": "À Malte, on achète des pastizzi à toute heure dans les « pastizzeriji », pour quelques centimes. L'expression « se vendre comme des pastizzi » veut dire que quelque chose part très vite.",
+   "difficulty": "Facile",
+   "prep": 30,
+   "cook": 30,
+   "servings": 6,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Tal-irkotta",
+     "À la ricotta, la forme pointue aux deux bouts."
+    ],
+    [
+     "Tal-piżelli",
+     "À la purée de pois cassés au curry."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire la farce",
+     "Égouttez la ricotta et mélangez-la avec un œuf.",
+     "Une ricotta trop mouillée détrempe la pâte.",
+     [
+      "Laissez égoutter les 400 g de ricotta 10 min dans une passoire.",
+      "Cassez un œuf dans un bol, puis ajoutez-le à la ricotta avec les 40 g de parmesan et les 10 g de persil ciselé.",
+      "Poivrez et salez très peu."
+     ]
+    ],
+    [
+     "Former les chaussons",
+     "Coupez des disques, garnissez et fermez.",
+     "Laissez un bord de 1 cm sans farce, sinon elle coule au four.",
+     [
+      "Étalez les 500 g de pâte si besoin et coupez 18 disques de 10 cm avec un bol.",
+      "Posez une cuillère de farce au centre de chaque disque.",
+      "Mouillez le bord, repliez en demi-lune et pincez fort.",
+      "Posez-les sur du papier cuisson et gardez-les 15 min au frais."
+     ]
+    ],
+    [
+     "Cuire et servir",
+     "Dorez à l'œuf et cuisez à four chaud.",
+     "La farce reste brûlante longtemps : attendez avant de croquer.",
+     [
+      "Préchauffez le four à 200 °C.",
+      "Battez le deuxième œuf et passez-le sur les chaussons avec un pinceau.",
+      "Enfournez 25 min à 200 °C, jusqu'à une pâte gonflée et bien dorée.",
+      "Sortez avec des gants et laissez tiédir 5 min."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Ricotta",
+       "repos",
+       10
+      ]
+     ],
+     [
+      [
+       "Chaussons",
+       "au frais",
+       15
+      ]
+     ],
+     [
+      [
+       "Pastizzi",
+       "four à 200 °C",
+       25
+      ],
+      [
+       "Pastizzi à tiédir",
+       "hors du four",
+       5
+      ]
+     ]
+    ],
+    "dressage": [
+     "Papier ou panier",
+     [
+      "Empilez-les dans un panier.",
+      "Servez-les tièdes."
+     ],
+     "À Malte, on les mange avec un thé au lait."
+    ]
+   },
+   "cuissonIngredients": "1:1.0,2.0,3.0;0:2.0,3.0,3.1;2:3.0;3:3.0",
+   "photosEtapes": "fouet raviolis plat",
+   "country": "Malte",
+   "countryRegion": "Europe",
+   "totalMin": 60,
+   "ingredients": [
+    {
+     "product": "Pâte feuilletée|g",
+     "name": "Pâte feuilletée",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Ricotta|g",
+     "name": "Ricotta",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Parmesan|g",
+     "name": "Parmesan",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Persil|g",
+     "name": "Persil",
+     "qty": 10,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "taboule",
+   "name": "Taboulé libanais",
+   "type": "entree",
+   "countryCode": "LB",
+   "region": "Mont-Liban",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flickr_-_cyclonebill_-_Tabbouleh.jpg/960px-Flickr_-_cyclonebill_-_Tabbouleh.jpg",
+   "description": "Salade de persil et de menthe, avec un peu de boulgour, tomates et citron.",
+   "history": "Au Liban, le taboulé est d'abord une salade de persil : le boulgour n'est là que pour le croquant. On le mange dans une feuille de laitue ou de chou. Le pays lui a donné sa journée nationale, le premier samedi de juillet.",
+   "difficulty": "Facile",
+   "prep": 40,
+   "cook": 0,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Liban",
+     "Très vert, presque sans boulgour."
+    ],
+    [
+     "Version française",
+     "À la semoule de couscous, une tout autre salade."
+    ]
+   ],
+   "steps": [
+    [
+     "Laver et sécher les herbes",
+     "Lavez le persil et la menthe, puis séchez-les très bien.",
+     "Des herbes mouillées deviennent de la purée quand on les coupe.",
+     [
+      "Lavez les 200 g de persil et les 30 g de menthe dans un grand saladier d'eau froide, en changeant l'eau.",
+      "Séchez-les bien dans un torchon, ou à l'essoreuse à salade.",
+      "Retirez les grosses tiges."
+     ]
+    ],
+    [
+     "Couper finement",
+     "Ciselez les herbes au couteau et coupez le reste en petits dés.",
+     "N'utilisez pas le mixeur : il écrase les feuilles et les rend amères.",
+     [
+      "Rassemblez le persil en petits bouquets serrés et ciselez-le très finement au couteau, puis la menthe.",
+      "Coupez les 400 g de tomates en tout petits dés, en gardant leur jus.",
+      "Émincez les 3 cébettes."
+     ]
+    ],
+    [
+     "Mouiller le boulgour",
+     "Laissez le boulgour gonfler dans le jus des tomates et du citron.",
+     "Pas besoin de le cuire : le boulgour fin gonfle tout seul.",
+     [
+      "Pressez les 2 citrons.",
+      "Mélangez les 50 g de boulgour avec les tomates, leur jus et le jus de citron.",
+      "Laissez reposer 15 min."
+     ]
+    ],
+    [
+     "Mélanger et servir",
+     "Ajoutez les herbes, l'huile et le sel au dernier moment.",
+     "Salez à la fin : le sel fait rendre l'eau.",
+     [
+      "Ajoutez les herbes, les cébettes et les 60 ml d'huile.",
+      "Salez, mélangez doucement avec les mains propres, goûtez et ajustez le citron.",
+      "Servez aussitôt avec des feuilles de laitue."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [],
+     [
+      [
+       "Boulgour",
+       "repos",
+       15
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Grand plat creux",
+     [
+      "Faites un dôme bien vert.",
+      "Posez des feuilles de laitue autour, en guise de cuillères."
+     ],
+     "Servez avec du houmous et du pain pita."
+    ]
+   },
+   "cuissonIngredients": "3:3.0;2:3.0;5:3.0",
+   "photosEtapes": "herbes couper salade plat",
+   "country": "Liban",
+   "countryRegion": "Moyen-Orient",
+   "totalMin": 40,
+   "ingredients": [
+    {
+     "product": "Persil|g",
+     "name": "Persil",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Menthe|g",
+     "name": "Menthe",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Tomates|g",
+     "name": "Tomates",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Boulgour fin|g",
+     "name": "Boulgour fin",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Cébettes|pcs",
+     "name": "Cébettes",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Citrons|pcs",
+     "name": "Citrons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 60,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "kanelbullar",
+   "name": "Kanelbullar",
+   "type": "dessert",
+   "countryCode": "SE",
+   "region": "Stockholm",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cinnamon_roll_in_Stockholm.jpg/960px-Cinnamon_roll_in_Stockholm.jpg",
+   "description": "Brioches suédoises torsadées à la cannelle et à la cardamome. Prévoir 1 h de levée en plus.",
+   "history": "En Suède, on s'arrête chaque jour pour la « fika » : un café et une petite brioche entre amis. La kanelbulle en est la reine. Elle a sa fête, le 4 octobre, où le pays en mange des millions.",
+   "difficulty": "Intermédiaire",
+   "prep": 95,
+   "cook": 25,
+   "servings": 12,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Kardemummabullar",
+     "Tout à la cardamome, sans cannelle."
+    ],
+    [
+     "Finlande",
+     "Korvapuusti, « gifles », aplaties au milieu."
+    ]
+   ],
+   "steps": [
+    [
+     "Pétrir la pâte",
+     "Mélangez le lait tiède et la levure, puis pétrissez avec le reste.",
+     "Le lait doit être tiède comme un bain de bébé : trop chaud, il tue la levure.",
+     [
+      "Faites fondre 70 g des 150 g de beurre à feu doux dans une petite casserole, ajoutez les 250 ml de lait et laissez tiédir.",
+      "Ajoutez les 8 g de levure et mélangez.",
+      "Ajoutez les 500 g de farine, 60 g des 130 g de sucre, les 5 g de cardamome et une pincée de sel.",
+      "Pétrissez 10 min, jusqu'à une pâte lisse et souple.",
+      "Couvrez d'un torchon et laissez lever 1 h (60 min) au tiède."
+     ]
+    ],
+    [
+     "Étaler et garnir",
+     "Étalez la pâte, tartinez-la de beurre à la cannelle et pliez-la.",
+     "Le beurre doit être mou comme une pommade, pas fondu.",
+     [
+      "Mélangez le reste du beurre mou, le reste du sucre et les 12 g de cannelle.",
+      "Étalez la pâte en rectangle de 40 × 30 cm.",
+      "Tartinez toute la surface et pliez la pâte en trois, comme une lettre."
+     ]
+    ],
+    [
+     "Torsader",
+     "Coupez des bandes, torsadez-les et faites des nœuds.",
+     "Pas envie de nœuds ? Roulez la pâte et coupez des escargots.",
+     [
+      "Coupez 12 bandes avec un grand couteau.",
+      "Torsadez chaque bande en la tirant un peu, puis enroulez-la en nœud et cachez le bout dessous.",
+      "Posez-les sur du papier cuisson, couvrez et laissez lever 45 min au tiède."
+     ]
+    ],
+    [
+     "Cuire",
+     "Dorez à l'œuf, sucrez et cuisez.",
+     "Sous un torchon en refroidissant, elles restent moelleuses.",
+     [
+      "Préchauffez le four à 210 °C.",
+      "Badigeonnez d'œuf battu et parsemez des 20 g de sucre perlé.",
+      "Enfournez 11 min à 210 °C : elles sont bien brunes.",
+      "Sortez avec des gants et laissez tiédir 10 min sous un torchon."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pétrissage",
+       "à la main",
+       10
+      ],
+      [
+       "1re levée",
+       "tiède",
+       60
+      ]
+     ],
+     [],
+     [
+      [
+       "2e levée",
+       "tiède",
+       45
+      ]
+     ],
+     [
+      [
+       "Brioches",
+       "four à 210 °C",
+       11
+      ],
+      [
+       "Brioches à tiédir",
+       "sous un torchon",
+       10
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette ou panier",
+     [
+      "Empilez-les en pyramide.",
+      "Laissez voir les plis à la cannelle."
+     ],
+     "Elles se congèlent très bien : 5 min au four et c'est reparti."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,1.1;1:1.0,1.1;4:1.0,1.1;5:1.0;7:4.0;8:4.0",
+   "photosEtapes": "petrir abaisse plat four",
+   "country": "Suède",
+   "countryRegion": "Europe",
+   "totalMin": 120,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Lait|ml",
+     "name": "Lait",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 130,
+     "unit": "g"
+    },
+    {
+     "product": "Levure de boulanger sèche|g",
+     "name": "Levure de boulanger sèche",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "product": "Cardamome|g",
+     "name": "Cardamome",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Cannelle en poudre|g",
+     "name": "Cannelle en poudre",
+     "qty": 12,
+     "unit": "g"
+    },
+    {
+     "product": "Œuf|pcs",
+     "name": "Œuf",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sucre perlé|g",
+     "name": "Sucre perlé",
+     "qty": 20,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "basboussa",
+   "name": "Basboussa",
+   "type": "dessert",
+   "countryCode": "EG",
+   "region": "Le Caire",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Basboosa.jpg/960px-Basboosa.jpg",
+   "description": "Gâteau de semoule au yaourt et à la noix de coco, imbibé de sirop.",
+   "history": "« Basboussa » ressemble au mot arabe « bassa », embrasser : en Égypte, on appelle aussi ainsi quelqu'un de mignon. De la Grèce au Maghreb, ce gâteau change de nom : revani, harissa, namoura.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 45,
+   "servings": 12,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Le Caire",
+     "Avec une couche de crème épaisse, l'eshta, au milieu."
+    ],
+    [
+     "Alexandrie",
+     "Plus fine et plus croustillante, aux noisettes."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire le sirop",
+     "Faites bouillir l'eau et le sucre, puis laissez refroidir.",
+     "Sirop froid sur gâteau chaud : il entre jusqu'au fond.",
+     [
+      "Mettez 250 g de sucre et 200 ml d'eau dans une casserole et portez à ébullition.",
+      "Laissez frémir 8 min à feu doux, sans remuer.",
+      "Pressez le citron, ajoutez une cuillère de jus et les 10 ml de fleur d'oranger, puis laissez refroidir."
+     ]
+    ],
+    [
+     "Mélanger la pâte",
+     "Mélangez tous les ingrédients sans trop remuer.",
+     "La pâte est épaisse et granuleuse : c'est normal.",
+     [
+      "Faites fondre les 120 g de beurre à feu doux.",
+      "Mélangez les 350 g de semoule, les 60 g de noix de coco, les 100 g de sucre restants et les 8 g de levure.",
+      "Ajoutez le beurre fondu et les 250 g de yaourt, et mélangez à la cuillère.",
+      "Étalez dans un plat beurré de 20 × 30 cm et laissez reposer 15 min."
+     ]
+    ],
+    [
+     "Cuire",
+     "Tracez les parts, posez les amandes et enfournez.",
+     "Mouillez la spatule pour lisser le dessus sans coller.",
+     [
+      "Préchauffez le four à 180 °C.",
+      "Tracez 24 parts au couteau et posez une amande sur chacune.",
+      "Enfournez 35 min à 180 °C, jusqu'à une belle couleur dorée."
+     ]
+    ],
+    [
+     "Arroser et reposer",
+     "Versez le sirop froid sur le gâteau brûlant.",
+     "Versez en trois fois, pour laisser le gâteau boire.",
+     [
+      "Sortez le plat avec des gants et recoupez les parts jusqu'au fond.",
+      "Versez le sirop petit à petit sur tout le gâteau.",
+      "Laissez reposer 1 h (60 min) avant de servir."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Sirop",
+       "frémissement",
+       8
+      ]
+     ],
+     [
+      [
+       "Repos de la pâte",
+       "repos",
+       15
+      ]
+     ],
+     [
+      [
+       "Basboussa",
+       "four à 180 °C",
+       35
+      ]
+     ],
+     [
+      [
+       "Repos au sirop",
+       "à l'air",
+       60
+      ]
+     ]
+    ],
+    "dressage": [
+     "Petite assiette",
+     [
+      "Servez deux carrés.",
+      "Ajoutez une pincée de noix de coco."
+     ],
+     "Avec un thé à la menthe sans sucre, l'équilibre est parfait."
+    ]
+   },
+   "cuissonIngredients": "0:2.0,3.0;1:2.0,3.0;2:2.0,3.0;4:2.0,3.0;5:2.0;6:3.0;3:1.0",
+   "photosEtapes": "casserole pate four plat",
+   "country": "Égypte",
+   "countryRegion": "Afrique du Nord",
+   "totalMin": 65,
+   "ingredients": [
+    {
+     "product": "Semoule moyenne|g",
+     "name": "Semoule moyenne",
+     "qty": 350,
+     "unit": "g"
+    },
+    {
+     "product": "Yaourt nature|g",
+     "name": "Yaourt nature",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 120,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 350,
+     "unit": "g"
+    },
+    {
+     "product": "Noix de coco râpée|g",
+     "name": "Noix de coco râpée",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Levure chimique|g",
+     "name": "Levure chimique",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "product": "Amandes|pcs",
+     "name": "Amandes",
+     "qty": 24,
+     "unit": "pcs"
+    },
+    {
+     "product": "Citron|pcs",
+     "name": "Citron",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Eau de fleur d'oranger|ml",
+     "name": "Eau de fleur d'oranger",
+     "qty": 10,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "panna-cotta",
+   "name": "Panna cotta aux fruits rouges",
+   "type": "dessert",
+   "countryCode": "IT",
+   "region": "Piémont",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Panna_Cotta_with_fresh_berries.jpg/960px-Panna_Cotta_with_fresh_berries.jpg",
+   "description": "Crème à la vanille qui tremble, avec un coulis de fruits rouges. Repos de 4 h.",
+   "history": "« Panna cotta » veut dire « crème cuite », mais elle ne cuit presque pas. Elle vient du Piémont, terre de vaches et de bonne crème. Elle n'est devenue célèbre dans le monde que dans les années 1990.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 30,
+   "servings": 6,
+   "diets": [
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Piémont",
+     "Avec un caramel, comme une crème renversée."
+    ],
+    [
+     "Végétarienne",
+     "À l'agar-agar : 2 g, à faire bouillir 1 min dans la crème."
+    ]
+   ],
+   "steps": [
+    [
+     "Ramollir la gélatine",
+     "Trempez les feuilles dans l'eau froide.",
+     "Eau froide, pas tiède : la gélatine fondrait dans le bol.",
+     [
+      "Mettez les 8 g de gélatine dans un grand bol d'eau froide.",
+      "Laissez tremper 10 min, puis pressez-la dans la main."
+     ]
+    ],
+    [
+     "Chauffer la crème",
+     "Chauffez la crème, le lait, le sucre et la vanille sans bouillir.",
+     "Si ça bout, la gélatine prend moins bien : restez devant.",
+     [
+      "Fendez la gousse de vanille en deux et grattez les graines avec la pointe du couteau.",
+      "Mettez les 600 ml de crème, les 200 ml de lait, 70 g des 110 g de sucre et la vanille dans une casserole.",
+      "Chauffez 6 min à feu moyen, jusqu'aux premières petites bulles, puis coupez le feu.",
+      "Ajoutez la gélatine pressée et remuez jusqu'à ce qu'elle disparaisse."
+     ]
+    ],
+    [
+     "Faire prendre",
+     "Versez dans des verres et laissez au froid.",
+     "Laissez tiédir avant de mettre au réfrigérateur.",
+     [
+      "Retirez la gousse, versez dans 6 verres et laissez tiédir 15 min.",
+      "Couvrez et laissez 4 h (240 min) au réfrigérateur : la crème tremble sans couler."
+     ]
+    ],
+    [
+     "Faire le coulis et servir",
+     "Cuisez les fruits rouges avec le sucre et versez froid.",
+     "Les fruits rouges surgelés doivent bouillir : c'est plus sûr que de les manger crus.",
+     [
+      "Mettez les 300 g de fruits rouges et le reste du sucre dans une casserole.",
+      "Faites bouillir 5 min à feu moyen en remuant.",
+      "Mixez si vous le voulez lisse, puis laissez refroidir.",
+      "Versez sur les panna cottas au moment de servir."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Gélatine",
+       "eau froide",
+       10
+      ]
+     ],
+     [
+      [
+       "Crème à la vanille",
+       "feu moyen",
+       6
+      ]
+     ],
+     [
+      [
+       "Crème à tiédir",
+       "à l'air",
+       15
+      ],
+      [
+       "Prise au froid",
+       "réfrigérateur",
+       240
+      ]
+     ],
+     [
+      [
+       "Coulis",
+       "feu moyen",
+       5
+      ]
+     ]
+    ],
+    "dressage": [
+     "Verre, ou assiette si vous démoulez",
+     [
+      "Versez une fine couche de coulis.",
+      "Ajoutez deux fruits et une feuille de menthe."
+     ],
+     "Pour démouler, trempez le fond du moule 5 secondes dans l'eau chaude."
+    ]
+   },
+   "cuissonIngredients": "3:1.0,3.1;0:2.0,3.0,3.1;1:2.0,3.0,3.1;2:2.0;4:2.0;5:4.0",
+   "photosEtapes": "fouet casserole creme plat",
+   "country": "Italie",
+   "countryRegion": "Europe",
+   "totalMin": 50,
+   "ingredients": [
+    {
+     "product": "Crème entière|ml",
+     "name": "Crème entière",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "product": "Lait entier|ml",
+     "name": "Lait entier",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 110,
+     "unit": "g"
+    },
+    {
+     "product": "Gélatine en feuilles|g",
+     "name": "Gélatine en feuilles",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "product": "Vanille|gousses",
+     "name": "Vanille",
+     "qty": 1,
+     "unit": "gousses"
+    },
+    {
+     "product": "Fruits rouges surgelés|g",
+     "name": "Fruits rouges surgelés",
+     "qty": 300,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "alfajores",
+   "name": "Alfajores",
+   "type": "dessert",
+   "countryCode": "AR",
+   "region": "Buenos Aires",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Alfajores-de-maicena-biscuits-recipe.jpg/960px-Alfajores-de-maicena-biscuits-recipe.jpg",
+   "description": "Biscuits fondants à la fécule de maïs, fourrés à la confiture de lait et roulés dans la coco.",
+   "history": "Le mot vient de l'arabe « al-hasú », le fourré. Il est passé par l'Andalousie avant de traverser l'océan. Les Argentins en mangent près de six millions par jour, au petit-déjeuner, au goûter ou au cinéma.",
+   "difficulty": "Facile",
+   "prep": 60,
+   "cook": 30,
+   "servings": 10,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Mar del Plata",
+     "Couverts de chocolat noir ou blanc."
+    ],
+    [
+     "Pérou",
+     "Plus petits, poudrés de sucre glace."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire la pâte",
+     "Mélangez le beurre mou et le sucre, puis le reste.",
+     "Ne pétrissez pas : la pâte doit rester fragile pour fondre en bouche.",
+     [
+      "Mélangez les 150 g de beurre mou et les 100 g de sucre jusqu'à une crème.",
+      "Ajoutez les 2 jaunes un par un.",
+      "Ajoutez les 200 g de fécule, les 150 g de farine et les 6 g de levure, et rassemblez en boule.",
+      "Filmez et laissez reposer 30 min au frais."
+     ]
+    ],
+    [
+     "Couper les biscuits",
+     "Étalez la pâte épaisse et coupez des ronds.",
+     "La pâte se fend ? Attendez 5 min qu'elle se réchauffe.",
+     [
+      "Étalez la pâte sur 5 mm, sur un plan fariné.",
+      "Coupez 20 ronds de 6 cm avec un verre.",
+      "Posez-les sur du papier cuisson avec une spatule."
+     ]
+    ],
+    [
+     "Cuire sans colorer",
+     "Cuisez peu de temps : ils doivent rester pâles.",
+     "Encore mous à la sortie du four, ils durcissent en refroidissant.",
+     [
+      "Préchauffez le four à 170 °C.",
+      "Enfournez 10 min à 170 °C : le dessus reste blanc.",
+      "Laissez refroidir 20 min sans y toucher, car ils cassent quand ils sont chauds."
+     ]
+    ],
+    [
+     "Garnir",
+     "Collez deux biscuits avec la confiture de lait et roulez le bord dans la coco.",
+     "Meilleurs le lendemain, quand le biscuit a bu un peu de confiture.",
+     [
+      "Posez une grosse cuillère de confiture de lait sur la moitié des biscuits, en partageant les 350 g.",
+      "Couvrez avec une deuxième moitié et appuyez doucement jusqu'à ce que la confiture arrive au bord.",
+      "Roulez le bord dans les 50 g de noix de coco."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Repos de la pâte",
+       "au frais",
+       30
+      ]
+     ],
+     [],
+     [
+      [
+       "Biscuits",
+       "four à 170 °C",
+       10
+      ],
+      [
+       "Biscuits à refroidir",
+       "hors du four",
+       20
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Grille ou assiette",
+     [
+      "Empilez-les par deux.",
+      "Montrez le bord couvert de coco."
+     ],
+     "Se gardent une semaine dans une boîte bien fermée."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,3.0;1:1.0,3.0;2:1.0,3.0;3:1.0;4:1.0;5:1.0",
+   "photosEtapes": "pate abaisse four plat",
+   "country": "Argentine",
+   "countryRegion": "Amérique latine",
+   "totalMin": 90,
+   "ingredients": [
+    {
+     "product": "Fécule de maïs|g",
+     "name": "Fécule de maïs",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Jaunes d'œufs|pcs",
+     "name": "Jaunes d'œufs",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Levure chimique|g",
+     "name": "Levure chimique",
+     "qty": 6,
+     "unit": "g"
+    },
+    {
+     "product": "Confiture de lait (dulce de leche)|g",
+     "name": "Confiture de lait (dulce de leche)",
+     "qty": 350,
+     "unit": "g"
+    },
+    {
+     "product": "Noix de coco râpée|g",
+     "name": "Noix de coco râpée",
+     "qty": 50,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "lamingtons",
+   "name": "Lamingtons",
+   "type": "dessert",
+   "countryCode": "AU",
+   "region": "Brisbane",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/NZ_Lamington.jpg/960px-NZ_Lamington.jpg",
+   "description": "Cubes de gâteau moelleux trempés dans le chocolat et roulés dans la noix de coco.",
+   "history": "Vers 1900, le cuisinier de Lord Lamington, gouverneur du Queensland, aurait trempé un vieux gâteau sec dans du chocolat pour des invités surprise. Lord Lamington, lui, parlait de « ces satanés biscuits laineux ».",
+   "difficulty": "Facile",
+   "prep": 60,
+   "cook": 65,
+   "servings": 12,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "À la confiture",
+     "Coupés en deux, avec de la confiture de framboise."
+    ],
+    [
+     "Nouvelle-Zélande",
+     "Trempés dans un glaçage rose à la framboise."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire le gâteau",
+     "Mélangez beurre et sucre, puis ajoutez œufs, farine et lait.",
+     "Ajoutez les œufs un par un : tous ensemble, la pâte fait des grumeaux.",
+     [
+      "Préchauffez le four à 180 °C et beurrez un moule de 20 × 30 cm.",
+      "Fouettez 120 g des 140 g de beurre mou avec les 180 g de sucre 3 min, jusqu'à une crème claire.",
+      "Ajoutez les 3 œufs un par un en fouettant.",
+      "Ajoutez les 250 g de farine, les 10 g de levure et 120 ml des 270 ml de lait, et mélangez juste assez.",
+      "Versez dans le moule et enfournez 28 min à 180 °C."
+     ]
+    ],
+    [
+     "Refroidir et couper",
+     "Laissez refroidir, puis mettez au frais avant de couper.",
+     "Un gâteau froid se coupe net et ne s'émiette pas dans le chocolat.",
+     [
+      "Plantez la lame d'un couteau au centre : elle doit ressortir sèche.",
+      "Laissez refroidir 30 min, démoulez et gardez 1 h (60 min) au réfrigérateur.",
+      "Coupez 24 cubes avec un couteau à dents."
+     ]
+    ],
+    [
+     "Faire le glaçage",
+     "Chauffez le lait et le beurre, puis ajoutez le sucre glace et le cacao.",
+     "Le glaçage doit couler comme de la crème. Trop épais ? Ajoutez un peu de lait chaud.",
+     [
+      "Chauffez le reste du lait et du beurre 2 min à feu doux dans une casserole.",
+      "Ajoutez les 300 g de sucre glace et les 40 g de cacao avec une passoire fine, puis fouettez."
+     ]
+    ],
+    [
+     "Tremper et rouler",
+     "Trempez les cubes dans le chocolat, puis roulez-les dans la coco.",
+     "Une main pour le chocolat, l'autre pour la coco : c'est bien plus propre !",
+     [
+      "Versez les 200 g de noix de coco dans une assiette creuse.",
+      "Piquez un cube sur une fourchette, trempez-le vite dans le glaçage et laissez couler.",
+      "Roulez-le dans la noix de coco et posez-le sur une grille.",
+      "Laissez sécher 30 min."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Beurre et sucre",
+       "au fouet",
+       3
+      ],
+      [
+       "Gâteau",
+       "four à 180 °C",
+       28
+      ]
+     ],
+     [
+      [
+       "Gâteau à refroidir",
+       "hors du four",
+       30
+      ],
+      [
+       "Gâteau au froid",
+       "réfrigérateur",
+       60
+      ]
+     ],
+     [
+      [
+       "Lait et beurre",
+       "feu doux",
+       2
+      ]
+     ],
+     [
+      [
+       "Séchage",
+       "à l'air",
+       30
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette plate ou présentoir",
+     [
+      "Empilez les cubes en pyramide.",
+      "Coupez-en un pour montrer l'intérieur."
+     ],
+     "En Australie, on les vend par douzaines pour aider les écoles."
+    ]
+   },
+   "cuissonIngredients": "1:1.0,1.1,3.0;2:1.0,1.1;0:1.1;3:1.1;4:1.1,3.0;5:1.1;8:4.0",
+   "photosEtapes": "fouet four chocolat plat",
+   "country": "Australie",
+   "countryRegion": "Océanie",
+   "totalMin": 125,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 140,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 180,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Lait|ml",
+     "name": "Lait",
+     "qty": 270,
+     "unit": "ml"
+    },
+    {
+     "product": "Levure chimique|g",
+     "name": "Levure chimique",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre glace|g",
+     "name": "Sucre glace",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Cacao en poudre|g",
+     "name": "Cacao en poudre",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Noix de coco râpée|g",
+     "name": "Noix de coco râpée",
+     "qty": 200,
+     "unit": "g"
     }
    ]
   }

@@ -7,6 +7,7 @@ import { RAW_RECIPES_BATCH2 } from './recipes-batch2.js';
 import { RAW_RECIPES_BATCH3 } from './recipes-batch3.js';
 import { RAW_RECIPES_BATCH4 } from './recipes-batch4.js';
 import { RAW_RECIPES_BATCH5 } from './recipes-batch5.js';
+import { RAW_RECIPES_BATCH6 } from './recipes-batch6.js';
 
 export { DIETS } from '../js/format.js';
 
@@ -109,6 +110,10 @@ export const COUNTRIES = {
   MK: { name: 'Macédoine du Nord', region: 'Europe' },
   SY: { name: 'Syrie', region: 'Moyen-Orient' },
   PR: { name: 'Porto Rico', region: 'Caraïbes' },
+  GN: { name: 'Guinée', region: 'Afrique' },
+  BM: { name: 'Bermudes', region: 'Amérique du Nord' },
+  AM: { name: 'Arménie', region: 'Asie' },
+  MT: { name: 'Malte', region: 'Europe' },
 };
 
 const RAW_RECIPES = [
@@ -2063,7 +2068,7 @@ const STARTERS = new Set([
   'ceviche', 'chorba-frik', 'empanadas', 'falafel', 'kibbeh', 'momos', 'shopska', 'smorrebrod', 'soupe-oignon-gratinee',
 ]);
 
-export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4, ...RAW_RECIPES_BATCH5].map((recipe) => {
+export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4, ...RAW_RECIPES_BATCH5, ...RAW_RECIPES_BATCH6].map((recipe) => {
   const ingredients = recipe.ingredients.map(([name, qty, unit, cost]) => ({ name, qty, unit, cost }));
   const totalCost = ingredients.reduce((sum, item) => sum + item.cost, 0);
   const country = COUNTRIES[recipe.countryCode];

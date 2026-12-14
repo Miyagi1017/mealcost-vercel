@@ -22,7 +22,8 @@ export const heatHelp = (heat) => HEATS.find(([pattern]) => pattern.test(plain(h
 
 export const toolsFor = (recipe) => {
   const text = plain(recipe.steps.flatMap(([, , , gestures = []]) => gestures).join(' '));
-  return TOOLS.filter(([, pattern]) => pattern.test(text)).map(([name]) => name);
+  const tools = TOOLS.filter(([, pattern]) => pattern.test(text)).map(([name]) => name);
+  return recipe.type === 'cocktail' ? [...tools, 'Des verres', 'Un verre doseur', 'Une longue cuillère'] : tools;
 };
 
 // Les moments où un jeune cuisinier doit avoir un adulte à côté.
@@ -31,7 +32,7 @@ export const adultHelp = (recipe) => {
   return [
     [/\bfri(re|ture)|bain d'huile|huile[^.]*1[4-8]0 °c/, "l'huile très chaude"],
     [/enfournez|du four|au four|le four/, 'le four'],
-    [/coupez|emincez|hachez|tranchez|taillez/, 'le couteau'],
+    [/coupez(?! le feu)|emincez|hachez|tranchez|taillez/, 'le couteau'],
     [/mixe/, 'le mixeur'],
     [/\bfeu (tres )?(doux|moyen|vif)|a feu|poele|\bgril/, 'les plaques et les poêles chaudes'],
     [/eau bouillante|ebullition|vapeur|bouillons|fremiss/, "l'eau bouillante et la vapeur"],

@@ -62,10 +62,14 @@ export const TECHNIQUES = [
 
   // Entrées et boissons
   ['avocat', /avocats? en deux/, "Ouvrir un avocat", "Coupez jusqu'au noyau et tournez le couteau tout autour. Faites pivoter les deux moitiés en sens contraire : elles se séparent. Sortez le noyau avec une cuillère, jamais en plantant le couteau dedans."],
+  ['vanille', /gousse de vanille/, "Ouvrir une gousse de vanille", "Posez-la à plat et fendez-la dans la longueur avec la pointe du couteau. Grattez l'intérieur : les minuscules grains noirs donnent tout le goût. Mettez aussi la gousse vide dans la crème, puis retirez-la."],
   ['galette-riz', /trempez une galette/, "Mouiller une galette de riz", "Elle doit être encore un peu raide en sortant de l'eau : elle finit de ramollir sur le torchon. Trop molle, elle colle et se déchire. N'en mouillez qu'une à la fois."],
   ['peau-poivron', /^retirez la peau[^.]*(poivron|queue)/, "Peler un poivron grillé", "La vapeur a décollé la peau : tirez dessus avec les doigts ou le bord d'un couteau. Attendez qu'il soit tiède, et gardez le jus. Quelques petits bouts noirs ne gênent pas."],
   ['pilon', /pressez 30 secondes/, "Presser au pilon", "Appuyez et tournez doucement au fond du verre. Le but est de faire sortir le jus et le parfum, pas de tout réduire en purée. Prenez un verre épais, un verre fin peut casser."],
-  ['bulles', /(eau gazeuse|ginger ale|prosecco)/, "Garder les bulles", "Prenez une boisson très froide, penchez le verre et versez lentement le long du bord. Ne secouez pas et remuez une seule fois."],
+  ['bulles', /versez[^.]*(eau gazeuse|ginger ale|prosecco|biere de gingembre)/, "Garder les bulles", "Prenez une boisson très froide, penchez le verre et versez lentement le long du bord. Ne secouez pas et remuez une seule fois."],
+  ['shaker', /secouez (15|30) secondes/, "Secouer un shaker", "Tenez le couvercle d'une main et le fond de l'autre, et secouez fort. Quand le métal devient glacé et couvert de buée, c'est prêt. Un bocal en verre bien fermé marche aussi."],
+  ['flotter', /dos d'une cuillere|cuillere retournee/, "Faire flotter une couche", "Tenez une cuillère à l'envers, tout près de la surface, et versez dessus très lentement. Le liquide s'étale au lieu de tomber au fond."],
+  ['linge', /linge fin/, "Filtrer dans un linge", "Posez un torchon fin et propre dans une passoire, versez, puis rassemblez les coins et tordez. Choisissez un torchon lavé sans adoucissant, sinon la boisson en prend le goût."],
   ['glace', /glacons/, "Bien utiliser les glaçons", "Remplissez le verre : beaucoup de glaçons fondent moins vite que deux ou trois. Prenez-les avec une pince ou une cuillère, pas avec les doigts."],
 
   // Cuire
@@ -79,7 +83,7 @@ export const TECHNIQUES = [
   ['barbecue', /\bgrillez\b/, "Griller", "Le gril ou le barbecue doit être très chaud avant de commencer : faites cette étape avec un adulte. Utilisez une longue pince et retournez souvent. Si la graisse fait des flammes, déplacez la viande sur le côté."],
   ['dorer', /\b(dorez|dorer|colorer|colorez|saisissez|saisir)\b/, "Bien dorer", "Attendez que la poêle soit chaude : une goutte d'eau doit grésiller. Posez les morceaux sans qu'ils se touchent et ne les bougez pas tout de suite. Quand ils se décollent facilement, retournez-les avec une pince. La couleur brune donne le goût."],
   ['suer', /\b(revenir|suer|sauter|sautez|poelez)\b/, "Faire revenir", "Cuire dans un peu de matière grasse en remuant souvent. Un « filet d'huile », c'est environ une cuillère à soupe. Les oignons sont prêts quand ils deviennent presque transparents."],
-  ['sucs', /(grattez|grattant|sucs)/, "Gratter le fond", "Les petits morceaux bruns collés au fond s'appellent les sucs : c'est plein de goût. Versez le liquide, puis frottez avec une cuillère en bois pour qu'ils se mélangent à la sauce."],
+  ['sucs', /^(?!.*vanille).*(grattez|grattant|sucs)/, "Gratter le fond", "Les petits morceaux bruns collés au fond s'appellent les sucs : c'est plein de goût. Versez le liquide, puis frottez avec une cuillère en bois pour qu'ils se mélangent à la sauce."],
   ['ecume', /(ecumez|ecume|ecumant)/, "Écumer", "Une mousse grise monte à la surface quand la viande chauffe. Retirez-la avec une écumoire (une cuillère plate à trous) : le bouillon sera plus clair et meilleur."],
   ['fremir', /(fremi|petites bulles|petits bouillons)/, "Frémir ou bouillir ?", "Frémir, c'est quand de petites bulles montent doucement. Bouillir, c'est quand de grosses bulles éclatent partout. Si ça bout trop fort, baissez le feu : la viande resterait dure et la sauce pourrait brûler."],
   ['mijoter', /(mijot|compoter)/, "Mijoter", "Cuire longtemps à petit feu, avec juste quelques bulles. Remuez de temps en temps en touchant bien le fond. S'il n'y a presque plus de liquide, ajoutez un demi-verre d'eau chaude."],
@@ -103,7 +107,7 @@ export const TECHNIQUES = [
   ['reserver', /reservez/, "Réserver", "En cuisine, cela veut dire mettre de côté pour plus tard. Utilisez une assiette propre, jamais celle de la viande crue."],
   ['dresser', /(servez|disposez|repartissez)/, "Servir", "Coupez tous les feux avant de passer à table. Commencez par l'accompagnement, puis la viande ou les légumes, et la sauce en dernier. Essuyez le bord de l'assiette avec du papier."],
   ['froid', /^(?!sortez).*(refrigerateur|au frais)/, "Mettre au froid", "Couvrez avec un film ou une assiette, pour que l'aliment ne sèche pas et ne prenne pas d'odeur. Posez-le bien à plat. Le réfrigérateur doit être à 4 °C environ."],
-  ['couvrir', /\bcouvrez(?!-l)(?! (de|d'|avec (les|une)|les|le|la|largement|chaque)\b)(?!.*(refrigerateur|au frais))/, "Couvrir", "Mettre un couvercle garde la chaleur et l'eau. Pour regarder dedans, soulevez-le en l'ouvrant loin de votre visage."],
+  ['couvrir', /\bcouvrez(?!-l)(?! (de|d'|avec (les|une)|les|le|la|largement|chaque)\b)(?!.*(refrigerateur|au frais|lever))/, "Couvrir", "Mettre un couvercle garde la chaleur et l'eau. Pour regarder dedans, soulevez-le en l'ouvrant loin de votre visage."],
 ];
 
 // Ce que veulent dire les réglages du feu. Les chiffres valent pour une plaque graduée de 1 à 9.
@@ -126,7 +130,7 @@ export const HEATS = [
 
 // Matériel à sortir, d'après les mots de la recette.
 export const TOOLS = [
-  ['Un couteau et une planche', /coupez|emincez|hachez|tranchez|taillez/],
+  ['Un couteau et une planche', /coupez(?! le feu)|emincez|hachez|tranchez|taillez/],
   ['Un économe', /epluchez|pelez/],
   ['Une râpe', /rape/],
   ['Une cocotte ou une grande marmite', /cocotte|marmite|faitout/],
@@ -145,5 +149,7 @@ export const TOOLS = [
   ['Du papier cuisson', /papier cuisson/],
   ['Des gants de cuisine', /enfournez|gants|maniques|du four/],
   ['Du papier absorbant', /epongez|absorbant/],
+  ['Un shaker ou un bocal bien fermé', /shaker/],
+  ['Un linge fin et propre', /linge fin/],
   ['Un thermomètre de cuisine (pratique)', /thermometre|\b(63|70|74) °c|huile[^.]*1[4-8]0 °c/],
 ];

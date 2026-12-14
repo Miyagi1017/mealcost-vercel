@@ -6,8 +6,9 @@ export const DIETS = {
   'sans-gluten': { label: 'Sans gluten', short: 'Sans gluten', tone: 'amber' },
 };
 
+// La petite marge évite qu'un même prix (0,755 €) s'arrondisse à 0,75 sur une page et 0,76 sur l'autre.
 export const formatEuro = (value) =>
-  new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR' }).format(value);
+  new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR' }).format(Math.round(value * 100 + 1e-6) / 100);
 
 export const formatNumber = (value) => {
   const rounded = Math.round(value * 100) / 100;
