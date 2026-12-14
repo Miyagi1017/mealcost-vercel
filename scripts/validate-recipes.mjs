@@ -4,6 +4,7 @@ import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { RECIPES, COUNTRIES, DIETS } from '../src/data/recipes.js';
 import { bestBasket, storeRanking } from '../src/data/stores.js';
+import { ingredientCooking } from '../src/js/cuisson-ingredients.js';
 import credits from '../src/data/image-credits.json' with { type: 'json' };
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -52,6 +53,16 @@ for (const recipe of RECIPES) {
         errors.push(`${label} : coût d'ingrédient invalide (${ingredient.name})`);
       }
     }
+  }
+
+  try {
+    for (const { phases } of ingredientCooking(recipe)) {
+      for (const phase of phases) {
+        if (!phase.label || !phase.heat || !phase.text || !Number.isFinite(phase.minutes)) errors.push(`${label} : cuisson d'ingrédient invalide`);
+      }
+    }
+  } catch (error) {
+    errors.push(`${label} : cuisson par ingrédient invalide (${error.message})`);
   }
 
   if (!Array.isArray(recipe.variants) || recipe.variants.length < 1) {

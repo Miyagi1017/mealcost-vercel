@@ -1,6 +1,6 @@
 // Étapes d'une recette avec leurs minuteurs (durées : src/data/cuisson.js).
 
-const formatDuration = (seconds) => {
+export const formatDuration = (seconds) => {
   if (seconds < 60) return `${seconds} s`;
   const minutes = Math.floor(seconds / 60);
   if (minutes >= 60) return minutes % 60 ? `${Math.floor(minutes / 60)} h ${String(minutes % 60).padStart(2, '0')}` : `${minutes / 60} h`;

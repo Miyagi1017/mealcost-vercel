@@ -2,7 +2,8 @@
 // Les données et les prix estimés viennent de l'API MealCost (/api/catalogue).
 import credits from '../data/image-credits.json';
 import { DIETS, formatEuro, formatNumber, formatTime } from './format.js';
-import { cookingSteps } from './minuteurs.js';
+import { cookingSteps, formatDuration } from './minuteurs.js';
+import { ingredientCooking } from './cuisson-ingredients.js';
 
 const params = new URLSearchParams(window.location.search);
 const slug = params.get('recette') || '';
@@ -87,6 +88,45 @@ const stepTimer = ({ label, heat, seconds }) => `
     </div>
   </div>`;
 
+const phaseHtml = (ingredient, phase, index) => `
+  <li class="border-t border-light-outline-variant pt-gutter-sm">
+    <p class="font-title text-title-sm text-light-on-surface">${index + 1}. ${escapeHtml(phase.label)}</p>
+    <p class="font-label text-label-sm text-savings-green">Cuisson : ${escapeHtml(phase.heat)} · ${phase.seconds ? formatDuration(phase.seconds) : "à l'œil"}</p>
+    <p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant">${escapeHtml(phase.text)}</p>
+    ${phase.cue ? `<p class="mt-gutter-xs font-body text-body-md text-light-on-surface-variant"><span class="font-title text-title-sm text-light-on-surface">Contrôle :</span> ${escapeHtml(phase.cue)}</p>` : ''}
+    <p class="mt-gutter-xs font-body text-body-sm text-light-on-surface-variant">Étape ${phase.step} de la recette : ${escapeHtml(phase.stepTitle)}</p>
+    ${phase.seconds ? stepTimer({ label: `${ingredient.name} : ${phase.label}`, heat: phase.heat, seconds: phase.seconds }) : ''}
+  </li>`;
+
+// Un volet par ingrédient à cuire : préparation, puis chaque cuisson avec son minuteur.
+const ingredientCookingHtml = (recipe) => {
+  const items = ingredientCooking(recipe);
+  if (!items.length) return '';
+  return `
+    <section aria-labelledby="ingredient-cooking-title" class="flex flex-col gap-gutter-sm">
+      <h2 id="ingredient-cooking-title" class="font-headline text-headline-md text-light-on-surface">Cuisson ingrédient par ingrédient</h2>
+      <p class="font-body text-body-sm text-light-on-surface-variant">Ouvrez un ingrédient pour voir sa préparation, son feu et ses minuteurs. Les ingrédients cuits ensemble partagent la même durée : un seul minuteur suffit.</p>
+      ${items
+        .map(({ index, preparation, phases }, position) => {
+          const ingredient = recipe.ingredients[index];
+          const timers = phases.filter((phase) => phase.seconds).length;
+          return `
+      <details data-ingredient="${index}" ${position === 0 ? 'open' : ''} class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest">
+        <summary class="cursor-pointer p-gutter-md font-title text-title-lg text-light-on-surface">
+          ${escapeHtml(ingredient.name)}
+          <span class="font-mono text-mono-sm tabular-nums text-light-on-surface-variant">· ${formatNumber(ingredient.qty)} ${escapeHtml(ingredient.unit)} · ${timers ? `${timers} minuteur${timers > 1 ? 's' : ''}` : "à l'œil"}</span>
+          <span data-live class="font-mono text-mono-sm tabular-nums text-savings-green"></span>
+        </summary>
+        <div class="px-gutter-md pb-gutter-md">
+          ${preparation ? `<p class="mb-gutter-sm font-body text-body-md text-light-on-surface-variant"><span class="font-title text-title-sm text-light-on-surface">Préparation :</span> ${escapeHtml(preparation)}</p>` : ''}
+          <ol class="flex flex-col gap-gutter-sm">${phases.map((phase, i) => phaseHtml(ingredient, phase, i)).join('')}</ol>
+        </div>
+      </details>`;
+        })
+        .join('')}
+    </section>`;
+};
+
 // Le temps restant vient de l'heure réelle : il reste juste même si l'onglet est en veille.
 const setupTimers = (announce) => {
   root.querySelectorAll('[data-timer]').forEach((timer) => {
@@ -94,6 +134,11 @@ const setupTimers = (announce) => {
     const { label } = timer.dataset;
     const time = timer.querySelector('[data-time]');
     const action = timer.querySelector('[data-action]');
+    // Rappel dans le titre du volet, visible même quand il est fermé.
+    const live = timer.closest('details')?.querySelector('[data-live]');
+    const remind = (text) => {
+      if (live) live.textContent = text;
+    };
     let remainingMs = duration * 1000;
     let endsAt = 0;
     let interval = null;
@@ -109,8 +154,10 @@ const setupTimers = (announce) => {
     const tick = () => {
       remainingMs = Math.max(0, endsAt - Date.now());
       show();
+      remind(`· En cours ${time.textContent}`);
       if (remainingMs > 0) return false;
       stop();
+      remind('· Terminé');
       beep();
       announce(`Minuteur terminé : ${label}.`);
       return true;
@@ -120,6 +167,7 @@ const setupTimers = (announce) => {
       if (interval) {
         if (tick()) return;
         stop();
+        remind(`· En pause ${time.textContent}`);
         announce(`Minuteur en pause : ${label}, ${time.textContent} restantes.`);
         return;
       }
@@ -135,6 +183,7 @@ const setupTimers = (announce) => {
       stop();
       remainingMs = duration * 1000;
       show();
+      remind('');
       announce(`Minuteur réinitialisé : ${label}.`);
     });
   });
@@ -334,6 +383,8 @@ const init = async () => {
             </div>
             <p class="mt-gutter-sm font-body text-body-md text-light-on-surface-variant text-pretty">${escapeHtml(recipe.history)}</p>
           </section>
+
+          ${ingredientCookingHtml(recipe)}
 
           <section aria-labelledby="steps-title" class="flex flex-col gap-gutter-sm">
             <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
