@@ -69,9 +69,9 @@ const RULES = [
   ],
   [
     'pantry',
-    /\b(lait de coco|bouillon|dashi|concentre de tomate|tomates? concassees?|huile|vinaigre|farine|riz|nouilles?|pates?|rigatoni|semoule|sucre|miel|nori|algue|tofu|kimchi|farofa|tapioca|fecule|levure|bicarbonate|vanille|chocolat|cacao|confiture|conserve|noix|amandes?|pignons?|cacahuetes?|raisins? secs?|dattes?|pruneaux?|abricots? secs?|sesame|mirin|miso|tahini|pois chiches|haricots? (blancs?|noirs?|rouges?)|lentilles?)\b/,
+    /\b(lait de coco|bouillon|dashi|concentre de tomate|tomates? concassees?|huile|vinaigre|farine|riz|nouilles?|pates?|rigatoni|semoule|sucre|miel|nori|algue|tofu|kimchi|farofa|tapioca|fecule|levure|bicarbonate|vanille|chocolat|cacao|confiture|conserve|noix|amandes?|pignons?|cacahuetes?|raisins? secs?|dattes?|pruneaux?|abricots? secs?|sesame|mirin|miso|tahini|mais concasse|graines|pois chiches|haricots? (blancs?|noirs?|rouges?)|lentilles?)\b/,
   ],
-  ['dairy', /\b(lait|beurre|creme|fromage|parmesan|mozzarella|feta|yaourt|yogourt|oeufs?|pecorino|ricotta|mascarpone|ghee|kajmak|kefalotyri|gruyere)\b/],
+  ['dairy', /\b(lait|beurre|creme|fromage|parmesan|mozzarella|feta|halloumi|yaourt|yogourt|oeufs?|pecorino|ricotta|mascarpone|ghee|kajmak|kefalotyri|gruyere)\b/],
   [
     'fish',
     /\b(poissons?|cabillaud|saumon|crevettes?|thon|anchois|morue|maquereau|sardines?|calmar|calamars?|encre de seiche|poulpe|fruits? de mer|truite|dorade|sole|merlan|colin|haddock|rouget|crabe|homard|langoustine|moules?|huitre|palourde|corvina|bonite)\b/,

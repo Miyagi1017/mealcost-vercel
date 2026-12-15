@@ -94,7 +94,8 @@ const cookingCard = ({ label, heat, seconds, ingredients }) => {
       <span data-time role="timer" class="font-mono text-mono-md tabular-nums text-light-on-surface">${formatCountdown(seconds)}</span>
       <button type="button" data-toggle class="rounded bg-light-primary-container px-gutter-sm py-gutter-xs font-label text-label-sm text-white hover:bg-light-primary transition-colors"><span data-action>Démarrer</span><span class="sr-only"> : ${escapeHtml(title)}</span></button>
       <button type="button" data-reset class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-label text-label-sm text-light-on-surface hover:bg-mint-soft transition-colors">Réinitialiser<span class="sr-only"> : ${escapeHtml(title)}</span></button>
-    </div>`
+    </div>
+    <div class="minuteur-barre basis-full" aria-hidden="true"><span data-barre></span></div>`
         : ''
     }
   </div>`;
@@ -161,13 +162,21 @@ const setupTimers = (announce) => {
     let endsAt = 0;
     let interval = null;
 
+    const bar = timer.querySelector('[data-barre]');
+    // L'état choisit l'animation de la carte (voir src/styles.css) : en cours, presque fini, fini.
     const show = () => {
-      time.textContent = formatCountdown(Math.ceil(remainingMs / 1000));
+      const seconds = Math.ceil(remainingMs / 1000);
+      time.textContent = formatCountdown(seconds);
+      bar.style.width = `${100 - (remainingMs / (duration * 1000)) * 100}%`;
+      const started = remainingMs < duration * 1000;
+      timer.dataset.etat =
+        remainingMs <= 0 ? 'fini' : !interval ? (started ? 'pause' : 'pret') : seconds <= 10 ? 'fin-proche' : 'en-cours';
     };
     const stop = () => {
       window.clearInterval(interval);
       interval = null;
       action.textContent = 'Démarrer';
+      show();
     };
     const tick = () => {
       remainingMs = Math.max(0, endsAt - Date.now());

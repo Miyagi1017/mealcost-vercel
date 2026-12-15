@@ -8,6 +8,7 @@ import { RAW_RECIPES_BATCH3 } from './recipes-batch3.js';
 import { RAW_RECIPES_BATCH4 } from './recipes-batch4.js';
 import { RAW_RECIPES_BATCH5 } from './recipes-batch5.js';
 import { RAW_RECIPES_BATCH6 } from './recipes-batch6.js';
+import { RAW_RECIPES_BATCH7 } from './recipes-batch7.js';
 
 export { DIETS } from '../js/format.js';
 
@@ -114,6 +115,17 @@ export const COUNTRIES = {
   BM: { name: 'Bermudes', region: 'Amérique du Nord' },
   AM: { name: 'Arménie', region: 'Asie' },
   MT: { name: 'Malte', region: 'Europe' },
+  SA: { name: 'Arabie saoudite', region: 'Moyen-Orient' },
+  CV: { name: 'Cap-Vert', region: 'Afrique' },
+  KZ: { name: 'Kazakhstan', region: 'Asie' },
+  BT: { name: 'Bhoutan', region: 'Asie' },
+  GT: { name: 'Guatemala', region: 'Amérique latine' },
+  MU: { name: 'Maurice', region: 'Afrique' },
+  CD: { name: 'RD Congo', region: 'Afrique' },
+  BY: { name: 'Biélorussie', region: 'Europe' },
+  FJ: { name: 'Fidji', region: 'Océanie' },
+  CY: { name: 'Chypre', region: 'Europe' },
+  DO: { name: 'République dominicaine', region: 'Caraïbes' },
 };
 
 const RAW_RECIPES = [
@@ -2068,7 +2080,7 @@ const STARTERS = new Set([
   'ceviche', 'chorba-frik', 'empanadas', 'falafel', 'kibbeh', 'momos', 'shopska', 'smorrebrod', 'soupe-oignon-gratinee',
 ]);
 
-export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4, ...RAW_RECIPES_BATCH5, ...RAW_RECIPES_BATCH6].map((recipe) => {
+export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4, ...RAW_RECIPES_BATCH5, ...RAW_RECIPES_BATCH6, ...RAW_RECIPES_BATCH7].map((recipe) => {
   const ingredients = recipe.ingredients.map(([name, qty, unit, cost]) => ({ name, qty, unit, cost }));
   const totalCost = ingredients.reduce((sum, item) => sum + item.cost, 0);
   const country = COUNTRIES[recipe.countryCode];

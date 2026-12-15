@@ -16,3 +16,223 @@
     text-rendering: optimizeLegibility;
   }
 }
+
+/* Animation des minuteurs.
+   Le cadran rond (page Minuteur) se remplit avec le temps écoulé : on voit d'un coup d'œil, de loin,
+   où en est la cuisson. La vapeur monte tant que ça cuit, le cadran bat les 10 dernières secondes,
+   et une onde part quand c'est prêt. Les cartes des fiches recettes reprennent le même code en petit. */
+.minuteur-cadran {
+  position: relative;
+  width: 208px;
+  height: 208px;
+  margin-top: 30px;
+  color: #2f7a62;
+}
+
+.minuteur-cadran svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.minuteur-piste,
+.minuteur-arc {
+  fill: none;
+  stroke-width: 9;
+}
+
+.minuteur-piste {
+  stroke: #e8ede9;
+}
+
+.minuteur-arc {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-dasharray: 100 100;
+  stroke-dashoffset: 100;
+  transition: stroke-dashoffset 1s linear, stroke 0.3s ease;
+}
+
+.minuteur-cadran.sans-transition .minuteur-arc {
+  transition: none;
+}
+
+.minuteur-centre {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.minuteur-mot {
+  color: currentColor;
+}
+
+/* Vapeur : trois volutes qui montent du haut du cadran. */
+.minuteur-vapeur {
+  position: absolute;
+  left: 50%;
+  top: -34px;
+  display: flex;
+  gap: 10px;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.minuteur-vapeur span {
+  width: 6px;
+  height: 22px;
+  border-radius: 999px;
+  background: linear-gradient(to top, rgba(47, 122, 98, 0.45), rgba(47, 122, 98, 0));
+}
+
+.minuteur-cadran[data-etat='en-cours'] .minuteur-vapeur,
+.minuteur-cadran[data-etat='fin-proche'] .minuteur-vapeur {
+  opacity: 1;
+}
+
+.minuteur-cadran[data-etat='en-cours'] .minuteur-vapeur span,
+.minuteur-cadran[data-etat='fin-proche'] .minuteur-vapeur span {
+  animation: minuteur-vapeur 2.4s ease-in infinite;
+}
+
+.minuteur-vapeur span:nth-child(2) {
+  animation-delay: 0.8s !important;
+}
+
+.minuteur-vapeur span:nth-child(3) {
+  animation-delay: 1.6s !important;
+}
+
+.minuteur-cadran[data-etat='pause'] {
+  color: #8c4726;
+}
+
+.minuteur-cadran[data-etat='pret'] .minuteur-mot {
+  color: #5c6560;
+}
+
+/* 10 dernières secondes : le cadran bat comme un cœur. */
+.minuteur-cadran[data-etat='fin-proche'] {
+  color: #8c4726;
+  animation: minuteur-bat 1s ease-in-out infinite;
+}
+
+/* Fini : le cadran saute, une onde part autour. */
+.minuteur-onde {
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  border: 3px solid currentColor;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.minuteur-cadran[data-etat='fini'] {
+  animation: minuteur-saut 0.6s cubic-bezier(0.3, 1.6, 0.5, 1) 1;
+}
+
+.minuteur-cadran[data-etat='fini'] .minuteur-onde {
+  animation: minuteur-onde 1.2s ease-out 3;
+}
+
+/* Petits minuteurs des fiches recettes. */
+.minuteur-barre {
+  height: 6px;
+  border-radius: 999px;
+  background: #e8ede9;
+  overflow: hidden;
+}
+
+.minuteur-barre span {
+  display: block;
+  height: 100%;
+  width: 0;
+  border-radius: inherit;
+  background: #2f7a62;
+  transition: width 0.25s linear, background-color 0.3s ease;
+}
+
+[data-timer][data-etat='en-cours'] [data-time]::before,
+[data-timer][data-etat='fin-proche'] [data-time]::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: #2f7a62;
+  vertical-align: middle;
+  animation: minuteur-point 1.2s ease-in-out infinite;
+}
+
+[data-timer][data-etat='pause'] .minuteur-barre span {
+  background: #8c4726;
+}
+
+[data-timer][data-etat='fin-proche'] .minuteur-barre span,
+[data-timer][data-etat='fin-proche'] [data-time]::before {
+  background: #8c4726;
+}
+
+[data-timer][data-etat='fin-proche'] [data-time] {
+  color: #8c4726;
+}
+
+[data-timer][data-etat='fini'] {
+  animation: minuteur-flash 0.9s ease-out 3;
+}
+
+@keyframes minuteur-vapeur {
+  0% { transform: translateY(8px) scaleY(0.6); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translateY(-26px) scaleY(1.2); opacity: 0; }
+}
+
+@keyframes minuteur-bat {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.05); }
+  30% { transform: scale(1); }
+}
+
+@keyframes minuteur-saut {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.1) translateY(-6px); }
+  100% { transform: scale(1); }
+}
+
+@keyframes minuteur-onde {
+  0% { transform: scale(1); opacity: 0.6; }
+  100% { transform: scale(1.35); opacity: 0; }
+}
+
+@keyframes minuteur-point {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+
+@keyframes minuteur-flash {
+  0% { box-shadow: 0 0 0 0 rgba(47, 122, 98, 0.5); }
+  100% { box-shadow: 0 0 0 14px rgba(47, 122, 98, 0); }
+}
+
+/* Mouvements réduits : on garde les couleurs et l'anneau, sans rien qui bouge. */
+@media (prefers-reduced-motion: reduce) {
+  .minuteur-cadran,
+  .minuteur-cadran *,
+  [data-timer],
+  [data-timer] * ,
+  [data-timer] [data-time]::before {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .minuteur-cadran[data-etat='en-cours'] .minuteur-vapeur span,
+  .minuteur-cadran[data-etat='fin-proche'] .minuteur-vapeur span {
+    opacity: 0.6;
+  }
+}
