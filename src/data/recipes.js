@@ -9,6 +9,7 @@ import { RAW_RECIPES_BATCH4 } from './recipes-batch4.js';
 import { RAW_RECIPES_BATCH5 } from './recipes-batch5.js';
 import { RAW_RECIPES_BATCH6 } from './recipes-batch6.js';
 import { RAW_RECIPES_BATCH7 } from './recipes-batch7.js';
+import { RAW_RECIPES_BATCH8 } from './recipes-batch8.js';
 
 export { DIETS } from '../js/format.js';
 
@@ -126,6 +127,21 @@ export const COUNTRIES = {
   FJ: { name: 'Fidji', region: 'Océanie' },
   CY: { name: 'Chypre', region: 'Europe' },
   DO: { name: 'République dominicaine', region: 'Caraïbes' },
+  BW: { name: 'Botswana', region: 'Afrique' },
+  YE: { name: 'Yémen', region: 'Moyen-Orient' },
+  PA: { name: 'Panama', region: 'Amérique latine' },
+  HN: { name: 'Honduras', region: 'Amérique latine' },
+  KG: { name: 'Kirghizistan', region: 'Asie' },
+  AZ: { name: 'Azerbaïdjan', region: 'Asie' },
+  ST: { name: 'Sao Tomé-et-Principe', region: 'Afrique' },
+  BO: { name: 'Bolivie', region: 'Amérique latine' },
+  LU: { name: 'Luxembourg', region: 'Europe' },
+  MD: { name: 'Moldavie', region: 'Europe' },
+  SD: { name: 'Soudan', region: 'Afrique' },
+  SO: { name: 'Somalie', region: 'Afrique' },
+  TZ: { name: 'Tanzanie', region: 'Afrique' },
+  LV: { name: 'Lettonie', region: 'Europe' },
+  IQ: { name: 'Irak', region: 'Moyen-Orient' },
 };
 
 const RAW_RECIPES = [
@@ -2080,7 +2096,7 @@ const STARTERS = new Set([
   'ceviche', 'chorba-frik', 'empanadas', 'falafel', 'kibbeh', 'momos', 'shopska', 'smorrebrod', 'soupe-oignon-gratinee',
 ]);
 
-export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4, ...RAW_RECIPES_BATCH5, ...RAW_RECIPES_BATCH6, ...RAW_RECIPES_BATCH7].map((recipe) => {
+export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4, ...RAW_RECIPES_BATCH5, ...RAW_RECIPES_BATCH6, ...RAW_RECIPES_BATCH7, ...RAW_RECIPES_BATCH8].map((recipe) => {
   const ingredients = recipe.ingredients.map(([name, qty, unit, cost]) => ({ name, qty, unit, cost }));
   const totalCost = ingredients.reduce((sum, item) => sum + item.cost, 0);
   const country = COUNTRIES[recipe.countryCode];

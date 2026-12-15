@@ -2,7 +2,7 @@
 
 Recettes, coût par portion et minuteur de cuisson. Mise en page exportée depuis Google Stitch.
 
-- `/` : accueil, 180 recettes, coûts, ingrédients et guide de cuisson
+- `/` : accueil, 200 recettes, coûts, ingrédients et guide de cuisson
 - `/recette.html?recette=<slug>` : fiche complète (histoire, variantes, portions ajustables, prix par enseigne)
 - `/minuteur.html` : minuteurs par élément et conseils de dressage
 - `docs/mealcost_design_system.md` : design system

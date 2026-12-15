@@ -1798,5 +1798,205 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Rice_Kheer_or_Rice_Pudding.JPG",
     "artist": "Mdsmds0"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Pounded Beef (Seswaa).jpg",
+    "title": "Pounded Beef (Seswaa)",
+    "source": "https://commons.wikimedia.org/wiki/File:Pounded_Beef_(Seswaa).jpg",
+    "slug": "seswaa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pounded_Beef_(Seswaa).jpg",
+    "artist": "MmaBaggio"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Saltah.jpg",
+    "title": "Saltah",
+    "source": "https://commons.wikimedia.org/wiki/File:Saltah.jpg",
+    "slug": "saltah",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Saltah.jpg",
+    "artist": "Rania al-Bahara"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Sancocho de espinazo de cerdo.jpg",
+    "title": "Sancocho de espinazo de cerdo",
+    "source": "https://commons.wikimedia.org/wiki/File:Sancocho_de_espinazo_de_cerdo.jpg",
+    "slug": "sancocho",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Sancocho_de_espinazo_de_cerdo.jpg",
+    "artist": "Daguerreroa"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Baleada.jpg",
+    "title": "Baleada",
+    "source": "https://commons.wikimedia.org/wiki/File:Baleada.jpg",
+    "slug": "baleadas",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Baleada.jpg",
+    "artist": "Auteur inconnu"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Лагман.jpg",
+    "title": "Лагман",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%B3%D0%BC%D0%B0%D0%BD.jpg",
+    "slug": "lagman",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%B3%D0%BC%D0%B0%D0%BD.jpg",
+    "artist": "Армен Авакян"
+  },
+  {
+    "license": "Public domain",
+    "file": "Shaki piti.jpg",
+    "title": "Shaki piti",
+    "source": "https://commons.wikimedia.org/wiki/File:Shaki_piti.jpg",
+    "slug": "piti",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shaki_piti.jpg",
+    "artist": "Самый древний"
+  },
+  {
+    "license": "CC BY 3.0",
+    "file": "Calulu.jpg",
+    "title": "Calulu",
+    "source": "https://commons.wikimedia.org/wiki/File:Calulu.jpg",
+    "slug": "calulu",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Calulu.jpg",
+    "artist": "elingunnur"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Khoresht-e fesenjan.jpg",
+    "title": "Khoresht-e fesenjan",
+    "source": "https://commons.wikimedia.org/wiki/File:Khoresht-e_fesenjan.jpg",
+    "slug": "fesenjan",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Khoresht-e_fesenjan.jpg",
+    "artist": "stringparts"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Salteñas de Bolivia.jpg",
+    "title": "Salteñas de Bolivia",
+    "source": "https://commons.wikimedia.org/wiki/File:Salte%C3%B1as_de_Bolivia.jpg",
+    "slug": "saltenas",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Salte%C3%B1as_de_Bolivia.jpg",
+    "artist": "EEJCC"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Bouneschlupp16.jpg",
+    "title": "Bouneschlupp16",
+    "source": "https://commons.wikimedia.org/wiki/File:Bouneschlupp16.jpg",
+    "slug": "bouneschlupp",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bouneschlupp16.jpg",
+    "artist": "SITCK at lb.wikipedia"
+  },
+  {
+    "license": "Public domain",
+    "file": "Placinta.jpg",
+    "title": "Placinta",
+    "source": "https://commons.wikimedia.org/wiki/File:Placinta.jpg",
+    "slug": "placinte",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Placinta.jpg",
+    "artist": "Auteur inconnu"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Ful medames (arabic meal).jpg",
+    "title": "Ful medames (arabic meal)",
+    "source": "https://commons.wikimedia.org/wiki/File:Ful_medames_(arabic_meal).jpg",
+    "slug": "ful-medames",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ful_medames_(arabic_meal).jpg",
+    "artist": "Abdullah Geelah"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Samosas, snack food at Wikipedia's 16th Birthday celebration in Chittagong (01).jpg",
+    "title": "Samosas, snack food at Wikipedia's 16th Birthday celebration in Chittagong (01)",
+    "source": "https://commons.wikimedia.org/wiki/File:Samosas,_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_(01).jpg",
+    "slug": "sambusa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Samosas,_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_(01).jpg",
+    "artist": "Moheen Reeyad"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Bowl of mandazi.jpg",
+    "title": "Bowl of mandazi",
+    "source": "https://commons.wikimedia.org/wiki/File:Bowl_of_mandazi.jpg",
+    "slug": "mandazi",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bowl_of_mandazi.jpg",
+    "artist": "ChildofMidnight"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Sklandrausis.jpg",
+    "title": "Sklandrausis",
+    "source": "https://commons.wikimedia.org/wiki/File:Sklandrausis.jpg",
+    "slug": "sklandrausis",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Sklandrausis.jpg",
+    "artist": "Denis tarasov"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Kleicha (كليجة).jpg",
+    "title": "Kleicha (كليجة)",
+    "source": "https://commons.wikimedia.org/wiki/File:Kleicha_(%D9%83%D9%84%D9%8A%D8%AC%D8%A9).jpg",
+    "slug": "kleicha",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kleicha_(%D9%83%D9%84%D9%8A%D8%AC%D8%A9).jpg",
+    "artist": "Faisal1904"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Chak-chak shirinligi.jpg",
+    "title": "Chak-chak shirinligi",
+    "source": "https://commons.wikimedia.org/wiki/File:Chak-chak_shirinligi.jpg",
+    "slug": "chak-chak",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chak-chak_shirinligi.jpg",
+    "artist": "Solijon Solayev"
+  },
+  {
+    "license": "CC BY-SA 3.0 de",
+    "file": "Planters Punch 2.jpg",
+    "title": "Planters Punch 2",
+    "source": "https://commons.wikimedia.org/wiki/File:Planters_Punch_2.jpg",
+    "slug": "planters-punch",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Planters_Punch_2.jpg",
+    "artist": "Achim Schleuning"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Chicha maiz morado.jpg",
+    "title": "Chicha maiz morado",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicha_maiz_morado.jpg",
+    "slug": "chicha-morada",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chicha_maiz_morado.jpg",
+    "artist": "Dangarcia"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Fresh ayran.jpg",
+    "title": "Fresh ayran",
+    "source": "https://commons.wikimedia.org/wiki/File:Fresh_ayran.jpg",
+    "slug": "ayran",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Fresh_ayran.jpg",
+    "artist": "Mavigogun"
   }
 ]
