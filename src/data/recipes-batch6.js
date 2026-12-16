@@ -699,7 +699,7 @@ export const RAW_RECIPES_BATCH6 = [
     type: "entree",
     countryCode: "MT",
     region: "Rabat",
-    image: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Pastizzi_%28185043231%29.jpeg",
+    image: "/images/recipes/pastizzi.jpg",
     description: "Petits chaussons feuilletés maltais, fourrés à la ricotta.",
     history: "À Malte, on achète des pastizzi à toute heure dans les « pastizzeriji », pour quelques centimes. L'expression « se vendre comme des pastizzi » veut dire que quelque chose part très vite.",
     difficulty: "Facile",

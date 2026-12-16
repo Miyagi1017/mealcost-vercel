@@ -136,7 +136,7 @@ export const RAW_RECIPES_BATCH7 = [
     type: "plat",
     countryCode: "KZ",
     region: "Almaty",
-    image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Beshbarmak_photo.jpg",
+    image: "/images/recipes/beshbarmak.jpg",
     description: "Agneau longuement bouilli, servi sur de grandes pâtes fraîches et des oignons cuits dans le bouillon.",
     history: "Beshbarmak veut dire « cinq doigts » : on le mangeait avec la main. C'est le plat des nomades kazakhs, servi aux invités d'honneur. L'hôte découpe la viande et offre les meilleurs morceaux aux plus âgés.",
     difficulty: "Intermédiaire",
