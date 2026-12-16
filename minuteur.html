@@ -2,8 +2,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MealCost — Guide &amp; Minuteur de Cuisson</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=add,alarm_on,arrow_back,arrow_forward,auto_awesome,auto_stories,check,check_circle,chevron_right,cloud_off,delete,eco,home,lightbulb,local_fire_department,location_on,menu_book,pause,play_arrow,public,radio_button_unchecked,refresh,remove,replay,restart_alt,restaurant,schedule,search_off,storefront,timer&amp;display=block" rel="stylesheet">
+  <!-- icon_names : seules les icônes du site sont téléchargées (11 Ko au lieu de 1,1 Mo).
+       Toute nouvelle icône doit être ajoutée à cette liste, en ordre alphabétique, sur les 3 pages. -->
   <style>
     .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
       display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
@@ -341,7 +345,7 @@
             <!-- Dish Visual Card -->
             <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
               <div class="relative h-52 overflow-hidden bg-light-surface-container-low">
-                <img id="dish-photo" src="/images/ramen-miso.jpg" alt="Ramen Miso &amp; Œuf Mollet" class="w-full h-full object-cover dish-photo-motion">
+                <img id="dish-photo" src="/images/ramen-miso-960.webp" srcset="/images/ramen-miso-480.webp 480w, /images/ramen-miso-960.webp 960w" sizes="(min-width: 1024px) 30vw, 100vw" alt="Ramen Miso &amp; Œuf Mollet" class="w-full h-full object-cover dish-photo-motion">
                 <div class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/95 border border-light-outline-variant text-light-on-surface font-mono text-mono-sm tabular-nums">
                   <span id="dish-cost-badge" data-design-text-token="mono-sm">3,10 € / portion</span>
                 </div>
@@ -420,7 +424,8 @@
         id: 'ramen',
         slug: 'ramen-miso-oeuf-mollet',
         title: 'Ramen Miso & Œuf Mollet',
-        photo: '/images/ramen-miso.jpg',
+        photo: '/images/ramen-miso-960.webp',
+        photoSrcset: '/images/ramen-miso-480.webp 480w, /images/ramen-miso-960.webp 960w',
         cost: '3,10 € / portion',
         totalTime: '18 min total',
         plating: {
@@ -480,7 +485,8 @@
         id: 'pesto',
         slug: 'pates-pesto-pignons',
         title: 'Pâtes au Pesto & Pignons',
-        photo: '/images/pates-pesto.jpg',
+        photo: '/images/pates-pesto-960.webp',
+        photoSrcset: '/images/pates-pesto-480.webp 480w, /images/pates-pesto-960.webp 960w',
         cost: '2,45 € / portion',
         totalTime: '14 min total',
         plating: {
@@ -531,7 +537,8 @@
         id: 'curry',
         slug: 'curry-vert-thai-poulet',
         title: 'Curry Vert Thaï au Poulet',
-        photo: '/images/curry-thai.jpg',
+        photo: '/images/curry-thai-960.webp',
+        photoSrcset: '/images/curry-thai-480.webp 480w, /images/curry-thai-960.webp 960w',
         cost: '3,60 € / portion',
         totalTime: '22 min total',
         plating: {
@@ -827,6 +834,8 @@
       // Topbar & Dish Info
       document.getElementById('topbar-dish-title').textContent = dish.title;
       document.getElementById('topbar-total-time').textContent = dish.totalTime;
+      // srcset d'abord : sinon le navigateur télécharge un instant l'ancienne version.
+      document.getElementById('dish-photo').srcset = dish.photoSrcset || '';
       document.getElementById('dish-photo').src = dish.photo;
       document.getElementById('dish-photo').alt = dish.title;
       document.getElementById('dish-cost-badge').textContent = dish.cost;

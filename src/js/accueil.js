@@ -1,10 +1,12 @@
 // Affiche tous les plats de l'API.
 import { RECIPES } from './api.js';
-import { formatEuro, formatTime } from './format.js';
+import { formatEuro, formatTime, photo } from './format.js';
 import credits from '../data/image-credits.json';
 
+// La carte entière ouvre la fiche : le vrai lien est dans le titre, et son ::after couvre la carte.
+// On peut donc l'ouvrir dans un nouvel onglet, la copier ou la suivre au clavier comme un lien normal.
 const cardClass =
-  'dish-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green cursor-pointer transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+  'dish-card relative h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green transition-colors duration-state-change ease-state-change has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-light-primary';
 
 // Les anciens liens /?recette=<slug> ouvrent la fiche complète.
 const requested = new URLSearchParams(window.location.search).get('recette');
@@ -56,15 +58,15 @@ const imageLoading = (slug) => {
 };
 
 const cardHtml = (recipe, idx) => `
-  <div role="link" tabindex="0" id="dish-card-${idx}" onclick="location.href='/recette.html?recette=${recipe.slug}'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" class="${cardClass}">
+  <article id="dish-card-${idx}" class="${cardClass}">
     <div class="relative h-44 overflow-hidden bg-sidebar-bg">
-      <img src="${recipe.image}" alt="${recipe.name}" ${imageLoading(recipe.slug)} decoding="async" class="dish-photo-motion w-full h-full object-cover">
+      <img ${photo(recipe.image)} sizes="(min-width: 768px) 33vw, 100vw" alt="" ${imageLoading(recipe.slug)} decoding="async" class="dish-photo-motion w-full h-full object-cover">
       <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm">${recipe.country} · ${formatTime(recipe.totalMin)}</span>
       <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-sidebar-bg text-mint-accent font-mono text-mono-sm tabular-nums">${recipe.servings} portions</span>
     </div>
     <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
       <div class="flex flex-col gap-gutter-xs">
-        <h3 class="font-title text-title-lg text-light-on-surface">${recipe.name}</h3>
+        <h3 class="font-title text-title-lg text-light-on-surface"><a href="/recette.html?recette=${encodeURIComponent(recipe.slug)}" class="after:absolute after:inset-0 focus-visible:outline-none">${recipe.name}</a></h3>
         <p class="font-body text-body-sm text-light-on-surface-variant">${recipe.description}</p>
       </div>
       <div class="pt-gutter-sm border-t border-light-outline-variant flex items-baseline justify-between">
@@ -78,7 +80,7 @@ const cardHtml = (recipe, idx) => `
         </div>
       </div>
     </div>
-  </div>`;
+  </article>`;
 
 const grid = document.getElementById('dish-grid');
 grid.insertAdjacentHTML('beforeend', RECIPES.map(cardHtml).join(''));

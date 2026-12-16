@@ -2,8 +2,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MealCost — Accueil · Recettes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=add,alarm_on,arrow_back,arrow_forward,auto_awesome,auto_stories,check,check_circle,chevron_right,cloud_off,delete,eco,home,lightbulb,local_fire_department,location_on,menu_book,pause,play_arrow,public,radio_button_unchecked,refresh,remove,replay,restart_alt,restaurant,schedule,search_off,storefront,timer&amp;display=block" rel="stylesheet">
+  <!-- icon_names : seules les icônes du site sont téléchargées (11 Ko au lieu de 1,1 Mo).
+       Toute nouvelle icône doit être ajoutée à cette liste, en ordre alphabétique, sur les 3 pages. -->
   <style>
     .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
       display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
@@ -18,7 +22,7 @@
        et rien du tout si le système demande de réduire les animations. */
     @media (prefers-reduced-motion: no-preference) {
       .dish-photo-motion { animation: dishMotion 5s ease-in-out 1; }
-      .dish-card:is(:hover, :focus-visible) .dish-photo-motion { animation: dishMotion 4.5s ease-in-out infinite; }
+      .dish-card:is(:hover, :focus-within) .dish-photo-motion { animation: dishMotion 4.5s ease-in-out infinite; }
     }
   </style>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">

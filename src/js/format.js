@@ -10,6 +10,31 @@ export const DIETS = {
 export const formatEuro = (value) =>
   new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR' }).format(Math.round(value * 100 + 1e-6) / 100);
 
+// Attributs src et srcset d'une photo : le navigateur prend la plus petite version assez nette
+// pour la place qu'elle occupe (sizes). Photos locales : versions WebP de scripts/optimize-images.mjs.
+// Wikimedia et Unsplash : leurs propres vignettes. Les autres adresses restent telles quelles.
+export const photoSources = (url) => {
+  const set = (small, large, smallWidth = 480) => ({ src: large, srcset: `${small} ${smallWidth}w, ${large} 960w` });
+  if (/^\/images\/.+\.jpe?g$/i.test(url)) {
+    const base = url.replace(/\.jpe?g$/i, '');
+    return set(`${base}-480.webp`, `${base}-960.webp`);
+  }
+  if (/^https:\/\/(upload|thumb)\.wikimedia\.org\/.+\/thumb\/.+\/960px-/.test(url)) {
+    return set(url.replace('/960px-', '/500px-'), url, 500);
+  }
+  if (/^https:\/\/images\.unsplash\.com\/.+[?&]w=\d+/.test(url)) {
+    return set(url.replace(/([?&]w=)\d+/, '$1480'), url.replace(/([?&]w=)\d+/, '$1960'));
+  }
+  return { src: url, srcset: '' };
+};
+
+// Même chose, prêt à placer dans une balise <img>.
+export const photo = (url) => {
+  const attr = (value) => String(value).replaceAll('&', '&amp;').replaceAll('"', '&quot;');
+  const { src, srcset } = photoSources(url);
+  return srcset ? `src="${attr(src)}" srcset="${attr(srcset)}"` : `src="${attr(src)}"`;
+};
+
 export const formatNumber = (value) => {
   const rounded = Math.round(value * 100) / 100;
   return new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 2 }).format(rounded);

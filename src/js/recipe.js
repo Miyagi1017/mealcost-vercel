@@ -2,7 +2,7 @@
 // Les données et les prix estimés viennent de l'API MealCost (/api/catalogue).
 import credits from '../data/image-credits.json';
 import { RECIPE_STEP_PHOTOS, STEP_PHOTOS } from '../data/photos-etapes.js';
-import { DIETS, formatEuro, formatNumber, formatTime } from './format.js';
+import { DIETS, formatEuro, formatNumber, formatTime, photo } from './format.js';
 import { formatDuration } from './minuteurs.js';
 import { stepCooking } from './cuisson-ingredients.js';
 import { adultHelp, heatHelp, simpleSteps, toolsFor } from './gestes-simples.js';
@@ -391,7 +391,7 @@ const init = async () => {
         <div class="lg:col-span-2 flex flex-col gap-gutter-lg min-w-0">
           <figure class="flex flex-col gap-2">
             <div class="relative h-64 md:h-96 overflow-hidden rounded-md bg-sidebar-bg">
-              <img src="${recipe.image}" alt="${escapeHtml(recipe.name)}" class="dish-photo-motion w-full h-full object-cover" fetchpriority="high">
+              <img ${photo(recipe.image)} sizes="(min-width: 1024px) 60vw, 100vw" alt="${escapeHtml(recipe.name)}" class="dish-photo-motion w-full h-full object-cover" fetchpriority="high">
               <span class="absolute bottom-3 left-3 rounded-full bg-sidebar-bg/95 px-gutter-sm py-1 font-label text-label-sm text-mint-accent">${escapeHtml(recipe.country)} · ${escapeHtml(recipe.region)}</span>
             </div>
             ${creditLine}
@@ -529,7 +529,7 @@ const init = async () => {
               .map(
                 (item) => `
               <a href="/recette.html?recette=${encodeURIComponent(item.slug)}" class="group flex items-center gap-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-2 hover:border-light-primary transition-colors">
-                <img src="${item.image}" alt="" loading="lazy" class="h-14 w-14 rounded object-cover">
+                <img ${photo(item.image)} sizes="56px" alt="" loading="lazy" class="h-14 w-14 rounded object-cover">
                 <span class="min-w-0 flex-1">
                   <span class="block truncate font-title text-title-sm text-light-on-surface group-hover:text-light-primary">${escapeHtml(item.name)}</span>
                   <span class="block font-body text-[11px] text-light-on-surface-variant">${escapeHtml(item.country)} · ${formatEuro(item.costPerServing)}/pers.</span>

@@ -1,7 +1,7 @@
 // Remplit la page avec les recettes de l'API : mêmes prix, temps et étapes que les fiches.
 /* global DISHES, selectDish */
 import { BUILT_IN, RECIPES } from './api.js';
-import { formatEuro, formatTime } from './format.js';
+import { formatEuro, formatTime, photoSources } from './format.js';
 import { cookingSteps } from './minuteurs.js';
 
 const ADDED = RECIPES.filter((recipe) => !BUILT_IN[recipe.slug]);
@@ -13,7 +13,8 @@ for (const recipe of RECIPES) {
     id: key,
     slug: recipe.slug,
     title: recipe.name,
-    photo: recipe.image,
+    photo: photoSources(recipe.image).src,
+    photoSrcset: photoSources(recipe.image).srcset,
     cost: `${formatEuro(recipe.costPerServing)} / portion`,
     totalTime: `${formatTime(recipe.totalMin)} total`,
     plating: { vessel, steps, finishNote },
