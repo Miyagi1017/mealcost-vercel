@@ -12,10 +12,53 @@ if (requested && RECIPES.some((recipe) => recipe.slug === requested)) {
   window.location.replace(`/recette.html?recette=${encodeURIComponent(requested)}`);
 }
 
+// Le navigateur peut interdire le stockage (navigation privée) : la page marche alors sans mémoire.
+const read = (storage, key) => {
+  try {
+    const value = JSON.parse(window[storage].getItem(key));
+    return Array.isArray(value) ? value : [];
+  } catch {
+    return [];
+  }
+};
+const save = (storage, key, value) => {
+  try {
+    window[storage].setItem(key, JSON.stringify(value));
+  } catch {
+    // Rien à faire : le choix reste valable jusqu'à la fermeture de la page.
+  }
+};
+
+const ORDER = 'mealcost-ordre';
+const slugs = RECIPES.map((recipe) => recipe.slug);
+
+// Nouvel ordre à chaque chargement ; le bouton Retour garde l'ordre précédent pour retrouver sa place.
+const shuffle = (list) => {
+  const mixed = [...list];
+  for (let i = mixed.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [mixed[i], mixed[j]] = [mixed[j], mixed[i]];
+  }
+  return mixed;
+};
+const previous = read('sessionStorage', ORDER);
+const isBack = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
+const order = isBack && previous.length === slugs.length && slugs.every((slug) => previous.includes(slug)) ? previous : shuffle(slugs);
+save('sessionStorage', ORDER, order);
+
+// Les 3 premières cartes sont visibles dès l'arrivée : leurs photos se chargent tout de suite,
+// la toute première en priorité. Les autres attendent qu'on s'en approche.
+const rank = new Map(order.map((slug, position) => [slug, position]));
+const imageLoading = (slug) => {
+  const position = rank.get(slug);
+  if (position === 0) return 'fetchpriority="high"';
+  return position < 3 ? '' : 'loading="lazy"';
+};
+
 const cardHtml = (recipe, idx) => `
   <div role="link" tabindex="0" id="dish-card-${idx}" onclick="location.href='/recette.html?recette=${recipe.slug}'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" class="${cardClass}">
     <div class="relative h-44 overflow-hidden bg-sidebar-bg">
-      <img src="${recipe.image}" alt="${recipe.name}" loading="lazy" class="dish-photo-motion w-full h-full object-cover" style="animation-delay: ${(idx % 3) * -3.5}s;">
+      <img src="${recipe.image}" alt="${recipe.name}" ${imageLoading(recipe.slug)} decoding="async" class="dish-photo-motion w-full h-full object-cover">
       <span class="absolute top-gutter-sm left-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm">${recipe.country} · ${formatTime(recipe.totalMin)}</span>
       <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-sidebar-bg text-mint-accent font-mono text-mono-sm tabular-nums">${recipe.servings} portions</span>
     </div>
@@ -40,26 +83,7 @@ const cardHtml = (recipe, idx) => `
 const grid = document.getElementById('dish-grid');
 grid.insertAdjacentHTML('beforeend', RECIPES.map(cardHtml).join(''));
 
-// Le navigateur peut interdire le stockage (navigation privée) : la page marche alors sans mémoire.
-const read = (storage, key) => {
-  try {
-    const value = JSON.parse(window[storage].getItem(key));
-    return Array.isArray(value) ? value : [];
-  } catch {
-    return [];
-  }
-};
-const save = (storage, key, value) => {
-  try {
-    window[storage].setItem(key, JSON.stringify(value));
-  } catch {
-    // Rien à faire : le choix reste valable jusqu'à la fermeture de la page.
-  }
-};
-
 const FAVORITES = 'mealcost-favoris';
-const ORDER = 'mealcost-ordre';
-const slugs = RECIPES.map((recipe) => recipe.slug);
 const favorites = new Set(read('localStorage', FAVORITES).filter((slug) => slugs.includes(slug)));
 
 // Le cœur est à côté de la carte, pas dedans : toucher le cœur n'ouvre pas la fiche.
@@ -82,19 +106,6 @@ const items = new Map(
   }),
 );
 
-// Nouvel ordre à chaque chargement ; le bouton Retour garde l'ordre précédent pour retrouver sa place.
-const shuffle = (list) => {
-  const mixed = [...list];
-  for (let i = mixed.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [mixed[i], mixed[j]] = [mixed[j], mixed[i]];
-  }
-  return mixed;
-};
-const previous = read('sessionStorage', ORDER);
-const isBack = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
-const order = isBack && previous.length === slugs.length && slugs.every((slug) => previous.includes(slug)) ? previous : shuffle(slugs);
-save('sessionStorage', ORDER, order);
 grid.append(...order.map((slug) => items.get(slug).item));
 grid.classList.remove('invisible');
 

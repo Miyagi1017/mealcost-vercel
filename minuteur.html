@@ -13,7 +13,10 @@
       0%, 100% { transform: scale(1.03) translate3d(0px, 0px, 0px); }
       50% { transform: scale(1.10) translate3d(-5px, -4px, 0px); }
     }
-    .dish-photo-motion { animation: dishMotion 11s ease-in-out infinite; will-change: transform; }
+    /* Un seul mouvement de 5 s à l'arrivée, et aucun si le système demande de réduire les animations. */
+    @media (prefers-reduced-motion: no-preference) {
+      .dish-photo-motion { animation: dishMotion 5s ease-in-out 1; }
+    }
   </style>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/src/styles.css">
@@ -601,6 +604,37 @@
       return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
     }
 
+    // Le temps restant se calcule depuis l'heure de fin. Un onglet en arrière-plan ou un téléphone
+    // verrouillé ralentit les tics, mais l'heure de fin ne bouge pas : le minuteur reste juste.
+    function sync(st) {
+      if (st.running && st.endsAt) st.remaining = Math.max(0, Math.ceil((st.endsAt - Date.now()) / 1000));
+    }
+
+    function run(st) {
+      st.running = true;
+      st.endsAt = Date.now() + st.remaining * 1000;
+    }
+
+    function halt(st) {
+      sync(st);
+      st.running = false;
+      st.endsAt = null;
+    }
+
+    function setRemaining(st, seconds) {
+      st.remaining = Math.max(0, seconds);
+      if (st.running) st.endsAt = Date.now() + st.remaining * 1000;
+      st.completed = st.remaining === 0;
+      if (st.completed) {
+        st.running = false;
+        st.endsAt = null;
+      }
+    }
+
+    function percent(def, st) {
+      return def.duration > 0 ? Math.min(100, Math.max(0, ((def.duration - st.remaining) / def.duration) * 100)) : 100;
+    }
+
     function playChime() {
       try {
         const AudioCtx = window.AudioContext || window.webkitAudioContext;
@@ -659,7 +693,8 @@
         state.remaining = def.duration;
         state.completed = false;
       }
-      state.running = !state.running;
+      if (state.running) halt(state);
+      else run(state);
       renderAll();
     }
 
@@ -670,9 +705,8 @@
     function adjustFocusedTimer(deltaSeconds) {
       const state = timerState[focusedTimerId];
       if (!state) return;
-      state.remaining = Math.max(0, state.remaining + deltaSeconds);
-      state.completed = state.remaining === 0;
-      if (state.completed) state.running = false;
+      sync(state);
+      setRemaining(state, state.remaining + deltaSeconds);
       renderAll();
     }
 
@@ -689,9 +723,7 @@
     }
 
     function completeFocusedTimer() {
-      timerState[focusedTimerId].remaining = 0;
-      timerState[focusedTimerId].running = false;
-      timerState[focusedTimerId].completed = true;
+      setRemaining(timerState[focusedTimerId], 0);
       renderAll();
     }
 
@@ -707,9 +739,7 @@
       const timers = DISHES[currentDishId].timers;
       timers.forEach((t) => {
         const st = timerState[t.id];
-        if (!st.completed && st.remaining > 0) {
-          st.running = true;
-        }
+        if (!st.running && !st.completed && st.remaining > 0) run(st);
       });
       renderAll();
     }
@@ -717,7 +747,7 @@
     function pauseAllTimers() {
       const timers = DISHES[currentDishId].timers;
       timers.forEach((t) => {
-        timerState[t.id].running = false;
+        if (timerState[t.id].running) halt(timerState[t.id]);
       });
       renderAll();
     }
@@ -734,51 +764,33 @@
       renderAll();
     }
 
+    // Les listes sont reconstruites quand un état change : le focus clavier revient
+    // sur le même bouton (data-key), sinon il retomberait en haut de la page.
     function renderAll() {
-      const dish = DISHES[currentDishId];
-      const timers = dish.timers;
-      const focusedIndex = timers.findIndex((t) => t.id === focusedTimerId);
-      const focusedDef = timers[focusedIndex] || timers[0];
-      const focusedSt = timerState[focusedDef.id];
+      const key = document.activeElement?.dataset?.key;
+      draw();
+      if (key) document.querySelector(`[data-key="${key}"]`)?.focus({ preventScroll: true });
+    }
 
-      // Topbar & Dish Info
-      document.getElementById('topbar-dish-title').textContent = dish.title;
-      document.getElementById('topbar-total-time').textContent = dish.totalTime;
-      document.getElementById('dish-photo').src = dish.photo;
-      document.getElementById('dish-photo').alt = dish.title;
-      document.getElementById('dish-cost-badge').textContent = dish.cost;
+    // Chaque seconde, seuls les chiffres, les barres et le cadran changent : aucun bouton n'est recréé.
+    function renderTimes() {
+      const timers = DISHES[currentDishId].timers;
+      const focusedDef = timers.find((t) => t.id === focusedTimerId) || timers[0];
+      drawFocusedTime(focusedDef, timerState[focusedDef.id]);
+      timers.forEach((t) => {
+        const st = timerState[t.id];
+        document.querySelectorAll(`[data-remaining="${t.id}"]`).forEach((el) => {
+          el.textContent = formatTime(st.remaining);
+        });
+        document.querySelectorAll(`[data-progress="${t.id}"]`).forEach((el) => {
+          el.style.width = `${percent(t, st)}%`;
+        });
+      });
+    }
 
-      // Active running count
-      const runningCount = timers.filter((t) => timerState[t.id].running).length;
-      const completedCount = timers.filter((t) => timerState[t.id].completed).length;
-
-      document.getElementById('sidebar-active-timers-badge').innerHTML = `<span data-design-text-token="mono-sm">${runningCount}</span>`;
-      document.getElementById('dish-completed-count').textContent = `${completedCount}/${timers.length} terminés`;
-
-      const runningDot = document.getElementById('topbar-running-dot');
-      const runningLabel = document.getElementById('topbar-running-label');
-      const runningPill = document.getElementById('topbar-running-pill');
-      if (runningCount > 0) {
-        runningDot.className = 'w-2 h-2 rounded-full bg-savings-green animate-pulse';
-        runningLabel.textContent = `${runningCount} actif${runningCount > 1 ? 's' : ''}`;
-        runningPill.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-mint-soft border border-light-outline-variant text-savings-green font-label text-label-sm';
-      } else {
-        runningDot.className = 'w-2 h-2 rounded-full bg-light-outline';
-        runningLabel.textContent = 'En attente';
-        runningPill.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm';
-      }
-
-      // Main Focused Timer Card
-      document.getElementById('main-step-badge').textContent = `Élément ${focusedIndex + 1}/${timers.length}`;
-      document.getElementById('main-heat-text').textContent = focusedDef.heat;
-      document.getElementById('main-timer-title').textContent = focusedDef.title;
-      document.getElementById('main-timer-subtitle').textContent = focusedDef.subtitle;
-      document.getElementById('main-chef-tip').textContent = focusedDef.tip;
+    function drawFocusedTime(focusedDef, focusedSt) {
       document.getElementById('main-countdown-display').textContent = formatTime(focusedSt.remaining);
-      document.getElementById('main-original-duration').textContent = `Durée prévue : ${formatTime(focusedDef.duration)}`;
-
-      const elapsed = focusedDef.duration - focusedSt.remaining;
-      const pct = focusedDef.duration > 0 ? Math.min(100, Math.max(0, (elapsed / focusedDef.duration) * 100)) : 100;
+      const pct = percent(focusedDef, focusedSt);
       document.getElementById('main-progress-bar').style.width = `${pct}%`;
 
       // Cadran animé : l'anneau suit le temps écoulé, l'état choisit l'animation (voir src/styles.css).
@@ -803,6 +815,50 @@
         pause: 'En pause',
         fini: 'C’est prêt !',
       }[dialState];
+    }
+
+    function draw() {
+      const dish = DISHES[currentDishId];
+      const timers = dish.timers;
+      const focusedIndex = timers.findIndex((t) => t.id === focusedTimerId);
+      const focusedDef = timers[focusedIndex] || timers[0];
+      const focusedSt = timerState[focusedDef.id];
+
+      // Topbar & Dish Info
+      document.getElementById('topbar-dish-title').textContent = dish.title;
+      document.getElementById('topbar-total-time').textContent = dish.totalTime;
+      document.getElementById('dish-photo').src = dish.photo;
+      document.getElementById('dish-photo').alt = dish.title;
+      document.getElementById('dish-cost-badge').textContent = dish.cost;
+
+      // Active running count
+      const runningCount = timers.filter((t) => timerState[t.id].running).length;
+      const completedCount = timers.filter((t) => timerState[t.id].completed).length;
+
+      document.getElementById('sidebar-active-timers-badge').innerHTML = `<span data-design-text-token="mono-sm">${runningCount}</span>`;
+      document.getElementById('dish-completed-count').textContent = `${completedCount}/${timers.length} terminés`;
+
+      const runningDot = document.getElementById('topbar-running-dot');
+      const runningLabel = document.getElementById('topbar-running-label');
+      const runningPill = document.getElementById('topbar-running-pill');
+      if (runningCount > 0) {
+        runningDot.className = 'w-2 h-2 rounded-full bg-savings-green motion-safe:animate-pulse';
+        runningLabel.textContent = `${runningCount} actif${runningCount > 1 ? 's' : ''}`;
+        runningPill.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-mint-soft border border-light-outline-variant text-savings-green font-label text-label-sm';
+      } else {
+        runningDot.className = 'w-2 h-2 rounded-full bg-light-outline';
+        runningLabel.textContent = 'En attente';
+        runningPill.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm';
+      }
+
+      // Main Focused Timer Card
+      document.getElementById('main-step-badge').textContent = `Élément ${focusedIndex + 1}/${timers.length}`;
+      document.getElementById('main-heat-text').textContent = focusedDef.heat;
+      document.getElementById('main-timer-title').textContent = focusedDef.title;
+      document.getElementById('main-timer-subtitle').textContent = focusedDef.subtitle;
+      document.getElementById('main-chef-tip').textContent = focusedDef.tip;
+      document.getElementById('main-original-duration').textContent = `Durée prévue : ${formatTime(focusedDef.duration)}`;
+      drawFocusedTime(focusedDef, focusedSt);
 
       const mainStatusPill = document.getElementById('main-status-pill');
       const mainToggleIcon = document.getElementById('main-toggle-icon');
@@ -839,7 +895,7 @@
       grid.innerHTML = timers.map((t, idx) => {
         const st = timerState[t.id];
         const isFocused = t.id === focusedTimerId;
-        const itemPct = t.duration > 0 ? Math.min(100, Math.max(0, ((t.duration - st.remaining) / t.duration) * 100)) : 100;
+        const itemPct = percent(t, st);
 
         let badgeHtml = `<span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm">Prêt</span>`;
         if (st.completed) {
@@ -857,7 +913,7 @@
         return `
           <div class="rounded-lg border ${cardBorder} p-gutter-md flex flex-col gap-gutter-sm transition-colors duration-state-change">
             <div class="flex items-start justify-between gap-gutter-sm">
-              <button type="button" onclick="focusTimer('${t.id}')" class="text-left min-w-0 flex-1">
+              <button type="button" data-key="name-${t.id}" onclick="focusTimer('${t.id}')" class="text-left min-w-0 flex-1">
                 <span class="font-mono text-mono-sm text-light-primary block">0${idx + 1} · ${t.heat}</span>
                 <span class="font-title text-title-lg text-light-on-surface block truncate">${t.title}</span>
               </button>
@@ -865,21 +921,23 @@
             </div>
 
             <div class="w-full h-1.5 rounded-full bg-light-surface-container-low overflow-hidden">
-              <div class="h-1.5 rounded-full bg-savings-green transition-[width] duration-state-change" style="width: ${itemPct}%"></div>
+              <div data-progress="${t.id}" class="h-1.5 rounded-full bg-savings-green transition-[width] duration-state-change" style="width: ${itemPct}%"></div>
             </div>
 
             <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
               <button
                 type="button"
+                data-key="time-${t.id}"
                 onclick="focusTimer('${t.id}')"
                 class="font-mono text-headline-md text-light-on-surface tabular-nums hover:text-light-primary transition-colors duration-state-change"
               >
-                ${formatTime(st.remaining)}
+                <span data-remaining="${t.id}">${formatTime(st.remaining)}</span>
               </button>
 
               <div class="flex items-center gap-gutter-xs">
                 <button
                   type="button"
+                  data-key="show-${t.id}"
                   onclick="focusTimer('${t.id}')"
                   class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low text-light-on-surface font-label text-label-sm hover:bg-mint-soft transition-colors duration-state-change"
                 >
@@ -887,6 +945,7 @@
                 </button>
                 <button
                   type="button"
+                  data-key="toggle-${t.id}"
                   onclick="toggleTimer('${t.id}')"
                   aria-label="${st.running ? 'Mettre en pause' : 'Démarrer'} ${t.title}"
                   class="w-9 h-9 rounded-md flex items-center justify-center ${st.running ? 'bg-amber-bg text-amber-text' : 'bg-light-primary text-light-on-primary'} hover:opacity-90 transition-opacity duration-state-change"
@@ -907,7 +966,7 @@
         const color = st.completed || st.running ? 'text-savings-green' : 'text-light-outline';
         return `
           <li class="flex items-center justify-between gap-gutter-sm py-gutter-xs">
-            <button type="button" onclick="focusTimer('${t.id}')" class="flex items-center gap-gutter-xs min-w-0 text-left hover:text-light-on-surface transition-colors">
+            <button type="button" data-key="seq-${t.id}" onclick="focusTimer('${t.id}')" class="flex items-center gap-gutter-xs min-w-0 text-left hover:text-light-on-surface transition-colors">
               <span class="material-symbols-outlined text-title-sm ${color}" aria-hidden="true">${icon}</span>
               <span class="truncate ${st.completed ? 'line-through opacity-60' : ''}">${idx + 1}. ${t.title}</span>
             </button>
@@ -948,6 +1007,7 @@
             <div class="flex items-center gap-gutter-xs shrink-0 sm:pt-1">
               <button
                 type="button"
+                data-key="guide-${t.id}"
                 onclick="focusTimer('${t.id}'); toggleTimer('${t.id}')"
                 class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-md ${st.running ? 'bg-amber-bg text-amber-text' : 'bg-mint-soft text-light-primary'} font-label text-label-sm hover:opacity-90 transition-opacity duration-state-change"
               >
@@ -992,15 +1052,17 @@
             <div class="flex items-center gap-gutter-xs shrink-0">
               <button
                 type="button"
+                data-key="minus-${t.id}"
                 onclick="adjustTimerDuration('${t.id}', -30)"
                 aria-label="Retirer 30 secondes à ${t.title}"
                 class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface hover:bg-mint-soft transition-colors duration-state-change"
               >
                 -30s
               </button>
-              <span class="font-mono text-mono-md text-light-on-surface tabular-nums w-14 text-center">${formatTime(st.remaining)}</span>
+              <span data-remaining="${t.id}" class="font-mono text-mono-md text-light-on-surface tabular-nums w-14 text-center">${formatTime(st.remaining)}</span>
               <button
                 type="button"
+                data-key="plus-${t.id}"
                 onclick="adjustTimerDuration('${t.id}', 30)"
                 aria-label="Ajouter 30 secondes à ${t.title}"
                 class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface hover:bg-mint-soft transition-colors duration-state-change"
@@ -1009,6 +1071,7 @@
               </button>
               <button
                 type="button"
+                data-key="itoggle-${t.id}"
                 onclick="toggleTimer('${t.id}')"
                 aria-label="${st.running ? 'Pause' : 'Démarrer'} ${t.title}"
                 class="w-8 h-8 rounded flex items-center justify-center ${st.running ? 'bg-amber-bg text-amber-text' : 'bg-light-primary text-light-on-primary'} hover:opacity-90 transition-opacity duration-state-change"
@@ -1036,10 +1099,9 @@
       const def = dish.timers.find((t) => t.id === timerId);
       const st = timerState[timerId];
       if (!def || !st) return;
+      sync(st);
       def.duration = Math.max(30, def.duration + deltaSeconds);
-      st.remaining = Math.max(0, st.remaining + deltaSeconds);
-      st.completed = st.remaining === 0;
-      if (st.completed) st.running = false;
+      setRemaining(st, st.remaining + deltaSeconds);
       renderAll();
     }
 
@@ -1076,25 +1138,31 @@
       renderAll();
     }
 
-    // 1-second tick loop for all running timers
-    setInterval(() => {
+    // Tic rapide et léger : il relit l'heure de fin, met à jour les chiffres,
+    // et ne reconstruit la page que si un minuteur vient de finir.
+    function tick() {
       let changed = false;
-      Object.keys(timerState).forEach((id) => {
-        const st = timerState[id];
-        if (st.running && st.remaining > 0) {
-          st.remaining -= 1;
-          changed = true;
-          if (st.remaining === 0) {
-            st.running = false;
-            st.completed = true;
-            playChime();
-          }
+      let finished = false;
+      Object.values(timerState).forEach((st) => {
+        if (!st.running) return;
+        const before = st.remaining;
+        sync(st);
+        if (st.remaining !== before) changed = true;
+        if (st.remaining === 0) {
+          setRemaining(st, 0);
+          finished = true;
         }
       });
-      if (changed) {
+      if (finished) {
+        playChime();
         renderAll();
+      } else if (changed) {
+        renderTimes();
       }
-    }, 1000);
+    }
+    setInterval(tick, 250);
+    // Retour sur l'onglet : on affiche tout de suite le bon temps, sans attendre le prochain tic.
+    document.addEventListener('visibilitychange', tick);
 
     // Initialize default dish
     selectDish('ramen');

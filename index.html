@@ -13,8 +13,13 @@
       0%, 100% { transform: scale(1.03) translate3d(0px, 0px, 0px); }
       50% { transform: scale(1.12) translate3d(-8px, -5px, 0px); }
     }
-    .dish-photo-motion { animation: dishMotion 10s ease-in-out infinite; will-change: transform; }
-    .dish-card:hover .dish-photo-motion { animation-duration: 4.5s; }
+    /* Les photos respirent une fois à l'arrivée (5 s au plus), puis bougent seulement
+       sous la souris ou le focus : rien ne bouge en boucle sans qu'on l'ait demandé,
+       et rien du tout si le système demande de réduire les animations. */
+    @media (prefers-reduced-motion: no-preference) {
+      .dish-photo-motion { animation: dishMotion 5s ease-in-out 1; }
+      .dish-card:is(:hover, :focus-visible) .dish-photo-motion { animation: dishMotion 4.5s ease-in-out infinite; }
+    }
   </style>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/src/styles.css">

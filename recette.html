@@ -14,7 +14,10 @@
       0%, 100% { transform: scale(1.03) translate3d(0px, 0px, 0px); }
       50% { transform: scale(1.1) translate3d(-7px, -4px, 0px); }
     }
-    .dish-photo-motion { animation: dishMotion 12s ease-in-out infinite; will-change: transform; }
+    /* Un seul mouvement de 5 s à l'arrivée, et aucun si le système demande de réduire les animations. */
+    @media (prefers-reduced-motion: no-preference) {
+      .dish-photo-motion { animation: dishMotion 5s ease-in-out 1; }
+    }
   </style>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/src/styles.css">
