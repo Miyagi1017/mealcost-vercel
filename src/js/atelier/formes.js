@@ -20,7 +20,12 @@ const plain = (t) =>
 const cache = new Map();
 const mat = (color, extra = {}) => {
   const key = `${color}|${JSON.stringify(extra)}`;
-  if (!cache.has(key)) cache.set(key, new THREE.MeshStandardMaterial({ color, roughness: 0.6, ...extra }));
+  if (!cache.has(key)) {
+    const m = new THREE.MeshStandardMaterial({ color, roughness: 0.6, ...extra });
+    // Matériau partagé entre les gestes : on ne le libère jamais.
+    m.userData.partage = true;
+    cache.set(key, m);
+  }
   return cache.get(key);
 };
 const mesh = (geo, m) => {

@@ -95,7 +95,7 @@ export const monterAtelier = (racine, recipe, cuissons) => {
       <button type="button" class="atelier-bandeau-bouton est-secondaire" data-remettre>Réinitialiser</button>
       <span class="atelier-bandeau-barre" aria-hidden="true"><span></span></span>
     </div>`;
-  scenePlus.append(scene, bandeau);
+  scenePlus.append(scene);
   const $ = (s) => scene.querySelector(s);
   const canvas = $('.atelier-canvas');
   const traits = $('.atelier-traits');
@@ -105,6 +105,8 @@ export const monterAtelier = (racine, recipe, cuissons) => {
   slots.forEach((slot, i) => (slot.innerHTML = boutonAttente(i, parEtape[i].length)));
   slots[0].replaceChildren(scenePlus);
   slots[0].classList.add('est-actif');
+  // Le bandeau suit la carte active mais hors de la partie collée : au défilement, seule l'animation reste.
+  slots[0].after(bandeau);
 
   // Hauteur de l'en-tête quand il reste fixe (grand écran) : la scène se colle juste dessous.
   const entete = document.querySelector('[data-entete]');
@@ -322,11 +324,13 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     etape = i;
     if (ancien !== i) {
       slots[ancien].innerHTML = boutonAttente(ancien, parEtape[ancien].length);
-      slots[ancien].classList.remove('est-actif', 'est-colle');
+      slots[ancien].classList.remove('est-actif');
     }
     slots[i].replaceChildren(scenePlus);
     slots[i].classList.add('est-actif');
+    slots[i].after(bandeau);
     dernierLu = -1;
+    clearTimeout(attenteLu);
     atelier.redimensionner();
     jouer(0);
   };
@@ -355,17 +359,15 @@ export const monterAtelier = (racine, recipe, cuissons) => {
       }
     });
     if (meilleur >= 0 && meilleur !== etape) activer(meilleur);
-    // Collée en haut pendant le défilement, la carte ne garde que l'animation : le bandeau se replie.
-    const slot = slots[etape];
-    const haut = parseFloat(getComputedStyle(slot).top) || 0;
-    const article = slot.closest('article')?.getBoundingClientRect();
-    const colle = !!article && article.top < haut - 4 && slot.getBoundingClientRect().top <= haut + 1;
-    slot.classList.toggle('est-colle', colle);
+    // Le bandeau qui passe sous l'animation collée est masqué (sans changer la mise en page) :
+    // au défilement, on ne voit que l'animation, jamais un bandeau à moitié caché.
+    bandeau.style.visibility = bandeau.getBoundingClientRect().top < scenePlus.getBoundingClientRect().bottom - 2 ? 'hidden' : '';
     suivreGestes();
   };
 
   // Geste lu : celui de la liste qui passe sous la scène, un peu plus bas que son bord.
   let dernierLu = -1;
+  let attenteLu = null;
   const suivreGestes = () => {
     const liste = racine.querySelector(`[data-gestes="${etape}"]`);
     if (!liste) return;
@@ -379,10 +381,16 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     // La liste n'a pas encore atteint la ligne de lecture : on laisse l'enchaînement automatique.
     if (lu < 0 || lu === dernierLu) return;
     dernierLu = lu;
-    const g = parEtape[etape].findIndex((sc) => !sc.dressage && sc.rang === lu);
-    if (g < 0 || g === geste) return;
-    pilotageJusqua = Date.now() + 10000;
-    jouer(g);
+    // On attend que la lecture se pose (pas de changement pendant 250 ms) : un défilement rapide
+    // ne fait pas défiler les gestes à toute vitesse dans l'animation.
+    clearTimeout(attenteLu);
+    attenteLu = setTimeout(() => {
+      if (dernierLu !== lu) return;
+      const g = parEtape[etape].findIndex((sc) => !sc.dressage && sc.rang === lu);
+      if (g < 0 || g === geste) return;
+      pilotageJusqua = Date.now() + 10000;
+      jouer(g);
+    }, 250);
   };
   addEventListener(
     'scroll',

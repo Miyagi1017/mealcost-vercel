@@ -665,7 +665,7 @@ export const creerScene = (canvas, { reduit: reduitInitial = false } = {}) => {
   let hauteur = 1;
   let vivant = true;
   let visible = true;
-  const dureeTransition = () => (reduit ? 0 : 0.9);
+  const dureeTransition = () => (reduit ? 0 : 0.4);
 
   let posBase = [0, 2.4, 3.4];
   const placerCamera = () => {
@@ -679,16 +679,26 @@ export const creerScene = (canvas, { reduit: reduitInitial = false } = {}) => {
   };
   const recul = () => (largeur / hauteur < 1 ? 1.45 : largeur / hauteur < 1.3 ? 1.18 : 1);
 
+  // Un geste remplacé libère sa géométrie et ses matériaux propres : sur téléphone, sans cela,
+  // la mémoire grossit à chaque geste jusqu'à ce que le navigateur recharge la page.
+  const liberer = (g) => {
+    if (!g) return;
+    scene.remove(g);
+    g.traverse((o) => {
+      o.geometry?.dispose();
+      const ms = Array.isArray(o.material) ? o.material : o.material ? [o.material] : [];
+      for (const m of ms) if (!m.userData?.partage) m.dispose();
+    });
+  };
+
   const montrer = (sc) => {
     const fabrique = POSTES[sc.poste] ?? POSTES.saladier;
     const { groupe, camera: pos, cible: c = [0, 0.4, 0] } = fabrique(sc);
-    if (sortant) scene.remove(sortant);
-    // Même ustensile qu'au geste d'avant : on le garde en place, sans glissement ni mouvement de caméra.
+    // L'ancien ustensile disparaît tout de suite : jamais deux postes à moitié à l'écran.
     const memePoste = actuel?.userData.poste === sc.poste;
-    if (memePoste) {
-      scene.remove(actuel);
-      sortant = null;
-    } else sortant = actuel;
+    liberer(sortant);
+    liberer(actuel);
+    sortant = null;
     actuel = groupe;
     groupe.userData.poste = sc.poste;
     scene.add(groupe);
@@ -719,16 +729,9 @@ export const creerScene = (canvas, { reduit: reduitInitial = false } = {}) => {
     cible.lerpVectors(cibleDe, cibleVers, p);
     camera.lookAt(cible);
     if (actuel) {
-      // Le nouveau poste glisse depuis la droite, l'ancien part à gauche.
-      actuel.position.x = (1 - p) * 4.2;
-      actuel.userData.anime?.(Math.max(0, t - transition * 0.6), reduit);
-    }
-    if (sortant) {
-      sortant.position.x = -p * 4.6;
-      if (p >= 1) {
-        scene.remove(sortant);
-        sortant = null;
-      }
+      // Le nouveau poste apparaît sur place, avec un léger grossissement, pendant que la caméra se recadre.
+      actuel.scale.setScalar(0.92 + 0.08 * p);
+      actuel.userData.anime?.(Math.max(0, t - transition * 0.5), reduit);
     }
     renderer.render(scene, camera);
     for (const f of abonnes) f(ancreEcran, largeur, hauteur);

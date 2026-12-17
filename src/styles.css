@@ -422,30 +422,26 @@
   box-shadow: 0 10px 24px -14px rgb(63 30 43 / 0.45);
 }
 
-.atelier-poste .atelier-scene {
-  border-bottom-left-radius: 0;
-  border-bottom-right-radius: 0;
-}
 
-/* Pendant le défilement, seule l'animation reste à l'écran : le bandeau se replie. */
-.atelier-slot.est-colle .atelier-bandeau {
-  display: none;
-}
 
-.atelier-slot.est-colle .atelier-poste .atelier-scene {
-  border-radius: 12px;
-}
+
 
 /* Bandeau sous la scène : le geste en cours, puis son minuteur s'il en a un. */
 .atelier-bandeau {
   display: flex;
   flex-direction: column;
   gap: 8px;
+  margin-top: 8px;
   padding: 10px 12px 12px;
   border: 1px solid #f0cfd6;
-  border-top: 0;
-  border-radius: 0 0 12px 12px;
+  border-radius: 12px;
   background: #fffdf9;
+}
+
+@media (max-width: 639px) {
+  .atelier-bandeau {
+    margin-left: -2.5rem;
+  }
 }
 
 .atelier-bandeau-texte {
