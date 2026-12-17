@@ -418,6 +418,11 @@ const init = async () => {
             </div>
             <p id="steps-servings" class="font-body text-body-sm text-light-on-surface-variant"></p>
             ${beforeYouStart(recipe)}
+            <div id="atelier" class="atelier" data-attente>
+              <div class="atelier-scene atelier-scene-attente" aria-hidden="true">
+                <div class="atelier-chargement"><span class="atelier-chargement-pot"></span><span>Mise en place du plan de travail</span></div>
+              </div>
+            </div>
             ${recipe.steps
               .map(
                 ([stepTitle, text, tip, substeps], stepIndex) => `
@@ -706,6 +711,26 @@ const init = async () => {
   render();
 
   const timerStatus = document.getElementById('timer-status');
+  // L'atelier 3D n'est chargé qu'à l'approche de la section des étapes.
+  const atelierRacine = document.getElementById('atelier');
+  const chargerAtelier = new IntersectionObserver(
+    ([entry]) => {
+      if (!entry.isIntersecting) return;
+      chargerAtelier.disconnect();
+      import('./atelier/atelier.js')
+        .then(({ monterAtelier }) => {
+          atelierRacine.removeAttribute('data-attente');
+          monterAtelier(atelierRacine, recipe, cookings);
+        })
+        .catch((err) => {
+          console.warn('Atelier non chargé', err);
+          atelierRacine.innerHTML = `<p class="atelier-erreur">L'atelier en 3D n'a pas pu se charger. Toutes les étapes restent détaillées ci-dessous.</p>`;
+        });
+    },
+    { rootMargin: '400px 0px' },
+  );
+  chargerAtelier.observe(atelierRacine);
+
   setupTimers((message) => {
     timerStatus.textContent = message;
   });

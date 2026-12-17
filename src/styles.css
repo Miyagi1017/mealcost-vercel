@@ -238,3 +238,293 @@
     opacity: 0.6;
   }
 }
+
+/* Atelier : chaque étape jouée sur un plan de travail en 3D, ustensiles coupés pour voir dedans.
+   Les étiquettes blanches sont reliées aux objets par un trait, comme sur un établi de rempotage.
+   Fond crème sakura pour rester dans la palette ; la cocotte reprend le rose baie de la marque. */
+.atelier {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.atelier-scene {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  border-radius: 12px;
+  border: 1px solid #f0cfd6;
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 38%, #fffdf9 0%, #fdf1ec 55%, #f6e3df 100%);
+  outline-offset: 3px;
+}
+
+@media (max-width: 639px) {
+  .atelier-scene {
+    aspect-ratio: 4 / 5;
+  }
+}
+
+.atelier-scene:focus-visible {
+  outline: 3px solid #a52e55;
+}
+
+.atelier-canvas,
+.atelier-traits {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.atelier-traits g {
+  transition: opacity 0.35s ease;
+}
+
+.atelier-etiquettes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.atelier-pastille {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 220px;
+  padding: 6px 12px 6px 8px;
+  border-radius: 10px;
+  background: #fffdf6;
+  color: #24181c;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px -8px rgb(63 30 43 / 0.45);
+  opacity: 0;
+  scale: 0.92;
+  transition: opacity 0.35s ease, scale 0.45s cubic-bezier(0.22, 0.8, 0.24, 1);
+}
+
+.atelier-pastille .material-symbols-outlined {
+  font-size: 18px;
+  color: #2f7a62;
+}
+
+.atelier-pastille.est-vif .material-symbols-outlined {
+  color: #c2412d;
+}
+
+.atelier-pastille.est-visible {
+  opacity: 1;
+  scale: 1;
+}
+
+.atelier-commandes {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.atelier-bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: #fffdf6;
+  color: #3f1e2b;
+  box-shadow: 0 4px 14px -6px rgb(63 30 43 / 0.5);
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.atelier-bouton:hover {
+  background: #ffd6e2;
+}
+
+.atelier-bouton:active {
+  transform: scale(0.94);
+}
+
+.atelier-bouton:focus-visible,
+.atelier-piste:focus-visible {
+  outline: 3px solid #a52e55;
+  outline-offset: 2px;
+}
+
+.atelier-chargement {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #564145;
+  transition: opacity 0.4s ease;
+}
+
+.est-pret .atelier-chargement {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Petite cocotte du chargement, dont la vapeur monte. */
+.atelier-chargement-pot {
+  position: relative;
+  width: 64px;
+  height: 40px;
+  border-radius: 6px 6px 18px 18px;
+  background: #a52e55;
+  box-shadow: inset 0 8px 0 #f4e6da;
+}
+
+.atelier-chargement-pot::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -22px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 8px -8px 0 -2px #fff, -6px -14px 0 -3px #fff;
+  opacity: 0.8;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .atelier-chargement-pot::before {
+    animation: atelier-vapeur 1.6s ease-in-out infinite;
+  }
+}
+
+@keyframes atelier-vapeur {
+  0% { transform: translate(-50%, 8px); opacity: 0; }
+  50% { opacity: 0.9; }
+  100% { transform: translate(-50%, -12px); opacity: 0; }
+}
+
+.atelier-legende {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.atelier-numero {
+  font-family: 'Spline Sans Mono', monospace;
+  font-size: 12px;
+  color: #96244a;
+}
+
+.atelier-titre {
+  font-family: 'Manrope', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #24181c;
+}
+
+.atelier-texte,
+.atelier-astuce {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #564145;
+  max-width: 68ch;
+}
+
+.atelier-astuce {
+  font-size: 14px;
+  color: #356758;
+}
+
+.atelier-pistes {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 2px 2px 6px;
+  scroll-snap-type: x proximity;
+}
+
+.atelier-piste {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  width: 200px;
+  flex-shrink: 0;
+  padding: 8px 12px 8px 8px;
+  border-radius: 12px;
+  border: 1px solid #f0cfd6;
+  background: #ffffff;
+  text-align: left;
+  cursor: pointer;
+  scroll-snap-align: start;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.atelier-piste:hover {
+  background: #ffebf0;
+}
+
+.atelier-piste[aria-current='step'] {
+  border-color: #a52e55;
+  background: #ffebf0;
+  box-shadow: inset 0 0 0 1px #a52e55;
+}
+
+.atelier-piste-icone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #fdf1ec;
+  color: #a52e55;
+}
+
+.atelier-piste-texte {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.atelier-piste-num {
+  font-family: 'Spline Sans Mono', monospace;
+  font-size: 11px;
+  color: #564145;
+}
+
+.atelier-piste-titre {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #24181c;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.atelier-erreur {
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #fff0e5;
+  color: #8c4726;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+}
