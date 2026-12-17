@@ -22,7 +22,7 @@ const POSTES = [
   ['planche', /\b(coupe[rz]|decoupe[rz]|emince[rz]|hache[rz]|tranche[rz]|taille[rz]|epluche[rz]|rape[rz]|cisele[rz]|effiloche[rz]|piler|pilez|aplati(r|ssez)|denoyaute[rz])\b/],
   ['saladier', /\b(melang\w*|fouet\w*|petri\w*|batt\w*|marin\w*|assaisonn\w*|pate|appareil|farce|monte[rz]?|faconn\w*|form\w*|roul\w*|mix\w*|ecras\w*|enrob\w*|pan(er|ez)|trempe\w*|saladier|bol)\b/],
   ['repos', /\b(repos\w*|refroidi\w*|refrigerat\w*|frigo|lever|levee|figer|prendre au frais)\b/],
-  ['assiette', /\b(repartiss\w*|repartir|serv(ir|ez)|dress\w*|nappe[rz]|nappant|parsem\w*|garni(r|ssez)|montage|finition|decor\w*)\b/],
+  ['assiette', /\b(repartiss\w* (dans|entre) (les |des )?(\d+ )?(assiettes?|bols?|verres?|coupelles?|ramequins?)|serv(ir|ez)|dress\w*|nappe[rz]|nappant|parsem\w*|garni(r|ssez)|montage|finition|decor\w*)\b/],
 ];
 
 // Un ustensile nommé dans le texte (« dans une cocotte en fonte ») pèse plus qu'un verbe.

@@ -418,11 +418,6 @@ const init = async () => {
             </div>
             <p id="steps-servings" class="font-body text-body-sm text-light-on-surface-variant"></p>
             ${beforeYouStart(recipe)}
-            <div id="atelier" class="atelier" data-attente>
-              <div class="atelier-scene atelier-scene-attente" aria-hidden="true">
-                <div class="atelier-chargement"><span class="atelier-chargement-pot"></span><span>Mise en place du plan de travail</span></div>
-              </div>
-            </div>
             ${recipe.steps
               .map(
                 ([stepTitle, text, tip, substeps], stepIndex) => `
@@ -435,7 +430,10 @@ const init = async () => {
                   </div>
                   ${stepPhoto(recipe, stepIndex)}
                 </div>
-                ${gesturesHtml(substeps ?? [], cookings[stepIndex], helps[stepIndex])}
+                <div class="atelier-slot" data-etape="${stepIndex}">
+                  <div class="atelier-attente" aria-hidden="true"><span class="atelier-chargement-pot"></span><span>Animation de l'étape ${stepIndex + 1}</span></div>
+                </div>
+                ${gesturesHtml(substeps ?? [], cookings[stepIndex], helps[stepIndex]).replace('<ol ', `<ol data-gestes="${stepIndex}" `)}
                 ${
                   tip
                     ? `<div class="mt-gutter-sm flex items-start gap-2 rounded bg-mint-soft px-gutter-sm py-gutter-xs">
@@ -711,25 +709,25 @@ const init = async () => {
   render();
 
   const timerStatus = document.getElementById('timer-status');
-  // L'atelier 3D n'est chargé qu'à l'approche de la section des étapes.
-  const atelierRacine = document.getElementById('atelier');
+  // L'atelier 3D n'est chargé qu'à l'approche de la première étape ; il passe ensuite
+  // d'une carte d'étape à l'autre au fil du défilement.
+  const premiereEtape = root.querySelector('.atelier-slot');
   const chargerAtelier = new IntersectionObserver(
     ([entry]) => {
       if (!entry.isIntersecting) return;
       chargerAtelier.disconnect();
       import('./atelier/atelier.js')
-        .then(({ monterAtelier }) => {
-          atelierRacine.removeAttribute('data-attente');
-          monterAtelier(atelierRacine, recipe, cookings);
-        })
+        .then(({ monterAtelier }) => monterAtelier(root, recipe, cookings))
         .catch((err) => {
           console.warn('Atelier non chargé', err);
-          atelierRacine.innerHTML = `<p class="atelier-erreur">L'atelier en 3D n'a pas pu se charger. Toutes les étapes restent détaillées ci-dessous.</p>`;
+          root.querySelectorAll('.atelier-slot').forEach((slot) => {
+            slot.innerHTML = `<p class="atelier-erreur">L'animation n'a pas pu se charger. Les gestes restent détaillés ci-dessous.</p>`;
+          });
         });
     },
     { rootMargin: '400px 0px' },
   );
-  chargerAtelier.observe(atelierRacine);
+  if (premiereEtape) chargerAtelier.observe(premiereEtape);
 
   setupTimers((message) => {
     timerStatus.textContent = message;

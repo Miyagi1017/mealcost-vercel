@@ -242,12 +242,6 @@
 /* Atelier : chaque étape jouée sur un plan de travail en 3D, ustensiles coupés pour voir dedans.
    Les étiquettes blanches sont reliées aux objets par un trait, comme sur un établi de rempotage.
    Fond crème sakura pour rester dans la palette ; la cocotte reprend le rose baie de la marque. */
-.atelier {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
 .atelier-scene {
   position: relative;
   overflow: hidden;
@@ -261,7 +255,7 @@
 
 @media (max-width: 639px) {
   .atelier-scene {
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 1 / 1;
   }
 }
 
@@ -355,8 +349,7 @@
   transform: scale(0.94);
 }
 
-.atelier-bouton:focus-visible,
-.atelier-piste:focus-visible {
+.atelier-bouton:focus-visible {
   outline: 3px solid #a52e55;
   outline-offset: 2px;
 }
@@ -418,106 +411,138 @@
   100% { transform: translate(-50%, -12px); opacity: 0; }
 }
 
-.atelier-legende {
+.atelier-slot {
+  margin-top: 12px;
+}
+
+/* Sur téléphone, la scène reprend la largeur laissée au numéro de l'étape. */
+@media (max-width: 639px) {
+  .atelier-slot {
+    margin-left: -2.5rem;
+  }
+}
+
+/* Carte d'étape sans la scène : un bouton à sa place, de même hauteur, pour ne pas faire sauter la page. */
+.atelier-attente {
   display: flex;
+  width: 100%;
+  aspect-ratio: 16 / 10;
   flex-direction: column;
-  gap: 4px;
-}
-
-.atelier-numero {
-  font-family: 'Spline Sans Mono', monospace;
-  font-size: 12px;
-  color: #96244a;
-}
-
-.atelier-titre {
-  font-family: 'Manrope', sans-serif;
-  font-size: 20px;
-  font-weight: 700;
-  color: #24181c;
-}
-
-.atelier-texte,
-.atelier-astuce {
-  font-family: 'DM Sans', sans-serif;
-  font-size: 15px;
-  line-height: 1.5;
-  color: #564145;
-  max-width: 68ch;
-}
-
-.atelier-astuce {
-  font-size: 14px;
-  color: #356758;
-}
-
-.atelier-pistes {
-  display: flex;
-  gap: 8px;
-  overflow-x: auto;
-  padding: 2px 2px 6px;
-  scroll-snap-type: x proximity;
-}
-
-.atelier-piste {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 56px;
-  width: 232px;
-  flex-shrink: 0;
-  padding: 8px 12px 8px 8px;
-  border-radius: 12px;
-  border: 1px solid #f0cfd6;
-  background: #ffffff;
-  text-align: left;
-  cursor: pointer;
-  scroll-snap-align: start;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
-}
-
-.atelier-piste:hover {
-  background: #ffebf0;
-}
-
-.atelier-piste[aria-current='step'] {
-  border-color: #a52e55;
-  background: #ffebf0;
-  box-shadow: inset 0 0 0 1px #a52e55;
-}
-
-.atelier-piste-icone {
-  display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
-  flex-shrink: 0;
-  border-radius: 10px;
-  background: #fdf1ec;
-  color: #a52e55;
-}
-
-.atelier-piste-texte {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-}
-
-.atelier-piste-num {
-  font-family: 'Spline Sans Mono', monospace;
-  font-size: 11px;
+  gap: 10px;
+  border-radius: 12px;
+  border: 1px dashed #f0cfd6;
+  background: radial-gradient(ellipse 70% 60% at 50% 40%, #fffdf9 0%, #fdf1ec 60%, #f6e3df 100%);
   color: #564145;
-}
-
-.atelier-piste-titre {
   font-family: 'DM Sans', sans-serif;
   font-size: 14px;
   font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+button.atelier-attente:hover {
+  border-color: #a52e55;
+  color: #96244a;
+}
+
+button.atelier-attente:focus-visible {
+  outline: 3px solid #a52e55;
+  outline-offset: 2px;
+}
+
+.atelier-attente .material-symbols-outlined {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: #fffdf6;
+  color: #a52e55;
+  font-size: 24px;
+  box-shadow: 0 4px 14px -6px rgb(63 30 43 / 0.5);
+}
+
+@media (max-width: 639px) {
+  .atelier-attente {
+    aspect-ratio: 1 / 1;
+  }
+}
+
+/* Repère du geste en cours, en haut à gauche de la scène. */
+.atelier-geste {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  pointer-events: none;
+}
+
+.atelier-geste > span:first-child {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: #3f1e2b;
+  color: #ffd6e2;
+  font-family: 'Spline Sans Mono', monospace;
+  font-size: 12px;
+}
+
+.atelier-geste-texte {
+  align-self: flex-start;
+  max-width: 34ch;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #fffdf6;
   color: #24181c;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+/* Un point par geste de l'étape : on voit où l'on en est. */
+.atelier-progression {
+  position: absolute;
+  left: 14px;
+  top: 46px;
+  display: flex;
+  gap: 5px;
+  max-width: calc(100% - 28px);
+  flex-wrap: wrap;
+}
+
+.atelier-progression span {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: rgb(63 30 43 / 0.22);
+  transition: background-color 0.3s ease, width 0.3s ease;
+}
+
+.atelier-progression span.est-fait {
+  background: #a52e55;
+}
+
+.atelier-progression span.est-courant {
+  width: 20px;
+  background: #a52e55;
+}
+
+/* Le geste joué est surligné dans la liste de la carte. */
+[data-gestes] li {
+  border-radius: 8px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+[data-gestes] li.est-joue {
+  background: #ffebf0;
+  color: #24181c;
+  box-shadow: -8px 0 0 #ffebf0, 8px 0 0 #ffebf0;
 }
 
 .atelier-erreur {

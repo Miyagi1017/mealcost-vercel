@@ -1,19 +1,8 @@
-// Atelier : l'interface autour de la scène. Étape par étape, avec des étiquettes reliées
-// aux objets par un trait, qui apparaissent une fois l'ustensile en place.
+// Atelier : une seule scène 3D qui suit la lecture. Elle se place dans la carte d'étape
+// qu'on a sous les yeux et y joue ses gestes l'un après l'autre, en surlignant le geste
+// en cours dans la liste de la carte. Les étiquettes sont reliées aux objets par un trait.
 import { creerScene } from './scene.js';
 import { scenesDe } from './classer.js';
-
-const ICONES_POSTE = {
-  planche: 'restaurant',
-  poele: 'local_fire_department',
-  cocotte: 'soup_kitchen',
-  friture: 'local_fire_department',
-  four: 'oven_gen',
-  saladier: 'blender',
-  repos: 'schedule',
-  assiette: 'restaurant',
-  verre: 'local_bar',
-};
 
 const NOMS_POSTE = {
   planche: 'Planche',
@@ -45,70 +34,76 @@ const webglDispo = () => {
 
 const semer = (texte) => [...texte].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 
+// Temps passé sur un geste avant le suivant : assez pour voir tomber les morceaux et lire les étiquettes.
+const dureeGeste = (sc) => (sc.decoupe ? 6.5 : 4.8);
+
+const boutonAttente = (i, n) => `<button type="button" class="atelier-attente" data-activer="${i}">
+  <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+  <span>Voir l'animation de l'étape ${i + 1} · ${n} gestes</span>
+</button>`;
+
 export const monterAtelier = (racine, recipe, cuissons) => {
-  const reduitMQ = matchMedia('(prefers-reduced-motion: reduce)');
-  const reduit = reduitMQ.matches;
-  const scenes = scenesDe(recipe, cuissons).map((s, i) => ({
+  const slots = [...racine.querySelectorAll('.atelier-slot[data-etape]')];
+  if (!slots.length) return null;
+  const reduit = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const erreur = (texte) => {
+    for (const s of slots) s.innerHTML = `<p class="atelier-erreur">${texte} Les gestes restent détaillés ci-dessous.</p>`;
+  };
+
+  if (!webglDispo()) {
+    erreur("L'animation en 3D ne fonctionne pas sur cet appareil.");
+    return null;
+  }
+
+  const toutes = scenesDe(recipe, cuissons).map((s, i) => ({
     ...s,
     seed: semer(`${recipe.slug}-${i}`),
     specs: s.specs?.length ? s.specs : [{ type: 'autre', coupe: 'des', couleur: '#D9B48F', nom: '' }],
   }));
+  // Gestes groupés par étape ; le dressage se joue à la suite de la dernière étape.
+  const derniere = slots.length - 1;
+  const parEtape = slots.map((_, i) => toutes.filter((s) => (s.dressage ? derniere : s.etape) === i));
 
-  if (!webglDispo()) {
-    racine.innerHTML = `<p class="atelier-erreur">L'atelier en 3D ne fonctionne pas sur cet appareil. Toutes les étapes restent détaillées ci-dessous.</p>`;
-    return null;
-  }
-
-  racine.innerHTML = `
-    <div class="atelier-scene" role="group" aria-roledescription="carrousel" aria-label="Atelier : ${esc(recipe.name)} étape par étape" tabindex="0">
-      <canvas class="atelier-canvas" aria-hidden="true"></canvas>
-      <svg class="atelier-traits" aria-hidden="true"></svg>
-      <div class="atelier-etiquettes" aria-hidden="true"></div>
-      <div class="atelier-chargement" aria-hidden="true">
-        <span class="atelier-chargement-pot"></span>
-        <span>Mise en place du plan de travail</span>
-      </div>
-      <div class="atelier-commandes">
-        <button type="button" class="atelier-bouton" data-prec aria-label="Étape précédente"><span class="material-symbols-outlined" aria-hidden="true">chevron_left</span></button>
-        <button type="button" class="atelier-bouton" data-pause aria-label="Mettre l'animation en pause"><span class="material-symbols-outlined" aria-hidden="true">pause</span></button>
-        <button type="button" class="atelier-bouton" data-suiv aria-label="Étape suivante"><span class="material-symbols-outlined" aria-hidden="true">chevron_right</span></button>
-      </div>
-    </div>
-    <div class="atelier-legende" aria-live="polite">
-      <p class="atelier-numero"></p>
-      <h3 class="atelier-titre"></h3>
-      <p class="atelier-texte"></p>
-      <p class="atelier-astuce"></p>
-    </div>
-    <ol class="atelier-pistes" aria-label="Choisir une étape">
-      ${scenes
-        .map(
-          (s, i) => `<li><button type="button" class="atelier-piste" data-etape="${i}" aria-label="Geste ${i + 1} sur ${scenes.length} : ${esc(s.texte)}">
-            <span class="atelier-piste-icone"><span class="material-symbols-outlined" aria-hidden="true">${ICONES_POSTE[s.poste]}</span></span>
-            <span class="atelier-piste-texte"><span class="atelier-piste-num">${s.dressage ? 'Dressage' : `Étape ${s.etape + 1}`} · ${s.rang + 1}/${s.total}</span><span class="atelier-piste-titre">${esc(s.texte)}</span></span>
-          </button></li>`,
-        )
-        .join('')}
-    </ol>`;
-
-  const $ = (s) => racine.querySelector(s);
+  // La scène et ses commandes, déplacées d'une carte à l'autre.
+  const scene = document.createElement('div');
+  scene.className = 'atelier-scene';
+  scene.tabIndex = 0;
+  scene.setAttribute('role', 'group');
+  scene.setAttribute('aria-roledescription', 'animation');
+  scene.innerHTML = `
+    <canvas class="atelier-canvas" aria-hidden="true"></canvas>
+    <svg class="atelier-traits" aria-hidden="true"></svg>
+    <div class="atelier-etiquettes" aria-hidden="true"></div>
+    <p class="atelier-geste" aria-live="polite"></p>
+    <div class="atelier-progression" aria-hidden="true"></div>
+    <div class="atelier-commandes">
+      <button type="button" class="atelier-bouton" data-prec aria-label="Geste précédent"><span class="material-symbols-outlined" aria-hidden="true">chevron_left</span></button>
+      <button type="button" class="atelier-bouton" data-pause aria-label="Mettre l'animation en pause"><span class="material-symbols-outlined" aria-hidden="true">pause</span></button>
+      <button type="button" class="atelier-bouton" data-suiv aria-label="Geste suivant"><span class="material-symbols-outlined" aria-hidden="true">chevron_right</span></button>
+    </div>`;
+  const $ = (s) => scene.querySelector(s);
   const canvas = $('.atelier-canvas');
   const traits = $('.atelier-traits');
   const boite = $('.atelier-etiquettes');
-  const zone = $('.atelier-scene');
+
+  // Les cartes sans scène gardent un bouton pour l'y amener, au clavier comme au doigt.
+  slots.forEach((slot, i) => (slot.innerHTML = boutonAttente(i, parEtape[i].length)));
+  slots[0].replaceChildren(scene);
 
   let atelier;
   try {
     atelier = creerScene(canvas, { reduit });
   } catch (err) {
     console.warn('Atelier 3D indisponible', err);
-    racine.innerHTML = `<p class="atelier-erreur">L'atelier en 3D n'a pas pu démarrer. Toutes les étapes restent détaillées ci-dessous.</p>`;
+    erreur("L'animation en 3D n'a pas pu démarrer.");
     return null;
   }
 
   let etape = 0;
+  let geste = 0;
   let pastilles = [];
   let enPause = reduit;
+  let minuteur = null;
 
   const filtre = svg('filter', { id: 'atelier-ombre', x: '-20%', y: '-20%', width: '140%', height: '140%' });
   filtre.appendChild(svg('feDropShadow', { dx: 0, dy: 1, stdDeviation: 1.2, 'flood-color': '#3F1E2B', 'flood-opacity': 0.35 }));
@@ -132,8 +127,7 @@ export const monterAtelier = (racine, recipe, cuissons) => {
       point.append(svg('circle', { r: 7, fill: '#FFFDF6' }), svg('circle', { r: 4.5, fill: spec.ton === 'vif' ? '#C2412D' : '#2F7A62' }));
       g.append(ligne, point);
       traits.appendChild(g);
-      // Elles arrivent l'une après l'autre, une fois les ingrédients tombés.
-      return { spec, el, g, ligne, point, delai: 1.5 + i * 0.35 };
+      return { spec, el, g, ligne, point, delai: 1.4 + i * 0.3 };
     });
   };
 
@@ -148,14 +142,14 @@ export const monterAtelier = (racine, recipe, cuissons) => {
       p.el.classList.toggle('est-visible', montre);
       p.g.style.opacity = montre ? 1 : 0;
       if (!a) continue;
-      const long = (etroit ? 34 : 60) + (p.spec.ancre === 'contenu' ? 10 : 0);
+      const long = (etroit ? 30 : 60) + (p.spec.ancre === 'contenu' ? 10 : 0);
       const w = p.el.offsetWidth;
       const demi = p.el.offsetHeight / 2;
       const droite = p.spec.cote !== 'gauche';
       let x = droite ? a.x + long : a.x - long - w;
       x = Math.max(8, Math.min(l - w - 8, x));
-      let y = Math.max(8, Math.min(h - 64 - demi * 2, a.y - demi + (p.spec.dy ?? 0) * (etroit ? 0.6 : 1)));
-      // Deux étiquettes ne se recouvrent jamais : la suivante descend juste sous la précédente.
+      // Le haut est réservé au repère du geste, le bas aux boutons.
+      let y = Math.max(64, Math.min(h - 64 - demi * 2, a.y - demi + (p.spec.dy ?? 0) * (etroit ? 0.6 : 1)));
       for (let essai = 0; essai < 4; essai++) {
         const gene = poses.find((r) => x < r.x + r.w + 6 && x + w + 6 > r.x && y < r.y + r.h + 6 && y + demi * 2 + 6 > r.y);
         if (!gene) break;
@@ -169,51 +163,108 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     }
   });
 
-  const aller = (i, { focus = false } = {}) => {
-    etape = (i + scenes.length) % scenes.length;
-    const sc = scenes[etape];
+  // Le geste en cours est surligné dans la liste de la carte.
+  const surligner = () => {
+    racine.querySelectorAll('[data-gestes] li.est-joue').forEach((li) => li.classList.remove('est-joue'));
+    const sc = parEtape[etape][geste];
+    if (!sc || sc.dressage) return;
+    racine.querySelector(`[data-gestes="${etape}"]`)?.children[sc.rang]?.classList.add('est-joue');
+  };
+
+  const programmer = () => {
+    clearTimeout(minuteur);
+    const liste = parEtape[etape];
+    if (enPause || liste.length < 2) return;
+    // Les gestes défilent tout seuls dans l'étape, puis reprennent au premier.
+    minuteur = setTimeout(() => jouer(geste + 1), dureeGeste(liste[geste]) * 1000);
+  };
+
+  const jouer = (g) => {
+    const liste = parEtape[etape];
+    if (!liste.length) return;
+    geste = (g + liste.length) % liste.length;
+    const sc = liste[geste];
     atelier.montrer(sc);
     poserEtiquettes(sc);
-    const ou = sc.dressage ? `Dressage, geste ${sc.rang + 1} sur ${sc.total}` : `Étape ${sc.etape + 1}, geste ${sc.rang + 1} sur ${sc.total}`;
-    $('.atelier-numero').textContent = `${etape + 1} / ${scenes.length} · ${ou} · ${NOMS_POSTE[sc.poste]}${sc.duree ? ` · ${sc.duree}` : ''}`;
-    $('.atelier-titre').textContent = sc.titre;
-    $('.atelier-texte').textContent = sc.texte;
-    $('.atelier-astuce').textContent = sc.astuce ? `Astuce : ${sc.astuce}` : '';
-    $('.atelier-astuce').hidden = !sc.astuce;
-    racine.querySelectorAll('.atelier-piste').forEach((b, j) => {
-      b.setAttribute('aria-current', j === etape ? 'step' : 'false');
-      if (j === etape) {
-        if (focus) b.focus();
-        b.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: reduit ? 'auto' : 'smooth' });
+    const ou = sc.dressage ? `Dressage ${sc.rang + 1}/${sc.total}` : `Geste ${sc.rang + 1}/${sc.total}`;
+    $('.atelier-geste').innerHTML = `<span>${ou} · ${NOMS_POSTE[sc.poste]}${sc.duree ? ` · ${esc(sc.duree)}` : ''}</span>${sc.dressage ? `<span class="atelier-geste-texte">${esc(sc.texte)}</span>` : ''}`;
+    $('.atelier-progression').innerHTML = liste.map((_, i) => `<span class="${i === geste ? 'est-courant' : i < geste ? 'est-fait' : ''}"></span>`).join('');
+    scene.setAttribute('aria-label', `Animation de l'étape ${etape + 1}, ${ou} : ${sc.texte}`);
+    surligner();
+    if (reduit || enPause) atelier.rendu();
+    programmer();
+  };
+
+  const activer = (i) => {
+    if (i === etape && slots[i].contains(scene)) return;
+    const ancien = etape;
+    etape = i;
+    if (ancien !== i) slots[ancien].innerHTML = boutonAttente(ancien, parEtape[ancien].length);
+    slots[i].replaceChildren(scene);
+    atelier.redimensionner();
+    jouer(0);
+  };
+
+  racine.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-activer]');
+    if (!b) return;
+    activer(Number(b.dataset.activer));
+    scene.focus({ preventScroll: true });
+  });
+
+  // Défilement : l'étape dont la carte occupe le milieu de l'écran prend la scène.
+  let attente = false;
+  const suivreDefilement = () => {
+    attente = false;
+    const milieu = innerHeight / 2;
+    let meilleur = -1;
+    let ecart = Infinity;
+    slots.forEach((slot, i) => {
+      const r = (slot.closest('article') ?? slot).getBoundingClientRect();
+      if (r.bottom < innerHeight * 0.2 || r.top > innerHeight * 0.8) return;
+      const d = r.top <= milieu && r.bottom >= milieu ? 0 : Math.min(Math.abs(r.top - milieu), Math.abs(r.bottom - milieu));
+      if (d < ecart) {
+        ecart = d;
+        meilleur = i;
       }
     });
-    if (reduit || enPause) atelier.rendu();
+    if (meilleur >= 0 && meilleur !== etape) activer(meilleur);
   };
+  addEventListener(
+    'scroll',
+    () => {
+      if (attente) return;
+      attente = true;
+      requestAnimationFrame(suivreDefilement);
+    },
+    { passive: true },
+  );
 
   const majPause = () => {
     const b = $('[data-pause]');
     b.querySelector('span').textContent = enPause ? 'play_arrow' : 'pause';
     b.setAttribute('aria-label', enPause ? "Reprendre l'animation" : "Mettre l'animation en pause");
     atelier.pause?.(enPause);
+    programmer();
   };
 
-  $('[data-prec]').addEventListener('click', () => aller(etape - 1));
-  $('[data-suiv]').addEventListener('click', () => aller(etape + 1));
+  $('[data-prec]').addEventListener('click', () => jouer(geste - 1));
+  $('[data-suiv]').addEventListener('click', () => jouer(geste + 1));
   $('[data-pause]').addEventListener('click', () => {
     enPause = !enPause;
     majPause();
   });
-  racine.querySelectorAll('.atelier-piste').forEach((b) => b.addEventListener('click', () => aller(Number(b.dataset.etape))));
-  zone.addEventListener('keydown', (e) => {
-    if (e.target !== zone) return;
-    if (e.key === 'ArrowRight') aller(etape + 1);
-    else if (e.key === 'ArrowLeft') aller(etape - 1);
+  scene.addEventListener('keydown', (e) => {
+    if (e.target !== scene) return;
+    if (e.key === 'ArrowRight') jouer(geste + 1);
+    else if (e.key === 'ArrowLeft') jouer(geste - 1);
     else return;
     e.preventDefault();
   });
 
-  aller(0);
+  jouer(0);
   majPause();
-  requestAnimationFrame(() => zone.classList.add('est-pret'));
-  return { aller, detruire: atelier.detruire };
+  suivreDefilement();
+  requestAnimationFrame(() => scene.classList.add('est-pret'));
+  return { activer, jouer, detruire: atelier.detruire };
 };
