@@ -51,7 +51,7 @@ export const monterAtelier = (racine, recipe, cuissons) => {
   const scenes = scenesDe(recipe, cuissons).map((s, i) => ({
     ...s,
     seed: semer(`${recipe.slug}-${i}`),
-    couleurs: s.ingredients.length ? s.ingredients.map((x) => x.couleur) : ['#E8823A', '#4E9A4A', '#F1E3BF'],
+    couleurs: s.ingredients.length ? s.ingredients.map((x) => x.couleur) : s.couleursRepli?.length ? s.couleursRepli : ['#E8823A', '#4E9A4A', '#F1E3BF'],
   }));
 
   if (!webglDispo()) {
@@ -83,9 +83,9 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     <ol class="atelier-pistes" aria-label="Choisir une étape">
       ${scenes
         .map(
-          (s, i) => `<li><button type="button" class="atelier-piste" data-etape="${i}" aria-label="Étape ${i + 1} : ${esc(s.titre)}">
+          (s, i) => `<li><button type="button" class="atelier-piste" data-etape="${i}" aria-label="Geste ${i + 1} sur ${scenes.length} : ${esc(s.texte)}">
             <span class="atelier-piste-icone"><span class="material-symbols-outlined" aria-hidden="true">${ICONES_POSTE[s.poste]}</span></span>
-            <span class="atelier-piste-texte"><span class="atelier-piste-num">${i + 1} · ${NOMS_POSTE[s.poste]}</span><span class="atelier-piste-titre">${esc(s.titre)}</span></span>
+            <span class="atelier-piste-texte"><span class="atelier-piste-num">${s.dressage ? 'Dressage' : `Étape ${s.etape + 1}`} · ${s.rang + 1}/${s.total}</span><span class="atelier-piste-titre">${esc(s.texte)}</span></span>
           </button></li>`,
         )
         .join('')}
@@ -174,7 +174,8 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     const sc = scenes[etape];
     atelier.montrer(sc);
     poserEtiquettes(sc);
-    $('.atelier-numero').textContent = `Étape ${etape + 1} sur ${scenes.length} · ${NOMS_POSTE[sc.poste]}${sc.duree ? ` · ${sc.duree}` : ''}`;
+    const ou = sc.dressage ? `Dressage, geste ${sc.rang + 1} sur ${sc.total}` : `Étape ${sc.etape + 1}, geste ${sc.rang + 1} sur ${sc.total}`;
+    $('.atelier-numero').textContent = `${etape + 1} / ${scenes.length} · ${ou} · ${NOMS_POSTE[sc.poste]}${sc.duree ? ` · ${sc.duree}` : ''}`;
     $('.atelier-titre').textContent = sc.titre;
     $('.atelier-texte').textContent = sc.texte;
     $('.atelier-astuce').textContent = sc.astuce ? `Astuce : ${sc.astuce}` : '';

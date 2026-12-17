@@ -631,8 +631,14 @@ export const creerScene = (canvas, { reduit: reduitInitial = false } = {}) => {
     const fabrique = POSTES[sc.poste] ?? POSTES.saladier;
     const { groupe, camera: pos, cible: c = [0, 0.4, 0] } = fabrique(sc);
     if (sortant) scene.remove(sortant);
-    sortant = actuel;
+    // Même ustensile qu'au geste d'avant : on le garde en place, sans glissement ni mouvement de caméra.
+    const memePoste = actuel?.userData.poste === sc.poste;
+    if (memePoste) {
+      scene.remove(actuel);
+      sortant = null;
+    } else sortant = actuel;
     actuel = groupe;
+    groupe.userData.poste = sc.poste;
     scene.add(groupe);
     camDe.copy(camera.position);
     cibleDe.copy(cible);
@@ -640,7 +646,7 @@ export const creerScene = (canvas, { reduit: reduitInitial = false } = {}) => {
     placerCamera();
     cibleVers.set(...c);
     // En pause, le nouveau poste s'affiche directement dans son état final.
-    transition = gele === null ? dureeTransition() : 0;
+    transition = gele === null && !memePoste ? dureeTransition() : 0;
     debut = maintenant() - (gele === null ? 0 : 9);
     rendu();
   };

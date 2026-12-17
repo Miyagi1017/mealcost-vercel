@@ -15,12 +15,12 @@ const POSTES = [
   ['verre', /\b(shaker|glacons?|verre|cocktail|secouez|frappez)\b/],
   ['friture', /\b(fri(re|ture|tes?|ez)|bain d huile|huile chaude|beignets?)\b/],
   ['four', /\b(four|enfourn\w*|gratin\w*|rotir|rotissez|cuire au four|plaque|moule)\b/],
-  ['poele', /\b(poele\w*|saisi\w*|sauter|sautez|dore[rz]?|griller|grillez|plancha|wok|crepe|retourne\w*|caramelis\w*|torrefi\w*)\b/],
-  ['cocotte', /\b(cocotte|casserole|marmite|mijot\w*|bouill\w*|fremi\w*|poch\w*|blanchi\w*|eau salee|bouillon|reduire|reduisez|deglac\w*|riz|pates|nouilles|vapeur|infus\w*)\b/],
-  ['planche', /\b(coupe[rz]?|decoupe\w*|emince\w*|hache[rz]?|tranche\w*|taille[rz]?|eplluche\w*|epluche\w*|rape[rz]?|cisele\w*|effiloch\w*|piler|aplati\w*|denoyaut\w*)\b/],
+  ['poele', /\b(poele\w*|saisi\w*|sauter|sautez|dore[rz]|(faites |faire )?revenir|griller|grillez|plancha|wok|crepe|retourne\w*|caramelis\w*|torrefi\w*)\b/],
+  ['cocotte', /\b(fondre|cocotte|casserole|marmite|mijot\w*|bouill\w*|fremi\w*|poch\w*|blanchi\w*|eau salee|bouillon|reduire|reduisez|deglac\w*|riz|pates|nouilles|vapeur|infus\w*)\b/],
+  ['planche', /\b(coupe[rz]|decoupe[rz]|emince[rz]|hache[rz]|tranche[rz]|taille[rz]|epluche[rz]|rape[rz]|cisele[rz]|effiloche[rz]|piler|pilez|aplati(r|ssez)|denoyaute[rz]|planche)\b/],
   ['saladier', /\b(melang\w*|fouet\w*|petri\w*|batt\w*|marin\w*|assaisonn\w*|pate|appareil|farce|monte[rz]?|faconn\w*|form\w*|roul\w*|mix\w*|ecras\w*|enrob\w*|pan(er|ez)|trempe\w*|saladier|bol)\b/],
   ['repos', /\b(repos\w*|refroidi\w*|refrigerat\w*|frigo|lever|levee|figer|prendre au frais)\b/],
-  ['assiette', /\b(servi[rz]?|dress\w*|assiette|nappe\w*|parsem\w*|garni[rz]?|montage|finir|finition|decor\w*)\b/],
+  ['assiette', /\b(serv(ir|ez)|dress\w*|nappe[rz]|nappant|parsem\w*|garni(r|ssez)|montage|finition|decor\w*)\b/],
 ];
 
 // Un ustensile nommé dans le texte (« dans une cocotte en fonte ») pèse plus qu'un verbe.
@@ -37,16 +37,16 @@ const score = (motif, title, body) => {
   return t * 3 + b;
 };
 
-export const posteDe = (step, recipe) => {
+export const posteDe = (step, recipe, { strict = false } = {}) => {
   const [title, text, , gestures = []] = step;
   const t = plain(title);
   const b = plain(`${text} ${gestures.join(' ')}`);
   if (recipe?.type === 'cocktail' && !/\b(sirop|infus|caramel)/.test(t)) return 'verre';
   const premier = Object.entries(USTENSILES)
-    .map(([id, m]) => [id, b.search(m)])
+    .map(([id, m]) => [id, `${t} ${b}`.search(m)])
     .filter(([, i]) => i >= 0)
     .sort((x, y) => x[1] - y[1])[0]?.[0];
-  const scores = POSTES.map(([id, motif]) => [id, score(motif, t, b) + (id === premier ? 3 : 0), motif.test(t)]);
+  const scores = POSTES.map(([id, motif]) => [id, score(motif, t, b) + (id === premier ? 4 : 0), motif.test(t)]);
   // « Dorer le poulet et servir » : le geste de cuisson du titre passe avant le service.
   const autreDansTitre = scores.some(([id, , dansTitre]) => dansTitre && id !== 'assiette');
   let best = ['saladier', 0];
@@ -54,7 +54,7 @@ export const posteDe = (step, recipe) => {
     if (id === 'assiette' && autreDansTitre) continue;
     if (s > best[1]) best = [id, s];
   }
-  return best[0];
+  return strict && best[1] === 0 ? null : best[0];
 };
 
 // Couleur d'un ingrédient pour ses morceaux dans la scène.
@@ -202,5 +202,71 @@ const teinteLiquide = (texte) => {
   return '#A85A2E';
 };
 
-export const scenesDe = (recipe, cuissonsParEtape = []) =>
-  recipe.steps.map((_, i) => sceneDe(recipe, i, cuissonsParEtape[i] ?? []));
+// Une scène par geste : chaque étape est jouée geste après geste, puis le dressage.
+// Le poste vient du geste lui-même ; s'il ne dit rien (« Réservez »), on garde celui de l'étape.
+export const scenesDe = (recipe, cuissonsParEtape = []) => {
+  const scenes = [];
+  recipe.steps.forEach((step, i) => {
+    const [titre, texte, astuce, gestes = []] = step;
+    const deLEtape = sceneDe(recipe, i, cuissonsParEtape[i] ?? []);
+    const liste = gestes.length ? gestes : [texte];
+    let precedent = deLEtape.poste;
+    liste.forEach((geste, g) => {
+      const cuissons = (cuissonsParEtape[i] ?? []).filter((c) => c.gesture === g);
+      const poste = posteDe([geste, '', '', []], recipe, { strict: true }) ?? precedent;
+      precedent = poste;
+      scenes.push(sceneGeste(recipe, { poste, geste, cuissons, titre, astuce, etape: i, rang: g, total: liste.length, repli: deLEtape }));
+    });
+  });
+  const [assietteNom, dressage = [], conseil] = recipe.cuisson?.dressage ?? [];
+  dressage.forEach((geste, g) => {
+    const poste = recipe.type === 'cocktail' ? 'verre' : 'assiette';
+    scenes.push(
+      sceneGeste(recipe, { poste, geste, cuissons: [], titre: assietteNom ? `Dressage · ${assietteNom}` : 'Dressage', astuce: conseil ?? '', etape: recipe.steps.length, rang: g, total: dressage.length, repli: null, dressage: true }),
+    );
+  });
+  return scenes;
+};
+
+const sceneGeste = (recipe, { poste, geste, cuissons, titre, astuce, etape, rang, total, repli, dressage = false }) => {
+  const cites = recipe.ingredients.filter((ing) => mentionne(ing.name, geste));
+  const vus = new Set();
+  let ingredients = [...cuissons.flatMap((c) => c.ingredients ?? []), ...cites].filter((ing) => !vus.has(ing.name) && vus.add(ing.name)).slice(0, 3);
+  // Un geste sans ingrédient nommé (« Couvrez et laissez mijoter ») garde ceux de son étape pour la scène, sans étiquette.
+  const couleursRepli = repli?.ingredients.map((x) => x.couleur) ?? [];
+  const tout = plain(geste);
+  const principale = [...cuissons].filter((c) => niveauFeu(c.heat)).sort((a, b) => b.seconds - a.seconds)[0];
+  const feuTexte = tout.match(/feu (tres )?(doux|moyen|vif)|ebullition|fremiss\w*|bouillante/)?.[0] ?? '';
+  const feu = AVEC_FEU.has(poste) ? (principale ? niveauFeu(principale.heat) : niveauFeu(feuTexte) || repli?.feu || 3) : 0;
+  const heatLabel = principale?.heat ?? (feuTexte && niveauFeu(feuTexte) ? feuTexte : '') ?? '';
+  const minutes = cuissons.length ? cuissons.reduce((s, c) => s + c.seconds / 60, 0) : minutesCitees(geste);
+  const four = poste === 'four' ? tout.match(/(\d{3}) ?°?c/)?.[1] : null;
+
+  const etiquettes = [];
+  ingredients.slice(0, 2).forEach((ing, i) =>
+    etiquettes.push({ texte: nomCourt(ing.name), icone: 'nutrition', ancre: 'contenu', cote: i ? 'gauche' : 'droite', dy: i ? 26 : -30 }),
+  );
+  if (feu && heatLabel) etiquettes.push({ texte: heatLabel.charAt(0).toUpperCase() + heatLabel.slice(1), icone: 'local_fire_department', ancre: 'feu', cote: 'gauche', ton: feu >= 4 ? 'vif' : 'ok' });
+  if (four) etiquettes.push({ texte: `Four à ${four} °C`, icone: 'local_fire_department', ancre: 'feu', cote: 'gauche', ton: 'vif' });
+  if (minutes) etiquettes.push({ texte: formatDuree(minutes), icone: 'timer', ancre: poste === 'cocotte' || poste === 'friture' ? 'vapeur' : 'poste', cote: 'droite', dy: -10 });
+  if (!etiquettes.length && OUTIL[poste]) etiquettes.push({ texte: OUTIL[poste], icone: 'back_hand', ancre: 'outil', cote: 'gauche' });
+
+  const liquideTexte = `${geste} ${repli?.texte ?? ''}`;
+  return {
+    poste,
+    titre,
+    texte: geste,
+    astuce: rang === total - 1 ? astuce ?? '' : '',
+    etape,
+    rang,
+    total,
+    dressage,
+    feu,
+    minutes,
+    duree: formatDuree(minutes),
+    ingredients: ingredients.map((ing) => ({ nom: ing.name, couleur: teinte(ing.name) })),
+    couleursRepli,
+    etiquettes: etiquettes.slice(0, 4),
+    liquide: poste === 'cocotte' ? (repli?.liquide && repli.poste === 'cocotte' ? repli.liquide : teinteLiquide(liquideTexte)) : null,
+  };
+};
