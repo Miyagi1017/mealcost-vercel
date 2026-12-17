@@ -80,12 +80,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.24,
-    "leclerc": 0.27,
-    "intermarche": 0.28,
-    "carrefour": 0.3,
-    "tang-freres": 0.23,
-    "paris-store": 0.23
+    "lidl": 0.23,
+    "leclerc": 0.26,
+    "intermarche": 0.27,
+    "carrefour": 0.29,
+    "tang-freres": 0.21,
+    "paris-store": 0.22
    }
   },
   {
@@ -99,7 +99,7 @@
     "leclerc": 0.27,
     "intermarche": 0.28,
     "carrefour": 0.3,
-    "tang-freres": 0.23,
+    "tang-freres": 0.22,
     "paris-store": 0.23
    }
   },
@@ -125,12 +125,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 0.6,
-    "leclerc": 0.66,
-    "intermarche": 0.69,
-    "carrefour": 0.73,
-    "tang-freres": 0.51,
-    "paris-store": 0.53
+    "lidl": 0.59,
+    "leclerc": 0.64,
+    "intermarche": 0.68,
+    "carrefour": 0.71,
+    "tang-freres": 0.5,
+    "paris-store": 0.52
    }
   },
   {
@@ -155,12 +155,12 @@
    "category": "Crémerie",
    "pack": 250,
    "prices": {
-    "lidl": 2.35,
-    "leclerc": 2.6,
-    "intermarche": 2.71,
+    "lidl": 2.34,
+    "leclerc": 2.59,
+    "intermarche": 2.7,
     "carrefour": 2.84,
-    "tang-freres": 3.04,
-    "paris-store": 3.09
+    "tang-freres": 3.03,
+    "paris-store": 3.08
    }
   },
   {
@@ -365,12 +365,12 @@
    "category": "Fruits & légumes",
    "pack": 10,
    "prices": {
-    "lidl": 0.59,
-    "leclerc": 0.67,
-    "intermarche": 0.71,
-    "carrefour": 0.75,
-    "tang-freres": 0.56,
-    "paris-store": 0.58
+    "lidl": 0.57,
+    "leclerc": 0.65,
+    "intermarche": 0.68,
+    "carrefour": 0.73,
+    "tang-freres": 0.54,
+    "paris-store": 0.56
    }
   },
   {
@@ -425,12 +425,12 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 4.01,
-    "leclerc": 4.39,
-    "intermarche": 4.62,
-    "carrefour": 4.86,
-    "tang-freres": 3.4,
-    "paris-store": 3.54
+    "lidl": 4,
+    "leclerc": 4.37,
+    "intermarche": 4.61,
+    "carrefour": 4.84,
+    "tang-freres": 3.38,
+    "paris-store": 3.53
    }
   },
   {
@@ -545,12 +545,12 @@
    "category": "Boucherie",
    "pack": 1000,
    "prices": {
-    "lidl": 7.45,
-    "leclerc": 7.13,
-    "intermarche": 7.69,
-    "carrefour": 8.4,
-    "tang-freres": 8.08,
-    "paris-store": 8.24
+    "lidl": 6.79,
+    "leclerc": 6.5,
+    "intermarche": 7.01,
+    "carrefour": 7.66,
+    "tang-freres": 7.37,
+    "paris-store": 7.52
    }
   },
   {
@@ -620,12 +620,12 @@
    "category": "Épices & condiments",
    "pack": 5,
    "prices": {
-    "lidl": 20,
-    "leclerc": 21.59,
-    "intermarche": 22.05,
-    "carrefour": 23.64,
-    "tang-freres": 16.82,
-    "paris-store": 17.5
+    "lidl": 14.85,
+    "leclerc": 16.03,
+    "intermarche": 16.37,
+    "carrefour": 17.55,
+    "tang-freres": 12.49,
+    "paris-store": 12.99
    }
   },
   {
@@ -651,8 +651,8 @@
    "pack": 100,
    "prices": {
     "lidl": 0.83,
-    "leclerc": 0.9,
-    "intermarche": 0.95,
+    "leclerc": 0.91,
+    "intermarche": 0.96,
     "carrefour": 1,
     "tang-freres": 0.7,
     "paris-store": 0.73
@@ -725,12 +725,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.22,
-    "leclerc": 0.25,
-    "intermarche": 0.26,
-    "carrefour": 0.28,
-    "tang-freres": 0.21,
-    "paris-store": 0.22
+    "lidl": 0.21,
+    "leclerc": 0.23,
+    "intermarche": 0.25,
+    "carrefour": 0.26,
+    "tang-freres": 0.2,
+    "paris-store": 0.2
    }
   },
   {
@@ -845,12 +845,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.02,
-    "leclerc": 1.12,
-    "intermarche": 1.18,
-    "carrefour": 1.24,
-    "tang-freres": 0.87,
-    "paris-store": 0.9
+    "lidl": 0.98,
+    "leclerc": 1.07,
+    "intermarche": 1.13,
+    "carrefour": 1.18,
+    "tang-freres": 0.83,
+    "paris-store": 0.86
    }
   },
   {
@@ -861,9 +861,9 @@
    "pack": 5,
    "prices": {
     "lidl": 0.18,
-    "leclerc": 0.19,
+    "leclerc": 0.2,
     "intermarche": 0.2,
-    "carrefour": 0.21,
+    "carrefour": 0.22,
     "tang-freres": 0.15,
     "paris-store": 0.16
    }
@@ -920,12 +920,12 @@
    "category": "Fruits & légumes",
    "pack": 1000,
    "prices": {
-    "lidl": 1.28,
-    "leclerc": 1.45,
-    "intermarche": 1.53,
-    "carrefour": 1.62,
-    "tang-freres": 1.22,
-    "paris-store": 1.25
+    "lidl": 1.29,
+    "leclerc": 1.47,
+    "intermarche": 1.54,
+    "carrefour": 1.64,
+    "tang-freres": 1.23,
+    "paris-store": 1.26
    }
   },
   {
@@ -965,9 +965,9 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.35,
-    "leclerc": 0.4,
-    "intermarche": 0.42,
+    "lidl": 0.34,
+    "leclerc": 0.39,
+    "intermarche": 0.41,
     "carrefour": 0.44,
     "tang-freres": 0.33,
     "paris-store": 0.34
@@ -1088,9 +1088,9 @@
     "lidl": 0.3,
     "leclerc": 0.34,
     "intermarche": 0.36,
-    "carrefour": 0.38,
+    "carrefour": 0.39,
     "tang-freres": 0.29,
-    "paris-store": 0.29
+    "paris-store": 0.3
    }
   },
   {
@@ -1161,10 +1161,10 @@
    "pack": 1,
    "prices": {
     "lidl": 0.05,
-    "leclerc": 0.06,
+    "leclerc": 0.05,
     "intermarche": 0.06,
     "carrefour": 0.06,
-    "tang-freres": 0.05,
+    "tang-freres": 0.04,
     "paris-store": 0.05
    }
   },
@@ -1175,12 +1175,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.03,
-    "leclerc": 1.13,
-    "intermarche": 1.19,
-    "carrefour": 1.25,
-    "tang-freres": 0.87,
-    "paris-store": 0.91
+    "lidl": 1.01,
+    "leclerc": 1.11,
+    "intermarche": 1.17,
+    "carrefour": 1.23,
+    "tang-freres": 0.86,
+    "paris-store": 0.89
    }
   },
   {
@@ -1235,7 +1235,7 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.27,
+    "lidl": 0.26,
     "leclerc": 0.3,
     "intermarche": 0.32,
     "carrefour": 0.34,
@@ -1265,12 +1265,12 @@
    "category": "Épicerie",
    "pack": 200,
    "prices": {
-    "lidl": 1.18,
-    "leclerc": 1.29,
-    "intermarche": 1.36,
-    "carrefour": 1.43,
-    "tang-freres": 1,
-    "paris-store": 1.04
+    "lidl": 1.2,
+    "leclerc": 1.31,
+    "intermarche": 1.38,
+    "carrefour": 1.45,
+    "tang-freres": 1.01,
+    "paris-store": 1.06
    }
   },
   {
@@ -1385,12 +1385,12 @@
    "category": "Fruits & légumes",
    "pack": 250,
    "prices": {
-    "lidl": 2.1,
-    "leclerc": 2.38,
-    "intermarche": 2.51,
-    "carrefour": 2.66,
-    "tang-freres": 2,
-    "paris-store": 2.05
+    "lidl": 2.12,
+    "leclerc": 2.41,
+    "intermarche": 2.54,
+    "carrefour": 2.69,
+    "tang-freres": 2.02,
+    "paris-store": 2.07
    }
   },
   {
@@ -1400,12 +1400,12 @@
    "category": "Crémerie",
    "pack": 6,
    "prices": {
-    "lidl": 2.07,
-    "leclerc": 2.29,
-    "intermarche": 2.38,
-    "carrefour": 2.51,
-    "tang-freres": 2.68,
-    "paris-store": 2.73
+    "lidl": 2.04,
+    "leclerc": 2.25,
+    "intermarche": 2.35,
+    "carrefour": 2.47,
+    "tang-freres": 2.64,
+    "paris-store": 2.68
    }
   },
   {
@@ -1580,12 +1580,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.24,
-    "leclerc": 1.35,
-    "intermarche": 1.43,
-    "carrefour": 1.5,
-    "tang-freres": 1.05,
-    "paris-store": 1.09
+    "lidl": 1.17,
+    "leclerc": 1.28,
+    "intermarche": 1.35,
+    "carrefour": 1.42,
+    "tang-freres": 0.99,
+    "paris-store": 1.03
    }
   },
   {
@@ -1717,10 +1717,10 @@
    "prices": {
     "lidl": 0.41,
     "leclerc": 0.45,
-    "intermarche": 0.47,
+    "intermarche": 0.48,
     "carrefour": 0.5,
     "tang-freres": 0.35,
-    "paris-store": 0.36
+    "paris-store": 0.37
    }
   },
   {
@@ -1745,12 +1745,12 @@
    "category": "Boucherie",
    "pack": 1000,
    "prices": {
-    "lidl": 13.45,
-    "leclerc": 12.88,
-    "intermarche": 13.88,
-    "carrefour": 15.16,
-    "tang-freres": 14.59,
-    "paris-store": 14.88
+    "lidl": 13.4,
+    "leclerc": 12.83,
+    "intermarche": 13.82,
+    "carrefour": 15.11,
+    "tang-freres": 14.54,
+    "paris-store": 14.82
    }
   },
   {
@@ -1775,12 +1775,12 @@
    "category": "Épicerie",
    "pack": 200,
    "prices": {
-    "lidl": 0.58,
-    "leclerc": 0.63,
-    "intermarche": 0.67,
-    "carrefour": 0.7,
-    "tang-freres": 0.49,
-    "paris-store": 0.51
+    "lidl": 0.61,
+    "leclerc": 0.66,
+    "intermarche": 0.7,
+    "carrefour": 0.74,
+    "tang-freres": 0.51,
+    "paris-store": 0.54
    }
   },
   {
@@ -2015,7 +2015,7 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.26,
+    "lidl": 0.25,
     "leclerc": 0.29,
     "intermarche": 0.3,
     "carrefour": 0.32,
@@ -2090,12 +2090,12 @@
    "category": "Épices & condiments",
    "pack": 20,
    "prices": {
-    "lidl": 0.06,
-    "leclerc": 0.06,
-    "intermarche": 0.06,
-    "carrefour": 0.07,
-    "tang-freres": 0.05,
-    "paris-store": 0.05
+    "lidl": 0.09,
+    "leclerc": 0.1,
+    "intermarche": 0.1,
+    "carrefour": 0.11,
+    "tang-freres": 0.07,
+    "paris-store": 0.08
    }
   },
   {
@@ -2664,7 +2664,7 @@
     "leclerc": 0.37,
     "intermarche": 0.37,
     "carrefour": 0.4,
-    "tang-freres": 0.28,
+    "tang-freres": 0.29,
     "paris-store": 0.3
    }
   },
@@ -2690,12 +2690,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.16,
-    "leclerc": 0.19,
-    "intermarche": 0.2,
-    "carrefour": 0.21,
-    "tang-freres": 0.16,
-    "paris-store": 0.16
+    "lidl": 0.15,
+    "leclerc": 0.17,
+    "intermarche": 0.18,
+    "carrefour": 0.19,
+    "tang-freres": 0.14,
+    "paris-store": 0.15
    }
   },
   {
@@ -2780,12 +2780,12 @@
    "category": "Fruits & légumes",
    "pack": 200,
    "prices": {
-    "lidl": 3.75,
-    "leclerc": 4.25,
-    "intermarche": 4.48,
-    "carrefour": 4.75,
-    "tang-freres": 3.57,
-    "paris-store": 3.66
+    "lidl": 3.73,
+    "leclerc": 4.23,
+    "intermarche": 4.45,
+    "carrefour": 4.73,
+    "tang-freres": 3.55,
+    "paris-store": 3.64
    }
   },
   {
@@ -2825,7 +2825,7 @@
    "category": "Épices & condiments",
    "pack": 5,
    "prices": {
-    "lidl": 0.13,
+    "lidl": 0.14,
     "leclerc": 0.15,
     "intermarche": 0.15,
     "carrefour": 0.16,
@@ -2945,12 +2945,12 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 2.38,
-    "leclerc": 2.6,
-    "intermarche": 2.74,
-    "carrefour": 2.88,
-    "tang-freres": 2.02,
-    "paris-store": 2.1
+    "lidl": 2.36,
+    "leclerc": 2.58,
+    "intermarche": 2.72,
+    "carrefour": 2.86,
+    "tang-freres": 2,
+    "paris-store": 2.08
    }
   },
   {
@@ -3168,14 +3168,14 @@
    "name": "Ciboulette",
    "unit": "g",
    "category": "Fruits & légumes",
-   "pack": 10,
+   "pack": 20,
    "prices": {
-    "lidl": 0.39,
-    "leclerc": 0.44,
-    "intermarche": 0.47,
-    "carrefour": 0.49,
-    "tang-freres": 0.37,
-    "paris-store": 0.38
+    "lidl": 0.66,
+    "leclerc": 0.74,
+    "intermarche": 0.78,
+    "carrefour": 0.83,
+    "tang-freres": 0.62,
+    "paris-store": 0.64
    }
   },
   {
@@ -3352,8 +3352,8 @@
    "prices": {
     "lidl": 0.33,
     "leclerc": 0.36,
-    "intermarche": 0.36,
-    "carrefour": 0.39,
+    "intermarche": 0.37,
+    "carrefour": 0.4,
     "tang-freres": 0.28,
     "paris-store": 0.29
    }
@@ -3455,12 +3455,12 @@
    "category": "Crémerie",
    "pack": 200,
    "prices": {
-    "lidl": 2.49,
-    "leclerc": 2.76,
-    "intermarche": 2.87,
-    "carrefour": 3.02,
-    "tang-freres": 3.23,
-    "paris-store": 3.29
+    "lidl": 2.23,
+    "leclerc": 2.47,
+    "intermarche": 2.58,
+    "carrefour": 2.71,
+    "tang-freres": 2.89,
+    "paris-store": 2.94
    }
   },
   {
@@ -3620,12 +3620,12 @@
    "category": "Crémerie",
    "pack": 500,
    "prices": {
-    "lidl": 2.55,
-    "leclerc": 2.82,
-    "intermarche": 2.94,
-    "carrefour": 3.09,
-    "tang-freres": 3.3,
-    "paris-store": 3.36
+    "lidl": 2.31,
+    "leclerc": 2.55,
+    "intermarche": 2.66,
+    "carrefour": 2.8,
+    "tang-freres": 2.99,
+    "paris-store": 3.04
    }
   },
   {
@@ -3650,12 +3650,12 @@
    "category": "Épices & condiments",
    "pack": 50,
    "prices": {
-    "lidl": 0.68,
-    "leclerc": 0.73,
-    "intermarche": 0.75,
-    "carrefour": 0.8,
-    "tang-freres": 0.57,
-    "paris-store": 0.59
+    "lidl": 0.66,
+    "leclerc": 0.71,
+    "intermarche": 0.73,
+    "carrefour": 0.78,
+    "tang-freres": 0.55,
+    "paris-store": 0.58
    }
   },
   {
@@ -3695,12 +3695,12 @@
    "category": "Épicerie",
    "pack": 50,
    "prices": {
-    "lidl": 0.94,
-    "leclerc": 1.03,
-    "intermarche": 1.09,
-    "carrefour": 1.14,
-    "tang-freres": 0.8,
-    "paris-store": 0.83
+    "lidl": 1.18,
+    "leclerc": 1.29,
+    "intermarche": 1.36,
+    "carrefour": 1.43,
+    "tang-freres": 1,
+    "paris-store": 1.04
    }
   },
   {
@@ -3725,12 +3725,12 @@
    "category": "Fruits & légumes",
    "pack": 5,
    "prices": {
-    "lidl": 0.21,
-    "leclerc": 0.23,
-    "intermarche": 0.25,
-    "carrefour": 0.26,
-    "tang-freres": 0.2,
-    "paris-store": 0.2
+    "lidl": 0.18,
+    "leclerc": 0.21,
+    "intermarche": 0.22,
+    "carrefour": 0.23,
+    "tang-freres": 0.17,
+    "paris-store": 0.18
    }
   },
   {
@@ -3755,12 +3755,12 @@
    "category": "Épices & condiments",
    "pack": 5,
    "prices": {
-    "lidl": 0.48,
-    "leclerc": 0.51,
-    "intermarche": 0.52,
-    "carrefour": 0.56,
-    "tang-freres": 0.4,
-    "paris-store": 0.42
+    "lidl": 0.49,
+    "leclerc": 0.53,
+    "intermarche": 0.54,
+    "carrefour": 0.58,
+    "tang-freres": 0.41,
+    "paris-store": 0.43
    }
   },
   {
@@ -3860,12 +3860,12 @@
    "category": "Épicerie",
    "pack": 250,
    "prices": {
-    "lidl": 2.03,
-    "leclerc": 2.22,
-    "intermarche": 2.34,
-    "carrefour": 2.46,
-    "tang-freres": 1.72,
-    "paris-store": 1.79
+    "lidl": 2.19,
+    "leclerc": 2.4,
+    "intermarche": 2.53,
+    "carrefour": 2.65,
+    "tang-freres": 1.86,
+    "paris-store": 1.93
    }
   },
   {
@@ -3875,12 +3875,12 @@
    "category": "Fruits & légumes",
    "pack": 500,
    "prices": {
-    "lidl": 2.46,
-    "leclerc": 2.79,
-    "intermarche": 2.94,
-    "carrefour": 3.12,
-    "tang-freres": 2.34,
-    "paris-store": 2.4
+    "lidl": 2.19,
+    "leclerc": 2.48,
+    "intermarche": 2.61,
+    "carrefour": 2.77,
+    "tang-freres": 2.08,
+    "paris-store": 2.13
    }
   },
   {
@@ -4235,12 +4235,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.18,
-    "leclerc": 1.29,
-    "intermarche": 1.35,
-    "carrefour": 1.42,
-    "tang-freres": 1,
-    "paris-store": 1.04
+    "lidl": 1.16,
+    "leclerc": 1.27,
+    "intermarche": 1.34,
+    "carrefour": 1.4,
+    "tang-freres": 0.98,
+    "paris-store": 1.02
    }
   },
   {
@@ -4550,12 +4550,12 @@
    "category": "Boucherie",
    "pack": 1000,
    "prices": {
-    "lidl": 11.28,
-    "leclerc": 10.8,
-    "intermarche": 11.64,
-    "carrefour": 12.72,
-    "tang-freres": 12.24,
-    "paris-store": 12.48
+    "lidl": 11.66,
+    "leclerc": 11.16,
+    "intermarche": 12.03,
+    "carrefour": 13.14,
+    "tang-freres": 12.65,
+    "paris-store": 12.9
    }
   },
   {
@@ -4685,12 +4685,12 @@
    "category": "Poissonnerie",
    "pack": 1000,
    "prices": {
-    "lidl": 13.58,
-    "leclerc": 13.44,
-    "intermarche": 14,
-    "carrefour": 14.56,
-    "tang-freres": 13.16,
-    "paris-store": 13.44
+    "lidl": 11.83,
+    "leclerc": 11.71,
+    "intermarche": 12.2,
+    "carrefour": 12.69,
+    "tang-freres": 11.47,
+    "paris-store": 11.71
    }
   },
   {
@@ -5210,12 +5210,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.16,
-    "leclerc": 0.19,
-    "intermarche": 0.2,
-    "carrefour": 0.21,
-    "tang-freres": 0.16,
-    "paris-store": 0.16
+    "lidl": 0.13,
+    "leclerc": 0.15,
+    "intermarche": 0.15,
+    "carrefour": 0.16,
+    "tang-freres": 0.12,
+    "paris-store": 0.13
    }
   },
   {
@@ -5555,12 +5555,12 @@
    "category": "Épicerie",
    "pack": 250,
    "prices": {
-    "lidl": 2.58,
-    "leclerc": 2.83,
-    "intermarche": 2.98,
-    "carrefour": 3.13,
-    "tang-freres": 2.19,
-    "paris-store": 2.28
+    "lidl": 2.57,
+    "leclerc": 2.82,
+    "intermarche": 2.97,
+    "carrefour": 3.12,
+    "tang-freres": 2.18,
+    "paris-store": 2.27
    }
   },
   {
@@ -5765,12 +5765,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.14,
-    "leclerc": 0.16,
-    "intermarche": 0.17,
-    "carrefour": 0.18,
+    "lidl": 0.15,
+    "leclerc": 0.17,
+    "intermarche": 0.18,
+    "carrefour": 0.19,
     "tang-freres": 0.14,
-    "paris-store": 0.14
+    "paris-store": 0.15
    }
   },
   {
@@ -6530,12 +6530,12 @@
    "category": "Épicerie",
    "pack": 200,
    "prices": {
-    "lidl": 1.96,
-    "leclerc": 2.15,
-    "intermarche": 2.26,
-    "carrefour": 2.38,
-    "tang-freres": 1.66,
-    "paris-store": 1.73
+    "lidl": 1.84,
+    "leclerc": 2.02,
+    "intermarche": 2.13,
+    "carrefour": 2.23,
+    "tang-freres": 1.56,
+    "paris-store": 1.63
    }
   },
   {
@@ -6710,12 +6710,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.16,
-    "leclerc": 0.19,
-    "intermarche": 0.2,
-    "carrefour": 0.21,
-    "tang-freres": 0.16,
-    "paris-store": 0.16
+    "lidl": 0.15,
+    "leclerc": 0.17,
+    "intermarche": 0.18,
+    "carrefour": 0.19,
+    "tang-freres": 0.14,
+    "paris-store": 0.15
    }
   },
   {
@@ -7413,14 +7413,14 @@
    "name": "Huile de palme",
    "unit": "ml",
    "category": "Épicerie",
-   "pack": 50,
+   "pack": 100,
    "prices": {
-    "lidl": 0.85,
-    "leclerc": 0.93,
-    "intermarche": 0.98,
-    "carrefour": 1.03,
-    "tang-freres": 0.72,
-    "paris-store": 0.75
+    "lidl": 1.45,
+    "leclerc": 1.58,
+    "intermarche": 1.67,
+    "carrefour": 1.75,
+    "tang-freres": 1.22,
+    "paris-store": 1.28
    }
   },
   {
@@ -7535,12 +7535,12 @@
    "category": "Épicerie",
    "pack": 10,
    "prices": {
-    "lidl": 0.5,
+    "lidl": 0.49,
     "leclerc": 0.54,
     "intermarche": 0.57,
     "carrefour": 0.6,
     "tang-freres": 0.42,
-    "paris-store": 0.44
+    "paris-store": 0.43
    }
   },
   {
@@ -7736,6 +7736,396 @@
     "carrefour": 0.01,
     "tang-freres": 0.01,
     "paris-store": 0.01
+   }
+  },
+  {
+   "key": "Choucroute|g",
+   "name": "Choucroute",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 2.55,
+    "leclerc": 2.79,
+    "intermarche": 2.94,
+    "carrefour": 3.09,
+    "tang-freres": 2.16,
+    "paris-store": 2.25
+   }
+  },
+  {
+   "key": "Poitrine de porc fumée|g",
+   "name": "Poitrine de porc fumée",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 500,
+   "prices": {
+    "lidl": 5.64,
+    "leclerc": 5.4,
+    "intermarche": 5.82,
+    "carrefour": 6.36,
+    "tang-freres": 6.12,
+    "paris-store": 6.24
+   }
+  },
+  {
+   "key": "Orge perlé|g",
+   "name": "Orge perlé",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.68,
+    "leclerc": 0.74,
+    "intermarche": 0.78,
+    "carrefour": 0.82,
+    "tang-freres": 0.58,
+    "paris-store": 0.6
+   }
+  },
+  {
+   "key": "Semoule de maïs|g",
+   "name": "Semoule de maïs",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.27,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.55,
+    "tang-freres": 1.08,
+    "paris-store": 1.13
+   }
+  },
+  {
+   "key": "Lait ribot|ml",
+   "name": "Lait ribot",
+   "unit": "ml",
+   "category": "Crémerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.43,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52,
+    "tang-freres": 0.55,
+    "paris-store": 0.56
+   }
+  },
+  {
+   "key": "Feuilles de manioc|g",
+   "name": "Feuilles de manioc",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.13,
+    "leclerc": 2.33,
+    "intermarche": 2.45,
+    "carrefour": 2.58,
+    "tang-freres": 1.8,
+    "paris-store": 1.88
+   }
+  },
+  {
+   "key": "Poisson fumé|g",
+   "name": "Poisson fumé",
+   "unit": "g",
+   "category": "Poissonnerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 3.26,
+    "leclerc": 3.23,
+    "intermarche": 3.36,
+    "carrefour": 3.49,
+    "tang-freres": 3.16,
+    "paris-store": 3.23
+   }
+  },
+  {
+   "key": "Riz long|g",
+   "name": "Riz long",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
+   }
+  },
+  {
+   "key": "Farine de mil|g",
+   "name": "Farine de mil",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.7,
+    "leclerc": 1.86,
+    "intermarche": 1.96,
+    "carrefour": 2.06,
+    "tang-freres": 1.44,
+    "paris-store": 1.5
+   }
+  },
+  {
+   "key": "Pâte de noix de palme|g",
+   "name": "Pâte de noix de palme",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 3.4,
+    "leclerc": 3.72,
+    "intermarche": 3.92,
+    "carrefour": 4.12,
+    "tang-freres": 2.88,
+    "paris-store": 3
+   }
+  },
+  {
+   "key": "Thon fumé|g",
+   "name": "Thon fumé",
+   "unit": "g",
+   "category": "Poissonnerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 2.52,
+    "leclerc": 2.5,
+    "intermarche": 2.6,
+    "carrefour": 2.7,
+    "tang-freres": 2.44,
+    "paris-store": 2.5
+   }
+  },
+  {
+   "key": "Pains taboun|pcs",
+   "name": "Pains taboun",
+   "unit": "pcs",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.26,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31,
+    "tang-freres": 0.22,
+    "paris-store": 0.22
+   }
+  },
+  {
+   "key": "Sumac|g",
+   "name": "Sumac",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.79,
+    "leclerc": 0.85,
+    "intermarche": 0.87,
+    "carrefour": 0.94,
+    "tang-freres": 0.67,
+    "paris-store": 0.69
+   }
+  },
+  {
+   "key": "Vermicelles|g",
+   "name": "Vermicelles",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.51,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62,
+    "tang-freres": 0.43,
+    "paris-store": 0.45
+   }
+  },
+  {
+   "key": "Courge butternut|g",
+   "name": "Courge butternut",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 500,
+   "prices": {
+    "lidl": 0.82,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.04,
+    "tang-freres": 0.78,
+    "paris-store": 0.8
+   }
+  },
+  {
+   "key": "Fromage râpé|g",
+   "name": "Fromage râpé",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 1.57,
+    "leclerc": 1.74,
+    "intermarche": 1.81,
+    "carrefour": 1.9,
+    "tang-freres": 2.03,
+    "paris-store": 2.07
+   }
+  },
+  {
+   "key": "Noix de palme|g",
+   "name": "Noix de palme",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.13,
+    "leclerc": 2.33,
+    "intermarche": 2.45,
+    "carrefour": 2.58,
+    "tang-freres": 1.8,
+    "paris-store": 1.88
+   }
+  },
+  {
+   "key": "Sagou|g",
+   "name": "Sagou",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.55,
+    "leclerc": 2.79,
+    "intermarche": 2.94,
+    "carrefour": 3.09,
+    "tang-freres": 2.16,
+    "paris-store": 2.25
+   }
+  },
+  {
+   "key": "Bananes plantains|pcs",
+   "name": "Bananes plantains",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.44,
+    "leclerc": 0.5,
+    "intermarche": 0.53,
+    "carrefour": 0.56,
+    "tang-freres": 0.42,
+    "paris-store": 0.43
+   }
+  },
+  {
+   "key": "Feuilles de taro|pcs",
+   "name": "Feuilles de taro",
+   "unit": "pcs",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.09,
+    "leclerc": 0.09,
+    "intermarche": 0.1,
+    "carrefour": 0.1,
+    "tang-freres": 0.07,
+    "paris-store": 0.08
+   }
+  },
+  {
+   "key": "Crème de coco|ml",
+   "name": "Crème de coco",
+   "unit": "ml",
+   "category": "Crémerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.55,
+    "leclerc": 2.82,
+    "intermarche": 2.94,
+    "carrefour": 3.09,
+    "tang-freres": 3.3,
+    "paris-store": 3.36
+   }
+  },
+  {
+   "key": "Ignames|g",
+   "name": "Ignames",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 2.55,
+    "leclerc": 2.79,
+    "intermarche": 2.94,
+    "carrefour": 3.09,
+    "tang-freres": 2.16,
+    "paris-store": 2.25
+   }
+  },
+  {
+   "key": "Saucisse catalane|g",
+   "name": "Saucisse catalane",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 200,
+   "prices": {
+    "lidl": 3.01,
+    "leclerc": 2.88,
+    "intermarche": 3.1,
+    "carrefour": 3.39,
+    "tang-freres": 3.26,
+    "paris-store": 3.33
+   }
+  },
+  {
+   "key": "Pâtes (galets)|g",
+   "name": "Pâtes (galets)",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.43,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52,
+    "tang-freres": 0.36,
+    "paris-store": 0.38
+   }
+  },
+  {
+   "key": "Muscade|g",
+   "name": "Muscade",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.44,
+    "leclerc": 0.48,
+    "intermarche": 0.49,
+    "carrefour": 0.52,
+    "tang-freres": 0.37,
+    "paris-store": 0.39
+   }
+  },
+  {
+   "key": "Fécule de sagou|g",
+   "name": "Fécule de sagou",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 250,
+   "prices": {
+    "lidl": 1.27,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.55,
+    "tang-freres": 1.08,
+    "paris-store": 1.13
    }
   }
  ],
@@ -41488,6 +41878,3149 @@
      "name": "Glaçons",
      "qty": 8,
      "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "mulgikapsad",
+   "name": "Mulgikapsad",
+   "type": "plat",
+   "countryCode": "EE",
+   "region": "Tartu",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mulgikapsad.jpg/960px-Mulgikapsad.jpg",
+   "description": "Choucroute mijotée avec du porc fumé, de l'orge perlé et un peu de concentré de tomate.",
+   "history": "Le mulgikapsad est le plat national de l'Estonie. Les paysans le préparaient l'hiver avec ce qu'ils avaient sous la main : du chou fermenté, de l'orge et un morceau de porc fumé. Il cuit longuement et devient meilleur réchauffé le lendemain.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 68,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Aux pommes de terre",
+     "Servi avec des pommes de terre vapeur, comme en Estonie du Sud."
+    ],
+    [
+     "Au porc frais",
+     "Avec de la poitrine fraîche à la place de la viande fumée."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire revenir la viande",
+     "Coupez la poitrine fumée et faites-la dorer avec l'oignon.",
+     "La viande fumée sale déjà le plat : goûtez avant d'ajouter du sel.",
+     [
+      "Coupez les 300 g de poitrine fumée en cubes.",
+      "Émincez l'oignon et coupez la carotte en rondelles.",
+      "Chauffez la cocotte à feu moyen et faites dorer la poitrine avec l'oignon 8 min."
+     ]
+    ],
+    [
+     "Mijoter la choucroute",
+     "Ajoutez le chou, l'orge et les aromates, puis laissez mijoter à couvert.",
+     "L'orge perlé boit beaucoup de liquide : gardez toujours un fond d'eau.",
+     [
+      "Ajoutez les 600 g de choucroute, les 150 g d'orge perlé, la carotte, les 2 feuilles de laurier et les 30 g de concentré de tomate.",
+      "Mélangez, couvrez avec 400 ml d'eau et salez légèrement.",
+      "Laissez cuire 60 min à feu doux, couvert, en remuant deux fois."
+     ]
+    ],
+    [
+     "Servir",
+     "Servez le mulgikapsad bien chaud avec des pommes de terre vapeur.",
+     "Le plat est encore meilleur le lendemain.",
+     [
+      "Vérifiez que l'orge est tendre et que le chou est fondant.",
+      "Servez dans des assiettes creuses avec une cuillère de bouillon.",
+      "Accompagnez de pommes de terre vapeur."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Poitrine fumée",
+       "feu moyen",
+       8
+      ]
+     ],
+     [
+      [
+       "Mulgikapsad",
+       "feu doux, couvert",
+       60
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Assiette creuse",
+     [
+      "Servez la choucroute bien chaude.",
+      "Ajoutez une cuillère de bouillon.",
+      "Accompagnez de pommes de terre vapeur."
+     ],
+     "Le goût est encore meilleur réchauffé le lendemain."
+    ]
+   },
+   "cuissonIngredients": "1:1.0,2.0;3:1.0,2.0;0:2.0;2:2.0;4:2.0;5:2.0;6:2.0",
+   "photosEtapes": "viande mijoter plat",
+   "country": "Estonie",
+   "countryRegion": "Europe",
+   "totalMin": 88,
+   "ingredients": [
+    {
+     "product": "Choucroute|g",
+     "name": "Choucroute",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Poitrine de porc fumée|g",
+     "name": "Poitrine de porc fumée",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Orge perlé|g",
+     "name": "Orge perlé",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Carotte|pcs",
+     "name": "Carotte",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Laurier|feuilles",
+     "name": "Laurier",
+     "qty": 2,
+     "unit": "feuilles"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 8,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "kacamak",
+   "name": "Kačamak",
+   "type": "plat",
+   "countryCode": "ME",
+   "region": "Žabljak",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9A%D0%B0%D1%87%D0%B0%D0%BC%D0%B0%D0%BA_%D1%81%D0%BE_%D0%BA%D0%B8%D1%81%D0%B5%D0%BB%D0%BE_%D0%BC%D0%BB%D0%B5%D0%BA%D0%BE_%D0%B8_%D0%BF%D0%B0%D1%80%D1%87%D0%B5_%D1%81%D0%B8%D1%80%D0%B5%D1%9A%D0%B5.jpg/960px-%D0%9A%D0%B0%D1%87%D0%B0%D0%BC%D0%B0%D0%BA_%D1%81%D0%BE_%D0%BA%D0%B8%D1%81%D0%B5%D0%BB%D0%BE_%D0%BC%D0%BB%D0%B5%D0%BA%D0%BE_%D0%B8_%D0%BF%D0%B0%D1%80%D1%87%D0%B5_%D1%81%D0%B8%D1%80%D0%B5%D1%9A%D0%B5.jpg",
+   "description": "Purée de semoule de maïs et de pommes de terre, nappée de kajmak et de beurre.",
+   "history": "Le kačamak est le plat des montagnes du Monténégro, de la Serbie et de l'Albanie. Les bergers le préparaient dans un chaudron de fonte avec de la farine de maïs, des pommes de terre et le fromage frais de leurs troupeaux. On le mange à la cuillère, avec du lait ribot.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 30,
+   "servings": 4,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Aux pommes de terre",
+     "La version des montagnes, avec des pommes de terre écrasées."
+    ],
+    [
+     "Sans pommes de terre",
+     "Seulement de la semoule et du fromage, plus dense."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire les pommes de terre",
+     "Pelez les pommes de terre et faites-les bouillir.",
+     "Coupez-les en morceaux égaux pour qu'elles cuisent en même temps.",
+     [
+      "Pelez les 500 g de pommes de terre et coupez-les en quartiers.",
+      "Mettez-les dans une casserole avec 1 l d'eau salée.",
+      "Faites bouillir 20 min, jusqu'à ce qu'elles s'écrasent facilement."
+     ]
+    ],
+    [
+     "Ajouter la semoule",
+     "Écrasez les pommes de terre et incorporez la semoule de maïs.",
+     "Remuez sans arrêt : la semoule attache vite au fond.",
+     [
+      "Égouttez les pommes de terre en gardant un verre d'eau de cuisson.",
+      "Écrasez-les avec un presse-purée.",
+      "Versez les 300 g de semoule de maïs en pluie et remuez 10 min à feu doux, en ajoutant l'eau de cuisson si besoin."
+     ]
+    ],
+    [
+     "Incorporer le fromage",
+     "Hors du feu, ajoutez le beurre et le kajmak.",
+     "Le kajmak doit être à température ambiante pour fondre sans trancher.",
+     [
+      "Retirez la casserole du feu.",
+      "Ajoutez les 40 g de beurre et les 200 g de kajmak.",
+      "Mélangez jusqu'à une purée lisse et servez avec le lait ribot."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pommes de terre",
+       "feu moyen",
+       20
+      ]
+     ],
+     [
+      [
+       "Semoule de maïs",
+       "feu doux",
+       10
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Plat creux",
+     [
+      "Versez le kačamak bien chaud.",
+      "Creusez un puits au centre.",
+      "Ajoutez le kajmak et un verre de lait ribot."
+     ],
+     "En Serbie et au Monténégro, on le mange à la cuillère avec du lait caillé."
+    ]
+   },
+   "cuissonIngredients": "1:1.0,2.0;0:2.0",
+   "photosEtapes": "patate mijoter plat",
+   "country": "Monténégro",
+   "countryRegion": "Europe",
+   "totalMin": 45,
+   "ingredients": [
+    {
+     "product": "Semoule de maïs|g",
+     "name": "Semoule de maïs",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Kajmak|g",
+     "name": "Kajmak",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 6,
+     "unit": "g"
+    },
+    {
+     "product": "Lait ribot|ml",
+     "name": "Lait ribot",
+     "qty": 200,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "shorba-libyenne",
+   "name": "Shorba libyenne",
+   "type": "plat",
+   "countryCode": "LY",
+   "region": "Tripoli",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Libyan%27s_hasa_%28soup%29.jpg/960px-Libyan%27s_hasa_%28soup%29.jpg",
+   "description": "Soupe épicée à l'agneau, à la tomate, au riz et aux herbes fraîches.",
+   "history": "La shorba est la soupe de tous les jours en Libye, et surtout celle du mois de ramadan. Chaque famille a sa version : certaines ajoutent des pois chiches, d'autres des pâtes. À Tripoli, on la parfume à la menthe séchée et au cumin.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 50,
+   "servings": 4,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Aux pois chiches",
+     "Ajoutez 100 g de pois chiches cuits en même temps que la tomate."
+    ],
+    [
+     "Plus pimentée",
+     "Doublez la harissa et ajoutez un piment vert entier."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire revenir la viande",
+     "Faites dorer l'agneau avec l'oignon et l'ail.",
+     "Coupez la viande en petits cubes pour qu'elle cuise vite.",
+     [
+      "Coupez les 400 g d'agneau en cubes et émincez l'oignon.",
+      "Chauffez les 30 ml d'huile d'olive dans une marmite.",
+      "Faites dorer la viande et l'oignon 8 min à feu moyen, avec l'ail haché."
+     ]
+    ],
+    [
+     "Mijoter la soupe",
+     "Ajoutez la tomate, les épices et l'eau, puis laissez mijoter.",
+     "Grattez le fond avec la tomate pour bien détacher les sucs.",
+     [
+      "Ajoutez les 400 g de tomates concassées, les 15 g de harissa, les 5 g de cumin, les 3 g de paprika et les 5 g de menthe séchée.",
+      "Versez 1,2 l d'eau, salez et portez à ébullition.",
+      "Laissez mijoter 30 min à feu doux."
+     ]
+    ],
+    [
+     "Ajouter le riz",
+     "Versez le riz et cuisez jusqu'à ce qu'il soit tendre.",
+     "Le riz épaissit la soupe : ajoutez de l'eau chaude s'il en manque.",
+     [
+      "Rincez les 80 g de riz et versez-les dans la marmite.",
+      "Laissez cuire 12 min à feu doux.",
+      "Vérifiez que l'agneau et le riz sont tendres."
+     ]
+    ],
+    [
+     "Servir",
+     "Ajoutez la coriandre et servez la soupe brûlante.",
+     "La coriandre se met hors du feu pour garder son parfum.",
+     [
+      "Hachez la botte de coriandre.",
+      "Ajoutez-la hors du feu et mélangez.",
+      "Servez dans des bols avec un quartier de citron."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Agneau",
+       "feu moyen",
+       8
+      ]
+     ],
+     [
+      [
+       "Soupe",
+       "feu doux",
+       30
+      ]
+     ],
+     [
+      [
+       "Riz",
+       "feu doux",
+       12
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Bols",
+     [
+      "Versez la soupe brûlante.",
+      "Ajoutez un filet de citron.",
+      "Parsemez de coriandre fraîche."
+     ],
+     "On la sert au ramadan pour rompre le jeûne."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0,3.0;2:1.0,2.0;10:1.0;1:2.0;6:2.0;7:2.0;5:2.0;8:3.0",
+   "photosEtapes": "viande mijoter riz plat",
+   "country": "Libye",
+   "countryRegion": "Afrique du Nord",
+   "totalMin": 70,
+   "ingredients": [
+    {
+     "product": "Épaule d'agneau|g",
+     "name": "Épaule d'agneau",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Tomates concassées|g",
+     "name": "Tomates concassées",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Coriandre fraîche|botte",
+     "name": "Coriandre fraîche",
+     "qty": 1,
+     "unit": "botte"
+    },
+    {
+     "product": "Menthe séchée|g",
+     "name": "Menthe séchée",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Cumin|g",
+     "name": "Cumin",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Paprika|g",
+     "name": "Paprika",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Riz|g",
+     "name": "Riz",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Harissa|g",
+     "name": "Harissa",
+     "qty": 15,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "sauce-feuilles-manioc",
+   "name": "Sauce aux feuilles de manioc",
+   "type": "plat",
+   "countryCode": "SL",
+   "region": "Freetown",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Sombe_sauce_with_meat_and_ovacado_01_%28cropped%29.jpg/960px-Sombe_sauce_with_meat_and_ovacado_01_%28cropped%29.jpg",
+   "description": "Feuilles de manioc pilées, mijotées à l'huile de palme avec du bœuf et du poisson fumé.",
+   "history": "En Sierra Leone, la sauce aux feuilles de manioc est le plat des repas de famille. On pile les feuilles dans un mortier en bois, puis on les laisse cuire longtemps avec de l'huile de palme et du poisson fumé. Elle se mange avec du riz blanc bien chaud.",
+   "difficulty": "Intermédiaire",
+   "prep": 25,
+   "cook": 50,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Au poulet",
+     "Remplacez le bœuf par des morceaux de poulet."
+    ],
+    [
+     "Sans viande",
+     "Avec seulement le poisson fumé et plus d'huile de palme."
+    ]
+   ],
+   "steps": [
+    [
+     "Piler les feuilles",
+     "Lavez les feuilles de manioc et pilez-les finement.",
+     "Les feuilles crues ne se mangent pas : elles doivent cuire longtemps.",
+     [
+      "Rincez les 500 g de feuilles de manioc.",
+      "Retirez les grosses tiges.",
+      "Pilez-les dans un mortier ou hachez-les très finement."
+     ]
+    ],
+    [
+     "Cuire la viande",
+     "Faites revenir le bœuf avec l'oignon et l'ail.",
+     "Égouttez le poisson fumé pour qu'il ne rende pas trop de sel.",
+     [
+      "Coupez les 300 g de bœuf en cubes et émincez l'oignon.",
+      "Faites-les revenir 15 min à feu moyen avec l'ail haché.",
+      "Ajoutez le piment émincé."
+     ]
+    ],
+    [
+     "Mijoter la sauce",
+     "Ajoutez les feuilles, l'huile de palme et le poisson fumé.",
+     "L'huile de palme donne sa couleur rouge à la sauce.",
+     [
+      "Ajoutez les feuilles pilées et les 60 ml d'huile de palme.",
+      "Versez 300 ml d'eau, salez et couvrez.",
+      "Laissez mijoter 35 min à feu doux, en remuant de temps en temps."
+     ]
+    ],
+    [
+     "Cuire le riz et servir",
+     "Cuisez le riz et servez la sauce par-dessus.",
+     "La sauce doit être épaisse et brillante.",
+     [
+      "Rincez les 300 g de riz et cuisez-le 15 min à couvert dans 2 fois son volume d'eau.",
+      "Émiettez le poisson fumé dans la sauce et mélangez.",
+      "Servez la sauce chaude sur le riz."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Bœuf",
+       "feu moyen",
+       15
+      ]
+     ],
+     [
+      [
+       "Sauce",
+       "feu doux",
+       35
+      ]
+     ],
+     [
+      [
+       "Riz",
+       "feu doux",
+       15
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette",
+     [
+      "Servez la sauce sur le riz blanc.",
+      "Ajoutez un morceau de poisson fumé.",
+      "Mangez avec une cuillère ou du fufu."
+     ],
+     "Les feuilles de manioc doivent cuire longtemps : crues, elles ne se mangent pas."
+    ]
+   },
+   "cuissonIngredients": "3:2.0,3.0;4:2.0;0:3.0;1:3.0;2:3.0;6:3.0;8:4.0",
+   "photosEtapes": "herbes viande mijoter riz",
+   "country": "Sierra Leone",
+   "countryRegion": "Afrique",
+   "totalMin": 75,
+   "ingredients": [
+    {
+     "product": "Feuilles de manioc|g",
+     "name": "Feuilles de manioc",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Huile de palme|ml",
+     "name": "Huile de palme",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Poisson fumé|g",
+     "name": "Poisson fumé",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Bœuf|g",
+     "name": "Bœuf",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Piment|pcs",
+     "name": "Piment",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 6,
+     "unit": "g"
+    },
+    {
+     "product": "Riz blanc|g",
+     "name": "Riz blanc",
+     "qty": 300,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "domoda",
+   "name": "Domoda",
+   "type": "plat",
+   "countryCode": "GM",
+   "region": "Banjul",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Domoda_Senegal.jpg/960px-Domoda_Senegal.jpg",
+   "description": "Ragoût de poulet à la pâte d'arachide, à la tomate et à la patate douce.",
+   "history": "Le domoda est le plat national de la Gambie. Sa sauce épaisse à l'arachide est héritée des cuisines mandingues et se retrouve dans toute l'Afrique de l'Ouest. On le sert avec du riz blanc, en famille, dans un grand plat commun.",
+   "difficulty": "Intermédiaire",
+   "prep": 20,
+   "cook": 50,
+   "servings": 4,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au bœuf",
+     "Avec du bœuf à braiser, la sauce devient plus foncée."
+    ],
+    [
+     "À la citrouille",
+     "Remplacez la patate douce par de la courge."
+    ]
+   ],
+   "steps": [
+    [
+     "Dorer le poulet",
+     "Faites dorer le poulet avec l'oignon.",
+     "Séchez bien les morceaux de poulet avant de les dorer.",
+     [
+      "Coupez les 600 g de poulet en morceaux.",
+      "Émincez l'oignon et chauffez les 30 ml d'huile dans une cocotte.",
+      "Faites dorer le poulet et l'oignon 8 min à feu moyen."
+     ]
+    ],
+    [
+     "Préparer la sauce",
+     "Délayez la pâte d'arachide avec de l'eau chaude et ajoutez-la.",
+     "Versez l'eau chaude petit à petit pour éviter les grumeaux.",
+     [
+      "Mélangez les 200 g de pâte d'arachide avec 400 ml d'eau chaude.",
+      "Ajoutez dans la cocotte le concentré de tomate, l'ail haché et le piment.",
+      "Versez la pâte d'arachide délayée et mélangez 10 min à feu doux."
+     ]
+    ],
+    [
+     "Mijoter avec la patate douce",
+     "Ajoutez la patate douce et laissez mijoter.",
+     "Remuez souvent : la sauce arachide attache au fond.",
+     [
+      "Pelez les 400 g de patate douce et coupez-les en gros cubes.",
+      "Ajoutez-les dans la cocotte avec 300 ml d'eau et le sel.",
+      "Laissez cuire 30 min à feu doux, jusqu'à ce que la patate soit tendre."
+     ]
+    ],
+    [
+     "Cuire le riz et servir",
+     "Pressez le citron vert dans la sauce et servez avec le riz.",
+     "Le citron vert réveille la sauce arachide.",
+     [
+      "Rincez les 300 g de riz et cuisez-le 15 min à couvert.",
+      "Pressez le citron vert dans la sauce.",
+      "Servez le riz avec le poulet et la sauce."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Poulet",
+       "feu moyen",
+       8
+      ]
+     ],
+     [
+      [
+       "Arachide",
+       "feu doux",
+       10
+      ]
+     ],
+     [
+      [
+       "Domoda",
+       "feu doux",
+       30
+      ]
+     ],
+     [
+      [
+       "Riz",
+       "feu doux",
+       15
+      ]
+     ]
+    ],
+    "dressage": [
+     "Plat rond",
+     [
+      "Disposez le riz au centre.",
+      "Entourez de domoda.",
+      "Servez avec des quartiers de citron vert."
+     ],
+     "La sauce doit être épaisse comme une crème."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0,3.0;4:1.0,2.0;9:1.0;1:2.0;2:2.0;3:3.0;8:4.0",
+   "photosEtapes": "poulet mijoter legumes riz",
+   "country": "Gambie",
+   "countryRegion": "Afrique",
+   "totalMin": 70,
+   "ingredients": [
+    {
+     "product": "Poulet|g",
+     "name": "Poulet",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Pâte d'arachide|g",
+     "name": "Pâte d'arachide",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Patate douce|g",
+     "name": "Patate douce",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Piment|pcs",
+     "name": "Piment",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Riz|g",
+     "name": "Riz",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Huile|ml",
+     "name": "Huile",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 6,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "riz-gras",
+   "name": "Riz gras",
+   "type": "plat",
+   "countryCode": "BF",
+   "region": "Ouagadougou",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Plat_de_riz_au_gras_plus_viande.jpg/960px-Plat_de_riz_au_gras_plus_viande.jpg",
+   "description": "Riz cuit directement dans un bouillon de poulet et de tomate, avec carotte et chou.",
+   "history": "Le riz gras est le plat des fêtes au Burkina Faso. On le prépare pour les baptêmes, les mariages et les visites de famille. Le riz cuit dans le bouillon de viande : il prend tout le goût et devient riche, comme son nom l'indique.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 45,
+   "servings": 6,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au bœuf",
+     "Avec du bœuf à braiser à la place du poulet."
+    ],
+    [
+     "Aux légumes",
+     "Sans viande, avec plus de carottes et de chou."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire revenir le poulet",
+     "Faites dorer le poulet avec l'oignon et l'ail.",
+     "L'oignon doit devenir translucide avant d'ajouter la tomate.",
+     [
+      "Coupez les 800 g de poulet en morceaux et émincez les 2 oignons.",
+      "Chauffez les 60 ml d'huile dans une grande marmite.",
+      "Faites dorer le poulet, les oignons et l'ail haché 10 min à feu moyen."
+     ]
+    ],
+    [
+     "Cuire les légumes",
+     "Ajoutez la tomate, les légumes et l'eau.",
+     "La tomate doit foncer pour perdre son acidité.",
+     [
+      "Ajoutez les 100 g de concentré de tomate et le piment, puis mélangez 2 min.",
+      "Coupez les carottes en rondelles et le chou en morceaux, puis ajoutez-les.",
+      "Versez 1 l d'eau, salez et laissez cuire 15 min à feu moyen."
+     ]
+    ],
+    [
+     "Cuire le riz",
+     "Versez le riz dans le bouillon et laissez-le absorber le liquide.",
+     "Le bouillon doit juste couvrir le riz : ajoutez de l'eau chaude si besoin.",
+     [
+      "Rincez les 500 g de riz et égouttez-le.",
+      "Versez-le dans la marmite et mélangez une fois.",
+      "Couvrez et laissez cuire 20 min à feu doux sans remuer."
+     ]
+    ],
+    [
+     "Servir",
+     "Disposez le riz et le poulet sur un grand plat.",
+     "Les grains de riz doivent rester détachés.",
+     [
+      "Vérifiez que le riz a tout absorbé le bouillon.",
+      "Disposez le poulet et les légumes au centre du plat.",
+      "Servez bien chaud."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Poulet",
+       "feu moyen",
+       10
+      ]
+     ],
+     [
+      [
+       "Légumes",
+       "feu moyen",
+       15
+      ]
+     ],
+     [
+      [
+       "Riz",
+       "feu doux, couvert",
+       20
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Grand plat",
+     [
+      "Versez le riz au centre.",
+      "Disposez le poulet et les légumes autour.",
+      "Arrosez du jus de cuisson."
+     ],
+     "Le riz cuit dans le bouillon de viande : c'est tout le secret du riz gras."
+    ]
+   },
+   "cuissonIngredients": "1:1.0,2.0,3.0;5:1.0,2.0;2:2.0;3:2.0;4:2.0;0:3.0",
+   "photosEtapes": "poulet legumes mijoter plat",
+   "country": "Burkina Faso",
+   "countryRegion": "Afrique",
+   "totalMin": 65,
+   "ingredients": [
+    {
+     "product": "Riz long|g",
+     "name": "Riz long",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Poulet|g",
+     "name": "Poulet",
+     "qty": 800,
+     "unit": "g"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Chou|g",
+     "name": "Chou",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Huile|ml",
+     "name": "Huile",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Piment|pcs",
+     "name": "Piment",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 8,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "kissar",
+   "name": "Kissar",
+   "type": "plat",
+   "countryCode": "TD",
+   "region": "N'Djaména",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Kissar_%C3%A0_base_du_mil.jpg/960px-Kissar_%C3%A0_base_du_mil.jpg",
+   "description": "Galettes de farine de mil servies avec une sauce gombo à la tomate.",
+   "history": "Le kissar est une galette de mil, la céréale la plus cultivée au Tchad. On la cuit sur une plaque et on la sert avec une sauce gombo ou une sauce à la viande. C'est un plat simple, préparé chaque jour dans les maisons.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 21,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au sorgho",
+     "Le mil peut être remplacé par du sorgho."
+    ],
+    [
+     "Avec viande",
+     "Servez avec une sauce à la viande de bœuf."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer la pâte",
+     "Mélangez la farine de mil avec l'eau et le sel.",
+     "La pâte doit être souple, comme une pâte à crêpes épaisse.",
+     [
+      "Versez les 300 g de farine de mil dans un saladier.",
+      "Ajoutez petit à petit les 350 ml d'eau et le sel en mélangeant.",
+      "Couvrez et laissez reposer 10 min."
+     ]
+    ],
+    [
+     "Cuire les galettes",
+     "Versez la pâte sur une plaque chaude et faites des galettes.",
+     "Une galette cuite trop vite sèche : gardez un feu moyen.",
+     [
+      "Chauffez une poêle légèrement huilée.",
+      "Versez une louche de pâte et étalez en fine galette.",
+      "Cuisez 3 min par face, jusqu'à ce qu'elle soit dorée."
+     ]
+    ],
+    [
+     "Préparer la sauce gombo",
+     "Faites mijoter le gombo avec la tomate et l'oignon.",
+     "Le gombo libère une texture gluante : c'est normal et c'est ce qui lie la sauce.",
+     [
+      "Lavez les 250 g de gombo et coupez-les en rondelles.",
+      "Coupez les 2 tomates en dés et émincez l'oignon.",
+      "Faites revenir l'oignon dans les 30 ml d'huile, ajoutez tomate, gombo et 200 ml d'eau, puis cuisez 15 min à feu doux."
+     ]
+    ],
+    [
+     "Servir",
+     "Servez les galettes chaudes avec la sauce gombo.",
+     "Mangez en trempant la galette dans la sauce.",
+     [
+      "Posez une galette sur chaque assiette.",
+      "Versez la sauce gombo chaude à côté.",
+      "Servez aussitôt."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Repos",
+       "à température ambiante",
+       10
+      ]
+     ],
+     [
+      [
+       "Galettes de mil",
+       "feu moyen",
+       6
+      ]
+     ],
+     [
+      [
+       "Sauce gombo",
+       "feu doux",
+       15
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Assiette plate",
+     [
+      "Posez une galette de mil.",
+      "Ajoutez la sauce gombo chaude.",
+      "Mangez en trempant la galette."
+     ],
+     "Le kissar remplace le pain dans une grande partie du Tchad."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0;3:3.0;4:3.0;5:3.0;6:3.0",
+   "photosEtapes": "petrir galette tomate plat",
+   "country": "Tchad",
+   "countryRegion": "Afrique",
+   "totalMin": 36,
+   "ingredients": [
+    {
+     "product": "Farine de mil|g",
+     "name": "Farine de mil",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Eau|ml",
+     "name": "Eau",
+     "qty": 350,
+     "unit": "ml"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Gombo|g",
+     "name": "Gombo",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Huile|ml",
+     "name": "Huile",
+     "qty": 30,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "poulet-moambe-gabon",
+   "name": "Poulet à la moambe",
+   "type": "plat",
+   "countryCode": "GA",
+   "region": "Libreville",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Poulet_%C3%A0_la_moambe.JPG/960px-Poulet_%C3%A0_la_moambe.JPG",
+   "description": "Poulet mijoté dans une sauce rouge à la noix de palme, servie avec du riz.",
+   "history": "La moambe est la sauce à la noix de palme, commune à plusieurs pays d'Afrique centrale. Au Gabon, on la prépare avec du poulet et du piment, et on la sert avec du riz blanc ou de la banane plantain. Sa couleur rouge orangé vient de l'huile de palme et de la tomate.",
+   "difficulty": "Intermédiaire",
+   "prep": 25,
+   "cook": 65,
+   "servings": 4,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au poisson",
+     "Avec du poisson fumé à la place du poulet."
+    ],
+    [
+     "À la viande de bœuf",
+     "La sauce moambe accompagne aussi très bien le bœuf."
+    ]
+   ],
+   "steps": [
+    [
+     "Dorer le poulet",
+     "Faites dorer les morceaux de poulet avec l'oignon.",
+     "Le poulet rend du jus : égouttez-le avant d'ajouter la sauce.",
+     [
+      "Coupez les 1000 g de poulet en gros morceaux et émincez les oignons.",
+      "Chauffez les 30 ml d'huile dans une cocotte et faites dorer 10 min à feu moyen."
+     ]
+    ],
+    [
+     "Préparer la sauce",
+     "Délayez la pâte de noix de palme et ajoutez-la au poulet.",
+     "La pâte de noix de palme est épaisse : délayez-la avec de l'eau chaude.",
+     [
+      "Délayez les 400 g de pâte de noix de palme dans 500 ml d'eau chaude.",
+      "Ajoutez dans la cocotte le concentré de tomate, l'ail, le gingembre et le piment.",
+      "Versez la pâte délayée avec les 2 feuilles de laurier et mélangez 10 min à feu moyen."
+     ]
+    ],
+    [
+     "Mijoter",
+     "Laissez la sauce épaissir à feu doux.",
+     "Remuez toutes les 10 min : la sauce peut attacher.",
+     [
+      "Ajoutez 300 ml d'eau et salez.",
+      "Couvrez et laissez mijoter 30 min à feu doux.",
+      "Vérifiez que la sauce est épaisse et que le poulet est cuit."
+     ]
+    ],
+    [
+     "Cuire le riz",
+     "Cuisez le riz et servez-le avec le poulet.",
+     "Le riz blanc met en valeur la couleur de la sauce.",
+     [
+      "Rincez les 300 g de riz et cuisez-le 15 min à couvert.",
+      "Servez le poulet nappé de sauce avec le riz.",
+      "Ajoutez un peu de piment frais si vous aimez."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Poulet",
+       "feu moyen",
+       10
+      ]
+     ],
+     [
+      [
+       "Noix de palme",
+       "feu moyen",
+       10
+      ]
+     ],
+     [
+      [
+       "Moambe",
+       "feu doux",
+       30
+      ]
+     ],
+     [
+      [
+       "Riz",
+       "feu doux",
+       15
+      ]
+     ]
+    ],
+    "dressage": [
+     "Plat creux",
+     [
+      "Servez le poulet nappé de sauce.",
+      "Ajoutez le riz blanc à côté.",
+      "Parsemez de piment frais."
+     ],
+     "La sauce moambe est encore meilleure le lendemain."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0,3.0;3:1.0,2.0;8:1.0;1:2.0,3.0;2:2.0;9:4.0",
+   "photosEtapes": "poulet mijoter mijoter riz",
+   "country": "Gabon",
+   "countryRegion": "Afrique",
+   "totalMin": 90,
+   "ingredients": [
+    {
+     "product": "Poulet|g",
+     "name": "Poulet",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Pâte de noix de palme|g",
+     "name": "Pâte de noix de palme",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Piment|pcs",
+     "name": "Piment",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Laurier|feuilles",
+     "name": "Laurier",
+     "qty": 2,
+     "unit": "feuilles"
+    },
+    {
+     "product": "Huile|ml",
+     "name": "Huile",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Riz|g",
+     "name": "Riz",
+     "qty": 300,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "mas-huni",
+   "name": "Mas huni",
+   "type": "entree",
+   "countryCode": "MV",
+   "region": "Malé",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Mas_huni-roshi087.JPG/960px-Mas_huni-roshi087.JPG",
+   "description": "Salade de thon fumé, de noix de coco râpée, d'oignon et de piment, au citron vert.",
+   "history": "Le mas huni est le petit déjeuner des Maldives. On le prépare avec le thon fumé et séché des pêcheurs, de la noix de coco râpée et du piment. Il se mange avec des galettes roshi et du thé sucré.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 2,
+   "servings": 2,
+   "diets": [
+    "poisson",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au thon frais",
+     "Avec du thon frais cuit à la vapeur, plus doux."
+    ],
+    [
+     "Plus pimentée",
+     "Ajoutez un deuxième piment vert émincé."
+    ]
+   ],
+   "steps": [
+    [
+     "Émincer les aromates",
+     "Émincez l'oignon, le piment et la coriandre.",
+     "Coupez l'oignon très fin pour qu'il ne domine pas le thon.",
+     [
+      "Émincez l'oignon en fines lamelles.",
+      "Coupez le piment vert en fines rondelles.",
+      "Ciselez les 15 g de coriandre."
+     ]
+    ],
+    [
+     "Mélanger",
+     "Mélangez le thon, la noix de coco et les aromates.",
+     "Le thon fumé est très salé : goûtez avant d'ajouter le sel.",
+     [
+      "Émiettez les 100 g de thon fumé dans un bol.",
+      "Ajoutez les 100 g de noix de coco râpée, l'oignon, le piment et la coriandre.",
+      "Pressez le citron vert, ajoutez le sel et mélangez 2 min à la main."
+     ]
+    ],
+    [
+     "Servir",
+     "Servez le mas huni avec des galettes roshi.",
+     "Préparez-le juste avant de le manger : la noix de coco rend du jus.",
+     [
+      "Tassez le mélange dans un bol.",
+      "Servez avec des galettes roshi tièdes.",
+      "Mangez en prenant un peu de mas huni avec chaque morceau de galette."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Mas huni",
+       "à la main",
+       2
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Bol",
+     [
+      "Mélangez le thon, la coco et les aromates.",
+      "Pressez le citron vert.",
+      "Servez avec des galettes roshi."
+     ],
+     "C'est le petit déjeuner des Maldives, à manger avec du thé sucré."
+    ]
+   },
+   "cuissonIngredients": "0:2.0;1:2.0;2:2.0;3:2.0;4:2.0;5:2.0",
+   "photosEtapes": "couper mixer plat",
+   "country": "Maldives",
+   "countryRegion": "Asie",
+   "totalMin": 17,
+   "ingredients": [
+    {
+     "product": "Thon fumé|g",
+     "name": "Thon fumé",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Noix de coco râpée|g",
+     "name": "Noix de coco râpée",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Piment vert|pcs",
+     "name": "Piment vert",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Coriandre fraîche|g",
+     "name": "Coriandre fraîche",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 3,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "musakhan",
+   "name": "Musakhan",
+   "type": "plat",
+   "countryCode": "PS",
+   "region": "Jénine",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Mushakhan_Dish.jpg/960px-Mushakhan_Dish.jpg",
+   "description": "Poulet rôti sur du pain taboun, couvert d'oignons fondus au sumac et de pignons.",
+   "history": "Le musakhan est le plat national de la Palestine. Il vient du nord du pays, autour de Jénine, et se prépare pour les fêtes et les récoltes d'olives. Le sumac, une épice rouge acidulée, donne aux oignons leur couleur et leur goût.",
+   "difficulty": "Intermédiaire",
+   "prep": 25,
+   "cook": 60,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Aux amandes",
+     "Remplacez les pignons par des amandes effilées."
+    ],
+    [
+     "Sans four",
+     "Grillez le pain à la poêle et réchauffez le poulet dessus."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire le poulet",
+     "Faites mijoter le poulet dans une eau parfumée.",
+     "Le bouillon de cuisson servira à arroser le pain.",
+     [
+      "Mettez les 1000 g de poulet dans une cocotte avec les 3 g de poivre, la cannelle et les 8 g de sel.",
+      "Couvrez d'eau et faites mijoter 35 min à feu doux.",
+      "Égouttez le poulet et gardez le bouillon."
+     ]
+    ],
+    [
+     "Faire fondre les oignons",
+     "Faites cuire les oignons avec le sumac dans l'huile d'olive.",
+     "Les oignons doivent devenir tout tendres, presque confits.",
+     [
+      "Émincez les 4 oignons en fines lamelles.",
+      "Chauffez les 80 ml d'huile d'olive et faites cuire les oignons et les 20 g de sumac 20 min à feu doux.",
+      "Ajoutez des cuillères de bouillon si les oignons accrochent."
+     ]
+    ],
+    [
+     "Assembler et cuire",
+     "Étalez le poulet sur le pain, couvrez d'oignons et enfournez.",
+     "Le pain doit être doré mais encore souple.",
+     [
+      "Préchauffez le four à 180 °C.",
+      "Disposez les 4 pains taboun sur une plaque.",
+      "Étalez le poulet émietté et les oignons au sumac, arrosez de bouillon.",
+      "Enfournez 15 min, puis parsemez les 40 g de pignons grillés."
+     ]
+    ],
+    [
+     "Servir",
+     "Servez le musakhan chaud avec des quartiers de citron.",
+     "On le partage à la main, autour du plat.",
+     [
+      "Pressez un peu de citron sur le plat.",
+      "Coupez le pain en parts avec le poulet.",
+      "Servez aussitôt."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Poulet",
+       "feu doux",
+       35
+      ]
+     ],
+     [
+      [
+       "Oignons",
+       "feu doux",
+       20
+      ]
+     ],
+     [
+      [
+       "Musakhan",
+       "four 180 °C",
+       15
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Grand plat",
+     [
+      "Posez le pain sur le plat.",
+      "Disposez le poulet et les oignons au sumac.",
+      "Parsemez de pignons grillés."
+     ],
+     "On le partage à la main, autour du plat."
+    ]
+   },
+   "cuissonIngredients": "1:1.0,3.0;2:2.0,3.0;3:2.0;4:2.0;0:3.0;5:3.0",
+   "photosEtapes": "poulet mijoter four plat",
+   "country": "Palestine",
+   "countryRegion": "Moyen-Orient",
+   "totalMin": 85,
+   "ingredients": [
+    {
+     "product": "Pains taboun|pcs",
+     "name": "Pains taboun",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Poulet|g",
+     "name": "Poulet",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sumac|g",
+     "name": "Sumac",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "product": "Pignons|g",
+     "name": "Pignons",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Citron|pcs",
+     "name": "Citron",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "product": "Poivre noir|g",
+     "name": "Poivre noir",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Cannelle|g",
+     "name": "Cannelle",
+     "qty": 2,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "luqaimat",
+   "name": "Luqaimat",
+   "type": "dessert",
+   "countryCode": "AE",
+   "region": "Dubaï",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Luqaimat.jpg/960px-Luqaimat.jpg",
+   "description": "Petits beignets croustillants parfumés à la cardamome, trempés dans un sirop de miel.",
+   "history": "Les luqaimat sont les beignets des Émirats arabes unis. On les vend dans les souks et on les sert à la fin du repas, avec du café à la cardamome. Leur nom veut dire « petites bouchées » en arabe.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 20,
+   "servings": 6,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Au sirop de dattes",
+     "Le sirop de dattes remplace le miel."
+    ],
+    [
+     "Au safran",
+     "Ajoutez une pincée de safran dans la pâte."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire la pâte",
+     "Mélangez les ingrédients et laissez la pâte lever.",
+     "La pâte doit doubler de volume : gardez-la dans un endroit tiède.",
+     [
+      "Mélangez les 300 g de farine, les 40 g de sucre, les 7 g de levure et les 3 g de cardamome.",
+      "Ajoutez les 200 g de yaourt et les 150 ml d'eau tiède, puis mélangez jusqu'à une pâte lisse.",
+      "Couvrez et laissez lever 1 h."
+     ]
+    ],
+    [
+     "Frire les beignets",
+     "Faites frire de petites boulettes dans l'huile chaude.",
+     "Ne mettez pas trop de pâte à la fois : les beignets se collent.",
+     [
+      "Chauffez les 750 ml d'huile à 170 °C.",
+      "Prenez la pâte avec une cuillère et laissez-la tomber en petites boulettes.",
+      "Faites frire 5 min en les retournant, jusqu'à ce qu'elles soient dorées.",
+      "Égouttez sur du papier absorbant."
+     ]
+    ],
+    [
+     "Tremper dans le miel",
+     "Trempez les beignets tièdes dans le miel et parsemez de sésame.",
+     "Le miel chaud pénètre mieux dans les beignets.",
+     [
+      "Chauffez les 150 g de miel 1 min à feu doux.",
+      "Trempez chaque beignet dans le miel.",
+      "Disposez-les sur un plat et parsemez des 15 g de graines de sésame."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pâte au repos",
+       "sous un torchon",
+       60
+      ]
+     ],
+     [
+      [
+       "Luqaimat",
+       "huile 170 °C",
+       5
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Plat rond",
+     [
+      "Disposez les beignets en pyramide.",
+      "Arrosez de miel chaud.",
+      "Parsemez de sésame."
+     ],
+     "Le sirop de dattes remplace souvent le miel."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;1:1.0;2:1.0;7:2.0",
+   "photosEtapes": "petrir friture plat",
+   "country": "Émirats arabes unis",
+   "countryRegion": "Moyen-Orient",
+   "totalMin": 40,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Yaourt|g",
+     "name": "Yaourt",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Levure boulangère|g",
+     "name": "Levure boulangère",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Cardamome|g",
+     "name": "Cardamome",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Miel|g",
+     "name": "Miel",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Graines de sésame|g",
+     "name": "Graines de sésame",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Huile de friture|ml",
+     "name": "Huile de friture",
+     "qty": 750,
+     "unit": "ml"
+    },
+    {
+     "product": "Eau|ml",
+     "name": "Eau",
+     "qty": 150,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "balaleet",
+   "name": "Balaleet",
+   "type": "dessert",
+   "countryCode": "QA",
+   "region": "Doha",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Homemade_Balaleet%2C_2023.jpg/960px-Homemade_Balaleet%2C_2023.jpg",
+   "description": "Vermicelles sucrés à la cardamome et au safran, couverts d'une omelette plate.",
+   "history": "Le balaleet se mange au Qatar et dans tout le golfe Persique. C'est un plat sucré et salé à la fois, servi au petit déjeuner ou pour les fêtes. Les vermicelles sont parfumés au safran, à la cardamome et à l'eau de rose.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 14,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Sans omelette",
+     "Servez les vermicelles seuls, avec des amandes grillées."
+    ],
+    [
+     "Au safran",
+     "Ajoutez un peu plus de safran pour une couleur jaune vif."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire les vermicelles",
+     "Faites dorer les vermicelles au beurre, puis ajoutez l'eau et le sucre.",
+     "Remuez : les vermicelles collent vite au fond.",
+     [
+      "Faites fondre les 30 g de beurre dans une casserole à feu moyen.",
+      "Ajoutez les 200 g de vermicelles et remuez 2 min.",
+      "Ajoutez les 400 ml d'eau, les 80 g de sucre, la cardamome, le safran et 1 g de sel.",
+      "Couvrez et laissez cuire 10 min à feu doux."
+     ]
+    ],
+    [
+     "Faire l'omelette",
+     "Battez les œufs et faites une omelette plate.",
+     "Une omelette fine se découpe mieux en parts.",
+     [
+      "Battez les 4 œufs avec le reste du sel.",
+      "Versez dans une poêle beurrée et faites cuire 4 min à feu moyen.",
+      "Retournez une fois et gardez l'omelette plate."
+     ]
+    ],
+    [
+     "Servir",
+     "Posez l'omelette sur les vermicelles et servez tiède.",
+     "On ajoute parfois des amandes grillées sur le dessus.",
+     [
+      "Disposez les vermicelles sucrés dans un plat.",
+      "Couvrez avec l'omelette coupée en bandes.",
+      "Ajoutez une pincée de cardamome et servez tiède."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Vermicelles",
+       "feu doux",
+       10
+      ]
+     ],
+     [
+      [
+       "Omelette",
+       "feu moyen",
+       4
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Assiette ronde",
+     [
+      "Disposez les vermicelles sucrés.",
+      "Couvrez d'une omelette plate.",
+      "Ajoutez une pincée de cardamome."
+     ],
+     "On sert le balaleet au petit déjeuner, sucré et salé à la fois."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;1:1.0;2:1.0;4:1.0;5:2.0",
+   "photosEtapes": "casserole oeufpoele plat",
+   "country": "Qatar",
+   "countryRegion": "Moyen-Orient",
+   "totalMin": 24,
+   "ingredients": [
+    {
+     "product": "Vermicelles|g",
+     "name": "Vermicelles",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Cardamome|g",
+     "name": "Cardamome",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Safran|g",
+     "name": "Safran",
+     "qty": 0.5,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 2,
+     "unit": "g"
+    },
+    {
+     "product": "Eau|ml",
+     "name": "Eau",
+     "qty": 400,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "barbajuan",
+   "name": "Barbajuan",
+   "type": "entree",
+   "countryCode": "MC",
+   "region": "Monaco",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Barbaguiai.jpg/960px-Barbaguiai.jpg",
+   "description": "Chaussons croustillants frits, farcis à la courge, aux épinards et au fromage.",
+   "history": "Le barbajuan est la spécialité de Monaco. On parle aussi de barbagiuan ou de barba juan, du nom d'un habitant de la Principauté. La tradition veut qu'on le serve pour la Sainte-Barbe, le 4 décembre, et pour les fêtes de fin d'année.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 13,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "À la courge seule",
+     "Sans épinards, avec plus de courge."
+    ],
+    [
+     "À la blette",
+     "Remplacez les épinards par des blettes."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire la pâte",
+     "Pétrissez la pâte et laissez-la reposer.",
+     "La pâte doit être souple mais pas collante.",
+     [
+      "Mélangez les 300 g de farine, un œuf, les 30 ml d'huile d'olive et 100 ml d'eau tiède.",
+      "Pétrissez 5 min, jusqu'à une pâte lisse.",
+      "Couvrez et laissez reposer 30 min sous un linge."
+     ]
+    ],
+    [
+     "Préparer la farce",
+     "Faites cuire la courge et les épinards, puis mélangez avec le fromage.",
+     "Égouttez bien la farce : trop humide, elle percerait les chaussons.",
+     [
+      "Coupez les 400 g de courge en cubes et faites-les cuire 10 min à la vapeur.",
+      "Écrasez-la et mélangez avec les 200 g d'épinards hachés, les 60 g de fromage, le reste de l'œuf, le sel et le poivre.",
+      "Laissez refroidir la farce."
+     ]
+    ],
+    [
+     "Former les chaussons",
+     "Découpez des cercles de pâte et garnissez-les.",
+     "Mouillez le bord du cercle pour bien souder.",
+     [
+      "Étalez la pâte sur 2 mm et découpez des cercles de 8 cm.",
+      "Mettez une cuillère de farce au centre.",
+      "Repliez en demi-lune et soudez le bord avec les dents d'une fourchette."
+     ]
+    ],
+    [
+     "Frire",
+     "Faites frire les chaussons jusqu'à ce qu'ils soient dorés.",
+     "Égouttez-les sur du papier absorbant.",
+     [
+      "Chauffez les 750 ml d'huile à 170 °C.",
+      "Faites frire les barbajuans 3 min, en les retournant une fois.",
+      "Égouttez et servez chauds."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pâte au repos",
+       "sous un linge",
+       30
+      ]
+     ],
+     [
+      [
+       "Farce",
+       "feu moyen",
+       10
+      ]
+     ],
+     [],
+     [
+      [
+       "Barbajuans",
+       "huile 170 °C",
+       3
+      ]
+     ]
+    ],
+    "dressage": [
+     "Plateau",
+     [
+      "Disposez les barbajuans chauds.",
+      "Servez avec un quartier de citron.",
+      "Mangez-les à la main."
+     ],
+     "La courge butternut remplace la courge de Nice dans les cuisines monégasques."
+    ]
+   },
+   "cuissonIngredients": "1:2.0;2:2.0;0:1.0;8:4.0",
+   "photosEtapes": "petrir mijoter rouler friture",
+   "country": "Monaco",
+   "countryRegion": "Europe",
+   "totalMin": 43,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Courge butternut|g",
+     "name": "Courge butternut",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Épinards|g",
+     "name": "Épinards",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Fromage râpé|g",
+     "name": "Fromage râpé",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Poivre noir|g",
+     "name": "Poivre noir",
+     "qty": 2,
+     "unit": "g"
+    },
+    {
+     "product": "Huile de friture|ml",
+     "name": "Huile de friture",
+     "qty": 750,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "soupe-noix-palme",
+   "name": "Soupe à la noix de palme",
+   "type": "plat",
+   "countryCode": "LR",
+   "region": "Monrovia",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Palm_nut_soup_close_up_02.jpg/960px-Palm_nut_soup_close_up_02.jpg",
+   "description": "Soupe onctueuse au lait de noix de palme, au poisson frais et au poisson fumé.",
+   "history": "La soupe à la noix de palme est un classique du Libéria. On casse les noix, on les pile et on extrait un lait épais et rouge. La soupe se prépare pour les fêtes et se mange avec du riz blanc.",
+   "difficulty": "Intermédiaire",
+   "prep": 25,
+   "cook": 60,
+   "servings": 4,
+   "diets": [
+    "poisson"
+   ],
+   "variants": [
+    [
+     "Au poulet",
+     "Avec du poulet à la place du poisson frais."
+    ],
+    [
+     "Aux épinards",
+     "Ajoutez 150 g d'épinards dans la soupe."
+    ]
+   ],
+   "steps": [
+    [
+     "Extraire le lait de palme",
+     "Faites bouillir les noix de palme et pressez-les.",
+     "Le lait de palme doit être bien rouge et épais.",
+     [
+      "Mettez les 500 g de noix de palme dans une casserole avec 1 l d'eau.",
+      "Faites bouillir 15 min à feu moyen.",
+      "Égouttez et pressez les noix pour récupérer le lait."
+     ]
+    ],
+    [
+     "Cuire le bouillon",
+     "Faites mijoter le lait de palme avec les aromates.",
+     "Le lait de palme bout et épaissit : surveillez le feu.",
+     [
+      "Versez le lait de palme dans une marmite avec l'oignon émincé, l'ail, le gingembre, le piment et le laurier.",
+      "Ajoutez 500 ml d'eau et salez.",
+      "Laissez cuire 20 min à feu doux."
+     ]
+    ],
+    [
+     "Ajouter les poissons",
+     "Ajoutez le poisson frais et le poisson fumé.",
+     "Le poisson blanc reste entier : ne le remuez pas trop.",
+     [
+      "Coupez les 400 g de poisson blanc en gros morceaux.",
+      "Ajoutez-les dans la marmite avec le poisson fumé émietté.",
+      "Laissez cuire 10 min à feu doux."
+     ]
+    ],
+    [
+     "Cuire le riz et servir",
+     "Cuisez le riz et servez la soupe chaude.",
+     "Servez le riz à part ou dans la soupe, selon les goûts.",
+     [
+      "Rincez les 300 g de riz et cuisez-le 15 min à couvert.",
+      "Versez la soupe dans un grand bol.",
+      "Servez avec le riz blanc."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Noix de palme",
+       "feu moyen",
+       15
+      ]
+     ],
+     [
+      [
+       "Bouillon",
+       "feu doux",
+       20
+      ]
+     ],
+     [
+      [
+       "Poissons",
+       "feu doux",
+       10
+      ]
+     ],
+     [
+      [
+       "Riz",
+       "feu doux",
+       15
+      ]
+     ]
+    ],
+    "dressage": [
+     "Bol",
+     [
+      "Versez la soupe rouge orangé.",
+      "Ajoutez le riz à part.",
+      "Mangez avec une cuillère."
+     ],
+     "Au Libéria, on la prépare pour les grandes réunions de famille."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0,3.0;3:2.0;4:2.0;5:2.0;6:2.0;1:3.0;2:3.0;8:4.0",
+   "photosEtapes": "mijoter mijoter poisson riz",
+   "country": "Libéria",
+   "countryRegion": "Afrique",
+   "totalMin": 85,
+   "ingredients": [
+    {
+     "product": "Noix de palme|g",
+     "name": "Noix de palme",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Poisson blanc|g",
+     "name": "Poisson blanc",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Poisson fumé|g",
+     "name": "Poisson fumé",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Piment|pcs",
+     "name": "Piment",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Laurier|feuilles",
+     "name": "Laurier",
+     "qty": 2,
+     "unit": "feuilles"
+    },
+    {
+     "product": "Riz|g",
+     "name": "Riz",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 6,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "sagu",
+   "name": "Sagu",
+   "type": "plat",
+   "countryCode": "PG",
+   "region": "Sepik",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Sago_pancake_Papua_New_Guinea.jpg/960px-Sago_pancake_Papua_New_Guinea.jpg",
+   "description": "Galette de sagou à la banane plantain et au lait de coco, roulée dans la noix de coco.",
+   "history": "Le sagou est la nourriture de base de nombreuses familles de Papouasie-Nouvelle-Guinée. On l'extrait du tronc du sagoutier, un palmier qui pousse dans les zones marécageuses. Cuit avec de la banane et du lait de coco, il donne une galette douce et nourrissante.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 15,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "À l'igname",
+     "Remplacez la moitié du sagou par de l'igname râpée."
+    ],
+    [
+     "Nature",
+     "Sans sucre, avec une pincée de sel en plus."
+    ]
+   ],
+   "steps": [
+    [
+     "Écraser les bananes",
+     "Écrasez les bananes plantains et mélangez-les au sagou.",
+     "Choisissez des bananes bien mûres : elles s'écrasent mieux.",
+     [
+      "Pelez les 2 bananes plantains et écrasez-les à la fourchette.",
+      "Mélangez-les avec les 300 g de sagou, les 40 g de sucre et les 2 g de sel."
+     ]
+    ],
+    [
+     "Cuire le sagou",
+     "Ajoutez le lait de coco et faites cuire en remuant.",
+     "Le sagou devient translucide quand il est cuit.",
+     [
+      "Versez le mélange dans une casserole avec les 250 ml de lait de coco.",
+      "Chauffez à feu doux en remuant sans arrêt pendant 15 min, jusqu'à ce que le mélange épaississe."
+     ]
+    ],
+    [
+     "Servir",
+     "Étalez la pâte, coupez des parts et roulez-les dans la noix de coco.",
+     "Laissez tiédir avant de découper : la galette se tient mieux.",
+     [
+      "Étalez la préparation dans un moule huilé sur 2 cm.",
+      "Laissez tiédir puis découpez des parts.",
+      "Roulez chaque part dans les 40 g de noix de coco râpée."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Sagou",
+       "feu doux",
+       15
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Assiette",
+     [
+      "Coupez la galette en parts.",
+      "Roulez-les dans la noix de coco râpée.",
+      "Servez tiède ou froid."
+     ],
+     "Le sagou vient du tronc du sagoutier, un palmier de Papouasie."
+    ]
+   },
+   "cuissonIngredients": "0:2.0;1:2.0;2:2.0",
+   "photosEtapes": "mixer casserole plat",
+   "country": "Papouasie-Nouvelle-Guinée",
+   "countryRegion": "Océanie",
+   "totalMin": 30,
+   "ingredients": [
+    {
+     "product": "Sagou|g",
+     "name": "Sagou",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Bananes plantains|pcs",
+     "name": "Bananes plantains",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Lait de coco|ml",
+     "name": "Lait de coco",
+     "qty": 250,
+     "unit": "ml"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Noix de coco râpée|g",
+     "name": "Noix de coco râpée",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 2,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "palusami",
+   "name": "Palusami",
+   "type": "plat",
+   "countryCode": "WS",
+   "region": "Apia",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Luaulau.png/960px-Luaulau.png",
+   "description": "Feuilles de taro enveloppées avec de la crème de coco, de l'oignon et de l'ail, puis cuites au four.",
+   "history": "Le palusami est un plat des îles Samoa. On enveloppe des feuilles de taro autour d'une garniture à la crème de coco, puis on cuit le paquet dans un four de pierres. Les feuilles deviennent tendres et parfument toute la garniture.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 40,
+   "servings": 4,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au corned-beef",
+     "Ajoutez 100 g de corned-beef émietté, comme dans certaines familles."
+    ],
+    [
+     "Aux épinards",
+     "Remplacez les feuilles de taro par de grandes feuilles d'épinards."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer les feuilles",
+     "Lavez les feuilles de taro et retirez les tiges.",
+     "Les feuilles de taro crues piquent : lavez-vous les mains après.",
+     [
+      "Rincez les 12 feuilles de taro.",
+      "Retirez les tiges et les grosses nervures."
+     ]
+    ],
+    [
+     "Mélanger la crème de coco",
+     "Mélangez la crème de coco avec l'oignon, l'ail, le sel et le citron vert.",
+     "Goûtez la crème avant de l'utiliser : elle doit être bien salée.",
+     [
+      "Émincez l'oignon et hachez les 2 gousses d'ail.",
+      "Mélangez-les avec les 300 ml de crème de coco, les 4 g de sel et le jus du citron vert."
+     ]
+    ],
+    [
+     "Envelopper",
+     "Superposez les feuilles et versez la crème au centre.",
+     "Un paquet bien fermé garde toute la crème à l'intérieur.",
+     [
+      "Superposez 3 feuilles de taro.",
+      "Versez une louche de crème au centre.",
+      "Repliez les feuilles en paquet et emballez dans du papier cuisson ou une feuille de bananier."
+     ]
+    ],
+    [
+     "Cuire au four",
+     "Faites cuire les paquets au four.",
+     "Le paquet doit être bien chaud au centre.",
+     [
+      "Préchauffez le four à 180 °C.",
+      "Posez les paquets sur une plaque.",
+      "Enfournez 40 min."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [],
+     [],
+     [
+      [
+       "Palusami",
+       "four 180 °C",
+       40
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette",
+     [
+      "Ouvrez le paquet de feuilles.",
+      "Servez avec du taro cuit.",
+      "Arrosez du jus de coco."
+     ],
+     "La cuisson dans les feuilles de taro parfume tout le plat."
+    ]
+   },
+   "cuissonIngredients": "0:4.0;1:4.0;2:4.0;3:4.0",
+   "photosEtapes": "herbes mixer rouler four",
+   "country": "Samoa",
+   "countryRegion": "Océanie",
+   "totalMin": 60,
+   "ingredients": [
+    {
+     "product": "Feuilles de taro|pcs",
+     "name": "Feuilles de taro",
+     "qty": 12,
+     "unit": "pcs"
+    },
+    {
+     "product": "Crème de coco|ml",
+     "name": "Crème de coco",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 4,
+     "unit": "g"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "laplap",
+   "name": "Laplap",
+   "type": "plat",
+   "countryCode": "VU",
+   "region": "Port-Vila",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Laplap_sosor.jpg/960px-Laplap_sosor.jpg",
+   "description": "Gâteau d'igname et de banane plantain râpées, fourré au poulet et cuit dans des feuilles avec du lait de coco.",
+   "history": "Le laplap est le plat des grandes occasions au Vanuatu. On râpe des racines, on ajoute du lait de coco et on cuit le tout dans des feuilles de bananier sur des pierres chaudes. Chaque île a sa version, à l'igname, au taro ou à la banane.",
+   "difficulty": "Avancé",
+   "prep": 40,
+   "cook": 100,
+   "servings": 6,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au taro",
+     "Remplacez l'igname par du taro."
+    ],
+    [
+     "Au porc",
+     "Avec de la poitrine de porc à la place du poulet."
+    ]
+   ],
+   "steps": [
+    [
+     "Râper les racines",
+     "Pelez et râpez les ignames et les bananes plantains.",
+     "Râpez finement : la pâte doit être presque lisse.",
+     [
+      "Pelez les 800 g d'ignames et les 3 bananes plantains.",
+      "Râpez-les et mélangez-les dans un grand saladier avec la moitié du sel."
+     ]
+    ],
+    [
+     "Mariner le poulet",
+     "Coupez le poulet et mélangez-le avec l'oignon, l'ail et le sel.",
+     "Laissez mariner le temps de préparer les feuilles.",
+     [
+      "Coupez les 600 g de poulet en morceaux.",
+      "Ajoutez l'oignon émincé, l'ail haché et le reste du sel.",
+      "Laissez mariner 10 min."
+     ]
+    ],
+    [
+     "Monter le laplap",
+     "Étalez la pâte, ajoutez le poulet, les épinards et le lait de coco.",
+     "Le paquet doit être épais pour bien tenir à la cuisson.",
+     [
+      "Étalez les feuilles de bananier sur le plan de travail.",
+      "Étalez la moitié de la pâte râpée, puis ajoutez le poulet, les épinards et le lait de coco.",
+      "Couvrez avec le reste de pâte et refermez les feuilles."
+     ]
+    ],
+    [
+     "Cuire",
+     "Faites cuire le laplap au four.",
+     "Vérifiez la cuisson avec la pointe d'un couteau au centre.",
+     [
+      "Préchauffez le four à 180 °C.",
+      "Posez le paquet dans un plat et enfournez 90 min.",
+      "Ouvrez le paquet avec précaution : la vapeur est brûlante."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Poulet mariné",
+       "à température ambiante",
+       10
+      ]
+     ],
+     [],
+     [
+      [
+       "Laplap",
+       "four 180 °C",
+       90
+      ]
+     ]
+    ],
+    "dressage": [
+     "Grande feuille de bananier",
+     [
+      "Ouvrez le paquet cuit.",
+      "Découpez des parts épaisses.",
+      "Servez avec le jus de coco."
+     ],
+     "Le laplap cuit traditionnellement dans un four de pierres enterré, le umu."
+    ]
+   },
+   "cuissonIngredients": "0:4.0;1:4.0;2:2.0,4.0;3:4.0;4:4.0",
+   "photosEtapes": "couper mariner rouler four",
+   "country": "Vanuatu",
+   "countryRegion": "Océanie",
+   "totalMin": 140,
+   "ingredients": [
+    {
+     "product": "Ignames|g",
+     "name": "Ignames",
+     "qty": 800,
+     "unit": "g"
+    },
+    {
+     "product": "Bananes plantains|pcs",
+     "name": "Bananes plantains",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Poulet|g",
+     "name": "Poulet",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Lait de coco|ml",
+     "name": "Lait de coco",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "product": "Épinards|g",
+     "name": "Épinards",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 8,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "escudella",
+   "name": "Escudella",
+   "type": "plat",
+   "countryCode": "AD",
+   "region": "Andorre-la-Vieille",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Escudella_Catalana_-_Barcelona_%282011%29.JPG/960px-Escudella_Catalana_-_Barcelona_%282011%29.JPG",
+   "description": "Pot-au-feu andorran à la viande, aux pois chiches et aux légumes, servi avec des pâtes.",
+   "history": "L'escudella est le plat des jours de fête en Andorre, et notamment le jour de Noël. Il se prépare avec plusieurs viandes, des pois chiches et des légumes qui cuisent longtemps dans le même pot. Dans les maisons, on garde le bouillon pour les pâtes.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 116,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Avec brou",
+     "Ajoutez 100 g de brou de Noël pour une soupe plus riche."
+    ],
+    [
+     "Aux boulettes",
+     "Ajoutez des boulettes de viande hachée en fin de cuisson."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire les viandes",
+     "Faites cuire les viandes et les pois chiches dans une grande marmite.",
+     "Écumez la surface pour obtenir un bouillon clair.",
+     [
+      "Mettez dans une grande marmite les 500 g de poulet, les 400 g d'agneau, les 200 g de saucisse et les 200 g de pois chiches trempés la veille.",
+      "Couvrez de 3 l d'eau froide avec l'oignon et l'ail.",
+      "Portez à ébullition, écumez, puis laissez mijoter 60 min à feu doux."
+     ]
+    ],
+    [
+     "Ajouter les légumes",
+     "Ajoutez les légumes coupés et poursuivez la cuisson.",
+     "Ajoutez le chou en dernier : il demande moins de temps.",
+     [
+      "Pelez les pommes de terre et les carottes, coupez-les en gros morceaux.",
+      "Coupez le chou en quartiers.",
+      "Ajoutez les légumes dans la marmite et laissez cuire 40 min à feu doux."
+     ]
+    ],
+    [
+     "Cuire les pâtes",
+     "Prélevez le bouillon et faites cuire les pâtes.",
+     "Le bouillon doit rester clair et parfumé.",
+     [
+      "Prélevez 1,5 l de bouillon dans une autre casserole et salez.",
+      "Ajoutez les 100 g de pâtes et faites cuire 8 min à feu moyen.",
+      "Ajoutez le persil haché."
+     ]
+    ],
+    [
+     "Servir",
+     "Servez le bouillon aux pâtes puis les viandes et les légumes.",
+     "On sert le bouillon en entrée, puis la viande et les légumes en plat.",
+     [
+      "Versez le bouillon aux pâtes dans des bols.",
+      "Disposez viandes et légumes sur un grand plat.",
+      "Accompagnez de pain grillé."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Viandes",
+       "feu doux",
+       60
+      ]
+     ],
+     [
+      [
+       "Légumes",
+       "feu doux",
+       40
+      ]
+     ],
+     [
+      [
+       "Galets",
+       "feu moyen",
+       8
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Soupière et grand plat",
+     [
+      "Servez d'abord le bouillon avec les pâtes.",
+      "Présentez ensuite viandes et légumes.",
+      "Accompagnez de pain grillé et d'aïoli."
+     ],
+     "En Andorre, l'escudella se partage le jour de Noël."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,2.0,3.0;1:1.0,2.0,3.0;2:1.0,3.0;3:1.0;4:2.0,3.0;5:2.0;6:2.0;7:2.0;8:3.0",
+   "photosEtapes": "viande mijoter nouilles plat",
+   "country": "Andorre",
+   "countryRegion": "Europe",
+   "totalMin": 146,
+   "ingredients": [
+    {
+     "product": "Poulet|g",
+     "name": "Poulet",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Épaule d'agneau|g",
+     "name": "Épaule d'agneau",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Saucisse catalane|g",
+     "name": "Saucisse catalane",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Pois chiches|g",
+     "name": "Pois chiches",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Chou|g",
+     "name": "Chou",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Pâtes (galets)|g",
+     "name": "Pâtes (galets)",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Persil|g",
+     "name": "Persil",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 8,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "kasknopfle",
+   "name": "Käsknöpfle",
+   "type": "plat",
+   "countryCode": "LI",
+   "region": "Vaduz",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Berggasthof_Haldenhof_-_K%C3%A4skn%C3%B6pfle_%281%29.jpg/960px-Berggasthof_Haldenhof_-_K%C3%A4skn%C3%B6pfle_%281%29.jpg",
+   "description": "Petites nouilles fraîches au fromage fondu, avec des oignons dorés au beurre.",
+   "history": "Le käsknöpfle est le plat préféré du Liechtenstein et de la vallée du Rhin. La pâte à base d'œufs est pressée à la main dans l'eau bouillante, puis mélangée à un fromage de montagne fondu. On le sert dans une poêle, avec des oignons grillés.",
+   "difficulty": "Facile",
+   "prep": 25,
+   "cook": 11,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Aux herbes",
+     "Ajoutez du persil et de la ciboulette dans la pâte."
+    ],
+    [
+     "Au lard",
+     "Faites revenir des lardons avec les oignons."
+    ]
+   ],
+   "steps": [
+    [
+     "Faire la pâte",
+     "Mélangez la farine, les œufs et l'eau en pâte à nouilles.",
+     "Battez la pâte jusqu'à ce qu'elle fasse des bulles.",
+     [
+      "Mélangez les 300 g de farine, les 3 œufs, les 100 ml d'eau, le sel et la muscade.",
+      "Battez 5 min, jusqu'à une pâte lisse et un peu épaisse.",
+      "Couvrez et laissez reposer 10 min."
+     ]
+    ],
+    [
+     "Dorer les oignons",
+     "Faites revenir les oignons dans le beurre.",
+     "Les oignons doivent être dorés mais pas brûlés.",
+     [
+      "Émincez les 2 oignons.",
+      "Faites fondre les 40 g de beurre et faites dorer les oignons 8 min à feu moyen."
+     ]
+    ],
+    [
+     "Cuire les nouilles",
+     "Pressez la pâte dans l'eau bouillante.",
+     "Un presse-purée à gros trous ou une planche à râper fait l'affaire.",
+     [
+      "Portez une grande casserole d'eau salée à ébullition.",
+      "Pressez la pâte à travers un presse-purée au-dessus de l'eau.",
+      "Laissez cuire 3 min : les nouilles remontent à la surface."
+     ]
+    ],
+    [
+     "Mélanger et servir",
+     "Mélangez les nouilles au fromage et aux oignons.",
+     "Remuez hors du feu pour que le fromage fonde sans former de grumeaux.",
+     [
+      "Égouttez les nouilles et remettez-les dans la casserole chaude.",
+      "Ajoutez les 200 g de fromage râpé et mélangez hors du feu.",
+      "Ajoutez les oignons dorés et la ciboulette, puis servez dans la poêle."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pâte au repos",
+       "sous un linge",
+       10
+      ]
+     ],
+     [
+      [
+       "Oignons",
+       "feu moyen",
+       8
+      ]
+     ],
+     [
+      [
+       "Käsknöpfle",
+       "eau bouillante",
+       3
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Poêle",
+     [
+      "Mélangez les nouilles au fromage.",
+      "Ajoutez les oignons dorés.",
+      "Parsemez de ciboulette."
+     ],
+     "En Liechtenstein, on le mange directement dans la poêle."
+    ]
+   },
+   "cuissonIngredients": "0:1.0,3.0;1:1.0;4:2.0;5:2.0;3:3.0",
+   "photosEtapes": "petrir oignon casserole plat",
+   "country": "Liechtenstein",
+   "countryRegion": "Europe",
+   "totalMin": 36,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Eau|ml",
+     "name": "Eau",
+     "qty": 100,
+     "unit": "ml"
+    },
+    {
+     "product": "Fromage râpé|g",
+     "name": "Fromage râpé",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Ciboulette|g",
+     "name": "Ciboulette",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Muscade|g",
+     "name": "Muscade",
+     "qty": 1,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "ambuyat",
+   "name": "Ambuyat",
+   "type": "plat",
+   "countryCode": "BN",
+   "region": "Bandar Seri Begawan",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ambuyat_in_Bandar_Seri_Begawan_Brunei.jpg/960px-Ambuyat_in_Bandar_Seri_Begawan_Brunei.jpg",
+   "description": "Pâte translucide de fécule de sagou, servie avec une sauce pimentée au citron vert.",
+   "history": "L'ambuyat est le plat national du Brunei. La fécule de sagou est mélangée à l'eau chaude jusqu'à former une pâte collante et translucide. On la mange avec des baguettes en bambou, en trempant chaque bouchée dans une sauce pimentée.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 5,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Sauce crevette",
+     "La sauce traditionnelle contient de la pâte de crevette séchée."
+    ],
+    [
+     "Aux légumes",
+     "Ajoutez des légumes blanchis pour tremper dans la sauce."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer la sauce",
+     "Mixez les piments, l'ail et les échalotes avec le citron vert.",
+     "La sauce doit être bien relevée : elle donne tout le goût au plat.",
+     [
+      "Hachez les 3 piments, les 3 gousses d'ail et les 3 échalotes.",
+      "Pressez les 2 citrons verts et mélangez avec le sel et le sucre.",
+      "Ajoutez les 20 ml d'huile et réservez dans un bol."
+     ]
+    ],
+    [
+     "Cuire l'ambuyat",
+     "Mélangez la fécule avec l'eau chaude jusqu'à obtenir une pâte translucide.",
+     "Remuez sans arrêt : la fécule épaissit très vite.",
+     [
+      "Mélangez les 250 g de fécule de sagou avec 250 ml d'eau froide.",
+      "Versez 750 ml d'eau bouillante petit à petit en remuant à la cuillère en bois.",
+      "Chauffez 5 min à feu doux en remuant, jusqu'à ce que la pâte devienne translucide."
+     ]
+    ],
+    [
+     "Servir",
+     "Servez l'ambuyat tiède avec la sauce.",
+     "On prend la pâte avec des baguettes en bambou, puis on la trempe dans la sauce.",
+     [
+      "Versez l'ambuyat dans un grand bol.",
+      "Servez la sauce dans des petits bols.",
+      "Mangez en trempant chaque bouchée dans la sauce."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Ambuyat",
+       "feu doux",
+       5
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Bol",
+     [
+      "Prenez l'ambuyat avec des baguettes en bambou.",
+      "Trempez-le dans la sauce.",
+      "Mangez en une bouchée."
+     ],
+     "L'ambuyat est collant : on l'appelle la nourriture glissante du Brunei."
+    ]
+   },
+   "cuissonIngredients": "0:2.0",
+   "photosEtapes": "epices casserole plat",
+   "country": "Brunei",
+   "countryRegion": "Asie",
+   "totalMin": 20,
+   "ingredients": [
+    {
+     "product": "Fécule de sagou|g",
+     "name": "Fécule de sagou",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Piments rouges|pcs",
+     "name": "Piments rouges",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Échalotes|pcs",
+     "name": "Échalotes",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Citrons verts|pcs",
+     "name": "Citrons verts",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Huile|ml",
+     "name": "Huile",
+     "qty": 20,
+     "unit": "ml"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 4,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 10,
+     "unit": "g"
     }
    ]
   }
