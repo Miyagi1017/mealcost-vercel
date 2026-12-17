@@ -81,6 +81,21 @@ export const monterAtelier = (racine, recipe, cuissons) => {
       <button type="button" class="atelier-bouton" data-pause aria-label="Mettre l'animation en pause"><span class="material-symbols-outlined" aria-hidden="true">pause</span></button>
       <button type="button" class="atelier-bouton" data-suiv aria-label="Geste suivant"><span class="material-symbols-outlined" aria-hidden="true">chevron_right</span></button>
     </div>`;
+  // Sous la scène, le geste en cours et son minuteur : on lit et on lance la cuisson sans quitter l'animation.
+  const scenePlus = document.createElement('div');
+  scenePlus.className = 'atelier-poste';
+  const bandeau = document.createElement('div');
+  bandeau.className = 'atelier-bandeau';
+  bandeau.innerHTML = `
+    <p class="atelier-bandeau-texte"></p>
+    <div class="atelier-bandeau-minuteur" hidden>
+      <span class="atelier-bandeau-label"></span>
+      <span class="atelier-bandeau-temps" role="timer"></span>
+      <button type="button" class="atelier-bandeau-bouton" data-lancer></button>
+      <button type="button" class="atelier-bandeau-bouton est-secondaire" data-remettre>Réinitialiser</button>
+      <span class="atelier-bandeau-barre" aria-hidden="true"><span></span></span>
+    </div>`;
+  scenePlus.append(scene, bandeau);
   const $ = (s) => scene.querySelector(s);
   const canvas = $('.atelier-canvas');
   const traits = $('.atelier-traits');
@@ -88,7 +103,7 @@ export const monterAtelier = (racine, recipe, cuissons) => {
 
   // Les cartes sans scène gardent un bouton pour l'y amener, au clavier comme au doigt.
   slots.forEach((slot, i) => (slot.innerHTML = boutonAttente(i, parEtape[i].length)));
-  slots[0].replaceChildren(scene);
+  slots[0].replaceChildren(scenePlus);
   slots[0].classList.add('est-actif');
 
   // Hauteur de l'en-tête quand il reste fixe (grand écran) : la scène se colle juste dessous.
@@ -197,6 +212,37 @@ export const monterAtelier = (racine, recipe, cuissons) => {
   // Quand on fait défiler la liste des gestes, c'est la lecture qui mène : l'enchaînement
   // automatique attend 10 s sans défilement avant de reprendre.
   let pilotageJusqua = 0;
+  // Le minuteur du bandeau est un reflet de celui de la carte (même temps, mêmes boutons) :
+  // il n'y a qu'un minuteur par cuisson, qu'on le lance d'ici ou de la liste.
+  let minuteurCarte = null;
+  const zoneMinuteur = bandeau.querySelector('.atelier-bandeau-minuteur');
+  const refleter = () => {
+    if (!minuteurCarte) return;
+    bandeau.querySelector('.atelier-bandeau-temps').textContent = minuteurCarte.querySelector('[data-time]').textContent;
+    bandeau.querySelector('[data-lancer]').textContent = minuteurCarte.querySelector('[data-action]').textContent;
+    bandeau.querySelector('.atelier-bandeau-barre span').style.width = minuteurCarte.querySelector('[data-barre]')?.style.width || '0%';
+    zoneMinuteur.dataset.etat = minuteurCarte.dataset.etat ?? 'pret';
+  };
+  setInterval(refleter, 250);
+  bandeau.querySelector('[data-lancer]').addEventListener('click', () => {
+    minuteurCarte?.querySelector('[data-toggle]').click();
+    refleter();
+  });
+  bandeau.querySelector('[data-remettre]').addEventListener('click', () => {
+    minuteurCarte?.querySelector('[data-reset]').click();
+    refleter();
+  });
+  const majBandeau = (sc) => {
+    bandeau.querySelector('.atelier-bandeau-texte').textContent = sc.texte;
+    const li = sc.dressage ? null : racine.querySelector(`[data-gestes="${etape}"]`)?.children[sc.rang];
+    minuteurCarte = li?.querySelector('[data-timer]') ?? null;
+    zoneMinuteur.hidden = !minuteurCarte;
+    if (minuteurCarte) {
+      bandeau.querySelector('.atelier-bandeau-label').textContent = minuteurCarte.querySelector('p')?.textContent ?? '';
+      refleter();
+    }
+  };
+
   const programmer = () => {
     clearTimeout(minuteur);
     const liste = parEtape[etape];
@@ -222,19 +268,20 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     $('.atelier-progression').innerHTML = liste.map((_, i) => `<span class="${i === geste ? 'est-courant' : i < geste ? 'est-fait' : ''}"></span>`).join('');
     scene.setAttribute('aria-label', `Animation de l'étape ${etape + 1}, ${ou} : ${sc.texte}`);
     surligner();
+    majBandeau(sc);
     if (reduit || enPause) atelier.rendu();
     programmer();
   };
 
   const activer = (i) => {
-    if (i === etape && slots[i].contains(scene)) return;
+    if (i === etape && slots[i].contains(scenePlus)) return;
     const ancien = etape;
     etape = i;
     if (ancien !== i) {
       slots[ancien].innerHTML = boutonAttente(ancien, parEtape[ancien].length);
       slots[ancien].classList.remove('est-actif');
     }
-    slots[i].replaceChildren(scene);
+    slots[i].replaceChildren(scenePlus);
     slots[i].classList.add('est-actif');
     dernierLu = -1;
     atelier.redimensionner();
@@ -273,7 +320,7 @@ export const monterAtelier = (racine, recipe, cuissons) => {
   const suivreGestes = () => {
     const liste = racine.querySelector(`[data-gestes="${etape}"]`);
     if (!liste) return;
-    const bas = scene.getBoundingClientRect().bottom;
+    const bas = scenePlus.getBoundingClientRect().bottom;
     const ligne = bas + (innerHeight - bas) * 0.3;
     const items = [...liste.children];
     let lu = -1;
@@ -319,6 +366,23 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     else return;
     e.preventDefault();
   });
+
+  // Glisser du doigt sur le bandeau ou la scène : geste suivant ou précédent.
+  let depart = null;
+  scenePlus.addEventListener('touchstart', (e) => (depart = e.touches[0]), { passive: true });
+  scenePlus.addEventListener(
+    'touchend',
+    (e) => {
+      if (!depart) return;
+      const dx = e.changedTouches[0].clientX - depart.clientX;
+      const dy = e.changedTouches[0].clientY - depart.clientY;
+      depart = null;
+      if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+      pilotageJusqua = Date.now() + 10000;
+      jouer(geste + (dx < 0 ? 1 : -1));
+    },
+    { passive: true },
+  );
 
   jouer(0);
   majPause();

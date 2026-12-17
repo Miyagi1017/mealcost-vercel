@@ -423,8 +423,112 @@
   z-index: 5;
 }
 
-.atelier-slot.est-actif .atelier-scene {
+.atelier-slot.est-actif .atelier-poste {
+  border-radius: 12px;
   box-shadow: 0 10px 24px -14px rgb(63 30 43 / 0.45);
+}
+
+.atelier-poste .atelier-scene {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+/* Bandeau sous la scène : le geste en cours, puis son minuteur s'il en a un. */
+.atelier-bandeau {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+  border: 1px solid #f0cfd6;
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+  background: #fffdf9;
+}
+
+.atelier-bandeau-texte {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #24181c;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.atelier-bandeau-minuteur {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.atelier-bandeau-label {
+  flex-basis: 100%;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #356758;
+}
+
+.atelier-bandeau-temps {
+  font-family: 'Spline Sans Mono', monospace;
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+  color: #24181c;
+  min-width: 4.5ch;
+}
+
+.atelier-bandeau-minuteur[data-etat='fin-proche'] .atelier-bandeau-temps,
+.atelier-bandeau-minuteur[data-etat='fini'] .atelier-bandeau-temps {
+  color: #a52e55;
+}
+
+.atelier-bandeau-bouton {
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 8px;
+  background: #a52e55;
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.atelier-bandeau-bouton:hover {
+  background: #96244a;
+}
+
+.atelier-bandeau-bouton.est-secondaire {
+  background: #fff;
+  color: #24181c;
+  border: 1px solid #f0cfd6;
+}
+
+.atelier-bandeau-bouton.est-secondaire:hover {
+  background: #ffebf0;
+}
+
+.atelier-bandeau-bouton:focus-visible {
+  outline: 3px solid #a52e55;
+  outline-offset: 2px;
+}
+
+.atelier-bandeau-barre {
+  flex-basis: 100%;
+  height: 4px;
+  border-radius: 999px;
+  background: #f3dde2;
+  overflow: hidden;
+}
+
+.atelier-bandeau-barre span {
+  display: block;
+  height: 100%;
+  background: #a52e55;
+  transition: width 0.25s linear;
 }
 
 /* Sur téléphone, la scène reprend la largeur laissée au numéro de l'étape. */
