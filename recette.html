@@ -6,7 +6,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=add,alarm_on,arrow_back,arrow_forward,auto_awesome,auto_stories,back_hand,blender,check,check_circle,chevron_left,chevron_right,cloud_off,delete,eco,home,lightbulb,local_bar,local_fire_department,location_on,menu_book,nutrition,oven_gen,pause,play_arrow,public,radio_button_unchecked,refresh,remove,replay,restart_alt,restaurant,schedule,search_off,soup_kitchen,storefront,timer&amp;display=block" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=add,alarm_on,arrow_back,arrow_forward,auto_awesome,auto_stories,back_hand,blender,check,check_circle,chevron_left,chevron_right,cloud_off,delete,eco,home,lightbulb,local_bar,local_fire_department,location_on,menu_book,nutrition,oven_gen,pause,play_arrow,public,radio_button_unchecked,refresh,remove,replay,restart_alt,restaurant,schedule,search,search_off,soup_kitchen,storefront,timer&amp;display=block" rel="stylesheet">
   <!-- icon_names : seules les icônes du site sont téléchargées (11 Ko au lieu de 1,1 Mo).
        Toute nouvelle icône doit être ajoutée à cette liste, en ordre alphabétique, sur les 3 pages. -->
   <style>
@@ -109,6 +109,11 @@
           <span class="font-body text-body-sm text-light-on-surface-variant" aria-hidden="true">/</span>
           <span id="breadcrumb-name" class="truncate font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Fiche recette</span>
         </div>
+        <form role="search" action="/" method="get" class="relative order-last w-full sm:order-none sm:w-64">
+          <label for="recherche-entete" class="sr-only">Rechercher une recette</label>
+          <span class="material-symbols-outlined pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-title-lg text-light-on-surface-variant" aria-hidden="true">search</span>
+          <input id="recherche-entete" name="q" type="search" enterkeyhint="search" placeholder="Rechercher une recette" class="min-h-11 w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest py-gutter-xs pl-11 pr-gutter-sm font-body text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary-container focus:outline-none focus:ring-2 focus:ring-light-primary">
+        </form>
         <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-mint-soft text-light-primary font-label text-label-sm" data-design-text-token="label-sm">
           <span class="inline-block w-2 h-2 rounded-full bg-savings-green" aria-hidden="true"></span>
           Prix estimés · 6 enseignes

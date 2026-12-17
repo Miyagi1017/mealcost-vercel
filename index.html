@@ -5,7 +5,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=add,alarm_on,arrow_back,arrow_forward,auto_awesome,auto_stories,back_hand,blender,check,check_circle,chevron_left,chevron_right,cloud_off,delete,eco,home,lightbulb,local_bar,local_fire_department,location_on,menu_book,nutrition,oven_gen,pause,play_arrow,public,radio_button_unchecked,refresh,remove,replay,restart_alt,restaurant,schedule,search_off,soup_kitchen,storefront,timer&amp;display=block" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;icon_names=add,alarm_on,arrow_back,arrow_forward,auto_awesome,auto_stories,back_hand,blender,check,check_circle,chevron_left,chevron_right,cloud_off,delete,eco,home,lightbulb,local_bar,local_fire_department,location_on,menu_book,nutrition,oven_gen,pause,play_arrow,public,radio_button_unchecked,refresh,remove,replay,restart_alt,restaurant,schedule,search,search_off,soup_kitchen,storefront,timer&amp;display=block" rel="stylesheet">
   <!-- icon_names : seules les icônes du site sont téléchargées (11 Ko au lieu de 1,1 Mo).
        Toute nouvelle icône doit être ajoutée à cette liste, en ordre alphabétique, sur les 3 pages. -->
   <style>
@@ -107,6 +107,13 @@
         <!-- Recipe Cards with Cost per Serving -->
         <section class="flex flex-col gap-gutter-md">
           <h2 class="sr-only">Choisissez une recette</h2>
+          <form id="recherche" role="search" class="flex flex-col gap-gutter-xs" action="/" method="get">
+            <label for="recherche-champ" class="font-label text-label-lg text-light-on-surface">Rechercher une recette</label>
+            <div class="relative max-w-xl">
+              <span class="material-symbols-outlined pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-title-lg text-light-on-surface-variant" aria-hidden="true">search</span>
+              <input id="recherche-champ" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Un plat, un pays ou un ingrédient : curry, Pérou, aubergine…" class="min-h-11 w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest py-gutter-sm pl-11 pr-gutter-md font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary-container focus:outline-none focus:ring-2 focus:ring-light-primary">
+            </div>
+          </form>
           <div class="flex flex-wrap gap-gutter-sm" role="group" aria-label="Recettes à afficher">
             <button type="button" data-tab="tout" aria-pressed="true" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Tout</button>
             <button type="button" data-tab="entree" aria-pressed="false" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Entrées</button>
@@ -116,6 +123,11 @@
             <button type="button" data-tab="favoris" aria-pressed="false" class="min-h-11 rounded-full border px-gutter-md font-label text-label-lg transition-colors border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-mint-soft aria-pressed:border-light-primary-container aria-pressed:bg-light-primary-container aria-pressed:text-white">Favoris (<span id="favorites-count">0</span>)</button>
           </div>
           <p id="favorites-empty" hidden class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg font-body text-body-md text-light-on-surface-variant">Aucun favori pour l’instant. Touchez le cœur d’un plat pour le retrouver ici.</p>
+          <div id="recherche-vide" hidden class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col items-start gap-gutter-sm">
+            <p class="font-body text-body-md text-light-on-surface-variant">Aucune recette ne correspond à « <span id="recherche-terme"></span> » dans cet onglet.</p>
+            <button type="button" id="recherche-effacer" class="min-h-11 rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md font-label text-label-lg text-light-on-surface hover:bg-mint-soft transition-colors">Effacer la recherche</button>
+          </div>
+          <p id="recherche-resultats" class="font-body text-body-sm text-light-on-surface-variant" aria-live="polite"></p>
           <p id="favorites-status" class="sr-only" aria-live="polite"></p>
           <div id="dish-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch"></div>
           <script>

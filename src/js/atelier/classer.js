@@ -272,6 +272,20 @@ export const scenesDe = (recipe, cuissonsParEtape = []) => {
   return scenes;
 };
 
+// Ce que fait la main dans le geste, pour l'animer : verser, remuer, couvrir, saupoudrer, dorer.
+const ACTIONS = [
+  ['verser', /\bvers(ez|er)\b|mouill(ez|er)|deglac\w*|arros(ez|er)|nappe[rz]|\bajoutez (les |le |la )?\d+ ?(ml|cl|l)\b|couvrez d.eau|delayez/],
+  ['remuer', /\bremu(ez|er|ant)|melang(ez|er|eant)|tourn(ez|ant)|incorpor(ez|er)|grattant/],
+  ['couvrir', /\bcouvr(ez|ir|ez-|ant)|a couvert|couvercle/],
+  ['saupoudrer', /saupoudr|\bsalez|poivrez|parsem|assaisonn|une pincee|pincee de/],
+  ['dorer', /\bdor(ez|er|es|ee|ent)|saisi|color(ez|er)|griller|grillez|roussi|caramelis|blondi/],
+];
+// « sans la remuer », « sans couvrir » : une négation annule le geste.
+export const actionsDe = (texte) => {
+  const t = texte.replace(/sans (le |la |les |l )?(remu\w*|melang\w*|couvr\w*|tourn\w*)/g, ' ');
+  return ACTIONS.filter(([, m]) => m.test(t)).map(([a]) => a);
+};
+
 const sceneGeste = (recipe, { poste, geste, cuissons, titre, astuce, etape, rang, total, repli, dressage = false, coupes = new Map() }) => {
   const cites = recipe.ingredients.filter((ing) => mentionne(ing.name, geste));
   const vus = new Set();
@@ -326,6 +340,7 @@ const sceneGeste = (recipe, { poste, geste, cuissons, titre, astuce, etape, rang
     ingredients: specs,
     specs: specs.length ? specs : repli?.specs?.length ? repli.specs : (repli?.ingredients ?? []).map((x) => ({ type: typeDe(x.nom), coupe: coupes.get(x.nom) ?? coupeParDefaut(typeDe(x.nom)), couleur: x.couleur, nom: x.nom })),
     decoupe,
+    actions: actionsDe(tout),
     etiquettes: etiquettes.slice(0, 4),
     liquide: poste === 'cocotte' ? (repli?.liquide && repli.poste === 'cocotte' ? repli.liquide : teinteLiquide(liquideTexte)) : null,
   };

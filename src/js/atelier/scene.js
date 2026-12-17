@@ -3,6 +3,7 @@
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { creerEntier, creerMorceau, nombrePour } from './formes.js';
+import { ajouterGestes, textureBois, textureCarrelage } from './gestes3d.js';
 
 const TAU = Math.PI * 2;
 const COUPE = Math.PI * 0.5; // quart retiré, face à la caméra
@@ -204,6 +205,8 @@ const POSTES = {
     pot.add(liquide);
     const morceaux = pluie(pot, sc.specs, 14, new THREE.Vector3(0, 0.07 + niveau - 0.02, 0), 0.55, sc.seed, 0.15);
     const bouillir = bulles(pot, 0.7, 0.12, 0.07 + niveau, sec ? 0 : feu);
+    const gestes = ajouterGestes(g, sc, { rebord: 0.2 + 0.95, surface: 0.2 + 0.07 + niveau, rayon: 0.75, couleur: '#A52E55', enCoupe, morceaux, couleurLiquide: sc.liquide });
+    const verse = (sc.actions ?? []).includes('verser');
     const fumer = vapeur(g, 1.05, sec ? feu / 6 : feu / 3);
     ancre(g, 'contenu', 0.15, 0.55, 0.55);
     ancre(g, 'feu', -0.45, 0.1, 0.55);
@@ -211,7 +214,9 @@ const POSTES = {
     ancre(g, 'poste', 0.75, 0.5, 0.35);
     g.userData.anime = (t, reduit) => {
       g.children[0].userData.anime(t);
-      liquide.scale.y = Math.max(0.001, easeOut(t / 0.9));
+      // Quand on verse, le niveau monte avec le filet ; sinon il est déjà là.
+      liquide.scale.y = Math.max(0.001, verse && !reduit ? easeOut((t - 0.9) / 2.2) : easeOut(t / 0.9));
+      gestes(t, reduit);
       for (const m of morceaux) if (chute(m, t) && !reduit) m.position.y = m.userData.cible.y + Math.sin(t * (1 + feu * 0.6) + m.userData.phase) * 0.02 * feu;
       if (!reduit) {
         bouillir(t);
@@ -249,6 +254,7 @@ const POSTES = {
     huile.position.y = 0.25;
     g.add(huile);
     const morceaux = pluie(g, sc.specs, 12, new THREE.Vector3(0, 0.32, 0), 0.6, sc.seed, 0.17);
+    const gestes = ajouterGestes(g, sc, { rebord: 0.42, surface: 0.3, rayon: 0.8, couleur: '#3B3336', enCoupe, morceaux, spatule: true });
     const spatule = new THREE.Group();
     const lame = new THREE.Mesh(new RoundedBoxGeometry(0.34, 0.02, 0.26, 2, 0.01), mat('#D6C3A6'));
     const tige = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.03, 1.1, 10), mat('#D6C3A6'));
@@ -270,6 +276,7 @@ const POSTES = {
     ancre(g, 'poste', 0.8, 0.3, 0.2);
     g.userData.anime = (t, reduit) => {
       g.children[0].userData.anime(t);
+      gestes(t, reduit);
       for (const m of morceaux) {
         if (chute(m, t) && !reduit) {
           m.position.x = m.userData.cible.x + Math.sin(t * 30 + m.userData.phase) * 0.004 * feu;
@@ -353,7 +360,7 @@ const POSTES = {
 
   planche(sc) {
     const g = new THREE.Group();
-    const bois = mat('#C98F5B', { roughness: 0.75 });
+    const bois = new THREE.MeshStandardMaterial({ map: textureBois('#C98F5B', '#A86E3E', 1), roughness: 0.7 });
     const planche = new THREE.Mesh(new RoundedBoxGeometry(2.2, 0.1, 1.3, 3, 0.05), bois);
     planche.position.y = 0.05;
     planche.castShadow = planche.receiveShadow = true;
@@ -385,6 +392,7 @@ const POSTES = {
       tranches.push(tr);
     }
     const tas = sc.specs.length > 1 ? pluie(g, sc.specs.slice(1), 8, new THREE.Vector3(-0.65, 0.14, -0.38), 0.18, sc.seed + 3) : [];
+    const gestes = ajouterGestes(g, { ...sc, actions: (sc.actions ?? []).filter((a) => a === 'saupoudrer') }, { rebord: 0.1, surface: 0.14, rayon: 0.6 });
     ancre(g, 'contenu', sc.decoupe ? 0.65 : gauche + longueur / 2, 0.2, 0.3);
     ancre(g, 'outil', 0.17, 0.75, 0.3);
     ancre(g, 'poste', -0.85, 0.2, 0.45);
@@ -407,6 +415,7 @@ const POSTES = {
       couteau.position.y = nb ? 0.32 + hauteur + (s < 0.35 ? 0 : Math.sin(((s - 0.35) / 0.65) * Math.PI) * 0.26) + (t < 0.5 ? 0.26 : 0) : 0.25;
       if (!nb) couteau.rotation.set(0, 0.9, Math.PI / 2);
       for (const m of tas) chute(m, reduit ? 9 : t);
+      gestes(t, reduit);
     };
     return { groupe: g, camera: [0, 2.2, 2.7], cible: [0, 0.18, 0] };
   },
@@ -433,6 +442,7 @@ const POSTES = {
     pate.scale.y = 0.001;
     g.add(pate);
     const morceaux = pluie(g, sc.specs.length > 1 ? sc.specs.slice(1) : sc.specs, 10, new THREE.Vector3(0, 0.44, 0), 0.55, sc.seed, 0.12);
+    const gestes = ajouterGestes(g, { ...sc, actions: (sc.actions ?? []).filter((a) => a !== 'couvrir' && a !== 'dorer') }, { rebord: 0.75, surface: 0.42, rayon: 0.8, spatule: true, couleurLiquide: '#F6EEDD' });
     const fouet = new THREE.Group();
     for (let i = 0; i < 5; i++) {
       const brin = new THREE.Mesh(new THREE.TorusGeometry(0.16, 0.008, 6, 24, Math.PI), mat('#D9DCE0', { metalness: 0.8, roughness: 0.2 }));
@@ -451,6 +461,7 @@ const POSTES = {
     ancre(g, 'poste', -0.85, 0.5, 0.35);
     g.userData.anime = (t, reduit) => {
       pate.scale.y = Math.max(0.001, easeOut(t / 0.8));
+      gestes(t, reduit);
       if (reduit) {
         for (const m of morceaux) chute(m, 9);
         return;
@@ -511,11 +522,13 @@ const POSTES = {
     const morceaux = pluie(g, sc.specs, 16, new THREE.Vector3(0, 0.1, 0), 0.5, sc.seed, 0.17);
     const herbes = pluie(g, [{ type: 'herbe', coupe: 'brunoise', couleur: '#4E9A4A', nom: 'persil' }], 14, new THREE.Vector3(0, 0.28, 0), 0.55, sc.seed + 9, 0.05);
     herbes.forEach((h) => (h.userData.depart += 1.1));
+    const gestes = ajouterGestes(g, { ...sc, actions: (sc.actions ?? []).filter((a) => a === 'verser' || a === 'saupoudrer') }, { rebord: 0.15, surface: 0.14, rayon: 0.8, couleurLiquide: '#A85A2E' });
     ancre(g, 'contenu', 0.1, 0.25, 0.4);
     ancre(g, 'garniture', -0.3, 0.35, 0.2);
     ancre(g, 'poste', 0.95, 0.15, 0.35);
     g.userData.anime = (t, reduit) => {
       for (const m of [...morceaux, ...herbes]) chute(m, reduit ? 9 : t);
+      gestes(t, reduit);
     };
     return { groupe: g, camera: [0, 2.5, 2.7], cible: [0, 0.15, 0] };
   },
@@ -595,17 +608,15 @@ export const creerScene = (canvas, { reduit: reduitInitial = false } = {}) => {
   scene.add(soleil);
 
   // Plan de travail en bois clair, comme l'établi.
-  const plan = new THREE.Mesh(new RoundedBoxGeometry(30, 0.3, 20, 3, 0.08), mat('#E7C9A0', { roughness: 0.85 }));
+  const plan = new THREE.Mesh(new RoundedBoxGeometry(30, 0.3, 20, 3, 0.08), new THREE.MeshStandardMaterial({ map: textureBois('#E7C9A0', '#C99B68', 6), roughness: 0.8 }));
+  // Crédence carrelée derrière le plan de travail, pour situer la scène dans une cuisine.
+  const mur = new THREE.Mesh(new THREE.PlaneGeometry(30, 8), new THREE.MeshStandardMaterial({ map: textureCarrelage(), roughness: 0.4 }));
+  mur.position.set(0, 4, -2.3);
+  mur.receiveShadow = true;
+  scene.add(mur);
   plan.position.set(0, -0.15, 7.8);
   plan.receiveShadow = true;
   scene.add(plan);
-  const veines = new THREE.Group();
-  for (let i = 0; i < 26; i++) {
-    const v = new THREE.Mesh(new THREE.BoxGeometry(30, 0.002, 0.015), mat('#D8B286'));
-    v.position.set(0, 0.001, -1.9 + i * 0.7 + ((i * 13) % 5) * 0.03);
-    veines.add(v);
-  }
-  scene.add(veines);
 
   let actuel = null;
   let sortant = null;

@@ -119,7 +119,28 @@ const status = document.getElementById('favorites-status');
 const [lastTab] = read('sessionStorage', TAB);
 let view = isBack && tabs.some((tab) => tab.dataset.tab === lastTab) ? lastTab : 'tout';
 
-const isVisible = (slug) => view === 'tout' || (view === 'favoris' ? favorites.has(slug) : types.get(slug) === view);
+// Recherche : nom, pays, région, description et ingrédients, sans tenir compte des accents.
+// Tous les mots tapés doivent se retrouver dans la recette : « poulet coco » trouve les currys au lait de coco.
+const plain = (text) =>
+  String(text ?? '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/œ/g, 'oe')
+    .replace(/[’']/g, ' ');
+const index = new Map(
+  RECIPES.map((recipe) => [
+    recipe.slug,
+    plain([recipe.name, recipe.country, recipe.region, recipe.countryRegion, recipe.description, ...(recipe.ingredients ?? []).map((i) => i.name)].join(' ')),
+  ]),
+);
+const champ = document.getElementById('recherche-champ');
+let terme = new URLSearchParams(window.location.search).get('q')?.trim() ?? '';
+champ.value = terme;
+const mots = () => plain(terme).split(/\s+/).filter(Boolean);
+const correspond = (slug) => mots().every((mot) => index.get(slug).includes(mot));
+
+const isVisible = (slug) => (view === 'tout' || (view === 'favoris' ? favorites.has(slug) : types.get(slug) === view)) && correspond(slug);
 
 const render = () => {
   items.forEach(({ item, heart }, slug) => {
@@ -128,6 +149,10 @@ const render = () => {
   });
   document.getElementById('favorites-count').textContent = String(favorites.size);
   document.getElementById('favorites-empty').hidden = view !== 'favoris' || favorites.size > 0;
+  const visibles = slugs.filter(isVisible).length;
+  document.getElementById('recherche-vide').hidden = !terme || visibles > 0 || (view === 'favoris' && favorites.size === 0);
+  document.getElementById('recherche-terme').textContent = terme;
+  document.getElementById('recherche-resultats').textContent = terme ? `${visibles} recette${visibles > 1 ? 's' : ''} pour « ${terme} »` : '';
   tabs.forEach((tab) => tab.setAttribute('aria-pressed', String(tab.dataset.tab === view)));
 };
 
@@ -153,6 +178,27 @@ tabs.forEach((tab) =>
 );
 save('sessionStorage', TAB, [view]);
 render();
+
+// La recherche filtre à la frappe et reste dans l'adresse : on peut la partager ou revenir dessus.
+const appliquer = () => {
+  terme = champ.value.trim();
+  const url = new URL(window.location.href);
+  if (terme) url.searchParams.set('q', terme);
+  else url.searchParams.delete('q');
+  window.history.replaceState(null, '', url);
+  render();
+};
+champ.addEventListener('input', appliquer);
+document.getElementById('recherche').addEventListener('submit', (event) => {
+  event.preventDefault();
+  appliquer();
+  champ.blur();
+});
+document.getElementById('recherche-effacer').addEventListener('click', () => {
+  champ.value = '';
+  appliquer();
+  champ.focus();
+});
 
 const added = new Map(RECIPES.map((recipe) => [recipe.slug, recipe.name]));
 document.getElementById('credits-list').innerHTML = credits
