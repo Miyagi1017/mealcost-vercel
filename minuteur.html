@@ -29,7 +29,7 @@
 
   <div class="min-h-screen flex flex-col lg:flex-row">
     <!-- Persistent Kawaii Berry Sidebar -->
-    <aside class="w-full lg:w-64 lg:fixed lg:inset-y-0 lg:left-0 bg-sidebar-bg text-sidebar-text flex flex-col p-gutter-md lg:p-gutter-lg z-20 shrink-0">
+    <aside class="w-full lg:w-64 lg:fixed lg:inset-y-0 lg:left-0 bg-sidebar-bg text-sidebar-text flex flex-col p-gutter-md lg:p-gutter-lg lg:overflow-y-auto z-20 shrink-0">
       <!-- Brand -->
       <div class="flex items-center gap-gutter-sm pb-gutter-lg">
         <div class="w-10 h-10 rounded-md bg-mint-accent text-light-primary flex items-center justify-center shrink-0">
@@ -41,18 +41,6 @@
           </div>
           <span class="font-label text-label-sm uppercase tracking-wider text-sidebar-muted" data-design-text-token="label-sm">RECETTES &amp; COÛTS</span>
         </div>
-      </div>
-
-      <!-- Workspace Pill -->
-      <div class="hidden lg:flex items-center gap-gutter-sm p-gutter-sm rounded-md bg-sidebar-surface border border-sidebar-border mb-gutter-lg">
-        <div class="w-8 h-8 rounded-full bg-mint-accent text-light-primary flex items-center justify-center font-headline text-title-sm shrink-0">
-          MC
-        </div>
-        <div class="min-w-0 flex-1">
-          <p class="font-title text-title-sm text-light-on-primary truncate" data-design-text-token="title-sm">Carnet de cuisine</p>
-          <p class="font-body text-body-sm text-sidebar-muted truncate" data-design-text-token="body-sm">Coût par portion</p>
-        </div>
-        <span class="material-symbols-outlined text-title-lg text-sidebar-muted" aria-hidden="true">chevron_right</span>
       </div>
 
       <!-- Navigation -->

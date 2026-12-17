@@ -32,7 +32,11 @@ const save = (storage, key, value) => {
 };
 
 const ORDER = 'mealcost-ordre';
+const SCROLL = 'mealcost-defilement';
 const slugs = RECIPES.map((recipe) => recipe.slug);
+
+// Les cartes arrivent après l'API : le navigateur ne peut pas restaurer seul la position du Retour.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
 // Nouvel ordre à chaque chargement ; le bouton Retour garde l'ordre précédent pour retrouver sa place.
 const shuffle = (list) => {
@@ -47,6 +51,7 @@ const previous = read('sessionStorage', ORDER);
 const isBack = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
 const order = isBack && previous.length === slugs.length && slugs.every((slug) => previous.includes(slug)) ? previous : shuffle(slugs);
 save('sessionStorage', ORDER, order);
+const previousScroll = Number(read('sessionStorage', SCROLL)[0]) || 0;
 
 // Les 3 premières cartes sont visibles dès l'arrivée : leurs photos se chargent tout de suite,
 // la toute première en priorité. Les autres attendent qu'on s'en approche.
@@ -110,6 +115,15 @@ const items = new Map(
 
 grid.append(...order.map((slug) => items.get(slug).item));
 grid.classList.remove('invisible');
+
+// Retour depuis une fiche : on retrouve la carte qu'on venait de quitter.
+if (isBack && previousScroll > 0) window.scrollTo(0, previousScroll);
+
+let lecture = window.scrollY;
+addEventListener('scroll', () => {
+  lecture = window.scrollY;
+}, { passive: true });
+addEventListener('pagehide', () => save('sessionStorage', SCROLL, [lecture]));
 
 // Onglets : une catégorie, ou les favoris. Le bouton Retour rouvre l'onglet quitté.
 const TAB = 'mealcost-onglet';
