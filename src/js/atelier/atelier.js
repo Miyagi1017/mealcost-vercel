@@ -141,7 +141,10 @@ export const monterAtelier = (racine, recipe, cuissons) => {
       p.el.remove();
       p.g.remove();
     }
-    pastilles = sc.etiquettes.map((spec, i) => {
+    // Sur une petite scène (téléphone), la durée est déjà dans le repère du geste en haut :
+    // on ne la répète pas en étiquette, il reste plus de place pour les ingrédients.
+    const petite = scene.clientWidth < 520;
+    pastilles = sc.etiquettes.filter((spec) => !(petite && spec.icone === 'timer')).map((spec, i) => {
       const el = document.createElement('div');
       el.className = `atelier-pastille${spec.ton === 'vif' ? ' est-vif' : ''}`;
       el.innerHTML = `<span class="material-symbols-outlined" aria-hidden="true">${spec.icone}</span><span>${esc(spec.texte)}</span>`;
@@ -156,47 +159,86 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     });
   };
 
+  // Placement des étiquettes : pour chacune, plusieurs places sont essayées (au-dessus, en dessous,
+  // à droite, à gauche de son objet) et on garde celle qui ne chevauche aucune autre étiquette,
+  // ne cache aucun point d'objet et reste dans le cadre, au plus près de son objet.
   atelier.surImage((ancreEcran, l, h) => {
     traits.setAttribute('viewBox', `0 0 ${l} ${h}`);
     const t = atelier.horloge();
     const etroit = l < 520;
-    const poses = [];
-    for (const p of pastilles) {
-      const a = ancreEcran(p.spec.ancre);
+    const dejaVus = new Map();
+    const items = pastilles.map((p) => {
+      let a = ancreEcran(p.spec.ancre);
+      // Deux étiquettes sur le même point (un liquide et un ingrédient du fond) : on écarte la seconde.
+      if (a) {
+        const cle = `${Math.round(a.x)}:${Math.round(a.y)}`;
+        const n = dejaVus.get(cle) ?? 0;
+        dejaVus.set(cle, n + 1);
+        if (n) a = { ...a, x: a.x + n * 22, y: a.y - n * 14 };
+      }
       const montre = !!a && a.visible && (reduit || t > p.delai);
       p.el.classList.toggle('est-visible', montre);
       p.g.style.opacity = montre ? 1 : 0;
+      return { p, a, montre };
+    });
+    const points = items.filter((i) => i.a && i.montre).map((i) => i.a);
+    // Zones interdites : le repère du geste en haut à gauche, les boutons en bas à droite.
+    const repere = $('.atelier-geste > span')?.getBoundingClientRect();
+    const cadre = scene.getBoundingClientRect();
+    const poses = [
+      { x: 0, y: 0, w: (repere ? repere.right - cadre.left : 200) + 4, h: 60 },
+      { x: l - 172, y: h - 64, w: 172, h: 64 },
+    ];
+    const chevauche = (r) => poses.reduce((s, q) => {
+      const ix = Math.min(r.x + r.w, q.x + q.w) + 6 - Math.max(r.x, q.x);
+      const iy = Math.min(r.y + r.h, q.y + q.h) + 6 - Math.max(r.y, q.y);
+      return s + (ix > 0 && iy > 0 ? ix * iy : 0);
+    }, 0);
+    const cachePoint = (r) => points.filter((pt) => pt.x > r.x - 10 && pt.x < r.x + r.w + 10 && pt.y > r.y - 10 && pt.y < r.y + r.h + 10).length;
+    for (const { p, a, montre } of items) {
       if (!a) continue;
       const w = p.el.offsetWidth;
-      const demi = p.el.offsetHeight / 2;
+      const hh = p.el.offsetHeight;
       const droite = p.spec.cote === 'auto' ? a.x > l / 2 : p.spec.cote !== 'gauche';
-      let x;
-      let y;
-      if (etroit) {
-        // Petit écran : l'étiquette se pose au-dessus de son objet, décalée vers le bord le plus proche,
-        // pour ne jamais le cacher. Le trait descend jusqu'à l'objet.
-        x = a.x - w / 2 + (droite ? 24 : -24);
-        y = a.y - 40 - demi * 2;
-      } else {
-        const long = 60 + (p.spec.ancre === 'contenu' ? 10 : 0);
-        x = droite ? a.x + long : a.x - long - w;
-        y = a.y - demi + (p.spec.dy ?? 0);
+      const ecart = etroit ? 34 : 60;
+      const dx = droite ? 24 : -24;
+      // Places essayées, de la plus naturelle à la plus éloignée : au-dessus, en dessous, sur les côtés,
+      // puis les mêmes décalées d'un ou deux rangs pour contourner une étiquette déjà posée.
+      const pas = hh + 8;
+      const base = [
+        ['dessus', a.x - w / 2 + dx, a.y - ecart - hh],
+        ['dessous', a.x - w / 2 + dx, a.y + ecart],
+        [droite ? 'droite' : 'gauche', droite ? a.x + ecart : a.x - ecart - w, a.y - hh / 2],
+        [droite ? 'gauche' : 'droite', droite ? a.x - ecart - w : a.x + ecart, a.y - hh / 2],
+      ];
+      // Grand écran : le côté d'abord, comme sur l'établi de rempotage.
+      if (!etroit) base.unshift(base.splice(2, 1)[0]);
+      const places = [];
+      for (const k of [0, 1, -1, 2, -2]) {
+        for (const [sens, x0, y0] of base) {
+          const lateral = sens === 'droite' || sens === 'gauche';
+          places.push([sens, lateral ? x0 : x0 + k * (w * 0.6), lateral ? y0 + k * pas : y0 + (sens === 'dessus' ? -1 : 1) * Math.abs(k) * pas * 0.5]);
+        }
       }
-      x = Math.max(8, Math.min(l - w - 8, x));
-      // Le haut est réservé au repère du geste, le bas aux boutons.
-      y = Math.max(64, Math.min(h - 64 - demi * 2, y));
-      for (let essai = 0; essai < 4; essai++) {
-        const gene = poses.find((r) => x < r.x + r.w + 6 && x + w + 6 > r.x && y < r.y + r.h + 6 && y + demi * 2 + 6 > r.y);
-        if (!gene) break;
-        // Collision : sur petit écran on décale de côté s'il reste la place, sinon on passe dessous.
-        const cote = droite ? gene.x + gene.w + 8 : gene.x - w - 8;
-        if (etroit && cote >= 8 && cote <= l - w - 8) x = cote;
-        else y = gene.y + gene.h + 8;
-      }
-      if (montre) poses.push({ x, y, w, h: demi * 2 });
+      let meilleure = null;
+      places.forEach(([sens, x0, y0], rang) => {
+        const x = Math.max(8, Math.min(l - w - 8, x0));
+        const y = Math.max(8, Math.min(h - hh - 8, y0));
+        const r = { x, y, w, h: hh, sens };
+        const deplace = Math.abs(x - x0) + Math.abs(y - y0);
+        const score = chevauche(r) * 60 + cachePoint(r) * 3000 + deplace * 3 + rang * 6;
+        if (!meilleure || score < meilleure.score) meilleure = { ...r, score };
+      });
+      const { x, y, sens } = meilleure;
+      if (montre) poses.push({ x, y, w, h: hh });
       p.el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
-      const bx = etroit ? Math.max(x + 12, Math.min(x + w - 12, a.x)) : droite ? x : x + w;
-      const by = etroit ? (a.y > y ? y + demi * 2 : y) : y + demi;
+      // Le trait part du bord de l'étiquette le plus proche de l'objet.
+      let bx = Math.max(x + 12, Math.min(x + w - 12, a.x));
+      let by = a.y < y ? y : a.y > y + hh ? y + hh : y + hh / 2;
+      if (sens === 'droite' || sens === 'gauche') {
+        bx = a.x < x ? x : x + w;
+        by = y + hh / 2;
+      }
       p.ligne.setAttribute('points', `${a.x.toFixed(1)},${a.y.toFixed(1)} ${bx.toFixed(1)},${by.toFixed(1)}`);
       p.point.setAttribute('transform', `translate(${a.x.toFixed(1)} ${a.y.toFixed(1)})`);
     }
