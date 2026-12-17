@@ -38,12 +38,25 @@ const groupe = (...enfants) => {
 // ---------------------------------------------------------------- reconnaître l'ingrédient
 
 const TYPES = [
+  // Cas particuliers d'abord : un nom qui ressemble à une famille mais n'en a pas la forme.
+  ['liquide', /encre de seiche|pate d.arachide|beurre de cacahuete|melasse/],
+  ['poudre', /lait en poudre|cafe moulu|coriandre (en grains|moulue)|vermicelles de chocolat|piment en flocons|noix de coco rapee|gelatine/],
+  ['pain', /pate feuilletee|feuilles de brick|feuilles a gyoza|galettes? de riz|tortillas?|pain d.epices/],
+  ['nouilles', /nouilles de riz|vermicelles de riz/],
+  ['fruit', /cerises au sirop|raisins secs/],
+  ['grain', /semoule|noisettes/],
+  ['haricotvert', /haricots? verts?/],
+  ['moule', /\bmoules?\b/],
+  ['calamar', /calamar|encornet|seiche(?! encre)/],
+  ['lardon', /saucisse/],
+  ['herbe', /ciboulette/],
+  ['oignon', /citronnelle/],
   ['herbe', /bouquet garni|pak choi|bok choy|\bchou\b|chou (blanc|vert|kale)|kale|kimchi|choucroute|nori|algue|wakame|kombu|herbes|hibiscus/],
   ['fromage', /tofu|mascarpone|ricotta|kajmak/],
   ['liquide', /miso|tahini|moutarde|mayonnaise|harissa|ketchup|chutney|confiture|\bmiel\b|ghee|grenadine|triple sec|angostura|extrait|tamarin|doubanjiang|pate de|pate miso|jameed|ginger ale|whiskey|\bvin\b|bouillon|\beau\b|\blait\b|creme(?! glacee)|sauce|huile|\bjus\b|sirop|rhum|whisky|vodka|\bgin\b|tequila|cognac|pisco|liqueur|biere|vinaigre|dashi|fumet|mirin|sake|concentre|cafe|\bthe\b|nuoc|yaourt|lait de coco|ginger beer|soda|tonic|cachaca|vermouth|campari|aperol|prosecco|champagne/],
   ['poudre', /safran|achiote|berbere|anis|allspice|girofle|genievre|cassonade|vanille|origan|marjolaine|polenta|farofa|bonite|farine|sucre|\bsel\b|poivre\b|poivre noir|cannelle|cumin|paprika|curry|curcuma|epice|muscade|levure|cacao|fecule|maizena|chapelure|en poudre|ras el|garam|zaatar|sumac|cardamome|gingembre moulu|origan seche|bicarbonate/],
   ['carotte', /carott/],
-  ['oignon', /oignon|echalote|poireau|cebette|ciboule/],
+  ['oignon', /oignon|echalote|poireau|cebette|\bciboules?\b/],
   ['ail', /\bail\b|gousse/],
   ['tomate', /tomat/],
   ['champignon', /champignon|cepe|morille|shiitake|girolle/],
@@ -58,7 +71,7 @@ const TYPES = [
   ['viande', /boeuf|veau|agneau|porc|viande|joue|paleron|jarret|gibier|canard|mouton|chevre(?! frais)/],
   ['poulet', /lapin|poulet|dinde|volaille|cuisse|blanc de/],
   ['crevette', /crevette|gambas|langoustine/],
-  ['poisson', /poisson|lieu|anchois|moule|cabillaud|saumon|thon|morue|bacalhau|lotte|bar\b|dorade|sardine|maquereau|calamar|seiche|poulpe/],
+  ['poisson', /poisson|lieu|anchois|\bmoules?\b|cabillaud|saumon|thon|morue|bacalhau|lotte|bar\b|dorade|sardine|maquereau|calamar|seiche|poulpe/],
   ['oeuf', /oeuf/],
   ['citron', /citron|lime|orange|pamplemousse|yuzu/],
   ['herbe', /persil|coriandre|basilic|menthe|aneth|ciboulette|thym|romarin|laurier|estragon|sauge|feuille|epinard|blette|cresson|roquette|salade|laitue/],
@@ -77,16 +90,18 @@ const TYPES = [
 export const typeDe = (nom) => TYPES.find(([, m]) => m.test(plain(nom)))?.[0] ?? 'autre';
 
 // La coupe dite dans un geste, sinon celle qu'on attend de ce type d'ingrédient.
+// La forme dite (« en dés », « en rondelles ») passe avant le verbe (« émincez »).
 const COUPES = [
-  ['rape', /\brap(e|ez|er|es)\b/],
-  ['brunoise', /brunoise|hache(z|r)? fin|finement hache|cisele|ciselez|hachez|hacher|mixe/],
-  ['julienne', /julienne|allumette|fines? lanieres?|batonnets?|frites?/],
-  ['lanieres', /laniere|lamelle de poivron|en bandes/],
-  ['demilune', /demi-rondelle|demi-lune|lamelle|emincez|emincer|emince/],
+  ['demilune', /demi-rondelle|demi-lune/],
   ['rondelles', /rondelle/],
+  ['des', /en (petits )?des\b|des de \d|en cubes?|cubes de|macedoine|mirepoix|en morceaux|morceaux de|troncons?/],
+  ['julienne', /julienne|allumette|batonnets?|frites?/],
+  ['lanieres', /laniere|en bandes/],
   ['quartiers', /quartier|en quatre|en 4\b|en deux|moitie|en 2\b|en huit|en 8\b/],
-  ['des', /\bdes\b(?! (oignons|carottes|tomates|pommes|champignons|poivrons))|en cubes?|cubes de|macedoine|mirepoix|en morceaux|morceaux de/],
   ['tranches', /tranche/],
+  ['rape', /\brap(e|ez|er|es)\b/],
+  ['brunoise', /brunoise|hache(z|r)? fin|finement hache|cisele|ciselez|hachez|hacher|mixe|concass/],
+  ['demilune', /lamelle|emincez|emincer|emince/],
   ['emiette', /emiett|effiloch/],
 ];
 
@@ -100,6 +115,9 @@ const COUPE_PAR_DEFAUT = {
   courgette: 'rondelles',
   aubergine: 'des',
   pdt: 'des',
+  haricotvert: 'entier',
+  moule: 'entier',
+  calamar: 'rondelles',
   racine: 'des',
   poudre: 'des',
   liquide: 'des',
@@ -125,7 +143,9 @@ const COUPE_PAR_DEFAUT = {
   autre: 'des',
 };
 
-export const coupeDansTexte = (texte) => COUPES.find(([, m]) => m.test(plain(texte)))?.[0] ?? null;
+// « Coupez le feu » n'est pas une découpe.
+export const sansFeuCoupe = (t) => t.replace(/coupe(z|r)? (le|les) feux?/g, 'eteignez le feu');
+export const coupeDansTexte = (texte) => COUPES.find(([, m]) => m.test(sansFeuCoupe(plain(texte))))?.[0] ?? null;
 export const coupeParDefaut = (type) => COUPE_PAR_DEFAUT[type] ?? 'des';
 
 // ---------------------------------------------------------------- palettes
@@ -163,7 +183,7 @@ const peauDe = (type, nom) => {
   if (type === 'courgette' && /celeri/.test(n)) return ['#8DB85A', '#DDEBB8'];
   if (type === 'gingembre' && /soja/.test(n)) return ['#F4F1E2', '#FBF8EE'];
   if (type === 'oignon' && /rouge/.test(n)) return PEAU.oignonRouge;
-  if (type === 'oignon' && /poireau|cebette|ciboule/.test(n)) return ['#5E9A45', '#EEF3D9'];
+  if (type === 'oignon' && /poireau|cebette|ciboule|citronnelle/.test(n)) return ['#5E9A45', '#EEF3D9'];
   if (type === 'courgette' && /concombre/.test(n)) return PEAU.concombre;
   if (type === 'citron' && /vert|lime/.test(n)) return PEAU.lime;
   if (type === 'citron' && /orange|pamplemousse/.test(n)) return ['#F08A24', '#F8B35C'];
@@ -240,13 +260,27 @@ const morceauBrut = (spec, aleat) => {
   if (type === 'poudre') {
     // Une pincée : de fins grains clairs ou colorés.
     const n = plain(nom);
-    const c = /paprika|piment|sumac/.test(n) ? '#C0392B' : /curry|curcuma/.test(n) ? '#E0A526' : /cannelle|cumin|cacao|muscade/.test(n) ? '#8A5A33' : /poivre/.test(n) ? '#3B3330' : '#FBF8F1';
+    const c = /noix de coco/.test(n) ? '#FFFFFF' : /chocolat|cafe/.test(n) ? '#3B2420' : /paprika|piment|sumac/.test(n) ? '#C0392B' : /curry|curcuma/.test(n) ? '#E0A526' : /cannelle|cumin|cacao|muscade/.test(n) ? '#8A5A33' : /poivre/.test(n) ? '#3B3330' : '#FBF8F1';
     return miette(cm(0.25), c, aleat);
   }
   const [peau = couleur, chair = couleur] = peauDe(type, nom) ?? [couleur, couleur];
   const r = aleat;
 
   switch (type) {
+    case 'moule': {
+      // Moule : coquille bleu nuit allongée, entrouverte sur la chair orangée.
+      const valve = mesh(new THREE.SphereGeometry(cm(1.4), 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), mat('#1F2540', { roughness: 0.3, side: THREE.DoubleSide }));
+      valve.scale.set(0.6, 0.35, 1.3);
+      const chair = mesh(new THREE.SphereGeometry(cm(1), 10, 8), mat('#E9A15C'));
+      chair.scale.set(0.5, 0.3, 1.1);
+      return groupe(valve, chair);
+    }
+    case 'calamar':
+      // Anneau de calamar.
+      return aPlat(mesh(new THREE.TorusGeometry(cm(1.3), cm(0.35), 8, 20), mat('#F6EFE4', { roughness: 0.4 })));
+    case 'haricotvert':
+      // Haricot vert : un fin bâtonnet arrondi, entier ou en tronçons.
+      return mesh(new THREE.CapsuleGeometry(cm(0.35), coupe === 'des' || coupe === 'quartiers' ? cm(2) : cm(7), 3, 8), mat('#5E9F3E')).rotateZ(Math.PI / 2);
     case 'carotte':
       if (coupe === 'julienne') return baton(cm(5), cm(0.3), peau);
       if (coupe === 'brunoise' || coupe === 'des') return cube(cm(coupe === 'des' ? 1 : 0.3), cm(coupe === 'des' ? 1 : 0.3), cm(coupe === 'des' ? 1 : 0.3), peau);
@@ -335,8 +369,10 @@ const morceauBrut = (spec, aleat) => {
       }
       return cube(cm(2.5), cm(1.8), cm(2.5), '#E7B98E', 0.3);
     case 'poisson': {
-      const f = cube(cm(4), cm(1.2), cm(2.5), '#F6D5C6', 0.3);
-      const ligne = cube(cm(4.05), cm(0.1), cm(0.15), '#E6A795', 0.3);
+      // Saumon orangé, poisson blanc nacré, avec les lignes claires de la chair.
+      const saumon = /saumon|truite/.test(plain(nom));
+      const f = cube(cm(4), cm(1.2), cm(2.5), saumon ? '#F39A6B' : '#F7EEE6', 0.3);
+      const ligne = cube(cm(4.05), cm(0.1), cm(0.15), saumon ? '#FBD9C4' : '#E9DDD2', 0.3);
       ligne.position.y = cm(0.55);
       return groupe(f, ligne);
     }
@@ -380,8 +416,9 @@ const morceauBrut = (spec, aleat) => {
       if (coupe === 'brunoise' || coupe === 'rape') return feuille(cm(0.7), r() > 0.5 ? '#4E9A4A' : '#3E8540');
       return feuille(cm(2.2 + r()), r() > 0.5 ? '#4E9A4A' : '#5FAE55');
     case 'riz': {
-      const g = mesh(new THREE.CapsuleGeometry(cm(0.12), cm(0.5), 2, 6), mat('#FBF7EC', { roughness: 0.4 }));
-      g.scale.setScalar(1.6);
+      // Grain de riz : environ 7 mm de long, légèrement grossi.
+      const g = mesh(new THREE.CapsuleGeometry(0.011, 0.04, 2, 6), mat('#FBF7EC', { roughness: 0.4 }));
+      g.rotation.z = Math.PI / 2;
       return g;
     }
     case 'pates': {
@@ -402,8 +439,8 @@ const morceauBrut = (spec, aleat) => {
     }
     case 'grain': {
       const n = plain(nom);
-      const couleur = /olive noire|olives noires/.test(n) ? '#2E2526' : /olive/.test(n) ? '#7D8A3A' : /tapioca/.test(n) ? '#2B2224' : /lentille/.test(n) ? '#B87A3A' : /haricot noir/.test(n) ? '#2B1F20' : /haricot rouge/.test(n) ? '#8C2F2A' : /pistache|petits pois|pois\b|feve/.test(n) ? '#7DAE3A' : '#E3C68E';
-      const g = mesh(new THREE.SphereGeometry(cm(/lentille/.test(n) ? 0.35 : 0.6), 10, 8), mat(couleur));
+      const couleur = /semoule/.test(n) ? '#EBCB7A' : /noisette/.test(n) ? '#A66A3A' : /olive noire|olives noires/.test(n) ? '#2E2526' : /olive/.test(n) ? '#7D8A3A' : /tapioca/.test(n) ? '#2B2224' : /lentille/.test(n) ? '#B87A3A' : /haricot noir/.test(n) ? '#2B1F20' : /haricot rouge/.test(n) ? '#8C2F2A' : /chiche/.test(n) ? '#E3C68E' : /pistache|petits pois|pois\b|feve/.test(n) ? '#7DAE3A' : '#E3C68E';
+      const g = mesh(new THREE.SphereGeometry(cm(/semoule/.test(n) ? 0.2 : /lentille/.test(n) ? 0.35 : 0.6), 10, 8), mat(couleur));
       if (/lentille|haricot|feve|amande|cajou/.test(n)) g.scale.set(1.3, 0.7, 1);
       return g;
     }
@@ -423,11 +460,15 @@ const morceauBrut = (spec, aleat) => {
       return coupe === 'brunoise' ? cube(cm(0.3), cm(0.3), cm(0.3), PEAU.gingembre[1]) : baton(cm(4), cm(0.25), PEAU.gingembre[1]);
     case 'fruit': {
       const n = plain(nom);
-      const c = /chocolat|pruneau/.test(n) ? '#4A2A22' : /plantain/.test(n) ? '#E8C35A' : /mangue/.test(n) ? '#F5A623' : /ananas/.test(n) ? '#F4D35E' : /fraise|framboise|grenade|pasteque/.test(n) ? '#D7263D' : /avocat|kiwi/.test(n) ? '#A7C957' : /banane/.test(n) ? '#F6E7A1' : '#F2D7A0';
+      const c = /raisins secs/.test(n) ? '#5B2C3A' : /cerise/.test(n) ? '#9E1B32' : /chocolat|pruneau/.test(n) ? '#4A2A22' : /plantain/.test(n) ? '#E8C35A' : /mangue/.test(n) ? '#F5A623' : /ananas/.test(n) ? '#F4D35E' : /fraise|framboise|grenade|pasteque/.test(n) ? '#D7263D' : /avocat|kiwi/.test(n) ? '#A7C957' : /banane/.test(n) ? '#F6E7A1' : '#F2D7A0';
+      if (/cerise|raisin/.test(n)) return mesh(new THREE.SphereGeometry(cm(/raisin/.test(n) ? 0.5 : 1.1), 12, 10), mat(c, { roughness: 0.3 }));
       if (/fraise/.test(n)) {
-        const f = mesh(new THREE.ConeGeometry(cm(1.3), cm(2.4), 12), mat(c));
-        f.rotation.x = Math.PI;
-        return f;
+        // Fraise : un cœur arrondi, pointe en bas, avec sa collerette verte.
+        const profil = [[0, 0], [cm(0.6), cm(0.5)], [cm(1.2), cm(1.6)], [cm(1.25), cm(2.2)], [cm(0.9), cm(2.6)], [0, cm(2.7)]].map(([x, y]) => new THREE.Vector2(x, y));
+        const f = mesh(new THREE.LatheGeometry(profil, 16), mat(c, { roughness: 0.35 }));
+        const col = mesh(new THREE.ConeGeometry(cm(1), cm(0.4), 6), mat('#4E9A4A'));
+        col.position.y = cm(2.75);
+        return groupe(f, col);
       }
       return cube(cm(1.6), cm(1.6), cm(1.6), c, 0.18);
     }
@@ -476,6 +517,15 @@ export const creerEntier = (spec) => {
     corps.rotation.z = Math.PI / 2;
     if (type === 'pdt' || type === 'racine') corps.scale.set(0.9, 1, 1.1);
     g.add(corps);
+    if (type === 'gingembre') {
+      // Rhizome noueux : des bosses qui partent du corps.
+      for (let i = 0; i < 3; i++) {
+        const b = mesh(new THREE.CapsuleGeometry(r * 0.8, cm(1.5), 4, 10), mat(peau));
+        b.position.set((i - 1) * cm(2), r * 0.6, (i % 2 ? 1 : -1) * r * 0.5);
+        b.rotation.z = 0.8 * (i % 2 ? 1 : -1);
+        g.add(b);
+      }
+    }
     if (type === 'aubergine') {
       const calice = mesh(new THREE.ConeGeometry(r * 0.8, cm(2.5), 6), mat('#4E7A3A'));
       calice.rotation.z = Math.PI / 2;
@@ -547,7 +597,7 @@ export const creerEntier = (spec) => {
     longueur = cm(8);
     hauteur = cm(0.2);
   } else if (type === 'viande' || type === 'poulet' || type === 'poisson' || type === 'lardon') {
-    const c = type === 'poisson' ? '#F6D5C6' : type === 'poulet' ? '#EBC09A' : type === 'lardon' ? '#D98C8C' : '#9A3E2E';
+    const c = type === 'poisson' ? (/saumon|truite/.test(plain(nom)) ? '#F39A6B' : '#F7EEE6') : type === 'poulet' ? '#EBC09A' : type === 'lardon' ? '#D98C8C' : '#9A3E2E';
     const bloc = mesh(new RoundedBoxGeometry(cm(12), cm(3.5), cm(7), 3, cm(1)), mat(c));
     g.add(bloc);
     if (type === 'viande' || type === 'lardon') {

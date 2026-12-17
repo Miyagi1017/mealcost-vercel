@@ -1,4 +1,4 @@
-import { coupeDansTexte, coupeParDefaut, typeDe } from './formes.js';
+import { coupeDansTexte, coupeParDefaut, sansFeuCoupe, typeDe } from './formes.js';
 
 // Atelier : traduit chaque étape d'une recette en une scène du plan de travail.
 // Une scène = un poste (planche, poêle, cocotte...), ce qu'on y met, le feu, la durée
@@ -18,9 +18,9 @@ const POSTES = [
   ['friture', /\b(fri(re|ture|tes?|ez)|bain d huile|huile chaude|beignets?)\b/],
   ['four', /\b(four|enfourn\w*|gratin\w*|rotir|rotissez|cuire au four|plaque|moule)\b/],
   ['poele', /\b(paella|paellera|poele\w*|saisi\w*|sauter|sautez|dore[rz]|(faites |faire )?revenir|griller|grillez|plancha|wok|crepe|retourne\w*|caramelis\w*|torrefi\w*)\b/],
-  ['cocotte', /\b(fondre|cocotte|casserole|marmite|mijot\w*|bouill\w*|fremi\w*|poch\w*|blanchi\w*|eau salee|bouillon|reduire|reduisez|deglac\w*|riz|pates|nouilles|vapeur|infus\w*)\b/],
-  ['planche', /\b(coupe[rz]|decoupe[rz]|emince[rz]|hache[rz]|tranche[rz]|taille[rz]|epluche[rz]|rape[rz]|cisele[rz]|effiloche[rz]|piler|pilez|aplati(r|ssez)|denoyaute[rz])\b/],
-  ['saladier', /\b(melang\w*|fouet\w*|petri\w*|batt\w*|marin\w*|assaisonn\w*|pate|appareil|farce|monte[rz]?|faconn\w*|form\w*|roul\w*|mix\w*|ecras\w*|enrob\w*|pan(er|ez)|trempe\w*|saladier|bol)\b/],
+  ['cocotte', /\b(faites fondre|faire fondre|cocotte|casserole|marmite|mijot\w*|bouill\w*|fremi\w*|poch\w*|blanchi\w*|eau salee|bouillon|reduire|reduisez|deglac\w*|riz|pates|nouilles|vapeur|infus\w*)\b/],
+  ['planche', /\b(coupe[rz]|decoupe[rz]|emince[rz]|hache[rz]|tranche[rz]|taille[rz]|epluche[rz]|rape[rz]|cisele[rz]|effiloche[rz]|aplati(r|ssez)|denoyaute[rz])\b/],
+  ['saladier', /\b(pile[rz]|pilon|mortier|melang\w*|fouet\w*|petri\w*|batt\w*|marin\w*|assaisonn\w*|pate|appareil|farce|monte[rz]?|faconn\w*|form\w*|roul\w*|mix\w*|ecras\w*|enrob\w*|pan(er|ez)|trempe\w*|saladiers?|bols?)\b/],
   ['repos', /\b(repos\w*|refroidi\w*|refrigerat\w*|frigo|lever|levee|figer|prendre au frais)\b/],
   ['assiette', /\b(repartiss\w* (dans|entre) (les |des )?(\d+ )?(assiettes?|bols?|verres?|coupelles?|ramequins?)|serv(ir|ez)|dress\w*|nappe[rz]|nappant|parsem\w*|garni(r|ssez)|montage|finition|decor\w*)\b/],
 ];
@@ -39,11 +39,29 @@ const score = (motif, title, body) => {
   return t * 3 + b;
 };
 
+// Le lieu dit en toutes lettres (« dans une casserole », « au four ») décide avant les verbes.
+const LIEUX = [
+  [/\b(serv(ez|ir)|dress(ez|er)) [^.]*\bdans (un|une|des|les|le|la|\d+) (grand |petit )?(bols?|assiettes?|plats?|coupelles?)/, 'assiette'],
+  [/\b(sur|au-dessus d) (une|la|le|un) (casserole|bain-marie)|bain-marie/, 'cocotte'],
+  [/\bdans (une|la|le|un|votre) (grande |petite |grosse |large )?(cocotte|casserole|marmite|faitout)/, 'cocotte'],
+  [/\bdans (une|la|le|un|votre) (grande |petite |large )?(poele|wok|sauteuse|paella)/, 'poele'],
+  [/\benfourn|\bau four\b|dans le four/, 'four'],
+  [/\bdans (un|le|une|la|deux|trois|les|des) (grands? |petits? )?(saladiers?|bols?|culs?-de-poule|jattes?)/, 'saladier'],
+  [/\bshaker\b|\bdans (un|le|les|des|chaque|\d+) verres?/, 'verre'],
+  [/plat de service|plat de presentation/, 'assiette'],
+];
+export const lieuDit = (texte) => LIEUX.find(([m]) => m.test(texte))?.[1] ?? null;
+export const FEU = /\ba feu (tres )?(vif|moyen|doux)|faites (dorer|revenir|fondre|chauffer|griller|sauter|bouillir|cuire)|portez a (ebullition|fremissement)|\bcuis(ez|son)\b|chauffez|mijote[rz]?|\bfaire bouillir/;
+
 export const posteDe = (step, recipe, { strict = false } = {}) => {
   const [title, text, , gestures = []] = step;
-  const t = plain(title);
-  const b = plain(`${text} ${gestures.join(' ')}`);
-  if (recipe?.type === 'cocktail' && !/\b(sirop|infus|caramel)/.test(t)) return 'verre';
+  const t = sansFeuCoupe(plain(title));
+  const b = sansFeuCoupe(plain(`${text} ${gestures.join(' ')}`));
+  if (strict) {
+    const lieu = lieuDit(t);
+    if (lieu) return lieu;
+  }
+  if (recipe?.type === 'cocktail' && !/\b(sirop|infus|caramel|chauff|bouill|feu)/.test(t)) return 'verre';
   const premier = Object.entries(USTENSILES)
     .map(([id, m]) => [id, `${t} ${b}`.search(m)])
     .filter(([, i]) => i >= 0)
@@ -87,7 +105,7 @@ export const nomCourt = (name) => {
   return court.length > 26 ? `${court.slice(0, 25).trimEnd()}…` : court;
 };
 
-const mentionne = (name, texte) => {
+export const mentionne = (name, texte) => {
   const t = ` ${plain(texte).replace(/[^a-z]+/g, ' ')} `;
   return plain(name)
     .replace(/\(.*?\)/g, ' ')
@@ -127,6 +145,7 @@ export const niveauFeu = (heat) => {
 };
 
 const AVEC_FEU = new Set(['poele', 'cocotte', 'friture']);
+const SANS_FEU = new Set(['planche', 'saladier', 'assiette', 'verre', 'repos']);
 
 // Les ancres que chaque poste expose à la scène 3D.
 // Les étiquettes s'y accrochent ; la scène en donne la position à l'écran à chaque image.
@@ -213,6 +232,7 @@ export const scenesDe = (recipe, cuissonsParEtape = []) => {
   const coupes = new Map();
   // Liquide présent dans la cocotte : il arrive avec un geste (« Versez le vin ») et reste ensuite.
   let liquide = null;
+  let dernierFeu = null;
   recipe.steps.forEach((step, i) => {
     const [titre, texte, astuce, gestes = []] = step;
     const deLEtape = sceneDe(recipe, i, cuissonsParEtape[i] ?? []);
@@ -220,10 +240,19 @@ export const scenesDe = (recipe, cuissonsParEtape = []) => {
     let precedent = deLEtape.poste;
     liste.forEach((geste, g) => {
       const cuissons = (cuissonsParEtape[i] ?? []).filter((c) => c.gesture === g);
+      const p0 = sansFeuCoupe(plain(geste));
       let poste = posteDe([geste, '', '', []], recipe, { strict: true });
-      // Rien de reconnu mais on chauffe : on passe au feu, la planche ne chauffe pas.
-      if (!poste && /\bfeu\b|chauff/.test(plain(geste)) && !['cocotte', 'poele', 'friture', 'four'].includes(precedent)) poste = 'poele';
+      const chauffe = FEU.test(p0);
+      const lieu = lieuDit(p0);
+      // On commence par couper, sans feu ni service : c'est la planche.
+      if (!lieu && !chauffe && /^(coupez|emincez|hachez|tranchez|ciselez|taillez|detaillez)\b/.test(p0)) poste = 'planche';
+      // On chauffe là où rien ne chauffe : on reprend le dernier feu de la recette, sinon la cocotte.
+      if (!lieu && chauffe && (!poste || SANS_FEU.has(poste))) poste = dernierFeu ?? (/huile|dorer|revenir|sauter|griller/.test(p0) ? 'poele' : 'cocotte');
+      // Rien de reconnu après une coupe : on ne reste pas sur la planche sans couteau.
+      if (!poste && precedent === 'planche') poste = deLEtape.poste !== 'planche' ? deLEtape.poste : 'planche';
       poste ??= precedent;
+      if (recipe.type === 'cocktail' && poste === 'assiette') poste = 'verre';
+      if (AVEC_FEU.has(poste) || poste === 'four') dernierFeu = poste === 'four' ? dernierFeu : poste;
       precedent = poste;
       const p = plain(geste);
       if (/\b(vin|bouillon|eau|lait|creme|sauce|mouill\w*|deglac\w*|fumet|dashi|coco|tomates? concassees?|couvr\w* d eau|bouillante|fremiss\w*|ebullition)\b/.test(p)) liquide = teinteLiquide(geste);
@@ -269,7 +298,7 @@ const sceneGeste = (recipe, { poste, geste, cuissons, titre, astuce, etape, rang
   if (!etiquettes.length && OUTIL[poste] && (poste !== 'planche' || decoupe)) etiquettes.push({ texte: OUTIL[poste], icone: 'back_hand', ancre: 'outil', cote: 'gauche' });
 
   // « Coupez les oignons en lamelles et les carottes en rondelles » : chaque ingrédient prend la coupe de sa proposition.
-  const propositions = geste.split(/,|;| et (?=les?|la|l'|l’|des|\d)/);
+  const propositions = geste.split(/,|;| et | puis /);
   const coupePour = (ing) => {
     const ici = propositions.find((p) => mentionne(ing.name, p));
     return (ici && coupeDansTexte(ici)) ?? coupeGeste;

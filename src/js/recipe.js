@@ -711,10 +711,11 @@ const init = async () => {
   const timerStatus = document.getElementById('timer-status');
   // L'atelier 3D n'est chargé qu'à l'approche de la première étape ; il passe ensuite
   // d'une carte d'étape à l'autre au fil du défilement.
-  const premiereEtape = root.querySelector('.atelier-slot');
+  // On surveille toutes les cartes : on peut arriver directement à la troisième étape.
+  const cartesEtapes = root.querySelectorAll('.atelier-slot');
   const chargerAtelier = new IntersectionObserver(
-    ([entry]) => {
-      if (!entry.isIntersecting) return;
+    (entries) => {
+      if (!entries.some((e) => e.isIntersecting)) return;
       chargerAtelier.disconnect();
       import('./atelier/atelier.js')
         .then(({ monterAtelier }) => monterAtelier(root, recipe, cookings))
@@ -727,7 +728,7 @@ const init = async () => {
     },
     { rootMargin: '400px 0px' },
   );
-  if (premiereEtape) chargerAtelier.observe(premiereEtape);
+  cartesEtapes.forEach((carte) => chargerAtelier.observe(carte));
 
   setupTimers((message) => {
     timerStatus.textContent = message;
