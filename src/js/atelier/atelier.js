@@ -188,8 +188,9 @@ export const monterAtelier = (racine, recipe, cuissons) => {
       for (let essai = 0; essai < 4; essai++) {
         const gene = poses.find((r) => x < r.x + r.w + 6 && x + w + 6 > r.x && y < r.y + r.h + 6 && y + demi * 2 + 6 > r.y);
         if (!gene) break;
-        // Collision : on décale de côté sur petit écran, en dessous sinon.
-        if (etroit) x = droite ? Math.min(l - w - 8, gene.x + gene.w + 8) : Math.max(8, gene.x - w - 8);
+        // Collision : sur petit écran on décale de côté s'il reste la place, sinon on passe dessous.
+        const cote = droite ? gene.x + gene.w + 8 : gene.x - w - 8;
+        if (etroit && cote >= 8 && cote <= l - w - 8) x = cote;
         else y = gene.y + gene.h + 8;
       }
       if (montre) poses.push({ x, y, w, h: demi * 2 });
@@ -279,7 +280,7 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     etape = i;
     if (ancien !== i) {
       slots[ancien].innerHTML = boutonAttente(ancien, parEtape[ancien].length);
-      slots[ancien].classList.remove('est-actif');
+      slots[ancien].classList.remove('est-actif', 'est-colle');
     }
     slots[i].replaceChildren(scenePlus);
     slots[i].classList.add('est-actif');
@@ -312,6 +313,12 @@ export const monterAtelier = (racine, recipe, cuissons) => {
       }
     });
     if (meilleur >= 0 && meilleur !== etape) activer(meilleur);
+    // Collée en haut pendant le défilement, la carte ne garde que l'animation : le bandeau se replie.
+    const slot = slots[etape];
+    const haut = parseFloat(getComputedStyle(slot).top) || 0;
+    const article = slot.closest('article')?.getBoundingClientRect();
+    const colle = !!article && article.top < haut - 4 && slot.getBoundingClientRect().top <= haut + 1;
+    slot.classList.toggle('est-colle', colle);
     suivreGestes();
   };
 

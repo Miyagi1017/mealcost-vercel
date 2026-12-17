@@ -433,6 +433,15 @@
   border-bottom-right-radius: 0;
 }
 
+/* Pendant le défilement, seule l'animation reste à l'écran : le bandeau se replie. */
+.atelier-slot.est-colle .atelier-bandeau {
+  display: none;
+}
+
+.atelier-slot.est-colle .atelier-poste .atelier-scene {
+  border-radius: 12px;
+}
+
 /* Bandeau sous la scène : le geste en cours, puis son minuteur s'il en a un. */
 .atelier-bandeau {
   display: flex;
