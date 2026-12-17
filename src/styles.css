@@ -255,7 +255,7 @@
 
 @media (max-width: 639px) {
   .atelier-scene {
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 4 / 3;
   }
 }
 
@@ -415,6 +415,18 @@
   margin-top: 12px;
 }
 
+/* La carte d'étape en cours garde son animation à l'écran pendant qu'on lit ses gestes :
+   la scène reste collée en haut (sous l'en-tête quand il est fixe) et la liste défile dessous. */
+.atelier-slot.est-actif {
+  position: sticky;
+  top: calc(var(--entete, 0px) + 8px);
+  z-index: 5;
+}
+
+.atelier-slot.est-actif .atelier-scene {
+  box-shadow: 0 10px 24px -14px rgb(63 30 43 / 0.45);
+}
+
 /* Sur téléphone, la scène reprend la largeur laissée au numéro de l'étape. */
 @media (max-width: 639px) {
   .atelier-slot {
@@ -467,7 +479,7 @@ button.atelier-attente:focus-visible {
 
 @media (max-width: 639px) {
   .atelier-attente {
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 4 / 3;
   }
 }
 

@@ -139,7 +139,7 @@ const enSpec = (m) => (typeof m === 'string' ? { type: 'autre', coupe: 'des', co
 const pluie = (parent, matieres, nombre, centre, rayon, seed) => {
   const aleat = rand(seed);
   // Les liquides colorent le fond, ils ne tombent pas en morceaux.
-  const specs = matieres.map(enSpec).filter((x) => x.type !== 'liquide');
+  const specs = matieres.map((m, rang) => ({ ...enSpec(m), rang })).filter((x) => x.type !== 'liquide');
   if (!specs.length) return [];
   const voulus = specs.map(nombrePour);
   const k = Math.min(1, Math.max(nombre, 18) / voulus.reduce((a, b) => a + b, 0));
@@ -158,12 +158,31 @@ const pluie = (parent, matieres, nombre, centre, rayon, seed) => {
         phase: aleat() * TAU,
         rot: m.rotation.clone(),
       };
+      m.userData.ing = spec.rang;
       m.position.copy(m.userData.cible).setY(centre.y + 1.6);
       parent.add(m);
       liste.push(m);
     }
   });
+  ancresIngredients(parent, liste);
   return liste;
+};
+
+// Une ancre par ingrédient, au milieu de ses morceaux : chaque étiquette pointe sur son ingrédient.
+const ancresIngredients = (parent, morceaux, decalage = 0) => {
+  const groupes = new Map();
+  for (const m of morceaux) {
+    const k = m.userData.ing + decalage;
+    if (!groupes.has(k)) groupes.set(k, []);
+    groupes.get(k).push(m.userData.cible);
+  }
+  for (const [k, cibles] of groupes) {
+    if (parent.getObjectByName(`ancre:ing${k}`)) continue;
+    const c = cibles.reduce((acc, v) => acc.add(v), new THREE.Vector3()).divideScalar(cibles.length);
+    // Le point vise le morceau le plus proche du centre du tas, pas un trou entre deux morceaux.
+    const proche = cibles.reduce((best, v) => (v.distanceTo(c) < best.distanceTo(c) ? v : best), cibles[0]);
+    ancre(parent, `ing${k}`, proche.x, proche.y + 0.04, proche.z);
+  }
 };
 
 const chute = (m, t) => {
@@ -391,7 +410,15 @@ const POSTES = {
       g.add(tr);
       tranches.push(tr);
     }
-    const tas = sc.specs.length > 1 ? pluie(g, sc.specs.slice(1), 8, new THREE.Vector3(-0.65, 0.14, -0.38), 0.18, sc.seed + 3) : [];
+    const tas = sc.specs.length > 1 ? pluie(new THREE.Group(), sc.specs.slice(1), 8, new THREE.Vector3(-0.65, 0.14, -0.38), 0.18, sc.seed + 3) : [];
+    for (const m of tas) {
+      m.userData.ing += 1;
+      g.add(m);
+    }
+    ancresIngredients(g, tas);
+    // L'ingrédient coupé : son étiquette vise le tas de morceaux, ou l'ingrédient entier s'il n'est pas coupé.
+    if (tranches.length) ancresIngredients(g, tranches.map((tr) => ({ userData: { ing: 0, cible: tr.userData.cible } })));
+    else ancre(g, 'ing0', gauche + longueur / 2, 0.12 + hauteur * 2, 0.05);
     const gestes = ajouterGestes(g, { ...sc, actions: (sc.actions ?? []).filter((a) => a === 'saupoudrer') }, { rebord: 0.1, surface: 0.14, rayon: 0.6 });
     ancre(g, 'contenu', sc.decoupe ? 0.65 : gauche + longueur / 2, 0.2, 0.3);
     ancre(g, 'outil', 0.17, 0.75, 0.3);
@@ -589,7 +616,7 @@ export const creerScene = (canvas, { reduit: reduitInitial = false } = {}) => {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'low-power' });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.shadowMap.enabled = true;
-  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.shadowMap.type = THREE.PCFShadowMap;
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.05;
@@ -628,7 +655,8 @@ export const creerScene = (canvas, { reduit: reduitInitial = false } = {}) => {
   const cibleVers = cibleDe.clone();
   const cible = cibleDe.clone();
   camera.position.copy(camDe);
-  const horloge = new THREE.Clock();
+  const t0 = performance.now();
+  const horloge = { getElapsedTime: () => (performance.now() - t0) / 1000 };
   let gele = null;
   let decalage = 0;
   const maintenant = () => gele ?? horloge.getElapsedTime() - decalage;
@@ -677,7 +705,8 @@ export const creerScene = (canvas, { reduit: reduitInitial = false } = {}) => {
 
   const tmp = new THREE.Vector3();
   const ancreEcran = (nom) => {
-    const o = actuel?.getObjectByName(`ancre:${nom}`);
+    // Une étiquette d'ingrédient sans ancre à elle (ingrédient absent de la scène) vise le contenu.
+    const o = actuel?.getObjectByName(`ancre:${nom}`) ?? (nom.startsWith('ing') ? actuel?.getObjectByName('ancre:contenu') : null);
     if (!o) return null;
     o.getWorldPosition(tmp).project(camera);
     return { x: ((tmp.x + 1) / 2) * largeur, y: ((1 - tmp.y) / 2) * hauteur, visible: tmp.z < 1 };

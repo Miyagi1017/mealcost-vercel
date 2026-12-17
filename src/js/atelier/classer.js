@@ -191,7 +191,7 @@ export const sceneDe = (recipe, stepIndex, cuissons = []) => {
 
   const etiquettes = [];
   ingredients.slice(0, 2).forEach((ing, i) =>
-    etiquettes.push({ texte: nomCourt(ing.name), icone: 'nutrition', ancre: 'contenu', cote: i ? 'gauche' : 'droite', dy: i ? 26 : -30 }),
+    etiquettes.push({ texte: nomCourt(ing.name), icone: 'nutrition', ancre: `ing${i}`, cote: 'auto' }),
   );
   if (feu) etiquettes.push({ texte: heatLabel.charAt(0).toUpperCase() + heatLabel.slice(1), icone: 'local_fire_department', ancre: 'feu', cote: 'gauche', ton: feu >= 4 ? 'vif' : 'ok' });
   if (four) etiquettes.push({ texte: `Four à ${four} °C`, icone: 'local_fire_department', ancre: 'feu', cote: 'gauche', ton: 'vif' });
@@ -303,7 +303,7 @@ const sceneGeste = (recipe, { poste, geste, cuissons, titre, astuce, etape, rang
 
   const etiquettes = [];
   ingredients.slice(0, 2).forEach((ing, i) =>
-    etiquettes.push({ texte: nomCourt(ing.name), icone: 'nutrition', ancre: 'contenu', cote: i ? 'gauche' : 'droite', dy: i ? 26 : -30 }),
+    etiquettes.push({ texte: nomCourt(ing.name), icone: 'nutrition', ancre: `ing${i}`, cote: 'auto' }),
   );
   if (feu && heatLabel) etiquettes.push({ texte: heatLabel.charAt(0).toUpperCase() + heatLabel.slice(1), icone: 'local_fire_department', ancre: 'feu', cote: 'gauche', ton: feu >= 4 ? 'vif' : 'ok' });
   if (four) etiquettes.push({ texte: `Four à ${four} °C`, icone: 'local_fire_department', ancre: 'feu', cote: 'gauche', ton: 'vif' });

@@ -89,6 +89,16 @@ export const monterAtelier = (racine, recipe, cuissons) => {
   // Les cartes sans scène gardent un bouton pour l'y amener, au clavier comme au doigt.
   slots.forEach((slot, i) => (slot.innerHTML = boutonAttente(i, parEtape[i].length)));
   slots[0].replaceChildren(scene);
+  slots[0].classList.add('est-actif');
+
+  // Hauteur de l'en-tête quand il reste fixe (grand écran) : la scène se colle juste dessous.
+  const entete = document.querySelector('[data-entete]');
+  const mesurerEntete = () => {
+    const fixe = entete && getComputedStyle(entete).position === 'sticky';
+    document.documentElement.style.setProperty('--entete', `${fixe ? entete.offsetHeight : 0}px`);
+  };
+  mesurerEntete();
+  addEventListener('resize', mesurerEntete);
 
   let atelier;
   try {
@@ -142,23 +152,36 @@ export const monterAtelier = (racine, recipe, cuissons) => {
       p.el.classList.toggle('est-visible', montre);
       p.g.style.opacity = montre ? 1 : 0;
       if (!a) continue;
-      const long = (etroit ? 30 : 60) + (p.spec.ancre === 'contenu' ? 10 : 0);
       const w = p.el.offsetWidth;
       const demi = p.el.offsetHeight / 2;
-      const droite = p.spec.cote !== 'gauche';
-      let x = droite ? a.x + long : a.x - long - w;
+      const droite = p.spec.cote === 'auto' ? a.x > l / 2 : p.spec.cote !== 'gauche';
+      let x;
+      let y;
+      if (etroit) {
+        // Petit écran : l'étiquette se pose au-dessus de son objet, décalée vers le bord le plus proche,
+        // pour ne jamais le cacher. Le trait descend jusqu'à l'objet.
+        x = a.x - w / 2 + (droite ? 24 : -24);
+        y = a.y - 40 - demi * 2;
+      } else {
+        const long = 60 + (p.spec.ancre === 'contenu' ? 10 : 0);
+        x = droite ? a.x + long : a.x - long - w;
+        y = a.y - demi + (p.spec.dy ?? 0);
+      }
       x = Math.max(8, Math.min(l - w - 8, x));
       // Le haut est réservé au repère du geste, le bas aux boutons.
-      let y = Math.max(64, Math.min(h - 64 - demi * 2, a.y - demi + (p.spec.dy ?? 0) * (etroit ? 0.6 : 1)));
+      y = Math.max(64, Math.min(h - 64 - demi * 2, y));
       for (let essai = 0; essai < 4; essai++) {
         const gene = poses.find((r) => x < r.x + r.w + 6 && x + w + 6 > r.x && y < r.y + r.h + 6 && y + demi * 2 + 6 > r.y);
         if (!gene) break;
-        y = gene.y + gene.h + 8;
+        // Collision : on décale de côté sur petit écran, en dessous sinon.
+        if (etroit) x = droite ? Math.min(l - w - 8, gene.x + gene.w + 8) : Math.max(8, gene.x - w - 8);
+        else y = gene.y + gene.h + 8;
       }
       if (montre) poses.push({ x, y, w, h: demi * 2 });
       p.el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
-      const bout = droite ? x : x + w;
-      p.ligne.setAttribute('points', `${a.x.toFixed(1)},${a.y.toFixed(1)} ${bout.toFixed(1)},${(y + demi).toFixed(1)}`);
+      const bx = etroit ? Math.max(x + 12, Math.min(x + w - 12, a.x)) : droite ? x : x + w;
+      const by = etroit ? (a.y > y ? y + demi * 2 : y) : y + demi;
+      p.ligne.setAttribute('points', `${a.x.toFixed(1)},${a.y.toFixed(1)} ${bx.toFixed(1)},${by.toFixed(1)}`);
       p.point.setAttribute('transform', `translate(${a.x.toFixed(1)} ${a.y.toFixed(1)})`);
     }
   });
@@ -171,10 +194,18 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     racine.querySelector(`[data-gestes="${etape}"]`)?.children[sc.rang]?.classList.add('est-joue');
   };
 
+  // Quand on fait défiler la liste des gestes, c'est la lecture qui mène : l'enchaînement
+  // automatique attend 10 s sans défilement avant de reprendre.
+  let pilotageJusqua = 0;
   const programmer = () => {
     clearTimeout(minuteur);
     const liste = parEtape[etape];
     if (enPause || liste.length < 2) return;
+    const attenteLecture = pilotageJusqua - Date.now();
+    if (attenteLecture > 0) {
+      minuteur = setTimeout(programmer, attenteLecture);
+      return;
+    }
     // Les gestes défilent tout seuls dans l'étape, puis reprennent au premier.
     minuteur = setTimeout(() => jouer(geste + 1), dureeGeste(liste[geste]) * 1000);
   };
@@ -199,8 +230,13 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     if (i === etape && slots[i].contains(scene)) return;
     const ancien = etape;
     etape = i;
-    if (ancien !== i) slots[ancien].innerHTML = boutonAttente(ancien, parEtape[ancien].length);
+    if (ancien !== i) {
+      slots[ancien].innerHTML = boutonAttente(ancien, parEtape[ancien].length);
+      slots[ancien].classList.remove('est-actif');
+    }
     slots[i].replaceChildren(scene);
+    slots[i].classList.add('est-actif');
+    dernierLu = -1;
     atelier.redimensionner();
     jouer(0);
   };
@@ -229,6 +265,28 @@ export const monterAtelier = (racine, recipe, cuissons) => {
       }
     });
     if (meilleur >= 0 && meilleur !== etape) activer(meilleur);
+    suivreGestes();
+  };
+
+  // Geste lu : celui de la liste qui passe sous la scène, un peu plus bas que son bord.
+  let dernierLu = -1;
+  const suivreGestes = () => {
+    const liste = racine.querySelector(`[data-gestes="${etape}"]`);
+    if (!liste) return;
+    const bas = scene.getBoundingClientRect().bottom;
+    const ligne = bas + (innerHeight - bas) * 0.3;
+    const items = [...liste.children];
+    let lu = -1;
+    items.forEach((li, k) => {
+      if (li.getBoundingClientRect().top <= ligne) lu = k;
+    });
+    // La liste n'a pas encore atteint la ligne de lecture : on laisse l'enchaînement automatique.
+    if (lu < 0 || lu === dernierLu) return;
+    dernierLu = lu;
+    const g = parEtape[etape].findIndex((sc) => !sc.dressage && sc.rang === lu);
+    if (g < 0 || g === geste) return;
+    pilotageJusqua = Date.now() + 10000;
+    jouer(g);
   };
   addEventListener(
     'scroll',
