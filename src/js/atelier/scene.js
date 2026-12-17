@@ -632,6 +632,11 @@ export const creerScene = (canvas, { reduit: reduitInitial = false } = {}) => {
   const placerCamera = () => {
     camVers.set(...posBase).multiplyScalar(recul());
     camVers.y = posBase[1] * (0.9 + recul() * 0.1);
+    // En portrait, la caméra monte et plonge davantage : l'ustensile remplit l'écran au lieu du bois vide.
+    if (largeur / hauteur < 1) {
+      camVers.y *= 1.35;
+      camVers.z *= 0.82;
+    }
   };
   const recul = () => (largeur / hauteur < 1 ? 1.45 : largeur / hauteur < 1.3 ? 1.18 : 1);
 

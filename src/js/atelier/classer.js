@@ -17,9 +17,9 @@ const POSTES = [
   ['verre', /\b(shaker|glacons?|verres?|cocktail)\b/],
   ['friture', /\b(fri(re|ture|tes?|ez)|bain d huile|huile chaude|beignets?)\b/],
   ['four', /\b(four|enfourn\w*|gratin\w*|rotir|rotissez|cuire au four|plaque|moule)\b/],
-  ['poele', /\b(poele\w*|saisi\w*|sauter|sautez|dore[rz]|(faites |faire )?revenir|griller|grillez|plancha|wok|crepe|retourne\w*|caramelis\w*|torrefi\w*)\b/],
+  ['poele', /\b(paella|paellera|poele\w*|saisi\w*|sauter|sautez|dore[rz]|(faites |faire )?revenir|griller|grillez|plancha|wok|crepe|retourne\w*|caramelis\w*|torrefi\w*)\b/],
   ['cocotte', /\b(fondre|cocotte|casserole|marmite|mijot\w*|bouill\w*|fremi\w*|poch\w*|blanchi\w*|eau salee|bouillon|reduire|reduisez|deglac\w*|riz|pates|nouilles|vapeur|infus\w*)\b/],
-  ['planche', /\b(coupe[rz]|decoupe[rz]|emince[rz]|hache[rz]|tranche[rz]|taille[rz]|epluche[rz]|rape[rz]|cisele[rz]|effiloche[rz]|piler|pilez|aplati(r|ssez)|denoyaute[rz]|planche)\b/],
+  ['planche', /\b(coupe[rz]|decoupe[rz]|emince[rz]|hache[rz]|tranche[rz]|taille[rz]|epluche[rz]|rape[rz]|cisele[rz]|effiloche[rz]|piler|pilez|aplati(r|ssez)|denoyaute[rz])\b/],
   ['saladier', /\b(melang\w*|fouet\w*|petri\w*|batt\w*|marin\w*|assaisonn\w*|pate|appareil|farce|monte[rz]?|faconn\w*|form\w*|roul\w*|mix\w*|ecras\w*|enrob\w*|pan(er|ez)|trempe\w*|saladier|bol)\b/],
   ['repos', /\b(repos\w*|refroidi\w*|refrigerat\w*|frigo|lever|levee|figer|prendre au frais)\b/],
   ['assiette', /\b(repartiss\w*|repartir|serv(ir|ez)|dress\w*|nappe[rz]|nappant|parsem\w*|garni(r|ssez)|montage|finition|decor\w*)\b/],
@@ -28,7 +28,7 @@ const POSTES = [
 // Un ustensile nommé dans le texte (« dans une cocotte en fonte ») pèse plus qu'un verbe.
 const USTENSILES = {
   cocotte: /\b(cocotte|casserole|marmite|faitout)\b/,
-  poele: /\b(poele|wok|sauteuse|plancha)\b/,
+  poele: /\b(poele|wok|sauteuse|plancha|paella|paellera)\b/,
   four: /\b(four|enfourn\w*)\b/,
   friture: /\b(friteuse|bain d huile)\b/,
 };
@@ -220,7 +220,10 @@ export const scenesDe = (recipe, cuissonsParEtape = []) => {
     let precedent = deLEtape.poste;
     liste.forEach((geste, g) => {
       const cuissons = (cuissonsParEtape[i] ?? []).filter((c) => c.gesture === g);
-      const poste = posteDe([geste, '', '', []], recipe, { strict: true }) ?? precedent;
+      let poste = posteDe([geste, '', '', []], recipe, { strict: true });
+      // Rien de reconnu mais on chauffe : on passe au feu, la planche ne chauffe pas.
+      if (!poste && /\bfeu\b|chauff/.test(plain(geste)) && !['cocotte', 'poele', 'friture', 'four'].includes(precedent)) poste = 'poele';
+      poste ??= precedent;
       precedent = poste;
       const p = plain(geste);
       if (/\b(vin|bouillon|eau|lait|creme|sauce|mouill\w*|deglac\w*|fumet|dashi|coco|tomates? concassees?|couvr\w* d eau|bouillante|fremiss\w*|ebullition)\b/.test(p)) liquide = teinteLiquide(geste);
@@ -246,6 +249,8 @@ const sceneGeste = (recipe, { poste, geste, cuissons, titre, astuce, etape, rang
   let ingredients = [...cuissons.flatMap((c) => c.ingredients ?? []), ...cites].filter((ing) => !vus.has(ing.name) && vus.add(ing.name)).slice(0, 3);
   // Un geste sans ingrédient nommé (« Couvrez et laissez mijoter ») garde ceux de son étape pour la scène, sans étiquette.
   const tout = plain(geste);
+  const coupeGeste = coupeDansTexte(geste);
+  const decoupe = poste === 'planche' && (!!coupeGeste || /\b(coupe[rz]|decoupe[rz]|emince[rz]|hache[rz]|tranche[rz]|taille[rz]|cisele[rz]|rape[rz])\b/.test(tout));
   const principale = [...cuissons].filter((c) => niveauFeu(c.heat)).sort((a, b) => b.seconds - a.seconds)[0];
   const feuTexte = tout.match(/feu (tres )?(doux|moyen|vif)|ebullition|fremiss\w*|bouillante/)?.[0] ?? '';
   const feu = AVEC_FEU.has(poste) ? (principale ? niveauFeu(principale.heat) : niveauFeu(feuTexte) || repli?.feu || 3) : 0;
@@ -260,10 +265,9 @@ const sceneGeste = (recipe, { poste, geste, cuissons, titre, astuce, etape, rang
   if (feu && heatLabel) etiquettes.push({ texte: heatLabel.charAt(0).toUpperCase() + heatLabel.slice(1), icone: 'local_fire_department', ancre: 'feu', cote: 'gauche', ton: feu >= 4 ? 'vif' : 'ok' });
   if (four) etiquettes.push({ texte: `Four à ${four} °C`, icone: 'local_fire_department', ancre: 'feu', cote: 'gauche', ton: 'vif' });
   if (minutes) etiquettes.push({ texte: formatDuree(minutes), icone: 'timer', ancre: poste === 'cocotte' || poste === 'friture' ? 'vapeur' : 'poste', cote: 'droite', dy: -10 });
-  if (!etiquettes.length && OUTIL[poste]) etiquettes.push({ texte: OUTIL[poste], icone: 'back_hand', ancre: 'outil', cote: 'gauche' });
+  // L'outil n'est nommé que s'il sert vraiment : couteau quand on coupe, fouet quand on mélange.
+  if (!etiquettes.length && OUTIL[poste] && (poste !== 'planche' || decoupe)) etiquettes.push({ texte: OUTIL[poste], icone: 'back_hand', ancre: 'outil', cote: 'gauche' });
 
-  const coupeGeste = coupeDansTexte(geste);
-  const decoupe = poste === 'planche' && !!coupeGeste;
   // « Coupez les oignons en lamelles et les carottes en rondelles » : chaque ingrédient prend la coupe de sa proposition.
   const propositions = geste.split(/,|;| et (?=les?|la|l'|l’|des|\d)/);
   const coupePour = (ing) => {
