@@ -375,11 +375,17 @@ const init = async () => {
           <p class="mt-1 font-headline text-headline-md text-light-on-surface tabular-nums">${formatTime(recipe.totalMin)}</p>
           <p class="font-body text-[11px] text-light-on-surface-variant">${recipe.prep} min préparation · ${recipe.cook} min cuisson</p>
         </div>
-        <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
-          <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Difficulté</p>
-          <p class="mt-1 font-headline text-headline-md text-light-on-surface">${escapeHtml(recipe.difficulty)}</p>
-          <p class="font-body text-[11px] text-light-on-surface-variant">${recipe.steps.length} étapes guidées</p>
-        </div>
+        <details class="group rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
+          <summary class="flex cursor-pointer list-none items-start justify-between gap-2 [&::-webkit-details-marker]:hidden">
+            <span class="min-w-0">
+              <span class="block font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Ingrédients</span>
+              <span class="mt-1 block font-headline text-headline-md text-light-on-surface tabular-nums">${recipe.ingredients.length} ingrédients</span>
+              <span class="block font-body text-[11px] text-light-on-surface-variant">Afficher la liste</span>
+            </span>
+            <span class="shrink-0 material-symbols-outlined text-title-lg text-light-on-surface-variant transition-transform group-open:rotate-90" aria-hidden="true">chevron_right</span>
+          </summary>
+          <ul id="ingredients-tab-list" class="mt-gutter-sm flex flex-col gap-1 border-t border-light-outline-variant pt-gutter-sm"></ul>
+        </details>
         <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
           <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Recette de base</p>
           <p class="mt-1 font-headline text-headline-md text-light-on-surface tabular-nums">${recipe.servings} portions</p>
@@ -665,6 +671,20 @@ const init = async () => {
       `,
       )
       .join('');
+
+    const tabList = document.getElementById('ingredients-tab-list');
+    if (tabList) {
+      tabList.innerHTML = lines
+        .map(
+          ({ ingredient }) => `
+          <li class="flex items-baseline justify-between gap-2 font-body text-body-sm">
+            <span class="min-w-0 text-light-on-surface">${escapeHtml(ingredient.name)}</span>
+            <span class="shrink-0 font-mono text-mono-sm tabular-nums text-light-on-surface-variant">${formatNumber(ingredient.qty * ratio)} ${escapeHtml(ingredient.unit)}</span>
+          </li>
+        `,
+        )
+        .join('');
+    }
 
     document.getElementById('servings-label').textContent = String(servings);
     document.getElementById('steps-servings').textContent =
