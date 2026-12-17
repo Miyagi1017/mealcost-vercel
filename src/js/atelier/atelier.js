@@ -51,7 +51,7 @@ export const monterAtelier = (racine, recipe, cuissons) => {
   const scenes = scenesDe(recipe, cuissons).map((s, i) => ({
     ...s,
     seed: semer(`${recipe.slug}-${i}`),
-    couleurs: s.ingredients.length ? s.ingredients.map((x) => x.couleur) : s.couleursRepli?.length ? s.couleursRepli : ['#E8823A', '#4E9A4A', '#F1E3BF'],
+    specs: s.specs?.length ? s.specs : [{ type: 'autre', coupe: 'des', couleur: '#D9B48F', nom: '' }],
   }));
 
   if (!webglDispo()) {

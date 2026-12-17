@@ -1,3 +1,5 @@
+import { coupeDansTexte, coupeParDefaut, typeDe } from './formes.js';
+
 // Atelier : traduit chaque étape d'une recette en une scène du plan de travail.
 // Une scène = un poste (planche, poêle, cocotte...), ce qu'on y met, le feu, la durée
 // et les étiquettes reliées aux objets, comme sur un établi de rempotage.
@@ -12,7 +14,7 @@ const plain = (text) =>
 
 // Chaque poste : motifs qui le désignent. Le titre de l'étape compte triple.
 const POSTES = [
-  ['verre', /\b(shaker|glacons?|verre|cocktail|secouez|frappez)\b/],
+  ['verre', /\b(shaker|glacons?|verres?|cocktail)\b/],
   ['friture', /\b(fri(re|ture|tes?|ez)|bain d huile|huile chaude|beignets?)\b/],
   ['four', /\b(four|enfourn\w*|gratin\w*|rotir|rotissez|cuire au four|plaque|moule)\b/],
   ['poele', /\b(poele\w*|saisi\w*|sauter|sautez|dore[rz]|(faites |faire )?revenir|griller|grillez|plancha|wok|crepe|retourne\w*|caramelis\w*|torrefi\w*)\b/],
@@ -20,7 +22,7 @@ const POSTES = [
   ['planche', /\b(coupe[rz]|decoupe[rz]|emince[rz]|hache[rz]|tranche[rz]|taille[rz]|epluche[rz]|rape[rz]|cisele[rz]|effiloche[rz]|piler|pilez|aplati(r|ssez)|denoyaute[rz]|planche)\b/],
   ['saladier', /\b(melang\w*|fouet\w*|petri\w*|batt\w*|marin\w*|assaisonn\w*|pate|appareil|farce|monte[rz]?|faconn\w*|form\w*|roul\w*|mix\w*|ecras\w*|enrob\w*|pan(er|ez)|trempe\w*|saladier|bol)\b/],
   ['repos', /\b(repos\w*|refroidi\w*|refrigerat\w*|frigo|lever|levee|figer|prendre au frais)\b/],
-  ['assiette', /\b(serv(ir|ez)|dress\w*|nappe[rz]|nappant|parsem\w*|garni(r|ssez)|montage|finition|decor\w*)\b/],
+  ['assiette', /\b(repartiss\w*|repartir|serv(ir|ez)|dress\w*|nappe[rz]|nappant|parsem\w*|garni(r|ssez)|montage|finition|decor\w*)\b/],
 ];
 
 // Un ustensile nommé dans le texte (« dans une cocotte en fonte ») pèse plus qu'un verbe.
@@ -206,6 +208,11 @@ const teinteLiquide = (texte) => {
 // Le poste vient du geste lui-même ; s'il ne dit rien (« Réservez »), on garde celui de l'étape.
 export const scenesDe = (recipe, cuissonsParEtape = []) => {
   const scenes = [];
+  // Coupe de chaque ingrédient, retenue d'un geste à l'autre : les carottes coupées en rondelles
+  // sur la planche restent des rondelles dans la cocotte.
+  const coupes = new Map();
+  // Liquide présent dans la cocotte : il arrive avec un geste (« Versez le vin ») et reste ensuite.
+  let liquide = null;
   recipe.steps.forEach((step, i) => {
     const [titre, texte, astuce, gestes = []] = step;
     const deLEtape = sceneDe(recipe, i, cuissonsParEtape[i] ?? []);
@@ -215,25 +222,29 @@ export const scenesDe = (recipe, cuissonsParEtape = []) => {
       const cuissons = (cuissonsParEtape[i] ?? []).filter((c) => c.gesture === g);
       const poste = posteDe([geste, '', '', []], recipe, { strict: true }) ?? precedent;
       precedent = poste;
-      scenes.push(sceneGeste(recipe, { poste, geste, cuissons, titre, astuce, etape: i, rang: g, total: liste.length, repli: deLEtape }));
+      const p = plain(geste);
+      if (/\b(vin|bouillon|eau|lait|creme|sauce|mouill\w*|deglac\w*|fumet|dashi|coco|tomates? concassees?|couvr\w* d eau|bouillante|fremiss\w*|ebullition)\b/.test(p)) liquide = teinteLiquide(geste);
+      if (poste !== 'cocotte' && poste !== 'friture' && !/cocotte|casserole/.test(p)) liquide = poste === 'saladier' || poste === 'planche' ? liquide : null;
+      const sc = sceneGeste(recipe, { poste, geste, cuissons, titre, astuce, etape: i, rang: g, total: liste.length, repli: deLEtape, coupes });
+      sc.liquide = poste === 'cocotte' ? liquide : sc.liquide;
+      scenes.push(sc);
     });
   });
   const [assietteNom, dressage = [], conseil] = recipe.cuisson?.dressage ?? [];
   dressage.forEach((geste, g) => {
     const poste = recipe.type === 'cocktail' ? 'verre' : 'assiette';
     scenes.push(
-      sceneGeste(recipe, { poste, geste, cuissons: [], titre: assietteNom ? `Dressage · ${assietteNom}` : 'Dressage', astuce: conseil ?? '', etape: recipe.steps.length, rang: g, total: dressage.length, repli: null, dressage: true }),
+      sceneGeste(recipe, { poste, geste, cuissons: [], titre: assietteNom ? `Dressage · ${assietteNom}` : 'Dressage', astuce: conseil ?? '', etape: recipe.steps.length, rang: g, total: dressage.length, repli: scenes.at(-1) ?? null, dressage: true, coupes }),
     );
   });
   return scenes;
 };
 
-const sceneGeste = (recipe, { poste, geste, cuissons, titre, astuce, etape, rang, total, repli, dressage = false }) => {
+const sceneGeste = (recipe, { poste, geste, cuissons, titre, astuce, etape, rang, total, repli, dressage = false, coupes = new Map() }) => {
   const cites = recipe.ingredients.filter((ing) => mentionne(ing.name, geste));
   const vus = new Set();
   let ingredients = [...cuissons.flatMap((c) => c.ingredients ?? []), ...cites].filter((ing) => !vus.has(ing.name) && vus.add(ing.name)).slice(0, 3);
   // Un geste sans ingrédient nommé (« Couvrez et laissez mijoter ») garde ceux de son étape pour la scène, sans étiquette.
-  const couleursRepli = repli?.ingredients.map((x) => x.couleur) ?? [];
   const tout = plain(geste);
   const principale = [...cuissons].filter((c) => niveauFeu(c.heat)).sort((a, b) => b.seconds - a.seconds)[0];
   const feuTexte = tout.match(/feu (tres )?(doux|moyen|vif)|ebullition|fremiss\w*|bouillante/)?.[0] ?? '';
@@ -251,6 +262,21 @@ const sceneGeste = (recipe, { poste, geste, cuissons, titre, astuce, etape, rang
   if (minutes) etiquettes.push({ texte: formatDuree(minutes), icone: 'timer', ancre: poste === 'cocotte' || poste === 'friture' ? 'vapeur' : 'poste', cote: 'droite', dy: -10 });
   if (!etiquettes.length && OUTIL[poste]) etiquettes.push({ texte: OUTIL[poste], icone: 'back_hand', ancre: 'outil', cote: 'gauche' });
 
+  const coupeGeste = coupeDansTexte(geste);
+  const decoupe = poste === 'planche' && !!coupeGeste;
+  // « Coupez les oignons en lamelles et les carottes en rondelles » : chaque ingrédient prend la coupe de sa proposition.
+  const propositions = geste.split(/,|;| et (?=les?|la|l'|l’|des|\d)/);
+  const coupePour = (ing) => {
+    const ici = propositions.find((p) => mentionne(ing.name, p));
+    return (ici && coupeDansTexte(ici)) ?? coupeGeste;
+  };
+  const spec = (ing) => {
+    const type = typeDe(ing.name);
+    const coupe = coupePour(ing);
+    if (coupe && (poste === 'planche' || /coupez|hachez|emincez|ciselez|rapez|taillez/.test(tout))) coupes.set(ing.name, coupe);
+    return { nom: ing.name, couleur: teinte(ing.name), type, coupe: coupes.get(ing.name) ?? coupeParDefaut(type) };
+  };
+  const specs = ingredients.map(spec);
   const liquideTexte = `${geste} ${repli?.texte ?? ''}`;
   return {
     poste,
@@ -264,8 +290,9 @@ const sceneGeste = (recipe, { poste, geste, cuissons, titre, astuce, etape, rang
     feu,
     minutes,
     duree: formatDuree(minutes),
-    ingredients: ingredients.map((ing) => ({ nom: ing.name, couleur: teinte(ing.name) })),
-    couleursRepli,
+    ingredients: specs,
+    specs: specs.length ? specs : repli?.specs?.length ? repli.specs : (repli?.ingredients ?? []).map((x) => ({ type: typeDe(x.nom), coupe: coupes.get(x.nom) ?? coupeParDefaut(typeDe(x.nom)), couleur: x.couleur, nom: x.nom })),
+    decoupe,
     etiquettes: etiquettes.slice(0, 4),
     liquide: poste === 'cocotte' ? (repli?.liquide && repli.poste === 'cocotte' ? repli.liquide : teinteLiquide(liquideTexte)) : null,
   };

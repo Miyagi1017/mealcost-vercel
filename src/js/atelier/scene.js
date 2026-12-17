@@ -2,6 +2,7 @@
 // ustensiles coupés en deux pour voir ce qui se passe dedans, comme le pot de l'établi de rempotage.
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import { creerEntier, creerMorceau, nombrePour } from './formes.js';
 
 const TAU = Math.PI * 2;
 const COUPE = Math.PI * 0.5; // quart retiré, face à la caméra
@@ -48,18 +49,6 @@ const volume = (rayonBas, rayonHaut, hauteur, couleur) =>
 const paroi = (rBas, rHaut, h, e) => [
   [0, 0], [rBas, 0], [rHaut, h], [rHaut - e * 0.2, h + e * 0.6], [rHaut - e, h], [rBas - e, e], [0, e],
 ];
-
-const morceau = (couleur, aleat, taille = 0.13) => {
-  const r = aleat();
-  const geo =
-    r < 0.45
-      ? new RoundedBoxGeometry(taille * (0.8 + aleat() * 0.5), taille * (0.6 + aleat() * 0.4), taille * (0.8 + aleat() * 0.4), 2, taille * 0.18)
-      : new THREE.IcosahedronGeometry(taille * 0.6, 0);
-  const m = new THREE.Mesh(geo, mat(couleur, { flatShading: r >= 0.45, roughness: 0.55 }));
-  m.castShadow = true;
-  m.rotation.set(aleat() * TAU, aleat() * TAU, aleat() * TAU);
-  return m;
-};
 
 const ancre = (parent, nom, x, y, z) => {
   const o = new THREE.Object3D();
@@ -143,23 +132,36 @@ const vapeur = (parent, y, force) => {
 };
 
 // Les morceaux tombent dans l'ustensile, un par un, puis vivent selon le poste.
-const pluie = (parent, couleurs, nombre, centre, rayon, seed, taille) => {
+// Matière : une spec d'ingrédient (type, coupe, couleur) ou une simple couleur.
+const enSpec = (m) => (typeof m === 'string' ? { type: 'autre', coupe: 'des', couleur: m, nom: '' } : m);
+
+const pluie = (parent, matieres, nombre, centre, rayon, seed) => {
   const aleat = rand(seed);
+  // Les liquides colorent le fond, ils ne tombent pas en morceaux.
+  const specs = matieres.map(enSpec).filter((x) => x.type !== 'liquide');
+  if (!specs.length) return [];
+  const voulus = specs.map(nombrePour);
+  const k = Math.min(1, Math.max(nombre, 18) / voulus.reduce((a, b) => a + b, 0));
   const liste = [];
-  for (let i = 0; i < nombre; i++) {
-    const m = morceau(couleurs[i % couleurs.length], aleat, taille);
-    const a = Math.PI / 2 + (aleat() - 0.5) * 2.4;
-    const r = rayon * Math.sqrt(aleat());
-    m.userData = {
-      cible: new THREE.Vector3(centre.x + Math.cos(a) * r, centre.y + aleat() * 0.06, centre.z + Math.sin(a) * r),
-      depart: 0.25 + i * (1.1 / nombre),
-      phase: aleat() * TAU,
-      rot: m.rotation.clone(),
-    };
-    m.position.copy(m.userData.cible).setY(centre.y + 1.6);
-    parent.add(m);
-    liste.push(m);
-  }
+  const total = voulus.reduce((a, b) => a + Math.max(2, Math.round(b * k)), 0);
+  let i = 0;
+  specs.forEach((spec, j) => {
+    for (let n = 0; n < Math.max(2, Math.round(voulus[j] * k)); n++, i++) {
+      const m = creerMorceau(spec, aleat);
+      m.rotation.set((aleat() - 0.5) * 0.5, aleat() * TAU, (aleat() - 0.5) * 0.5);
+      const a = Math.PI / 2 + (aleat() - 0.5) * 2.4;
+      const r = rayon * Math.sqrt(aleat());
+      m.userData = {
+        cible: new THREE.Vector3(centre.x + Math.cos(a) * r, centre.y + aleat() * 0.05, centre.z + Math.sin(a) * r),
+        depart: 0.25 + i * (1.2 / total),
+        phase: aleat() * TAU,
+        rot: m.rotation.clone(),
+      };
+      m.position.copy(m.userData.cible).setY(centre.y + 1.6);
+      parent.add(m);
+      liste.push(m);
+    }
+  });
   return liste;
 };
 
@@ -193,14 +195,16 @@ const POSTES = {
       anse.rotation.set(0, s > 0 ? 0 : Math.PI, Math.PI / 2 * -s);
       pot.add(anse);
     }
-    const niveau = 0.62;
-    const liquide = volume(0.71, 0.76, niveau, sc.liquide ?? '#C9733E');
+    // Sans liquide (on saisit, on fait revenir) : juste un fond de matière grasse, sans bulles.
+    const sec = !sc.liquide;
+    const niveau = sec ? 0.05 : 0.62;
+    const liquide = volume(0.71, sec ? 0.715 : 0.76, niveau, sc.liquide ?? '#D9A441');
     liquide.position.y = 0.07;
     liquide.scale.y = 0.001;
     pot.add(liquide);
-    const morceaux = pluie(pot, sc.couleurs, 14, new THREE.Vector3(0, 0.07 + niveau - 0.02, 0), 0.55, sc.seed, 0.15);
-    const bouillir = bulles(pot, 0.7, 0.12, 0.07 + niveau, feu);
-    const fumer = vapeur(g, 1.05, feu / 3);
+    const morceaux = pluie(pot, sc.specs, 14, new THREE.Vector3(0, 0.07 + niveau - 0.02, 0), 0.55, sc.seed, 0.15);
+    const bouillir = bulles(pot, 0.7, 0.12, 0.07 + niveau, sec ? 0 : feu);
+    const fumer = vapeur(g, 1.05, sec ? feu / 6 : feu / 3);
     ancre(g, 'contenu', 0.15, 0.55, 0.55);
     ancre(g, 'feu', -0.45, 0.1, 0.55);
     ancre(g, 'vapeur', 0.2, 1.5, 0);
@@ -244,7 +248,7 @@ const POSTES = {
     const huile = volume(0.78, 0.8, 0.012, '#EFC45A');
     huile.position.y = 0.25;
     g.add(huile);
-    const morceaux = pluie(g, sc.couleurs, 12, new THREE.Vector3(0, 0.32, 0), 0.6, sc.seed, 0.17);
+    const morceaux = pluie(g, sc.specs, 12, new THREE.Vector3(0, 0.32, 0), 0.6, sc.seed, 0.17);
     const spatule = new THREE.Group();
     const lame = new THREE.Mesh(new RoundedBoxGeometry(0.34, 0.02, 0.26, 2, 0.01), mat('#D6C3A6'));
     const tige = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.03, 1.1, 10), mat('#D6C3A6'));
@@ -327,7 +331,7 @@ const POSTES = {
     plat.scale.set(1, 1, 0.7);
     plat.position.y = 0.32;
     caisse.add(plat);
-    const garniture = volume(0.58, 0.64, 0.14, sc.couleurs[0] ?? '#F2CF6B');
+    const garniture = volume(0.58, 0.64, 0.14, sc.specs[0]?.couleur ?? '#F2CF6B');
     garniture.scale.set(1, 1, 0.7);
     garniture.position.y = 0.36;
     caisse.add(garniture);
@@ -354,53 +358,57 @@ const POSTES = {
     planche.position.y = 0.05;
     planche.castShadow = planche.receiveShadow = true;
     g.add(planche);
-    const couleur = sc.couleurs[0] ?? '#E8823A';
-    // Le légume entier, raccourci à chaque coup de couteau.
-    const entier = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.15, 1, 20), mat(couleur));
-    entier.rotation.z = Math.PI / 2;
-    entier.position.set(-0.35, 0.24, 0.05);
-    entier.castShadow = true;
-    g.add(entier);
+    const spec = sc.specs[0] ?? { type: 'carotte', coupe: 'rondelles', couleur: '#E8823A', nom: 'carotte' };
+    // L'ingrédient entier, avec sa vraie silhouette, raccourci à chaque coup de couteau.
+    const { objet, longueur, hauteur } = creerEntier(spec);
+    const gauche = -0.15 - longueur / 2;
+    const pivot = new THREE.Group();
+    pivot.position.set(gauche, 0.1 + hauteur, 0.05);
+    objet.position.x += longueur / 2;
+    pivot.add(objet);
+    g.add(pivot);
     const couteau = new THREE.Group();
     const lame = new THREE.Mesh(new RoundedBoxGeometry(0.03, 0.34, 0.9, 1, 0.01), mat('#D9DCE0', { metalness: 0.7, roughness: 0.25 }));
     const manche = new THREE.Mesh(new RoundedBoxGeometry(0.06, 0.1, 0.55, 2, 0.03), mat('#3F1E2B'));
     manche.position.set(0, 0.12, -0.7);
     couteau.add(lame, manche);
-    couteau.position.set(0.17, 0.5, 0.1);
     couteau.rotation.y = 0.55;
     g.add(couteau);
-    const tranches = [];
     const aleat = rand(sc.seed);
-    const autres = sc.couleurs.slice(1);
-    for (let i = 0; i < 10; i++) {
-      const tr = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.05, 18), mat(couleur));
-      tr.rotation.set(Math.PI / 2 + (aleat() - 0.5) * 0.6, 0, (aleat() - 0.5) * 0.4);
-      tr.castShadow = true;
-      tr.userData.cible = new THREE.Vector3(0.45 + (i % 4) * 0.13 + aleat() * 0.04, 0.13, 0.32 - Math.floor(i / 4) * 0.2);
+    const nb = sc.decoupe && spec.type !== 'liquide' ? Math.min(14, nombrePour(spec)) : 0;
+    const tranches = [];
+    for (let i = 0; i < nb; i++) {
+      const tr = creerMorceau(spec, aleat);
+      tr.rotation.set((aleat() - 0.5) * 0.3, aleat() * TAU, (aleat() - 0.5) * 0.3);
+      tr.userData.cible = new THREE.Vector3(0.5 + (i % 4) * 0.14 + aleat() * 0.05, 0.14, 0.3 - Math.floor(i / 4) * 0.17 + aleat() * 0.04);
       g.add(tr);
       tranches.push(tr);
     }
-    const tas = autres.length ? pluie(g, autres, 6, new THREE.Vector3(-0.6, 0.14, -0.35), 0.18, sc.seed + 3, 0.12) : [];
-    ancre(g, 'contenu', 0.62, 0.2, 0.3);
+    const tas = sc.specs.length > 1 ? pluie(g, sc.specs.slice(1), 8, new THREE.Vector3(-0.65, 0.14, -0.38), 0.18, sc.seed + 3) : [];
+    ancre(g, 'contenu', sc.decoupe ? 0.65 : gauche + longueur / 2, 0.2, 0.3);
     ancre(g, 'outil', 0.17, 0.75, 0.3);
-    ancre(g, 'poste', -0.75, 0.2, 0.4);
+    ancre(g, 'poste', -0.85, 0.2, 0.45);
     const periode = 0.62;
+    const reste = 0.45;
     g.userData.anime = (t, reduit) => {
-      const coups = reduit ? 6 : Math.min(tranches.length, Math.floor(Math.max(0, t - 0.5) / periode));
-      entier.scale.y = Math.max(0.35, 1 - coups * 0.065);
-      entier.position.x = -0.35 - (1 - entier.scale.y) * 0.5 + 0.02;
+      const coups = !nb ? 0 : reduit ? Math.ceil(nb * 0.6) : Math.min(nb, Math.floor(Math.max(0, t - 0.5) / periode));
+      const part = nb ? 1 - (coups / nb) * (1 - reste) : 1;
+      pivot.scale.x = part;
+      const bout = gauche + longueur * part;
       tranches.forEach((tr, i) => {
         tr.visible = i < coups;
         if (!tr.visible) return;
         const p = reduit ? 1 : easeOut((t - 0.5 - (i + 1) * periode) / 0.35 + 1);
-        tr.position.lerpVectors(new THREE.Vector3(0.17, 0.2, 0.05), tr.userData.cible, Math.min(Math.max(p, 0), 1));
+        tr.position.lerpVectors(new THREE.Vector3(bout + 0.04, 0.16, 0.05), tr.userData.cible, Math.min(Math.max(p, 0), 1));
       });
-      const s = reduit ? 0.5 : ((t - 0.5) % periode) / periode;
-      couteau.position.y = 0.32 + (s < 0.35 ? (1 - s / 0.35) * 0 : Math.sin(((s - 0.35) / 0.65) * Math.PI) * 0.28) + (t < 0.5 ? 0.28 : 0);
-      couteau.position.x = 0.17 - (1 - entier.scale.y) * 0.25;
+      const s = reduit || !nb ? 0.5 : ((t - 0.5) % periode) / periode;
+      couteau.position.x = nb ? bout + 0.02 : 0.45;
+      couteau.position.z = 0.1;
+      couteau.position.y = nb ? 0.32 + hauteur + (s < 0.35 ? 0 : Math.sin(((s - 0.35) / 0.65) * Math.PI) * 0.26) + (t < 0.5 ? 0.26 : 0) : 0.25;
+      if (!nb) couteau.rotation.set(0, 0.9, Math.PI / 2);
       for (const m of tas) chute(m, reduit ? 9 : t);
     };
-    return { groupe: g, camera: [0, 2.4, 2.9], cible: [0, 0.2, 0] };
+    return { groupe: g, camera: [0, 2.2, 2.7], cible: [0, 0.18, 0] };
   },
 
   saladier(sc) {
@@ -419,12 +427,12 @@ const POSTES = {
       48,
     );
     g.add(bol);
-    const couleur = sc.couleurs[0] ?? '#F2CF6B';
+    const couleur = sc.specs[0]?.couleur ?? '#F2CF6B';
     const pate = volume(0.55, 0.8, 0.32, couleur);
     pate.position.y = 0.09;
     pate.scale.y = 0.001;
     g.add(pate);
-    const morceaux = pluie(g, sc.couleurs.length > 1 ? sc.couleurs.slice(1) : sc.couleurs, 10, new THREE.Vector3(0, 0.44, 0), 0.55, sc.seed, 0.12);
+    const morceaux = pluie(g, sc.specs.length > 1 ? sc.specs.slice(1) : sc.specs, 10, new THREE.Vector3(0, 0.44, 0), 0.55, sc.seed, 0.12);
     const fouet = new THREE.Group();
     for (let i = 0; i < 5; i++) {
       const brin = new THREE.Mesh(new THREE.TorusGeometry(0.16, 0.008, 6, 24, Math.PI), mat('#D9DCE0', { metalness: 0.8, roughness: 0.2 }));
@@ -500,8 +508,8 @@ const POSTES = {
     liseré.rotation.x = Math.PI / 2;
     liseré.position.y = 0.105;
     g.add(liseré);
-    const morceaux = pluie(g, sc.couleurs, 16, new THREE.Vector3(0, 0.1, 0), 0.5, sc.seed, 0.17);
-    const herbes = pluie(g, ['#4E9A4A', '#6DB25F'], 14, new THREE.Vector3(0, 0.28, 0), 0.55, sc.seed + 9, 0.05);
+    const morceaux = pluie(g, sc.specs, 16, new THREE.Vector3(0, 0.1, 0), 0.5, sc.seed, 0.17);
+    const herbes = pluie(g, [{ type: 'herbe', coupe: 'brunoise', couleur: '#4E9A4A', nom: 'persil' }], 14, new THREE.Vector3(0, 0.28, 0), 0.55, sc.seed + 9, 0.05);
     herbes.forEach((h) => (h.userData.depart += 1.1));
     ancre(g, 'contenu', 0.1, 0.25, 0.4);
     ancre(g, 'garniture', -0.3, 0.35, 0.2);
@@ -519,7 +527,7 @@ const POSTES = {
       new THREE.MeshStandardMaterial({ color: '#FFFFFF', transparent: true, opacity: 0.28, roughness: 0.05, side: THREE.DoubleSide, depthWrite: false }),
     );
     g.add(verre);
-    const couleur = sc.couleurs.find((c) => c !== '#4E9A4A') ?? '#E3B54A';
+    const couleur = sc.specs.find((c) => c.type !== 'herbe' && c.type !== 'glace')?.couleur ?? '#E3B54A';
     const boisson = new THREE.Mesh(new THREE.CylinderGeometry(0.46, 0.39, 1, 40), mat(couleur, { transparent: true, opacity: 0.85, roughness: 0.15 }));
     boisson.position.y = 0.07;
     g.add(boisson);
