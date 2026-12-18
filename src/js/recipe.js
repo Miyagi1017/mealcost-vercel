@@ -371,11 +371,60 @@ const init = async () => {
               <span class="block font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Coût / personne</span>
               <span class="mt-1 block font-headline text-headline-md text-savings-green tabular-nums" id="stat-per-serving">${formatEuro(recipe.costPerServing)}</span>
               <span class="block font-body text-[11px] text-light-on-surface-variant" id="stat-store-label">Meilleur prix par ingrédient</span>
-              <span class="block font-body text-[11px] text-light-primary group-open:hidden">Prix par magasin</span>
+              <span class="block font-body text-[11px] text-light-primary group-open:hidden">Ingrédients et prix par magasin</span>
             </span>
             <span class="shrink-0 material-symbols-outlined text-title-lg text-light-on-surface-variant transition-transform group-open:rotate-90" aria-hidden="true">chevron_right</span>
           </summary>
-          <div id="cout-magasins" class="mt-gutter-sm border-t border-light-outline-variant pt-gutter-sm"></div>
+          <section class="mt-gutter-sm flex flex-col gap-gutter-md border-t border-light-outline-variant pt-gutter-md" aria-labelledby="ingredients-title">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 id="ingredients-title" class="font-headline text-headline-md text-light-on-surface">Ingrédients et prix</h2>
+                <div class="inline-flex items-center gap-1 rounded border border-light-outline-variant bg-light-surface-container-low px-1 py-1">
+                  <button type="button" id="servings-minus" aria-label="Diminuer les portions" class="inline-flex h-6 w-6 items-center justify-center rounded text-light-on-surface hover:bg-mint-soft disabled:opacity-40 disabled:hover:bg-transparent">
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">remove</span>
+                  </button>
+                  <span id="servings-label" class="px-2 font-mono text-mono-sm tabular-nums text-light-on-surface">${recipe.servings}</span>
+                  <button type="button" id="servings-plus" aria-label="Augmenter les portions" class="inline-flex h-6 w-6 items-center justify-center rounded text-light-on-surface hover:bg-mint-soft disabled:opacity-40 disabled:hover:bg-transparent">
+                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">add</span>
+                  </button>
+                </div>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Pour <span id="servings-copy">${recipe.servings} portions</span> · quantités ajustables de 1 à 12.</p>
+              <div class="flex flex-col gap-2 rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Où faire les courses ?</p>
+                  <span class="font-body text-[10px] text-light-on-surface-variant">Prix estimés</span>
+                </div>
+                <div id="store-picker" class="flex flex-wrap gap-1.5" role="group" aria-label="Choisir une enseigne"></div>
+              </div>
+              <div id="ingredients-list" class="divide-y divide-light-outline-variant"></div>
+              <div class="flex items-baseline justify-between gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+                <div>
+                  <span class="block font-body text-body-sm text-light-on-surface-variant">Total recette</span>
+                  <span id="total-cost" class="font-headline text-headline-md text-light-on-surface tabular-nums">${formatEuro(recipe.totalCost)}</span>
+                </div>
+                <div class="text-right">
+                  <span class="block font-body text-body-sm text-light-on-surface-variant">Par portion</span>
+                  <span id="per-serving" class="font-headline text-headline-md text-savings-green tabular-nums">${formatEuro(recipe.costPerServing)}</span>
+                </div>
+              </div>
+              <div class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Panier complet par enseigne</p>
+                  <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">storefront</span>
+                </div>
+                <div id="store-comparison" class="mt-2 flex flex-col"></div>
+              </div>
+              <p class="rounded bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-[11px] text-light-on-surface-variant">
+                Prix estimés par enseigne à partir d'un panier moyen en France, hors énergie. Le mode « meilleur prix » choisit l'enseigne la moins chère ingrédient par ingrédient.
+              </p>
+              <details class="group/comparer rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-2 rounded font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant [&::-webkit-details-marker]:hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                Chaque ingrédient dans les 6 magasins
+                <span class="material-symbols-outlined text-title-sm transition-transform group-open/comparer:rotate-90" aria-hidden="true">chevron_right</span>
+              </summary>
+              <div id="cout-magasins" class="mt-gutter-sm border-t border-light-outline-variant pt-gutter-sm"></div>
+            </details>
+          </section>
         </details>
         <details class="group rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
           <summary class="flex cursor-pointer list-none items-start justify-between gap-2 [&::-webkit-details-marker]:hidden">
@@ -483,51 +532,6 @@ const init = async () => {
         </div>
 
         <aside class="flex flex-col gap-gutter-md min-w-0">
-          <section class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden" aria-labelledby="ingredients-title">
-            <div class="p-gutter-lg flex flex-col gap-gutter-md">
-              <div class="flex items-center justify-between gap-gutter-sm">
-                <h2 id="ingredients-title" class="font-headline text-headline-md text-light-on-surface">Ingrédients</h2>
-                <div class="inline-flex items-center gap-1 rounded border border-light-outline-variant bg-light-surface-container-low px-1 py-1">
-                  <button type="button" id="servings-minus" aria-label="Diminuer les portions" class="inline-flex h-6 w-6 items-center justify-center rounded text-light-on-surface hover:bg-mint-soft disabled:opacity-40 disabled:hover:bg-transparent">
-                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">remove</span>
-                  </button>
-                  <span id="servings-label" class="px-2 font-mono text-mono-sm tabular-nums text-light-on-surface">${recipe.servings}</span>
-                  <button type="button" id="servings-plus" aria-label="Augmenter les portions" class="inline-flex h-6 w-6 items-center justify-center rounded text-light-on-surface hover:bg-mint-soft disabled:opacity-40 disabled:hover:bg-transparent">
-                    <span class="material-symbols-outlined text-title-sm" aria-hidden="true">add</span>
-                  </button>
-                </div>
-              </div>
-              <p class="font-body text-body-sm text-light-on-surface-variant">Pour <span id="servings-copy">${recipe.servings} portions</span> · quantités ajustables de 1 à 12.</p>
-              <div class="flex flex-col gap-2 rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm">
-                <div class="flex items-center justify-between gap-2">
-                  <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Où faire les courses ?</p>
-                  <span class="font-body text-[10px] text-light-on-surface-variant">Prix estimés</span>
-                </div>
-                <div id="store-picker" class="flex flex-wrap gap-1.5" role="group" aria-label="Choisir une enseigne"></div>
-              </div>
-              <div id="ingredients-list" class="divide-y divide-light-outline-variant"></div>
-              <div class="flex items-baseline justify-between gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
-                <div>
-                  <span class="block font-body text-body-sm text-light-on-surface-variant">Total recette</span>
-                  <span id="total-cost" class="font-headline text-headline-md text-light-on-surface tabular-nums">${formatEuro(recipe.totalCost)}</span>
-                </div>
-                <div class="text-right">
-                  <span class="block font-body text-body-sm text-light-on-surface-variant">Par portion</span>
-                  <span id="per-serving" class="font-headline text-headline-md text-savings-green tabular-nums">${formatEuro(recipe.costPerServing)}</span>
-                </div>
-              </div>
-              <div class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-sm">
-                <div class="flex items-center justify-between gap-2">
-                  <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Panier complet par enseigne</p>
-                  <span class="material-symbols-outlined text-title-sm text-light-on-surface-variant" aria-hidden="true">storefront</span>
-                </div>
-                <div id="store-comparison" class="mt-2 flex flex-col"></div>
-              </div>
-              <p class="rounded bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-[11px] text-light-on-surface-variant">
-                Prix estimés par enseigne à partir d'un panier moyen en France, hors énergie. Le mode « meilleur prix » choisit l'enseigne la moins chère ingrédient par ingrédient.
-              </p>
-            </div>
-          </section>
 
           <section class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg" aria-labelledby="country-cost-title">
             <div class="flex items-center gap-2">
