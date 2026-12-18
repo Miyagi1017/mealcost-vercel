@@ -69,7 +69,7 @@ const TYPES = [
   ['courgette', /courgette|concombre/],
   ['aubergine', /aubergine/],
   ['pdt', /pomme de terre|pommes de terre|patate|manioc|igname|taro/],
-  ['racine', /navet|radis|betterave|panais|celeri-rave/],
+  ['racine', /navet|radis|betterave|panais|celeri-rave|courge|potiron|potimarron/],
   ['courgette', /celeri|gombo/],
   ['lardon', /lardon|lard fume|bacon|pancetta|chorizo|jambon|andouille/],
   ['hache', /hache|kefta|merguez|saucisse/],
@@ -83,7 +83,7 @@ const TYPES = [
   ['riz', /\briz\b/],
   ['pates', /pates|spaghetti|tagliatelle|penne|rigatoni|macaroni|linguine|fettuccine|lasagne/],
   ['nouilles', /nouille|ramen|udon|soba|vermicelle/],
-  ['grain', /olive|tapioca|frik|graines|pistache|chataigne|pois chiche|lentille|haricot|feve|pois\b|petits pois|mais|quinoa|boulgour|semoule|couscous|arachide|cacahuete|pignon|amande|noix|noisette|cajou|sesame/],
+  ['grain', /orge|sagou|olive|tapioca|frik|graines|pistache|chataigne|pois chiche|lentille|haricot|feve|pois\b|petits pois|mais|quinoa|boulgour|semoule|couscous|arachide|cacahuete|pignon|amande|noix|noisette|cajou|sesame/],
   ['fromage', /fromage|parmesan|emmental|comte|feta|mozzarella|cheddar|gruyere|kefalotyri|pecorino|halloumi/],
   ['beurre', /beurre/],
   ['pain', /biscuit|pate filo|arepa|pain|baguette|pita|tortilla|injera|naan|galette|brioche/],
@@ -177,6 +177,7 @@ const PEAU = {
 const RACINES = [
   [/betterave/, ['#5E1A33', '#A3245C']],
   [/radis/, ['#D2405A', '#FBF5F2']],
+  [/courge|potiron|potimarron/, ['#E3B778', '#F29A3B']],
   [/navet/, ['#C9B3DA', '#FBF8F1']],
   [/panais/, ['#E2D0A2', '#F5EDD3']],
   [/celeri/, ['#CDBE97', '#F3EEDC']],
@@ -444,7 +445,7 @@ const morceauBrut = (spec, aleat) => {
     }
     case 'grain': {
       const n = plain(nom);
-      const couleur = /semoule/.test(n) ? '#EBCB7A' : /noisette/.test(n) ? '#A66A3A' : /olive noire|olives noires/.test(n) ? '#2E2526' : /olive/.test(n) ? '#7D8A3A' : /tapioca/.test(n) ? '#2B2224' : /lentille/.test(n) ? '#B87A3A' : /haricot noir/.test(n) ? '#2B1F20' : /haricot rouge/.test(n) ? '#8C2F2A' : /chiche/.test(n) ? '#E3C68E' : /pistache|petits pois|pois\b|feve/.test(n) ? '#7DAE3A' : '#E3C68E';
+      const couleur = /orge/.test(n) ? '#E8D9B5' : /sagou/.test(n) ? '#F4F0E6' : /semoule/.test(n) ? '#EBCB7A' : /noisette/.test(n) ? '#A66A3A' : /olive noire|olives noires/.test(n) ? '#2E2526' : /olive/.test(n) ? '#7D8A3A' : /tapioca/.test(n) ? '#2B2224' : /lentille/.test(n) ? '#B87A3A' : /haricot noir/.test(n) ? '#2B1F20' : /haricot rouge/.test(n) ? '#8C2F2A' : /chiche/.test(n) ? '#E3C68E' : /pistache|petits pois|pois\b|feve/.test(n) ? '#7DAE3A' : '#E3C68E';
       const g = mesh(new THREE.SphereGeometry(cm(/semoule/.test(n) ? 0.2 : /lentille/.test(n) ? 0.35 : 0.6), 10, 8), mat(couleur));
       if (/lentille|haricot|feve|amande|cajou/.test(n)) g.scale.set(1.3, 0.7, 1);
       return g;
