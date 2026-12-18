@@ -668,3 +668,58 @@ button.atelier-attente:focus-visible {
   font-family: 'DM Sans', sans-serif;
   font-size: 14px;
 }
+
+/* Fermer l'animation : bouton rond en haut à droite de la scène. */
+.atelier-fermer {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: #fffdf6;
+  color: #3f1e2b;
+  box-shadow: 0 4px 14px -6px rgb(63 30 43 / 0.5);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.atelier-fermer:hover {
+  background: #ffd6e2;
+}
+
+.atelier-fermer:focus-visible,
+.atelier-rouvrir:focus-visible {
+  outline: 3px solid #a52e55;
+  outline-offset: 2px;
+}
+
+/* Animation fermée : un petit bouton discret à la place, dans chaque étape. */
+.atelier-rouvrir {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid #f0cfd6;
+  background: #fffdf9;
+  color: #96244a;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.atelier-rouvrir:hover {
+  background: #ffebf0;
+}
+
+.atelier-slot.est-ferme {
+  margin-left: 0;
+}

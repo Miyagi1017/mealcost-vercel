@@ -37,6 +37,29 @@ const semer = (texte) => [...texte].reduce((h, c) => (h * 31 + c.charCodeAt(0)) 
 // Temps passé sur un geste avant le suivant : assez pour voir tomber les morceaux et lire les étiquettes.
 const dureeGeste = (sc) => (sc.decoupe ? 6.5 : 4.8);
 
+// Choix « animation fermée » gardé d'une recette à l'autre sur cet appareil.
+const CLE_FERME = 'mealcost:atelier-ferme';
+const lireFerme = () => {
+  try {
+    return localStorage.getItem(CLE_FERME) === '1';
+  } catch {
+    return false;
+  }
+};
+const ecrireFerme = (oui) => {
+  try {
+    if (oui) localStorage.setItem(CLE_FERME, '1');
+    else localStorage.removeItem(CLE_FERME);
+  } catch {
+    /* stockage indisponible : le choix vaut pour cette page seulement */
+  }
+};
+
+const boutonRouvrir = (i) => `<button type="button" class="atelier-rouvrir" data-rouvrir="${i}">
+  <span class="material-symbols-outlined" aria-hidden="true">view_in_ar</span>
+  <span>Afficher l'animation</span>
+</button>`;
+
 const boutonAttente = (i, n) => `<button type="button" class="atelier-attente" data-activer="${i}">
   <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
   <span>Voir l'animation de l'étape ${i + 1} · ${n} gestes</span>
@@ -75,6 +98,7 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     <svg class="atelier-traits" aria-hidden="true"></svg>
     <div class="atelier-etiquettes" aria-hidden="true"></div>
     <p class="atelier-geste" aria-live="polite"></p>
+    <button type="button" class="atelier-fermer" data-fermer aria-label="Fermer l'animation"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
     <div class="atelier-progression" aria-hidden="true"></div>
     <div class="atelier-commandes">
       <button type="button" class="atelier-bouton" data-prec aria-label="Geste précédent"><span class="material-symbols-outlined" aria-hidden="true">chevron_left</span></button>
@@ -184,12 +208,13 @@ export const monterAtelier = (racine, recipe, cuissons) => {
       return { p, a, montre };
     });
     const points = items.filter((i) => i.a && i.montre).map((i) => i.a);
-    // Zones interdites : le repère du geste en haut à gauche, les boutons en bas à droite.
+    // Zones interdites : le repère du geste en haut à gauche, les boutons en bas à droite, la croix en haut à droite.
     const repere = $('.atelier-geste > span')?.getBoundingClientRect();
     const cadre = scene.getBoundingClientRect();
     const poses = [
       { x: 0, y: 0, w: (repere ? repere.right - cadre.left : 200) + 4, h: 60 },
       { x: l - 172, y: h - 64, w: 172, h: 64 },
+      { x: l - 58, y: 0, w: 58, h: 58 },
     ];
     const chevauche = (r) => poses.reduce((s, q) => {
       const ix = Math.min(r.x + r.w, q.x + q.w) + 6 - Math.max(r.x, q.x);
@@ -322,7 +347,7 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     if (i === etape && slots[i].contains(scenePlus)) return;
     const ancien = etape;
     etape = i;
-    if (ancien !== i) {
+    if (ancien !== i && slots[ancien]) {
       slots[ancien].innerHTML = boutonAttente(ancien, parEtape[ancien].length);
       slots[ancien].classList.remove('est-actif');
     }
@@ -346,6 +371,7 @@ export const monterAtelier = (racine, recipe, cuissons) => {
   let attente = false;
   const suivreDefilement = () => {
     attente = false;
+    if (ferme) return;
     const milieu = innerHeight / 2;
     let meilleur = -1;
     let ecart = Infinity;
@@ -441,9 +467,52 @@ export const monterAtelier = (racine, recipe, cuissons) => {
     { passive: true },
   );
 
+  // Fermer l'animation : elle disparaît de toutes les étapes, ne calcule plus rien, et chaque
+  // carte garde un petit bouton pour la rouvrir. Le choix est retenu pour les autres recettes.
+  let ferme = false;
+  const fermer = (memoriser = true) => {
+    ferme = true;
+    if (memoriser) ecrireFerme(true);
+    clearTimeout(minuteur);
+    clearTimeout(attenteLu);
+    atelier.pause?.(true);
+    atelier.suspendre(true);
+    scenePlus.remove();
+    bandeau.remove();
+    racine.querySelectorAll('[data-gestes] li.est-joue').forEach((li) => li.classList.remove('est-joue'));
+    slots.forEach((slot, i) => {
+      slot.classList.remove('est-actif');
+      slot.classList.add('est-ferme');
+      slot.innerHTML = boutonRouvrir(i);
+    });
+  };
+  const rouvrir = (i) => {
+    ferme = false;
+    ecrireFerme(false);
+    slots.forEach((slot, j) => {
+      slot.classList.remove('est-ferme');
+      slot.innerHTML = boutonAttente(j, parEtape[j].length);
+    });
+    atelier.suspendre(false);
+    atelier.pause?.(enPause);
+    etape = -1;
+    activer(i);
+    scene.focus({ preventScroll: true });
+  };
+  scene.querySelector('[data-fermer]').addEventListener('click', () => {
+    const i = etape;
+    fermer();
+    racine.querySelector(`[data-rouvrir="${i}"]`)?.focus({ preventScroll: true });
+  });
+  racine.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-rouvrir]');
+    if (b) rouvrir(Number(b.dataset.rouvrir));
+  });
+
   jouer(0);
   majPause();
-  suivreDefilement();
+  if (lireFerme()) fermer(false);
+  else suivreDefilement();
   requestAnimationFrame(() => scene.classList.add('est-pret'));
   return { activer, jouer, detruire: atelier.detruire };
 };

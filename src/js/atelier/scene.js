@@ -664,6 +664,8 @@ export const creerScene = (canvas, { reduit: reduitInitial = false } = {}) => {
   let largeur = 1;
   let hauteur = 1;
   let vivant = true;
+  // Animation fermée par la personne : plus aucune image n'est calculée.
+  let suspendu = false;
   let visible = true;
   const dureeTransition = () => (reduit ? 0 : 0.4);
 
@@ -740,7 +742,7 @@ export const creerScene = (canvas, { reduit: reduitInitial = false } = {}) => {
   const boucle = () => {
     enBoucle = vivant;
     if (!vivant) return;
-    if (visible && !document.hidden) rendu();
+    if (visible && !suspendu && !document.hidden) rendu();
     requestAnimationFrame(boucle);
   };
 
@@ -773,6 +775,9 @@ export const creerScene = (canvas, { reduit: reduitInitial = false } = {}) => {
     montrer,
     surImage: (f) => abonnes.add(f),
     horloge: () => maintenant() - debut - transition,
+    suspendre: (oui) => {
+      suspendu = oui;
+    },
     pause: (oui) => {
       if (oui && gele === null) gele = maintenant();
       else if (!oui && gele !== null) {
