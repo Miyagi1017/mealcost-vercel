@@ -370,11 +370,6 @@ const init = async () => {
           <p class="mt-1 font-headline text-headline-md text-savings-green tabular-nums" id="stat-per-serving">${formatEuro(recipe.costPerServing)}</p>
           <p class="font-body text-[11px] text-light-on-surface-variant" id="stat-store-label">Meilleur prix par ingrédient</p>
         </div>
-        <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
-          <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Temps total</p>
-          <p class="mt-1 font-headline text-headline-md text-light-on-surface tabular-nums">${formatTime(recipe.totalMin)}</p>
-          <p class="font-body text-[11px] text-light-on-surface-variant">${recipe.prep} min préparation · ${recipe.cook} min cuisson</p>
-        </div>
         <details class="group rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
           <summary class="flex cursor-pointer list-none items-start justify-between gap-2 [&::-webkit-details-marker]:hidden">
             <span class="min-w-0">
@@ -390,6 +385,11 @@ const init = async () => {
           <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Recette de base</p>
           <p class="mt-1 font-headline text-headline-md text-light-on-surface tabular-nums">${recipe.servings} portions</p>
           <p class="font-body text-[11px] text-light-on-surface-variant">Quantités ajustables</p>
+        </div>
+        <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
+          <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Temps total</p>
+          <p class="mt-1 font-headline text-headline-md text-light-on-surface tabular-nums">${formatTime(recipe.totalMin)}</p>
+          <p class="font-body text-[11px] text-light-on-surface-variant">${recipe.prep} min préparation · ${recipe.cook} min cuisson</p>
         </div>
       </section>
 
