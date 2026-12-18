@@ -365,11 +365,18 @@ const init = async () => {
       </header>
 
       <section class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-sm" aria-label="Repères de la recette">
-        <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
-          <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Coût / personne</p>
-          <p class="mt-1 font-headline text-headline-md text-savings-green tabular-nums" id="stat-per-serving">${formatEuro(recipe.costPerServing)}</p>
-          <p class="font-body text-[11px] text-light-on-surface-variant" id="stat-store-label">Meilleur prix par ingrédient</p>
-        </div>
+        <details id="cout-details" class="group rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md open:col-span-2 lg:open:col-span-4 open:order-last">
+          <summary class="flex cursor-pointer list-none items-start justify-between gap-2 rounded [&::-webkit-details-marker]:hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="min-w-0">
+              <span class="block font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Coût / personne</span>
+              <span class="mt-1 block font-headline text-headline-md text-savings-green tabular-nums" id="stat-per-serving">${formatEuro(recipe.costPerServing)}</span>
+              <span class="block font-body text-[11px] text-light-on-surface-variant" id="stat-store-label">Meilleur prix par ingrédient</span>
+              <span class="block font-body text-[11px] text-light-primary group-open:hidden">Prix par magasin</span>
+            </span>
+            <span class="shrink-0 material-symbols-outlined text-title-lg text-light-on-surface-variant transition-transform group-open:rotate-90" aria-hidden="true">chevron_right</span>
+          </summary>
+          <div id="cout-magasins" class="mt-gutter-sm border-t border-light-outline-variant pt-gutter-sm"></div>
+        </details>
         <details class="group rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md">
           <summary class="flex cursor-pointer list-none items-start justify-between gap-2 [&::-webkit-details-marker]:hidden">
             <span class="min-w-0">
@@ -671,6 +678,64 @@ const init = async () => {
       `,
       )
       .join('');
+
+    // Onglet « Coût / personne » : le prix de chaque ingrédient dans chaque magasin, pour les portions
+    // choisies. Le moins cher est en vert ; un tiret quand le magasin n'a pas l'ingrédient.
+    const coutMagasins = document.getElementById('cout-magasins');
+    if (coutMagasins) {
+      const totaux = stores.map((store) => ({
+        store,
+        total: recipe.ingredients.reduce((sum, ingredient) => sum + (ingredient.prices?.[store.id] ?? 0) * ratio, 0),
+        complet: recipe.ingredients.every((ingredient) => Number.isFinite(ingredient.prices?.[store.id])),
+      }));
+      const moinsCherTotal = Math.min(...totaux.filter((t) => t.complet).map((t) => t.total));
+      const prixCase = (prix, moinsCher) =>
+        Number.isFinite(prix)
+          ? `<span class="font-mono text-mono-sm tabular-nums ${moinsCher ? 'font-semibold text-savings-green' : 'text-light-on-surface'}">${formatEuro(prix)}</span>`
+          : `<span class="font-mono text-mono-sm text-light-on-surface-variant" aria-label="non disponible">—</span>`;
+      coutMagasins.innerHTML = `
+        <p class="font-body text-body-sm text-light-on-surface-variant">Prix pour ${servings} portion${servings > 1 ? 's' : ''}, ingrédient par ingrédient. Le moins cher est en vert.</p>
+        <ul class="mt-gutter-sm flex flex-col divide-y divide-light-outline-variant">
+          ${lines
+            .map(({ ingredient }) => {
+              const prix = stores.map((store) => ({ store, prix: Number.isFinite(ingredient.prices?.[store.id]) ? ingredient.prices[store.id] * ratio : NaN }));
+              const min = Math.min(...prix.filter((x) => Number.isFinite(x.prix)).map((x) => x.prix));
+              return `
+              <li class="py-gutter-sm">
+                <p class="flex items-baseline justify-between gap-2">
+                  <span class="min-w-0 font-title text-title-sm text-light-on-surface">${escapeHtml(ingredient.name)}</span>
+                  <span class="shrink-0 font-mono text-mono-sm tabular-nums text-light-on-surface-variant">${formatNumber(ingredient.qty * ratio)} ${escapeHtml(ingredient.unit)}</span>
+                </p>
+                <dl class="mt-1 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-gutter-sm gap-y-1">
+                  ${prix
+                    .map(
+                      ({ store, prix: p }) => `
+                    <div class="flex items-baseline justify-between gap-1 rounded px-1.5 py-0.5 ${Number.isFinite(p) && p === min ? 'bg-mint-soft' : ''}">
+                      <dt class="font-body text-[12px] text-light-on-surface-variant">${escapeHtml(store.name)}</dt>
+                      <dd>${prixCase(p, Number.isFinite(p) && p === min)}</dd>
+                    </div>`,
+                    )
+                    .join('')}
+                </dl>
+              </li>`;
+            })
+            .join('')}
+        </ul>
+        <div class="mt-gutter-sm border-t border-light-outline-variant pt-gutter-sm">
+          <p class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Par personne, tout acheté au même endroit</p>
+          <dl class="mt-1 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-gutter-sm gap-y-1">
+            ${totaux
+              .map(
+                ({ store, total, complet }) => `
+              <div class="flex items-baseline justify-between gap-1 rounded px-1.5 py-0.5 ${complet && total === moinsCherTotal ? 'bg-mint-soft' : ''}">
+                <dt class="font-body text-[12px] text-light-on-surface-variant">${escapeHtml(store.name)}</dt>
+                <dd class="font-mono text-mono-sm tabular-nums ${complet && total === moinsCherTotal ? 'font-semibold text-savings-green' : 'text-light-on-surface'}">${complet ? formatEuro(total / servings) : 'incomplet'}</dd>
+              </div>`,
+              )
+              .join('')}
+          </dl>
+        </div>`;
+    }
 
     const tabList = document.getElementById('ingredients-tab-list');
     if (tabList) {
