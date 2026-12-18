@@ -723,3 +723,201 @@ button.atelier-attente:focus-visible {
 .atelier-slot.est-ferme {
   margin-left: 0;
 }
+
+/* Petite fenêtre des minuteurs lancés. En bas à gauche sur téléphone (l'animation est collée en haut),
+   en bas à droite sur ordinateur. Elle reste étroite pour laisser voir la recette. */
+.mini-minuteurs {
+  position: fixed;
+  left: 12px;
+  bottom: max(12px, env(safe-area-inset-bottom));
+  z-index: 40;
+  width: min(250px, calc(100vw - 24px));
+  padding: 6px;
+  border-radius: 14px;
+  background: #fffdf9;
+  border: 1px solid #f0cfd6;
+  box-shadow: 0 10px 30px -12px rgb(63 30 43 / 0.45);
+  font-family: 'DM Sans', sans-serif;
+  animation: mini-entree 0.25s ease-out;
+}
+
+.mini-minuteurs[data-cote='haut'] {
+  bottom: auto;
+  top: max(var(--mini-haut, 12px), env(safe-area-inset-top));
+}
+
+.mini-minuteurs[hidden] {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .mini-minuteurs {
+    left: auto;
+    right: 24px;
+    bottom: 24px;
+    width: 280px;
+  }
+
+  .mini-minuteurs[data-cote='haut'] {
+    bottom: auto;
+  }
+}
+
+.mini-minuteurs-liste {
+  display: grid;
+  gap: 4px;
+}
+
+.mini-minuteur {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-bottom: 4px;
+  border-radius: 10px;
+}
+
+.mini-minuteur[hidden] {
+  display: none;
+}
+
+.mini-minuteur-aller {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 8px;
+  border-radius: 10px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mini-minuteur-aller:hover {
+  background: #fff0f3;
+}
+
+.mini-minuteur-nom {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 13px;
+  color: #3f1e2b;
+}
+
+.mini-minuteur-temps {
+  flex-shrink: 0;
+  font-family: 'Spline Sans Mono', monospace;
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+  color: #1f2a24;
+}
+
+.mini-minuteur[data-etat='en-cours'] .mini-minuteur-temps::before,
+.mini-minuteur[data-etat='fin-proche'] .mini-minuteur-temps::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: #2f7a62;
+  vertical-align: middle;
+  animation: minuteur-point 1.2s ease-in-out infinite;
+}
+
+.mini-minuteur[data-etat='fin-proche'] .mini-minuteur-temps {
+  color: #8c4726;
+}
+
+.mini-minuteur[data-etat='fin-proche'] .mini-minuteur-temps::before {
+  background: #8c4726;
+}
+
+.mini-minuteur[data-etat='pause'] .mini-minuteur-temps {
+  color: #6b5b60;
+}
+
+.mini-minuteur[data-etat='fini'] {
+  background: #fff4e0;
+}
+
+.mini-minuteur[data-etat='fini'] .mini-minuteur-temps {
+  color: #8c4726;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.mini-minuteur-bouton {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: #a52e55;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.mini-minuteur-bouton:hover {
+  background: #7d1f40;
+}
+
+.mini-minuteur-aller:focus-visible,
+.mini-minuteur-bouton:focus-visible {
+  outline: 3px solid #a52e55;
+  outline-offset: 2px;
+}
+
+.mini-minuteur-barre {
+  position: absolute;
+  left: 8px;
+  right: 52px;
+  bottom: 2px;
+  height: 3px;
+  border-radius: 999px;
+  background: #ece4e6;
+  overflow: hidden;
+}
+
+.mini-minuteur-barre span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: #2f7a62;
+  transition: width 0.25s linear;
+}
+
+.mini-minuteur[data-etat='pause'] .mini-minuteur-barre span,
+.mini-minuteur[data-etat='fin-proche'] .mini-minuteur-barre span {
+  background: #8c4726;
+}
+
+.mini-minuteurs-plus {
+  padding: 2px 8px 4px;
+  font-size: 12px;
+  color: #6b5b60;
+}
+
+@keyframes mini-entree {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mini-minuteurs,
+  .mini-minuteur-temps::before {
+    animation: none !important;
+  }
+  .mini-minuteur-barre span {
+    transition: none;
+  }
+}

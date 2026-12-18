@@ -151,8 +151,127 @@ const gesturesHtml = (gestures, cookings, helps) => {
     ${cards(-1)}`;
 };
 
+// Petite fenêtre flottante : les minuteurs lancés restent visibles quand leur carte sort de l'écran.
+// Elle se range en bas, loin de l'animation qui reste collée en haut, et disparaît quand la carte est visible.
+const creerMiniMinuteurs = () => {
+  const fenetre = document.createElement('aside');
+  fenetre.className = 'mini-minuteurs';
+  fenetre.setAttribute('aria-label', 'Minuteurs lancés');
+  fenetre.hidden = true;
+  fenetre.dataset.cote = 'bas';
+  fenetre.innerHTML = '<ul class="mini-minuteurs-liste"></ul><p class="mini-minuteurs-plus" hidden></p>';
+  document.body.append(fenetre);
+  const liste = fenetre.querySelector('ul');
+  const plus = fenetre.querySelector('.mini-minuteurs-plus');
+  const entrees = [];
+  const MAX = 3;
+
+  const majFenetre = () => {
+    const montrees = entrees.filter((e) => e.actif() && !e.carteVisible);
+    entrees.forEach((e) => {
+      e.li.hidden = !montrees.slice(0, MAX).includes(e);
+    });
+    plus.hidden = montrees.length <= MAX;
+    plus.textContent = `+ ${montrees.length - MAX} autre${montrees.length - MAX > 1 ? 's' : ''} minuteur${montrees.length - MAX > 1 ? 's' : ''}`;
+    fenetre.hidden = montrees.length === 0;
+    demanderPlacement();
+  };
+
+  // La fenêtre se range en bas ou en haut : du côté où elle ne couvre pas l'animation ni son bandeau.
+  const recouvre = (a, b) =>
+    Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left)) *
+    Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
+  const placer = () => {
+    if (fenetre.hidden) return;
+    const entete = document.querySelector('[data-entete]');
+    const basEntete = entete && getComputedStyle(entete).position === 'sticky' ? Math.max(0, entete.getBoundingClientRect().bottom) : 0;
+    fenetre.style.setProperty('--mini-haut', `${basEntete + 12}px`);
+    const obstacles = [...document.querySelectorAll('.atelier-slot.est-actif .atelier-scene, .atelier-bandeau')]
+      .map((el) => el.getBoundingClientRect())
+      .filter((r) => r.height > 0 && r.bottom > 0 && r.top < innerHeight);
+    const cout = (cote) => {
+      fenetre.dataset.cote = cote;
+      const r = fenetre.getBoundingClientRect();
+      return obstacles.reduce((total, o) => total + recouvre(r, o), 0);
+    };
+    const bas = cout('bas');
+    if (bas === 0) return;
+    if (cout('haut') >= bas) fenetre.dataset.cote = 'bas';
+  };
+  let placement = 0;
+  const demanderPlacement = () => {
+    if (placement) return;
+    placement = requestAnimationFrame(() => {
+      placement = 0;
+      placer();
+    });
+  };
+  window.addEventListener('scroll', demanderPlacement, { passive: true });
+  window.addEventListener('resize', demanderPlacement);
+
+  const vue = new IntersectionObserver(
+    (changes) => {
+      changes.forEach(({ target, isIntersecting }) => {
+        const entree = entrees.find((e) => e.carte === target);
+        if (entree) entree.carteVisible = isIntersecting;
+      });
+      majFenetre();
+    },
+    { threshold: 0.6 },
+  );
+
+  const ajouter = ({ carte, label, actif, enMarche, basculer, terminer }) => {
+    const li = document.createElement('li');
+    li.className = 'mini-minuteur';
+    li.hidden = true;
+    li.innerHTML = `
+      <button type="button" class="mini-minuteur-aller" data-aller>
+        <span class="mini-minuteur-nom">${escapeHtml(label)}</span>
+        <span class="mini-minuteur-temps" data-mini-temps></span>
+        <span class="sr-only"> : voir ce minuteur dans la recette</span>
+      </button>
+      <button type="button" class="mini-minuteur-bouton" data-mini-action>
+        <span class="material-symbols-outlined" aria-hidden="true" data-mini-icone>pause</span>
+      </button>
+      <span class="mini-minuteur-barre" aria-hidden="true"><span data-mini-barre></span></span>`;
+    liste.append(li);
+    const entree = { carte, li, actif, carteVisible: false };
+    entrees.push(entree);
+    vue.observe(carte);
+
+    li.querySelector('[data-aller]').addEventListener('click', () => {
+      const reduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      carte.scrollIntoView({ block: 'center', behavior: reduit ? 'auto' : 'smooth' });
+      carte.querySelector('[data-toggle]')?.focus({ preventScroll: true });
+    });
+    li.querySelector('[data-mini-action]').addEventListener('click', () => {
+      if (carte.dataset.etat === 'fini') terminer();
+      else basculer();
+    });
+
+    entree.maj = (temps, part) => {
+      const etat = carte.dataset.etat;
+      li.dataset.etat = etat;
+      li.querySelector('[data-mini-temps]').textContent = etat === 'fini' ? 'Terminé' : temps;
+      li.querySelector('[data-mini-barre]').style.width = `${part}%`;
+      const bouton = li.querySelector('[data-mini-action]');
+      const icone = etat === 'fini' ? 'check' : enMarche() ? 'pause' : 'play_arrow';
+      li.querySelector('[data-mini-icone]').textContent = icone;
+      bouton.setAttribute(
+        'aria-label',
+        `${etat === 'fini' ? 'Fermer' : enMarche() ? 'Mettre en pause' : 'Reprendre'} : ${label}`,
+      );
+      majFenetre();
+    };
+    return entree;
+  };
+
+  return { ajouter };
+};
+
 // Le temps restant vient de l'heure réelle : il reste juste même si l'onglet est en veille.
 const setupTimers = (announce) => {
+  const mini = creerMiniMinuteurs();
   root.querySelectorAll('[data-timer]').forEach((timer) => {
     const duration = Number(timer.dataset.seconds);
     const { label } = timer.dataset;
@@ -163,6 +282,8 @@ const setupTimers = (announce) => {
     let interval = null;
 
     const bar = timer.querySelector('[data-barre]');
+    const nomCourt = timer.querySelector('.font-title')?.textContent.trim() || label;
+    let miniEntree = null;
     // L'état choisit l'animation de la carte (voir src/styles.css) : en cours, presque fini, fini.
     const show = () => {
       const seconds = Math.ceil(remainingMs / 1000);
@@ -171,6 +292,7 @@ const setupTimers = (announce) => {
       const started = remainingMs < duration * 1000;
       timer.dataset.etat =
         remainingMs <= 0 ? 'fini' : !interval ? (started ? 'pause' : 'pret') : seconds <= 10 ? 'fin-proche' : 'en-cours';
+      miniEntree?.maj(time.textContent, 100 - (remainingMs / (duration * 1000)) * 100);
     };
     const stop = () => {
       window.clearInterval(interval);
@@ -188,7 +310,7 @@ const setupTimers = (announce) => {
       return true;
     };
 
-    timer.querySelector('[data-toggle]').addEventListener('click', () => {
+    const basculer = () => {
       if (interval) {
         if (tick()) return;
         stop();
@@ -202,13 +324,25 @@ const setupTimers = (announce) => {
       action.textContent = 'Pause';
       show();
       announce(`Minuteur démarré : ${label}, ${time.textContent}.`);
-    });
-    timer.querySelector('[data-reset]').addEventListener('click', () => {
+    };
+    const reinitialiser = () => {
       stop();
       remainingMs = duration * 1000;
       show();
       announce(`Minuteur réinitialisé : ${label}.`);
+    };
+    timer.querySelector('[data-toggle]').addEventListener('click', basculer);
+    timer.querySelector('[data-reset]').addEventListener('click', reinitialiser);
+    miniEntree = mini.ajouter({
+      carte: timer,
+      label: nomCourt,
+      // Visible dès qu'il a été lancé, jusqu'à la remise à zéro.
+      actif: () => remainingMs < duration * 1000,
+      enMarche: () => Boolean(interval),
+      basculer,
+      terminer: reinitialiser,
     });
+    show();
   });
 };
 
