@@ -2198,5 +2198,205 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ambuyat_in_Bandar_Seri_Begawan_Brunei.jpg",
     "artist": "e_chaya"
+  },
+  {
+    "license": "CC BY 4.0",
+    "file": "La Serenissima Torta Tre Monti.jpg",
+    "title": "Torta Tre Monti",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Serenissima_Torta_Tre_Monti.jpg",
+    "slug": "torta-tre-monti",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:La_Serenissima_Torta_Tre_Monti.jpg",
+    "artist": "Mooonswimmer"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Flia me vija.jpg",
+    "title": "Flija",
+    "source": "https://commons.wikimedia.org/wiki/File:Flia_me_vija.jpg",
+    "slug": "flija",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Flia_me_vija.jpg",
+    "artist": "Berishasinan"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Færøsk.Mad.2.jpg",
+    "title": "Rullepølse féroïen",
+    "source": "https://commons.wikimedia.org/wiki/File:F%C3%A6r%C3%B8sk.Mad.2.jpg",
+    "slug": "rullepolse-feroese",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:F%C3%A6r%C3%B8sk.Mad.2.jpg",
+    "artist": "Erik Christensen"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "وجبة الشواء العماني.jpg",
+    "title": "Shuwa omanais",
+    "source": "https://commons.wikimedia.org/wiki/File:%D9%88%D8%AC%D8%A8%D8%A9_%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%86%D9%8A.jpg",
+    "slug": "shuwa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%D9%88%D8%AC%D8%A8%D8%A9_%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%86%D9%8A.jpg",
+    "artist": "لطيفة النوفلية"
+  },
+  {
+    "license": "CC0",
+    "file": "Tajik qurutob with meat.png",
+    "title": "Qurutob",
+    "source": "https://commons.wikimedia.org/wiki/File:Tajik_qurutob_with_meat.png",
+    "slug": "qurutob",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tajik_qurutob_with_meat.png",
+    "artist": "Zosya95"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Turkmenistan bread baking.jpg",
+    "title": "Chorek turkmène",
+    "source": "https://commons.wikimedia.org/wiki/File:Turkmenistan_bread_baking.jpg",
+    "slug": "chorek-turkmene",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Turkmenistan_bread_baking.jpg",
+    "artist": "Kalpak Travel"
+  },
+  {
+    "license": "CC BY 4.0",
+    "file": "Kilishi (Nigerian Beef Jerky).jpg",
+    "title": "Kilishi",
+    "source": "https://commons.wikimedia.org/wiki/File:Kilishi_(Nigerian_Beef_Jerky).jpg",
+    "slug": "kilishi",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kilishi_(Nigerian_Beef_Jerky).jpg",
+    "artist": "Umasoyee"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Un plats d'amiwo au poisson au benin.jpg",
+    "title": "Amiwo au poisson",
+    "source": "https://commons.wikimedia.org/wiki/File:Un_plats_d%27amiwo_au_poisson_au_benin.jpg",
+    "slug": "amiwo-au-poisson",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Un_plats_d%27amiwo_au_poisson_au_benin.jpg",
+    "artist": "Adoscam"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Akple & ademē detsi.jpg",
+    "title": "Akple et sauce ademē",
+    "source": "https://commons.wikimedia.org/wiki/File:Akple_%26_adem%C4%93_detsi.jpg",
+    "slug": "akple-sauce-ademe",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Akple_%26_adem%C4%93_detsi.jpg",
+    "artist": "Komavo"
+  },
+  {
+    "license": "Public domain",
+    "file": "CouscousDromadaire (2).JPG",
+    "title": "Couscous au dromadaire",
+    "source": "https://commons.wikimedia.org/wiki/File:CouscousDromadaire_(2).JPG",
+    "slug": "couscous-dromadaire",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:CouscousDromadaire_(2).JPG",
+    "artist": "Ji-Elle"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Mufete completo.JPG",
+    "title": "Mufete complet",
+    "source": "https://commons.wikimedia.org/wiki/File:Mufete_completo.JPG",
+    "slug": "mufete",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Mufete_completo.JPG",
+    "artist": "Jrobal0"
+  },
+  {
+    "license": "CC BY 4.0",
+    "file": "Ifisashi.jpg",
+    "title": "Ifisashi",
+    "source": "https://commons.wikimedia.org/wiki/File:Ifisashi.jpg",
+    "slug": "ifisashi",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ifisashi.jpg",
+    "artist": "LittleT889"
+  },
+  {
+    "license": "CC BY-SA 3.0 at",
+    "file": "Grilled game.JPG",
+    "title": "Grillade de gibier",
+    "source": "https://commons.wikimedia.org/wiki/File:Grilled_game.JPG",
+    "slug": "grillade-gibier-namibienne",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Grilled_game.JPG",
+    "artist": "ElGringoLoco"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "LahohS.jpg",
+    "title": "Lahoh",
+    "source": "https://commons.wikimedia.org/wiki/File:LahohS.jpg",
+    "slug": "lahoh",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:LahohS.jpg",
+    "artist": "Gilabrand"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Pepesup.jpg",
+    "title": "Pepesup",
+    "source": "https://commons.wikimedia.org/wiki/File:Pepesup.jpg",
+    "slug": "pepesup",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pepesup.jpg",
+    "artist": "Miguel Obono"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Garifuna Hudutu by Ted Obermayer.jpg",
+    "title": "Hudut",
+    "source": "https://commons.wikimedia.org/wiki/File:Garifuna_Hudutu_by_Ted_Obermayer.jpg",
+    "slug": "hudut",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Garifuna_Hudutu_by_Ted_Obermayer.jpg",
+    "artist": "Ted Obermayer"
+  },
+  {
+    "license": "CC BY 3.0",
+    "file": "Conch salad 2022 1.jpg",
+    "title": "Conch salad",
+    "source": "https://commons.wikimedia.org/wiki/File:Conch_salad_2022_1.jpg",
+    "slug": "conch-salad",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Conch_salad_2022_1.jpg",
+    "artist": "Hannah On The Go"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Pepperpot (16135006279).jpg",
+    "title": "Pepperpot guyanais",
+    "source": "https://commons.wikimedia.org/wiki/File:Pepperpot_(16135006279).jpg",
+    "slug": "pepperpot-guyanais",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pepperpot_(16135006279).jpg",
+    "artist": "Simon Abrams"
+  },
+  {
+    "license": "Public domain",
+    "file": "VIGORON.JPG",
+    "title": "Vigorón",
+    "source": "https://commons.wikimedia.org/wiki/File:VIGORON.JPG",
+    "slug": "vigoron",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:VIGORON.JPG",
+    "artist": "Nicaraguan food"
+  },
+  {
+    "license": "Public domain",
+    "file": "Cooking oil down 03.jpg",
+    "title": "Oil down",
+    "source": "https://commons.wikimedia.org/wiki/File:Cooking_oil_down_03.jpg",
+    "slug": "oil-down",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cooking_oil_down_03.jpg",
+    "artist": "St. Georges U. S. Embassy"
   }
 ]

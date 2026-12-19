@@ -11,6 +11,7 @@ import { RAW_RECIPES_BATCH6 } from './recipes-batch6.js';
 import { RAW_RECIPES_BATCH7 } from './recipes-batch7.js';
 import { RAW_RECIPES_BATCH8 } from './recipes-batch8.js';
 import { RAW_RECIPES_BATCH9 } from './recipes-batch9.js';
+import { RAW_RECIPES_BATCH10 } from './recipes-batch10.js';
 
 export { DIETS } from '../js/format.js';
 
@@ -163,6 +164,26 @@ export const COUNTRIES = {
   BN: { name: 'Brunei', region: 'Asie' },
   MC: { name: 'Monaco', region: 'Europe' },
   LR: { name: 'Libéria', region: 'Afrique' },
+  SM: { name: 'Saint-Marin', region: 'Europe' },
+  XK: { name: 'Kosovo', region: 'Europe' },
+  FO: { name: 'Îles Féroé', region: 'Europe' },
+  OM: { name: 'Oman', region: 'Moyen-Orient' },
+  TJ: { name: 'Tadjikistan', region: 'Asie' },
+  TM: { name: 'Turkménistan', region: 'Asie' },
+  NE: { name: 'Niger', region: 'Afrique' },
+  BJ: { name: 'Bénin', region: 'Afrique' },
+  TG: { name: 'Togo', region: 'Afrique' },
+  MR: { name: 'Mauritanie', region: 'Afrique du Nord' },
+  AO: { name: 'Angola', region: 'Afrique' },
+  ZM: { name: 'Zambie', region: 'Afrique' },
+  NA: { name: 'Namibie', region: 'Afrique' },
+  DJ: { name: 'Djibouti', region: 'Afrique' },
+  GQ: { name: 'Guinée équatoriale', region: 'Afrique' },
+  BZ: { name: 'Belize', region: 'Amérique latine' },
+  BS: { name: 'Bahamas', region: 'Caraïbes' },
+  GY: { name: 'Guyana', region: 'Amérique latine' },
+  NI: { name: 'Nicaragua', region: 'Amérique latine' },
+  GD: { name: 'Grenade', region: 'Caraïbes' },
 };
 
 const RAW_RECIPES = [
@@ -2117,7 +2138,7 @@ const STARTERS = new Set([
   'ceviche', 'chorba-frik', 'empanadas', 'falafel', 'kibbeh', 'momos', 'shopska', 'smorrebrod', 'soupe-oignon-gratinee',
 ]);
 
-export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4, ...RAW_RECIPES_BATCH5, ...RAW_RECIPES_BATCH6, ...RAW_RECIPES_BATCH7, ...RAW_RECIPES_BATCH8, ...RAW_RECIPES_BATCH9].map((recipe) => {
+export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4, ...RAW_RECIPES_BATCH5, ...RAW_RECIPES_BATCH6, ...RAW_RECIPES_BATCH7, ...RAW_RECIPES_BATCH8, ...RAW_RECIPES_BATCH9, ...RAW_RECIPES_BATCH10].map((recipe) => {
   const ingredients = recipe.ingredients.map(([name, qty, unit, cost]) => ({ name, qty, unit, cost }));
   const totalCost = ingredients.reduce((sum, item) => sum + item.cost, 0);
   const country = COUNTRIES[recipe.countryCode];
