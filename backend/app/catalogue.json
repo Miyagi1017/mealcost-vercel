@@ -65,12 +65,12 @@
    "category": "Boucherie",
    "pack": 200,
    "prices": {
-    "lidl": 2.38,
-    "leclerc": 2.28,
-    "intermarche": 2.46,
-    "carrefour": 2.69,
-    "tang-freres": 2.58,
-    "paris-store": 2.63
+    "lidl": 2.33,
+    "leclerc": 2.23,
+    "intermarche": 2.41,
+    "carrefour": 2.63,
+    "tang-freres": 2.53,
+    "paris-store": 2.58
    }
   },
   {
@@ -80,11 +80,11 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.2,
+    "lidl": 0.19,
     "leclerc": 0.22,
     "intermarche": 0.23,
     "carrefour": 0.25,
-    "tang-freres": 0.19,
+    "tang-freres": 0.18,
     "paris-store": 0.19
    }
   },
@@ -157,10 +157,10 @@
    "prices": {
     "lidl": 2.24,
     "leclerc": 2.48,
-    "intermarche": 2.59,
-    "carrefour": 2.72,
+    "intermarche": 2.58,
+    "carrefour": 2.71,
     "tang-freres": 2.9,
-    "paris-store": 2.96
+    "paris-store": 2.95
    }
   },
   {
@@ -230,12 +230,12 @@
    "category": "Épices & condiments",
    "pack": 100,
    "prices": {
-    "lidl": 0.73,
-    "leclerc": 0.79,
+    "lidl": 0.74,
+    "leclerc": 0.8,
     "intermarche": 0.81,
     "carrefour": 0.87,
     "tang-freres": 0.62,
-    "paris-store": 0.64
+    "paris-store": 0.65
    }
   },
   {
@@ -350,12 +350,12 @@
    "category": "Crémerie",
    "pack": 100,
    "prices": {
-    "lidl": 1.93,
-    "leclerc": 2.13,
-    "intermarche": 2.22,
-    "carrefour": 2.33,
-    "tang-freres": 2.49,
-    "paris-store": 2.54
+    "lidl": 1.95,
+    "leclerc": 2.16,
+    "intermarche": 2.25,
+    "carrefour": 2.37,
+    "tang-freres": 2.53,
+    "paris-store": 2.58
    }
   },
   {
@@ -425,10 +425,10 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 3.68,
-    "leclerc": 4.03,
-    "intermarche": 4.24,
-    "carrefour": 4.46,
+    "lidl": 3.69,
+    "leclerc": 4.04,
+    "intermarche": 4.25,
+    "carrefour": 4.47,
     "tang-freres": 3.12,
     "paris-store": 3.25
    }
@@ -650,12 +650,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 4.21,
-    "leclerc": 4.6,
-    "intermarche": 4.85,
-    "carrefour": 5.1,
-    "tang-freres": 3.56,
-    "paris-store": 3.71
+    "lidl": 4.24,
+    "leclerc": 4.63,
+    "intermarche": 4.88,
+    "carrefour": 5.13,
+    "tang-freres": 3.59,
+    "paris-store": 3.74
    }
   },
   {
@@ -728,7 +728,7 @@
     "lidl": 0.19,
     "leclerc": 0.21,
     "intermarche": 0.22,
-    "carrefour": 0.23,
+    "carrefour": 0.24,
     "tang-freres": 0.18,
     "paris-store": 0.18
    }
@@ -864,7 +864,7 @@
     "leclerc": 0.24,
     "intermarche": 0.24,
     "carrefour": 0.26,
-    "tang-freres": 0.18,
+    "tang-freres": 0.19,
     "paris-store": 0.19
    }
   },
@@ -924,7 +924,7 @@
     "leclerc": 1.6,
     "intermarche": 1.69,
     "carrefour": 1.79,
-    "tang-freres": 1.34,
+    "tang-freres": 1.35,
     "paris-store": 1.38
    }
   },
@@ -1010,12 +1010,12 @@
    "category": "Boulangerie",
    "pack": 1,
    "prices": {
-    "lidl": 0.12,
-    "leclerc": 0.14,
-    "intermarche": 0.14,
-    "carrefour": 0.15,
-    "tang-freres": 0.15,
-    "paris-store": 0.16
+    "lidl": 0.13,
+    "leclerc": 0.15,
+    "intermarche": 0.15,
+    "carrefour": 0.16,
+    "tang-freres": 0.16,
+    "paris-store": 0.17
    }
   },
   {
@@ -1235,11 +1235,11 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.25,
+    "lidl": 0.26,
     "leclerc": 0.29,
-    "intermarche": 0.3,
-    "carrefour": 0.32,
-    "tang-freres": 0.24,
+    "intermarche": 0.31,
+    "carrefour": 0.33,
+    "tang-freres": 0.25,
     "paris-store": 0.25
    }
   },
@@ -1385,12 +1385,12 @@
    "category": "Fruits & légumes",
    "pack": 250,
    "prices": {
-    "lidl": 2.12,
-    "leclerc": 2.41,
-    "intermarche": 2.54,
-    "carrefour": 2.69,
-    "tang-freres": 2.02,
-    "paris-store": 2.07
+    "lidl": 2.18,
+    "leclerc": 2.47,
+    "intermarche": 2.6,
+    "carrefour": 2.76,
+    "tang-freres": 2.07,
+    "paris-store": 2.12
    }
   },
   {
@@ -1400,12 +1400,12 @@
    "category": "Crémerie",
    "pack": 6,
    "prices": {
-    "lidl": 1.85,
-    "leclerc": 2.05,
-    "intermarche": 2.13,
-    "carrefour": 2.24,
-    "tang-freres": 2.4,
-    "paris-store": 2.44
+    "lidl": 1.8,
+    "leclerc": 1.99,
+    "intermarche": 2.08,
+    "carrefour": 2.18,
+    "tang-freres": 2.33,
+    "paris-store": 2.37
    }
   },
   {
@@ -1595,12 +1595,12 @@
    "category": "Crémerie",
    "pack": 250,
    "prices": {
-    "lidl": 1.34,
-    "leclerc": 1.48,
-    "intermarche": 1.54,
-    "carrefour": 1.62,
-    "tang-freres": 1.73,
-    "paris-store": 1.76
+    "lidl": 1.3,
+    "leclerc": 1.44,
+    "intermarche": 1.5,
+    "carrefour": 1.58,
+    "tang-freres": 1.68,
+    "paris-store": 1.72
    }
   },
   {
@@ -1625,12 +1625,12 @@
    "category": "Crémerie",
    "pack": 6,
    "prices": {
-    "lidl": 1.8,
-    "leclerc": 1.99,
-    "intermarche": 2.07,
-    "carrefour": 2.18,
-    "tang-freres": 2.33,
-    "paris-store": 2.37
+    "lidl": 1.75,
+    "leclerc": 1.93,
+    "intermarche": 2.02,
+    "carrefour": 2.12,
+    "tang-freres": 2.26,
+    "paris-store": 2.3
    }
   },
   {
@@ -1715,12 +1715,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.53,
-    "leclerc": 1.68,
-    "intermarche": 1.77,
-    "carrefour": 1.86,
-    "tang-freres": 1.3,
-    "paris-store": 1.35
+    "lidl": 1.56,
+    "leclerc": 1.7,
+    "intermarche": 1.8,
+    "carrefour": 1.89,
+    "tang-freres": 1.32,
+    "paris-store": 1.37
    }
   },
   {
@@ -1833,14 +1833,14 @@
    "name": "Amandes",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 100,
+   "pack": 200,
    "prices": {
-    "lidl": 1.2,
-    "leclerc": 1.31,
-    "intermarche": 1.38,
-    "carrefour": 1.45,
-    "tang-freres": 1.01,
-    "paris-store": 1.06
+    "lidl": 2.51,
+    "leclerc": 2.75,
+    "intermarche": 2.89,
+    "carrefour": 3.04,
+    "tang-freres": 2.13,
+    "paris-store": 2.21
    }
   },
   {
@@ -1940,12 +1940,12 @@
    "category": "Poissonnerie",
    "pack": 500,
    "prices": {
-    "lidl": 9.29,
-    "leclerc": 9.2,
-    "intermarche": 9.58,
-    "carrefour": 9.96,
-    "tang-freres": 9.01,
-    "paris-store": 9.2
+    "lidl": 9.13,
+    "leclerc": 9.03,
+    "intermarche": 9.41,
+    "carrefour": 9.79,
+    "tang-freres": 8.84,
+    "paris-store": 9.03
    }
   },
   {
@@ -1955,12 +1955,12 @@
    "category": "Fruits & légumes",
    "pack": 200,
    "prices": {
-    "lidl": 0.62,
-    "leclerc": 0.7,
-    "intermarche": 0.74,
-    "carrefour": 0.79,
-    "tang-freres": 0.59,
-    "paris-store": 0.6
+    "lidl": 0.71,
+    "leclerc": 0.81,
+    "intermarche": 0.85,
+    "carrefour": 0.9,
+    "tang-freres": 0.68,
+    "paris-store": 0.69
    }
   },
   {
@@ -2016,11 +2016,11 @@
    "pack": 1,
    "prices": {
     "lidl": 0.26,
-    "leclerc": 0.29,
+    "leclerc": 0.3,
     "intermarche": 0.31,
     "carrefour": 0.33,
     "tang-freres": 0.25,
-    "paris-store": 0.25
+    "paris-store": 0.26
    }
   },
   {
@@ -2092,7 +2092,7 @@
    "prices": {
     "lidl": 0.21,
     "leclerc": 0.23,
-    "intermarche": 0.24,
+    "intermarche": 0.23,
     "carrefour": 0.25,
     "tang-freres": 0.18,
     "paris-store": 0.19
@@ -2229,7 +2229,7 @@
     "leclerc": 0.39,
     "intermarche": 0.41,
     "carrefour": 0.43,
-    "tang-freres": 0.33,
+    "tang-freres": 0.32,
     "paris-store": 0.33
    }
   },
@@ -2255,7 +2255,7 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.16,
+    "lidl": 0.17,
     "leclerc": 0.19,
     "intermarche": 0.2,
     "carrefour": 0.21,
@@ -2435,12 +2435,12 @@
    "category": "Boucherie",
    "pack": 1000,
    "prices": {
-    "lidl": 6.38,
-    "leclerc": 6.11,
-    "intermarche": 6.59,
-    "carrefour": 7.2,
-    "tang-freres": 6.93,
-    "paris-store": 7.06
+    "lidl": 6.15,
+    "leclerc": 5.89,
+    "intermarche": 6.34,
+    "carrefour": 6.93,
+    "tang-freres": 6.67,
+    "paris-store": 6.8
    }
   },
   {
@@ -2750,12 +2750,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.09,
-    "leclerc": 1.2,
-    "intermarche": 1.26,
-    "carrefour": 1.32,
-    "tang-freres": 0.93,
-    "paris-store": 0.96
+    "lidl": 1.37,
+    "leclerc": 1.5,
+    "intermarche": 1.58,
+    "carrefour": 1.66,
+    "tang-freres": 1.16,
+    "paris-store": 1.21
    }
   },
   {
@@ -2946,11 +2946,11 @@
    "pack": 1000,
    "prices": {
     "lidl": 2.41,
-    "leclerc": 2.63,
-    "intermarche": 2.77,
+    "leclerc": 2.64,
+    "intermarche": 2.78,
     "carrefour": 2.92,
     "tang-freres": 2.04,
-    "paris-store": 2.12
+    "paris-store": 2.13
    }
   },
   {
@@ -3050,12 +3050,12 @@
    "category": "Épices & condiments",
    "pack": 5,
    "prices": {
-    "lidl": 0.29,
-    "leclerc": 0.31,
-    "intermarche": 0.32,
-    "carrefour": 0.34,
-    "tang-freres": 0.24,
-    "paris-store": 0.25
+    "lidl": 0.32,
+    "leclerc": 0.34,
+    "intermarche": 0.35,
+    "carrefour": 0.37,
+    "tang-freres": 0.27,
+    "paris-store": 0.28
    }
   },
   {
@@ -3410,12 +3410,12 @@
    "category": "Boucherie",
    "pack": 1000,
    "prices": {
-    "lidl": 14.66,
-    "leclerc": 14.04,
-    "intermarche": 15.13,
-    "carrefour": 16.54,
-    "tang-freres": 15.91,
-    "paris-store": 16.22
+    "lidl": 15.18,
+    "leclerc": 14.54,
+    "intermarche": 15.67,
+    "carrefour": 17.12,
+    "tang-freres": 16.48,
+    "paris-store": 16.8
    }
   },
   {
@@ -3620,12 +3620,12 @@
    "category": "Crémerie",
    "pack": 500,
    "prices": {
-    "lidl": 2.31,
-    "leclerc": 2.55,
-    "intermarche": 2.66,
-    "carrefour": 2.8,
-    "tang-freres": 2.99,
-    "paris-store": 3.04
+    "lidl": 2.02,
+    "leclerc": 2.23,
+    "intermarche": 2.33,
+    "carrefour": 2.45,
+    "tang-freres": 2.61,
+    "paris-store": 2.66
    }
   },
   {
@@ -4040,12 +4040,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 1.07,
-    "leclerc": 1.21,
-    "intermarche": 1.27,
-    "carrefour": 1.35,
-    "tang-freres": 1.01,
-    "paris-store": 1.04
+    "lidl": 0.98,
+    "leclerc": 1.12,
+    "intermarche": 1.18,
+    "carrefour": 1.25,
+    "tang-freres": 0.94,
+    "paris-store": 0.96
    }
   },
   {
@@ -4235,12 +4235,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.04,
-    "leclerc": 1.13,
-    "intermarche": 1.19,
-    "carrefour": 1.25,
-    "tang-freres": 0.88,
-    "paris-store": 0.91
+    "lidl": 1.01,
+    "leclerc": 1.11,
+    "intermarche": 1.17,
+    "carrefour": 1.23,
+    "tang-freres": 0.86,
+    "paris-store": 0.89
    }
   },
   {
@@ -4325,12 +4325,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.45,
-    "leclerc": 1.59,
-    "intermarche": 1.68,
-    "carrefour": 1.76,
-    "tang-freres": 1.23,
-    "paris-store": 1.28
+    "lidl": 1.47,
+    "leclerc": 1.61,
+    "intermarche": 1.69,
+    "carrefour": 1.78,
+    "tang-freres": 1.24,
+    "paris-store": 1.3
    }
   },
   {
@@ -4535,7 +4535,7 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.54,
+    "lidl": 0.53,
     "leclerc": 0.61,
     "intermarche": 0.64,
     "carrefour": 0.68,
@@ -4565,12 +4565,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.28,
-    "intermarche": 0.29,
-    "carrefour": 0.31,
-    "tang-freres": 0.23,
-    "paris-store": 0.24
+    "lidl": 0.27,
+    "leclerc": 0.31,
+    "intermarche": 0.33,
+    "carrefour": 0.35,
+    "tang-freres": 0.26,
+    "paris-store": 0.27
    }
   },
   {
@@ -4640,12 +4640,12 @@
    "category": "Épicerie",
    "pack": 50,
    "prices": {
-    "lidl": 0.7,
-    "leclerc": 0.77,
-    "intermarche": 0.81,
-    "carrefour": 0.85,
-    "tang-freres": 0.59,
-    "paris-store": 0.62
+    "lidl": 0.73,
+    "leclerc": 0.79,
+    "intermarche": 0.84,
+    "carrefour": 0.88,
+    "tang-freres": 0.61,
+    "paris-store": 0.64
    }
   },
   {
@@ -5270,12 +5270,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.59,
-    "leclerc": 1.74,
-    "intermarche": 1.84,
-    "carrefour": 1.93,
-    "tang-freres": 1.35,
-    "paris-store": 1.41
+    "lidl": 1.54,
+    "leclerc": 1.69,
+    "intermarche": 1.78,
+    "carrefour": 1.87,
+    "tang-freres": 1.3,
+    "paris-store": 1.36
    }
   },
   {
@@ -5615,12 +5615,12 @@
    "category": "Épicerie",
    "pack": 50,
    "prices": {
-    "lidl": 0.55,
-    "leclerc": 0.6,
-    "intermarche": 0.63,
-    "carrefour": 0.66,
-    "tang-freres": 0.46,
-    "paris-store": 0.48
+    "lidl": 0.56,
+    "leclerc": 0.61,
+    "intermarche": 0.64,
+    "carrefour": 0.68,
+    "tang-freres": 0.47,
+    "paris-store": 0.49
    }
   },
   {
@@ -5855,12 +5855,12 @@
    "category": "Épicerie",
    "pack": 1,
    "prices": {
-    "lidl": 0.16,
-    "leclerc": 0.18,
-    "intermarche": 0.19,
-    "carrefour": 0.2,
-    "tang-freres": 0.14,
-    "paris-store": 0.14
+    "lidl": 0.18,
+    "leclerc": 0.2,
+    "intermarche": 0.21,
+    "carrefour": 0.22,
+    "tang-freres": 0.15,
+    "paris-store": 0.16
    }
   },
   {
@@ -6123,14 +6123,14 @@
    "name": "Prosecco",
    "unit": "ml",
    "category": "Cave",
-   "pack": 200,
+   "pack": 1000,
    "prices": {
-    "lidl": 2.2,
-    "leclerc": 2.37,
-    "intermarche": 2.42,
-    "carrefour": 2.57,
-    "tang-freres": 2.74,
-    "paris-store": 2.81
+    "lidl": 9.46,
+    "leclerc": 10.2,
+    "intermarche": 10.41,
+    "carrefour": 11.04,
+    "tang-freres": 11.77,
+    "paris-store": 12.09
    }
   },
   {
@@ -7220,12 +7220,12 @@
    "category": "Boulangerie",
    "pack": 1,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.29,
-    "intermarche": 0.3,
-    "carrefour": 0.31,
-    "tang-freres": 0.32,
-    "paris-store": 0.32
+    "lidl": 0.27,
+    "leclerc": 0.31,
+    "intermarche": 0.32,
+    "carrefour": 0.33,
+    "tang-freres": 0.34,
+    "paris-store": 0.35
    }
   },
   {
@@ -7295,12 +7295,12 @@
    "category": "Crémerie",
    "pack": 200,
    "prices": {
-    "lidl": 1.25,
-    "leclerc": 1.38,
-    "intermarche": 1.44,
-    "carrefour": 1.51,
-    "tang-freres": 1.61,
-    "paris-store": 1.64
+    "lidl": 1.22,
+    "leclerc": 1.35,
+    "intermarche": 1.41,
+    "carrefour": 1.48,
+    "tang-freres": 1.58,
+    "paris-store": 1.61
    }
   },
   {
@@ -7430,12 +7430,12 @@
    "category": "Boucherie",
    "pack": 1000,
    "prices": {
-    "lidl": 7.52,
-    "leclerc": 7.2,
-    "intermarche": 7.76,
-    "carrefour": 8.48,
-    "tang-freres": 8.16,
-    "paris-store": 8.32
+    "lidl": 7.96,
+    "leclerc": 7.62,
+    "intermarche": 8.21,
+    "carrefour": 8.97,
+    "tang-freres": 8.64,
+    "paris-store": 8.81
    }
   },
   {
@@ -7535,12 +7535,12 @@
    "category": "Épicerie",
    "pack": 20,
    "prices": {
-    "lidl": 0.82,
-    "leclerc": 0.9,
-    "intermarche": 0.94,
-    "carrefour": 0.99,
-    "tang-freres": 0.69,
-    "paris-store": 0.72
+    "lidl": 0.81,
+    "leclerc": 0.88,
+    "intermarche": 0.93,
+    "carrefour": 0.98,
+    "tang-freres": 0.68,
+    "paris-store": 0.71
    }
   },
   {
@@ -9305,11 +9305,11 @@
    "category": "Épicerie",
    "pack": 1,
    "prices": {
-    "lidl": 0.1,
+    "lidl": 0.11,
     "leclerc": 0.11,
-    "intermarche": 0.11,
-    "carrefour": 0.12,
-    "tang-freres": 0.08,
+    "intermarche": 0.12,
+    "carrefour": 0.13,
+    "tang-freres": 0.09,
     "paris-store": 0.09
    }
   },
@@ -9365,12 +9365,12 @@
    "category": "Épicerie",
    "pack": 100,
    "prices": {
-    "lidl": 0.85,
-    "leclerc": 0.93,
-    "intermarche": 0.98,
-    "carrefour": 1.03,
-    "tang-freres": 0.72,
-    "paris-store": 0.75
+    "lidl": 0.83,
+    "leclerc": 0.9,
+    "intermarche": 0.95,
+    "carrefour": 1,
+    "tang-freres": 0.7,
+    "paris-store": 0.73
    }
   },
   {
@@ -10700,12 +10700,12 @@
    "category": "Fruits & légumes",
    "pack": 50,
    "prices": {
-    "lidl": 1.02,
-    "leclerc": 1.16,
-    "intermarche": 1.23,
-    "carrefour": 1.3,
-    "tang-freres": 0.98,
-    "paris-store": 1
+    "lidl": 1.13,
+    "leclerc": 1.28,
+    "intermarche": 1.35,
+    "carrefour": 1.43,
+    "tang-freres": 1.07,
+    "paris-store": 1.1
    }
   },
   {
@@ -10790,12 +10790,12 @@
    "category": "Épices & condiments",
    "pack": 100,
    "prices": {
-    "lidl": 1.24,
-    "leclerc": 1.34,
-    "intermarche": 1.37,
-    "carrefour": 1.47,
-    "tang-freres": 1.05,
-    "paris-store": 1.09
+    "lidl": 1.18,
+    "leclerc": 1.28,
+    "intermarche": 1.3,
+    "carrefour": 1.4,
+    "tang-freres": 0.99,
+    "paris-store": 1.03
    }
   },
   {
@@ -10970,12 +10970,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.7,
-    "leclerc": 1.86,
-    "intermarche": 1.96,
-    "carrefour": 2.06,
-    "tang-freres": 1.44,
-    "paris-store": 1.5
+    "lidl": 1.8,
+    "leclerc": 1.97,
+    "intermarche": 2.08,
+    "carrefour": 2.18,
+    "tang-freres": 1.53,
+    "paris-store": 1.59
    }
   },
   {
@@ -11120,12 +11120,12 @@
    "category": "Boucherie",
    "pack": 1000,
    "prices": {
-    "lidl": 23.5,
-    "leclerc": 22.5,
-    "intermarche": 24.25,
-    "carrefour": 26.5,
-    "tang-freres": 25.5,
-    "paris-store": 26
+    "lidl": 25.07,
+    "leclerc": 24,
+    "intermarche": 25.87,
+    "carrefour": 28.27,
+    "tang-freres": 27.2,
+    "paris-store": 27.73
    }
   },
   {
@@ -11195,12 +11195,12 @@
    "category": "Épicerie",
    "pack": 200,
    "prices": {
-    "lidl": 2.55,
-    "leclerc": 2.79,
-    "intermarche": 2.94,
-    "carrefour": 3.09,
-    "tang-freres": 2.16,
-    "paris-store": 2.25
+    "lidl": 2.62,
+    "leclerc": 2.87,
+    "intermarche": 3.02,
+    "carrefour": 3.18,
+    "tang-freres": 2.22,
+    "paris-store": 2.31
    }
   },
   {
@@ -11315,12 +11315,12 @@
    "category": "Boulangerie",
    "pack": 200,
    "prices": {
-    "lidl": 0.45,
-    "leclerc": 0.51,
-    "intermarche": 0.53,
-    "carrefour": 0.54,
-    "tang-freres": 0.57,
-    "paris-store": 0.58
+    "lidl": 0.48,
+    "leclerc": 0.55,
+    "intermarche": 0.57,
+    "carrefour": 0.58,
+    "tang-freres": 0.61,
+    "paris-store": 0.62
    }
   },
   {
@@ -12666,11 +12666,11 @@
    "pack": 1,
    "prices": {
     "lidl": 0.12,
-    "leclerc": 0.14,
-    "intermarche": 0.15,
-    "carrefour": 0.16,
-    "tang-freres": 0.12,
-    "paris-store": 0.12
+    "leclerc": 0.13,
+    "intermarche": 0.14,
+    "carrefour": 0.15,
+    "tang-freres": 0.11,
+    "paris-store": 0.11
    }
   },
   {
@@ -13055,12 +13055,12 @@
    "category": "Boulangerie",
    "pack": 1,
    "prices": {
-    "lidl": 0.17,
-    "leclerc": 0.19,
-    "intermarche": 0.2,
-    "carrefour": 0.2,
-    "tang-freres": 0.21,
-    "paris-store": 0.22
+    "lidl": 0.19,
+    "leclerc": 0.22,
+    "intermarche": 0.23,
+    "carrefour": 0.23,
+    "tang-freres": 0.24,
+    "paris-store": 0.25
    }
   },
   {
@@ -13910,12 +13910,12 @@
    "category": "Poissonnerie",
    "pack": 100,
    "prices": {
-    "lidl": 2.91,
-    "leclerc": 2.88,
-    "intermarche": 3,
-    "carrefour": 3.12,
-    "tang-freres": 2.82,
-    "paris-store": 2.88
+    "lidl": 3.23,
+    "leclerc": 3.2,
+    "intermarche": 3.33,
+    "carrefour": 3.47,
+    "tang-freres": 3.13,
+    "paris-store": 3.2
    }
   },
   {
@@ -14096,6 +14096,546 @@
     "carrefour": 0.1,
     "tang-freres": 0.08,
     "paris-store": 0.08
+   }
+  },
+  {
+   "key": "Côtes de porc fines|g",
+   "name": "Côtes de porc fines",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 9.4,
+    "leclerc": 9,
+    "intermarche": 9.7,
+    "carrefour": 10.6,
+    "tang-freres": 10.2,
+    "paris-store": 10.4
+   }
+  },
+  {
+   "key": "Ail|pcs",
+   "name": "Ail",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.08,
+    "leclerc": 0.09,
+    "intermarche": 0.1,
+    "carrefour": 0.1,
+    "tang-freres": 0.08,
+    "paris-store": 0.08
+   }
+  },
+  {
+   "key": "Chou-fleur|pcs",
+   "name": "Chou-fleur",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 2.05,
+    "leclerc": 2.33,
+    "intermarche": 2.45,
+    "carrefour": 2.6,
+    "tang-freres": 1.95,
+    "paris-store": 2
+   }
+  },
+  {
+   "key": "Cumin, curcuma et garam masala|g",
+   "name": "Cumin, curcuma et garam masala",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 10,
+   "prices": {
+    "lidl": 0.53,
+    "leclerc": 0.57,
+    "intermarche": 0.58,
+    "carrefour": 0.62,
+    "tang-freres": 0.44,
+    "paris-store": 0.46
+   }
+  },
+  {
+   "key": "Coriandre fraîche|pcs",
+   "name": "Coriandre fraîche",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.74,
+    "leclerc": 0.84,
+    "intermarche": 0.88,
+    "carrefour": 0.94,
+    "tang-freres": 0.7,
+    "paris-store": 0.72
+   }
+  },
+  {
+   "key": "Nouilles de riz plates fraîches|g",
+   "name": "Nouilles de riz plates fraîches",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.13,
+    "leclerc": 2.33,
+    "intermarche": 2.45,
+    "carrefour": 2.58,
+    "tang-freres": 1.8,
+    "paris-store": 1.88
+   }
+  },
+  {
+   "key": "Saucisse chinoise|pcs",
+   "name": "Saucisse chinoise",
+   "unit": "pcs",
+   "category": "Boucherie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.94,
+    "leclerc": 0.9,
+    "intermarche": 0.97,
+    "carrefour": 1.06,
+    "tang-freres": 1.02,
+    "paris-store": 1.04
+   }
+  },
+  {
+   "key": "Sauces soja claire et sombre|ml",
+   "name": "Sauces soja claire et sombre",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.43,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52,
+    "tang-freres": 0.36,
+    "paris-store": 0.38
+   }
+  },
+  {
+   "key": "Bœuf en dés|g",
+   "name": "Bœuf en dés",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 500,
+   "prices": {
+    "lidl": 7.05,
+    "leclerc": 6.75,
+    "intermarche": 7.28,
+    "carrefour": 7.95,
+    "tang-freres": 7.65,
+    "paris-store": 7.8
+   }
+  },
+  {
+   "key": "Tablettes de roux de curry|g",
+   "name": "Tablettes de roux de curry",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 100,
+   "prices": {
+    "lidl": 2.2,
+    "leclerc": 2.38,
+    "intermarche": 2.42,
+    "carrefour": 2.6,
+    "tang-freres": 1.85,
+    "paris-store": 1.93
+   }
+  },
+  {
+   "key": "Fukujinzuke (pickles)|g",
+   "name": "Fukujinzuke (pickles)",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 1.02,
+    "leclerc": 1.12,
+    "intermarche": 1.18,
+    "carrefour": 1.24,
+    "tang-freres": 0.86,
+    "paris-store": 0.9
+   }
+  },
+  {
+   "key": "Épices à shawarma|g",
+   "name": "Épices à shawarma",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 20,
+   "prices": {
+    "lidl": 1.06,
+    "leclerc": 1.14,
+    "intermarche": 1.16,
+    "carrefour": 1.25,
+    "tang-freres": 0.89,
+    "paris-store": 0.92
+   }
+  },
+  {
+   "key": "Piment d'Alep et menthe séchée|g",
+   "name": "Piment d'Alep et menthe séchée",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 10,
+   "prices": {
+    "lidl": 0.57,
+    "leclerc": 0.65,
+    "intermarche": 0.69,
+    "carrefour": 0.73,
+    "tang-freres": 0.55,
+    "paris-store": 0.56
+   }
+  },
+  {
+   "key": "Ras el hanout, cannelle et safran|g",
+   "name": "Ras el hanout, cannelle et safran",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 10,
+   "prices": {
+    "lidl": 1.32,
+    "leclerc": 1.42,
+    "intermarche": 1.46,
+    "carrefour": 1.56,
+    "tang-freres": 1.11,
+    "paris-store": 1.16
+   }
+  },
+  {
+   "key": "Cacahuètes et noix de cajou|g",
+   "name": "Cacahuètes et noix de cajou",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 1.27,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.55,
+    "tang-freres": 1.08,
+    "paris-store": 1.13
+   }
+  },
+  {
+   "key": "Huile de palme (dendê)|ml",
+   "name": "Huile de palme (dendê)",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 1.27,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.55,
+    "tang-freres": 1.08,
+    "paris-store": 1.13
+   }
+  },
+  {
+   "key": "Piments jalapeños|pcs",
+   "name": "Piments jalapeños",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
+   }
+  },
+  {
+   "key": "Queso fresco|g",
+   "name": "Queso fresco",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 1.27,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.55,
+    "tang-freres": 1.08,
+    "paris-store": 1.13
+   }
+  },
+  {
+   "key": "Thon frais qualité sashimi|g",
+   "name": "Thon frais qualité sashimi",
+   "unit": "g",
+   "category": "Poissonnerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 14.55,
+    "leclerc": 14.4,
+    "intermarche": 15,
+    "carrefour": 15.6,
+    "tang-freres": 14.1,
+    "paris-store": 14.4
+   }
+  },
+  {
+   "key": "Oignon doux|pcs",
+   "name": "Oignon doux",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.33,
+    "leclerc": 0.37,
+    "intermarche": 0.39,
+    "carrefour": 0.42,
+    "tang-freres": 0.31,
+    "paris-store": 0.32
+   }
+  },
+  {
+   "key": "Algues wakame|g",
+   "name": "Algues wakame",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 20,
+   "prices": {
+    "lidl": 1.02,
+    "leclerc": 1.12,
+    "intermarche": 1.18,
+    "carrefour": 1.24,
+    "tang-freres": 0.86,
+    "paris-store": 0.9
+   }
+  },
+  {
+   "key": "Sauge|pcs",
+   "name": "Sauge",
+   "unit": "pcs",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 1.02,
+    "leclerc": 1.12,
+    "intermarche": 1.18,
+    "carrefour": 1.24,
+    "tang-freres": 0.86,
+    "paris-store": 0.9
+   }
+  },
+  {
+   "key": "Roquette|g",
+   "name": "Roquette",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 1.42,
+    "leclerc": 1.55,
+    "intermarche": 1.63,
+    "carrefour": 1.72,
+    "tang-freres": 1.2,
+    "paris-store": 1.25
+   }
+  },
+  {
+   "key": "Fleur de sel|g",
+   "name": "Fleur de sel",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.15,
+    "leclerc": 0.16,
+    "intermarche": 0.16,
+    "carrefour": 0.17,
+    "tang-freres": 0.12,
+    "paris-store": 0.13
+   }
+  },
+  {
+   "key": "Pommes de terre cuites|g",
+   "name": "Pommes de terre cuites",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 200,
+   "prices": {
+    "lidl": 0.33,
+    "leclerc": 0.37,
+    "intermarche": 0.39,
+    "carrefour": 0.42,
+    "tang-freres": 0.31,
+    "paris-store": 0.32
+   }
+  },
+  {
+   "key": "Persil|pcs",
+   "name": "Persil",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.66,
+    "leclerc": 0.74,
+    "intermarche": 0.78,
+    "carrefour": 0.83,
+    "tang-freres": 0.62,
+    "paris-store": 0.64
+   }
+  },
+  {
+   "key": "Plantains bien mûrs|pcs",
+   "name": "Plantains bien mûrs",
+   "unit": "pcs",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.68,
+    "leclerc": 0.74,
+    "intermarche": 0.78,
+    "carrefour": 0.82,
+    "tang-freres": 0.58,
+    "paris-store": 0.6
+   }
+  },
+  {
+   "key": "Clou de girofle et anis|g",
+   "name": "Clou de girofle et anis",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.59,
+    "leclerc": 0.63,
+    "intermarche": 0.65,
+    "carrefour": 0.69,
+    "tang-freres": 0.49,
+    "paris-store": 0.51
+   }
+  },
+  {
+   "key": "Beurre demi-sel|g",
+   "name": "Beurre demi-sel",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 200,
+   "prices": {
+    "lidl": 2.29,
+    "leclerc": 2.47,
+    "intermarche": 2.52,
+    "carrefour": 2.7,
+    "tang-freres": 1.92,
+    "paris-store": 2
+   }
+  },
+  {
+   "key": "Poudre d'amandes|g",
+   "name": "Poudre d'amandes",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 250,
+   "prices": {
+    "lidl": 3.4,
+    "leclerc": 3.72,
+    "intermarche": 3.92,
+    "carrefour": 4.12,
+    "tang-freres": 2.88,
+    "paris-store": 3
+   }
+  },
+  {
+   "key": "Citron (zeste)|pcs",
+   "name": "Citron (zeste)",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.33,
+    "leclerc": 0.37,
+    "intermarche": 0.39,
+    "carrefour": 0.42,
+    "tang-freres": 0.31,
+    "paris-store": 0.32
+   }
+  },
+  {
+   "key": "Beurre pour le moule|g",
+   "name": "Beurre pour le moule",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 10,
+   "prices": {
+    "lidl": 0.09,
+    "leclerc": 0.09,
+    "intermarche": 0.1,
+    "carrefour": 0.1,
+    "tang-freres": 0.11,
+    "paris-store": 0.11
+   }
+  },
+  {
+   "key": "Pêches blanches|pcs",
+   "name": "Pêches blanches",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.57,
+    "leclerc": 0.65,
+    "intermarche": 0.69,
+    "carrefour": 0.73,
+    "tang-freres": 0.55,
+    "paris-store": 0.56
+   }
+  },
+  {
+   "key": "Vodka|ml",
+   "name": "Vodka",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 2.55,
+    "leclerc": 2.79,
+    "intermarche": 2.94,
+    "carrefour": 3.09,
+    "tang-freres": 2.16,
+    "paris-store": 2.25
+   }
+  },
+  {
+   "key": "Ginger beer|ml",
+   "name": "Ginger beer",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 3.4,
+    "leclerc": 3.72,
+    "intermarche": 3.92,
+    "carrefour": 4.12,
+    "tang-freres": 2.88,
+    "paris-store": 3
+   }
+  },
+  {
+   "key": "Menthe|pcs",
+   "name": "Menthe",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.74,
+    "leclerc": 0.84,
+    "intermarche": 0.88,
+    "carrefour": 0.94,
+    "tang-freres": 0.7,
+    "paris-store": 0.72
    }
   }
  ],
@@ -82025,6 +82565,2725 @@
      "name": "Huile",
      "qty": 30,
      "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "tarte-flambee",
+   "name": "Tarte flambée",
+   "type": "plat",
+   "countryCode": "FR",
+   "region": "Alsace",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Flameukeusche_2.jpg/960px-Flameukeusche_2.jpg",
+   "description": "Pâte à pain très fine garnie de crème, d'oignons et de lardons, cuite quelques minutes dans un four brûlant.",
+   "history": "En Alsace, les boulangers testaient la chaleur du four à bois avec un morceau de pâte garni de crème. La tarte cuisait en quelques minutes au bord des flammes, d'où son nom, flammekueche en alsacien.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 10,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Gratinée",
+     "Avec de l'emmental râpé sur le dessus."
+    ],
+    [
+     "Forestière",
+     "Avec des champignons à la place des lardons."
+    ]
+   ],
+   "steps": [
+    [
+     "Pétrir",
+     "Préparez une pâte ferme sans levure.",
+     "Sans levure, la pâte reste fine et croustillante.",
+     [
+      "Mélangez la farine, l'eau, l'huile et une pincée de sel.",
+      "Pétrissez 5 minutes jusqu'à obtenir une boule lisse."
+     ]
+    ],
+    [
+     "Garnir",
+     "Étalez la pâte et garnissez-la.",
+     "Les oignons doivent être coupés très fin.",
+     [
+      "Étalez la pâte le plus finement possible sur une plaque.",
+      "Étalez la crème mélangée au fromage blanc.",
+      "Parsemez d'oignons émincés et de lardons."
+     ]
+    ],
+    [
+     "Cuire",
+     "Faites cuire dans un four très chaud.",
+     "Préchauffez le four au maximum pendant 20 minutes avant.",
+     [
+      "Enfournez 10 min à 250 °C, jusqu'à ce que les bords soient dorés."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [],
+     [
+      [
+       "Tarte flambée",
+       "four 250 °C",
+       10
+      ]
+     ]
+    ],
+    "dressage": [
+     "Planche en bois",
+     [
+      "La tarte entière, coupée en carrés.",
+      "On la mange avec les doigts.",
+      "Un tour de poivre."
+     ],
+     "Avec un verre de vin blanc d'Alsace."
+    ]
+   },
+   "cuissonIngredients": "3:3.0;5:3.0;6:3.0",
+   "photosEtapes": "petrir lard four",
+   "country": "France",
+   "countryRegion": "Europe",
+   "totalMin": 30,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Eau tiède|ml",
+     "name": "Eau tiède",
+     "qty": 150,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile|ml",
+     "name": "Huile",
+     "qty": 20,
+     "unit": "ml"
+    },
+    {
+     "product": "Crème épaisse|g",
+     "name": "Crème épaisse",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Fromage blanc|g",
+     "name": "Fromage blanc",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Lardons fumés|g",
+     "name": "Lardons fumés",
+     "qty": 200,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "com-tam",
+   "name": "Cơm tấm",
+   "type": "plat",
+   "countryCode": "VN",
+   "region": "Hô Chi Minh-Ville",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/C%C6%A1m_T%E1%BA%A5m%2C_Da_Nang%2C_Vietnam.jpg/960px-C%C6%A1m_T%E1%BA%A5m%2C_Da_Nang%2C_Vietnam.jpg",
+   "description": "Riz brisé servi avec une côte de porc grillée à la citronnelle, un œuf au plat, du concombre et une sauce nước chấm.",
+   "history": "Le riz brisé, cassé pendant le décorticage, était autrefois vendu moins cher aux familles pauvres du delta du Mékong. À Saïgon, il est devenu un plat de rue très apprécié, servi du matin au soir.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 28,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Avec bì",
+     "Avec de la peau de porc émincée et de la poudre de riz grillé."
+    ],
+    [
+     "Avec chả",
+     "Avec un petit flan au porc et aux œufs cuit à la vapeur."
+    ]
+   ],
+   "steps": [
+    [
+     "Mariner",
+     "Faites mariner le porc à la citronnelle.",
+     "Une nuit de marinade, c'est encore meilleur.",
+     [
+      "Mixez l'ail, la citronnelle, le sucre et la moitié de la sauce poisson.",
+      "Enrobez les côtes de porc et laissez reposer au moins 1 heure."
+     ]
+    ],
+    [
+     "Cuire le riz",
+     "Faites cuire le riz brisé.",
+     "Rincez le riz jusqu'à ce que l'eau soit claire.",
+     [
+      "Faites cuire le riz 20 min à couvert, à feu doux, avec un volume et demi d'eau."
+     ]
+    ],
+    [
+     "Griller",
+     "Faites griller le porc et cuire les œufs.",
+     "Le sucre de la marinade caramélise : surveillez.",
+     [
+      "Faites griller les côtes 5 min en tout, en les retournant à mi-cuisson.",
+      "Faites cuire les œufs au plat 3 min."
+     ]
+    ],
+    [
+     "Servir",
+     "Dressez avec le concombre et la sauce.",
+     "La sauce : sauce poisson, sucre, citron vert et eau.",
+     [
+      "Servez le riz avec le porc, l'œuf et des tranches de concombre."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Riz brisé",
+       "feu doux, couvert",
+       20
+      ]
+     ],
+     [
+      [
+       "Côtes de porc",
+       "grill chaud",
+       5
+      ],
+      [
+       "Œufs au plat",
+       "poêle",
+       3
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Assiette plate",
+     [
+      "Le riz en dôme.",
+      "La côte de porc à côté.",
+      "L'œuf au plat par-dessus."
+     ],
+     "Avec un bol de nước chấm."
+    ]
+   },
+   "cuissonIngredients": "1:2.0;0:3.0;6:3.1",
+   "photosEtapes": "mariner riz griller plat",
+   "country": "Viêt Nam",
+   "countryRegion": "Asie",
+   "totalMin": 48,
+   "ingredients": [
+    {
+     "product": "Côtes de porc fines|g",
+     "name": "Côtes de porc fines",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Riz brisé|g",
+     "name": "Riz brisé",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Sauce poisson|ml",
+     "name": "Sauce poisson",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|pcs",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Citronnelle|pcs",
+     "name": "Citronnelle",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Concombre|pcs",
+     "name": "Concombre",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "aloo-gobi",
+   "name": "Aloo gobi",
+   "type": "plat",
+   "countryCode": "IN",
+   "region": "Pendjab",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Aloo_Ghobi.jpg/960px-Aloo_Ghobi.jpg",
+   "description": "Pommes de terre et chou-fleur cuits avec du cumin, du curcuma et du gingembre, parfumés à la coriandre fraîche.",
+   "history": "Aloo veut dire pomme de terre et gobi chou-fleur en hindi. Ce plat végétarien du Pendjab est cuisiné tous les jours dans le nord de l'Inde et au Pakistan, avec des chapatis.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 26,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Avec petits pois",
+     "On ajoute des petits pois en fin de cuisson."
+    ],
+    [
+     "Sec",
+     "Sans tomate, les légumes bien dorés."
+    ]
+   ],
+   "steps": [
+    [
+     "Épices",
+     "Faites revenir les épices et l'oignon.",
+     "Les graines de cumin doivent grésiller sans brûler.",
+     [
+      "Faites grésiller le cumin dans l'huile chaude 1 min.",
+      "Ajoutez l'oignon et le gingembre, faites revenir 5 min."
+     ]
+    ],
+    [
+     "Cuire",
+     "Ajoutez les légumes et laissez cuire.",
+     "Ne remuez pas trop : le chou-fleur se casse.",
+     [
+      "Ajoutez les tomates, le curcuma, les pommes de terre et le chou-fleur en bouquets.",
+      "Couvrez et laissez cuire 20 min à feu doux."
+     ]
+    ],
+    [
+     "Finir",
+     "Parfumez et servez.",
+     "Le garam masala se met à la fin pour garder son parfum.",
+     [
+      "Ajoutez le garam masala et la coriandre ciselée."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Cumin",
+       "feu moyen",
+       1
+      ],
+      [
+       "Oignon et gingembre",
+       "feu moyen",
+       5
+      ]
+     ],
+     [
+      [
+       "Chou-fleur et pommes de terre",
+       "feu doux, couvert",
+       20
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Bol",
+     [
+      "Les légumes dorés.",
+      "La coriandre par-dessus.",
+      "Un quartier de citron."
+     ],
+     "Avec des chapatis ou du riz."
+    ]
+   },
+   "cuissonIngredients": "5:1.0;2:1.1;4:1.1;0:2.0;1:2.0;3:2.0",
+   "photosEtapes": "epices mijoter herbes",
+   "country": "Inde",
+   "countryRegion": "Asie",
+   "totalMin": 41,
+   "ingredients": [
+    {
+     "product": "Chou-fleur|pcs",
+     "name": "Chou-fleur",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Cumin, curcuma et garam masala|g",
+     "name": "Cumin, curcuma et garam masala",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Coriandre fraîche|pcs",
+     "name": "Coriandre fraîche",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Huile|ml",
+     "name": "Huile",
+     "qty": 30,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "char-kway-teow",
+   "name": "Char kway teow",
+   "type": "plat",
+   "countryCode": "MY",
+   "region": "Penang",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Char_kway_teow.jpg",
+   "description": "Nouilles de riz plates sautées au wok très chaud avec des crevettes, de la saucisse chinoise, des œufs et des pousses de soja.",
+   "history": "Ce plat a été créé par des immigrés chinois venus du sud de la Chine. À Penang, il était vendu aux travailleurs le soir. On le juge à son « souffle du wok », le goût fumé que donne la très forte chaleur.",
+   "difficulty": "Intermédiaire",
+   "prep": 15,
+   "cook": 5,
+   "servings": 4,
+   "diets": [
+    "viande",
+    "poisson"
+   ],
+   "variants": [
+    [
+     "Aux coques",
+     "La version de Penang ajoute des coques."
+    ],
+    [
+     "Végétarien",
+     "Avec du tofu frit à la place des crevettes."
+    ]
+   ],
+   "steps": [
+    [
+     "Préparer",
+     "Préparez tout avant d'allumer le feu.",
+     "La cuisson au wok est très rapide.",
+     [
+      "Décollez les nouilles, émincez l'ail, la saucisse et la ciboule."
+     ]
+    ],
+    [
+     "Sauter",
+     "Faites sauter les crevettes puis les nouilles.",
+     "Le wok doit fumer avant d'y mettre l'huile.",
+     [
+      "Faites sauter l'ail, la saucisse et les crevettes 2 min.",
+      "Ajoutez les nouilles et les sauces, faites sauter 2 min."
+     ]
+    ],
+    [
+     "Finir",
+     "Ajoutez les œufs et les pousses de soja.",
+     "Les pousses doivent rester croquantes.",
+     [
+      "Poussez les nouilles, cassez les œufs et brouillez-les 1 min avant de tout mélanger avec les pousses et la ciboule."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Ail et crevettes",
+       "wok très chaud",
+       2
+      ],
+      [
+       "Nouilles et sauces",
+       "wok très chaud",
+       2
+      ]
+     ],
+     [
+      [
+       "Œufs et pousses",
+       "wok très chaud",
+       1
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse",
+     [
+      "Les nouilles brillantes.",
+      "Les crevettes bien visibles.",
+      "Un peu de piment à côté."
+     ],
+     "Avec du sambal."
+    ]
+   },
+   "cuissonIngredients": "7:2.0;1:2.0;2:2.0;0:2.1;6:2.1;3:3.0;4:3.0",
+   "photosEtapes": "couper wok nouilles",
+   "country": "Malaisie",
+   "countryRegion": "Asie",
+   "totalMin": 20,
+   "ingredients": [
+    {
+     "product": "Nouilles de riz plates fraîches|g",
+     "name": "Nouilles de riz plates fraîches",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Crevettes|g",
+     "name": "Crevettes",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Saucisse chinoise|pcs",
+     "name": "Saucisse chinoise",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Pousses de soja|g",
+     "name": "Pousses de soja",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Ciboule|pcs",
+     "name": "Ciboule",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sauces soja claire et sombre|ml",
+     "name": "Sauces soja claire et sombre",
+     "qty": 50,
+     "unit": "ml"
+    },
+    {
+     "product": "Ail|pcs",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "curry-japonais",
+   "name": "Curry japonais",
+   "type": "plat",
+   "countryCode": "JP",
+   "region": "Japon",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Beef_curry_rice_003.jpg/960px-Beef_curry_rice_003.jpg",
+   "description": "Ragoût de bœuf, carottes et pommes de terre dans une sauce au curry douce et épaisse, servi avec du riz japonais.",
+   "history": "Les Britanniques ont apporté le curry au Japon à la fin du XIXe siècle. La marine japonaise l'a adopté et le servait le vendredi. Avec les tablettes de roux, il est devenu un plat familial très populaire.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 45,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Katsu curry",
+     "Avec une côtelette de porc panée sur le riz."
+    ],
+    [
+     "Au poulet",
+     "Avec des hauts de cuisse à la place du bœuf."
+    ]
+   ],
+   "steps": [
+    [
+     "Revenir",
+     "Faites dorer le bœuf et les oignons.",
+     "Des oignons bien dorés donnent une sauce plus douce.",
+     [
+      "Faites revenir le bœuf et les oignons 5 min dans l'huile."
+     ]
+    ],
+    [
+     "Mijoter",
+     "Ajoutez les légumes et l'eau.",
+     "Retirez l'écume qui se forme à la surface.",
+     [
+      "Ajoutez les carottes, les pommes de terre et 800 ml d'eau.",
+      "Laissez mijoter 20 min à feu doux."
+     ]
+    ],
+    [
+     "Lier",
+     "Ajoutez le roux hors du feu.",
+     "Hors du feu, le roux fond sans faire de grumeaux.",
+     [
+      "Coupez le feu, ajoutez les tablettes de roux et remuez.",
+      "Remettez à feu doux 5 min en remuant, jusqu'à ce que la sauce épaississe."
+     ]
+    ],
+    [
+     "Servir",
+     "Faites cuire le riz et servez.",
+     "Lancez le riz pendant que le curry mijote.",
+     [
+      "Faites cuire le riz 15 min à couvert.",
+      "Servez le curry à côté du riz, avec les pickles."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Bœuf et oignons",
+       "feu moyen",
+       5
+      ]
+     ],
+     [
+      [
+       "Légumes",
+       "feu doux",
+       20
+      ]
+     ],
+     [
+      [
+       "Sauce au roux",
+       "feu doux",
+       5
+      ]
+     ],
+     [
+      [
+       "Riz",
+       "couvert",
+       15
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse",
+     [
+      "Le riz d'un côté.",
+      "Le curry de l'autre.",
+      "Les pickles rouges au bord."
+     ],
+     "Avec une salade de chou."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;1:1.0;2:2.0;3:2.0;4:3.0;5:4.0",
+   "photosEtapes": "viande mijoter remuer riz",
+   "country": "Japon",
+   "countryRegion": "Asie",
+   "totalMin": 60,
+   "ingredients": [
+    {
+     "product": "Bœuf en dés|g",
+     "name": "Bœuf en dés",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Pommes de terre|pcs",
+     "name": "Pommes de terre",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tablettes de roux de curry|g",
+     "name": "Tablettes de roux de curry",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Riz japonais|g",
+     "name": "Riz japonais",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Fukujinzuke (pickles)|g",
+     "name": "Fukujinzuke (pickles)",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Huile|ml",
+     "name": "Huile",
+     "qty": 15,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "shawarma",
+   "name": "Shawarma au poulet",
+   "type": "plat",
+   "countryCode": "LB",
+   "region": "Beyrouth",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Shawarma_2.jpg/960px-Shawarma_2.jpg",
+   "description": "Poulet mariné aux épices et au citron, saisi puis roulé dans un pain pita avec une sauce à l'ail, des cornichons et des tomates.",
+   "history": "Le shawarma vient de la tradition ottomane de la viande rôtie à la broche verticale. Au Liban, il est devenu le sandwich de rue le plus populaire, avec sa sauce toum à l'ail.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 12,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Au bœuf",
+     "Avec du bœuf et une sauce tahini."
+    ],
+    [
+     "En assiette",
+     "Avec du riz, des frites et une salade."
+    ]
+   ],
+   "steps": [
+    [
+     "Mariner",
+     "Faites mariner le poulet.",
+     "Le yaourt rend le poulet très tendre.",
+     [
+      "Mélangez le poulet avec le yaourt, 2 gousses d'ail, le jus d'un citron et les épices.",
+      "Laissez mariner au moins 2 heures au frais."
+     ]
+    ],
+    [
+     "Saisir",
+     "Faites cuire le poulet à feu vif.",
+     "Il doit être bien doré sur les bords.",
+     [
+      "Faites cuire le poulet 12 min dans une poêle très chaude.",
+      "Émincez-le finement."
+     ]
+    ],
+    [
+     "Sauce",
+     "Préparez la sauce à l'ail.",
+     "Ajoutez l'huile petit à petit, comme une mayonnaise.",
+     [
+      "Mixez 2 min l'ail restant avec le jus de citron et de l'huile."
+     ]
+    ],
+    [
+     "Rouler",
+     "Garnissez et roulez les pitas.",
+     "Faites griller le sandwich roulé pour le rendre croustillant.",
+     [
+      "Étalez la sauce, ajoutez le poulet, les tomates et les cornichons, puis roulez."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Poulet",
+       "poêle très chaude",
+       12
+      ]
+     ],
+     [
+      [
+       "Sauce à l'ail",
+       "mixeur",
+       2
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Papier",
+     [
+      "Le sandwich roulé serré.",
+      "Coupé en deux.",
+      "La sauce à l'ail à côté."
+     ],
+     "Avec des frites et des pickles de navet."
+    ]
+   },
+   "cuissonIngredients": "0:2.0;3:3.0",
+   "photosEtapes": "mariner poulet mixer rouler",
+   "country": "Liban",
+   "countryRegion": "Moyen-Orient",
+   "totalMin": 32,
+   "ingredients": [
+    {
+     "product": "Hauts de cuisse de poulet|g",
+     "name": "Hauts de cuisse de poulet",
+     "qty": 700,
+     "unit": "g"
+    },
+    {
+     "product": "Pains pita|pcs",
+     "name": "Pains pita",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Yaourt|g",
+     "name": "Yaourt",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|pcs",
+     "name": "Ail",
+     "qty": 6,
+     "unit": "pcs"
+    },
+    {
+     "product": "Citrons|pcs",
+     "name": "Citrons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Épices à shawarma|g",
+     "name": "Épices à shawarma",
+     "qty": 15,
+     "unit": "g"
+    },
+    {
+     "product": "Cornichons|pcs",
+     "name": "Cornichons",
+     "qty": 6,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 2,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "manti",
+   "name": "Mantı",
+   "type": "plat",
+   "countryCode": "TR",
+   "region": "Kayseri",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_%28cropped%29.jpg/960px-Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_%28cropped%29.jpg",
+   "description": "Minuscules raviolis à l'agneau servis avec un yaourt à l'ail et un beurre fondu au piment.",
+   "history": "Les mantı viennent des peuples turcs d'Asie centrale, qui les ont apportés en Anatolie. À Kayseri, une tradition dit qu'une bonne cuisinière doit pouvoir en mettre quarante dans une cuillère.",
+   "difficulty": "Avancé",
+   "prep": 70,
+   "cook": 12,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Au four",
+     "Les mantı sont dorés au four avant d'être servis."
+    ],
+    [
+     "Végétarien",
+     "Avec une farce aux lentilles."
+    ]
+   ],
+   "steps": [
+    [
+     "Pétrir",
+     "Préparez une pâte souple.",
+     "Laissez-la reposer 30 minutes sous un torchon.",
+     [
+      "Mélangez la farine, l'œuf, une pincée de sel et de l'eau.",
+      "Pétrissez jusqu'à obtenir une pâte lisse."
+     ]
+    ],
+    [
+     "Former",
+     "Garnissez et fermez les raviolis.",
+     "Plus ils sont petits, plus ils sont réussis.",
+     [
+      "Étalez la pâte très finement et coupez des carrés de 2 cm.",
+      "Posez un peu d'agneau mélangé à l'oignon râpé et fermez en pinçant les quatre coins."
+     ]
+    ],
+    [
+     "Cuire",
+     "Faites cuire les mantı.",
+     "Remuez doucement pour qu'ils ne collent pas.",
+     [
+      "Faites cuire les mantı 10 min dans l'eau bouillante salée."
+     ]
+    ],
+    [
+     "Napper",
+     "Ajoutez le yaourt et le beurre pimenté.",
+     "Le yaourt doit être à température ambiante.",
+     [
+      "Faites fondre le beurre avec le piment 2 min.",
+      "Nappez les mantı de yaourt à l'ail puis de beurre pimenté et de menthe."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [],
+     [
+      [
+       "Mantı",
+       "eau bouillante",
+       10
+      ]
+     ],
+     [
+      [
+       "Beurre au piment",
+       "feu doux",
+       2
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse",
+     [
+      "Les mantı au fond.",
+      "Le yaourt blanc par-dessus.",
+      "Le beurre rouge en filet."
+     ],
+     "Avec un ayran."
+    ]
+   },
+   "cuissonIngredients": "0:3.0;2:3.0;6:4.0;7:4.0",
+   "photosEtapes": "petrir raviolis casserole creme",
+   "country": "Turquie",
+   "countryRegion": "Moyen-Orient",
+   "totalMin": 82,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Œuf|pcs",
+     "name": "Œuf",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Agneau haché|g",
+     "name": "Agneau haché",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Yaourt|g",
+     "name": "Yaourt",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|pcs",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Piment d'Alep et menthe séchée|g",
+     "name": "Piment d'Alep et menthe séchée",
+     "qty": 10,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "pastilla",
+   "name": "Pastilla au poulet",
+   "type": "plat",
+   "countryCode": "MA",
+   "region": "Fès",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Bisteeya.jpg",
+   "description": "Tourte de feuilles croustillantes garnie de poulet aux épices, d'œufs et d'amandes, saupoudrée de sucre glace et de cannelle.",
+   "history": "La pastilla serait arrivée au Maroc avec les Andalous chassés d'Espagne. À Fès, on la préparait autrefois au pigeon pour les mariages et les grandes fêtes. Elle mêle le salé et le sucré.",
+   "difficulty": "Avancé",
+   "prep": 45,
+   "cook": 75,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Aux fruits de mer",
+     "Avec des crevettes, du poisson et des vermicelles."
+    ],
+    [
+     "Au pigeon",
+     "La recette traditionnelle de Fès."
+    ]
+   ],
+   "steps": [
+    [
+     "Mijoter",
+     "Faites cuire le poulet aux épices.",
+     "Gardez le jus de cuisson pour les œufs.",
+     [
+      "Faites cuire le poulet avec les oignons, les épices et un verre d'eau 45 min à couvert.",
+      "Effilochez la viande et retirez les os."
+     ]
+    ],
+    [
+     "Crème d'œufs",
+     "Faites prendre les œufs dans la sauce.",
+     "Remuez sans arrêt pour obtenir une crème.",
+     [
+      "Faites réduire la sauce, ajoutez les œufs battus et remuez 5 min à feu doux."
+     ]
+    ],
+    [
+     "Monter",
+     "Montez la pastilla dans un moule.",
+     "Badigeonnez chaque feuille de beurre fondu.",
+     [
+      "Tapissez un moule de feuilles de brick beurrées qui dépassent.",
+      "Superposez les œufs, le poulet et les amandes grillées mixées avec du sucre.",
+      "Rabattez les feuilles et couvrez avec deux autres feuilles."
+     ]
+    ],
+    [
+     "Cuire",
+     "Faites dorer au four.",
+     "Le décor de cannelle se fait au dernier moment.",
+     [
+      "Enfournez 25 min à 180 °C.",
+      "Saupoudrez de sucre glace et tracez des lignes de cannelle."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Poulet aux épices",
+       "feu doux, couvert",
+       45
+      ]
+     ],
+     [
+      [
+       "Œufs dans la sauce",
+       "feu doux",
+       5
+      ]
+     ],
+     [],
+     [
+      [
+       "Pastilla",
+       "four 180 °C",
+       25
+      ]
+     ]
+    ],
+    "dressage": [
+     "Grand plat rond",
+     [
+      "La pastilla entière, bien dorée.",
+      "Un quadrillage de cannelle sur le sucre glace.",
+      "On la coupe à table."
+     ],
+     "Avec un thé à la menthe."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;1:1.0;6:1.0;3:2.0;5:4.0;2:4.0",
+   "photosEtapes": "mijoter fouet abaisse four",
+   "country": "Maroc",
+   "countryRegion": "Afrique du Nord",
+   "totalMin": 120,
+   "ingredients": [
+    {
+     "product": "Cuisses de poulet|g",
+     "name": "Cuisses de poulet",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Feuilles de brick|pcs",
+     "name": "Feuilles de brick",
+     "qty": 10,
+     "unit": "pcs"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 6,
+     "unit": "pcs"
+    },
+    {
+     "product": "Amandes|g",
+     "name": "Amandes",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Ras el hanout, cannelle et safran|g",
+     "name": "Ras el hanout, cannelle et safran",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre glace|g",
+     "name": "Sucre glace",
+     "qty": 30,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "vatapa",
+   "name": "Vatapá",
+   "type": "plat",
+   "countryCode": "BR",
+   "region": "Bahia",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Vatap%C3%A1.jpg/960px-Vatap%C3%A1.jpg",
+   "description": "Crème épaisse de pain, de lait de coco, de cacahuètes et d'huile de palme, garnie de crevettes.",
+   "history": "Le vatapá vient de Bahia, où les Africains réduits en esclavage ont adapté leurs recettes avec le pain et la noix de coco. Il est servi avec l'acarajé et pendant les fêtes religieuses afro-brésiliennes.",
+   "difficulty": "Intermédiaire",
+   "prep": 20,
+   "cook": 25,
+   "servings": 4,
+   "diets": [
+    "poisson"
+   ],
+   "variants": [
+    [
+     "Au poulet",
+     "Une version plus douce, au poulet effiloché."
+    ],
+    [
+     "Dans l'acarajé",
+     "En garniture des beignets de haricots."
+    ]
+   ],
+   "steps": [
+    [
+     "Mixer",
+     "Mixez le pain avec les autres ingrédients.",
+     "Faites tremper le pain dans le lait de coco avant.",
+     [
+      "Mixez le pain trempé avec les crevettes séchées, les noix, l'oignon et le gingembre."
+     ]
+    ],
+    [
+     "Cuire",
+     "Faites épaissir la crème.",
+     "Remuez sans arrêt : elle accroche vite.",
+     [
+      "Faites cuire 20 min à feu doux en remuant, avec l'huile de palme."
+     ]
+    ],
+    [
+     "Crevettes",
+     "Ajoutez les crevettes fraîches.",
+     "Elles cuisent très vite.",
+     [
+      "Ajoutez les crevettes décortiquées et laissez cuire 5 min."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Crème de pain",
+       "feu doux, en remuant",
+       20
+      ]
+     ],
+     [
+      [
+       "Crevettes",
+       "feu doux",
+       5
+      ]
+     ]
+    ],
+    "dressage": [
+     "Bol en terre",
+     [
+      "La crème orangée.",
+      "Les crevettes par-dessus.",
+      "Un peu de coriandre."
+     ],
+     "Avec du riz blanc."
+    ]
+   },
+   "cuissonIngredients": "0:2.0;1:2.0;5:2.0;2:3.0",
+   "photosEtapes": "mixer remuer crevette",
+   "country": "Brésil",
+   "countryRegion": "Amérique latine",
+   "totalMin": 45,
+   "ingredients": [
+    {
+     "product": "Pain rassis|g",
+     "name": "Pain rassis",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Lait de coco|ml",
+     "name": "Lait de coco",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "product": "Crevettes|g",
+     "name": "Crevettes",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Crevettes séchées|g",
+     "name": "Crevettes séchées",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Cacahuètes et noix de cajou|g",
+     "name": "Cacahuètes et noix de cajou",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Huile de palme (dendê)|ml",
+     "name": "Huile de palme (dendê)",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 15,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "huevos-rancheros",
+   "name": "Huevos rancheros",
+   "type": "plat",
+   "countryCode": "MX",
+   "region": "Mexique rural",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mmm...huevos_rancheros.jpg/960px-Mmm...huevos_rancheros.jpg",
+   "description": "Œufs au plat posés sur des tortillas de maïs, nappés de salsa tomate pimentée, avec des haricots noirs et de l'avocat.",
+   "history": "C'était le petit-déjeuner des ouvriers des ranchs mexicains, d'où son nom d'« œufs du ranch ». Il est aujourd'hui servi au brunch partout au Mexique et dans le sud des États-Unis.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 14,
+   "servings": 4,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Divorciados",
+     "Une salsa rouge et une salsa verte sur chaque assiette."
+    ],
+    [
+     "Au chorizo",
+     "Avec du chorizo mexicain émietté."
+    ]
+   ],
+   "steps": [
+    [
+     "Salsa",
+     "Préparez la salsa ranchera.",
+     "Faites griller les tomates avant pour plus de goût.",
+     [
+      "Mixez les tomates, les piments et l'oignon.",
+      "Faites cuire la salsa 10 min à feu moyen."
+     ]
+    ],
+    [
+     "Tortillas",
+     "Réchauffez les tortillas.",
+     "Elles doivent rester souples.",
+     [
+      "Passez les tortillas 1 min dans une poêle chaude."
+     ]
+    ],
+    [
+     "Œufs",
+     "Faites cuire les œufs au plat.",
+     "Le jaune doit rester coulant.",
+     [
+      "Faites cuire les œufs au plat 3 min."
+     ]
+    ],
+    [
+     "Servir",
+     "Montez les assiettes.",
+     "Les haricots se servent chauds.",
+     [
+      "Posez les œufs sur les tortillas, nappez de salsa, ajoutez les haricots, l'avocat et le fromage."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Salsa ranchera",
+       "feu moyen",
+       10
+      ]
+     ],
+     [
+      [
+       "Tortillas",
+       "poêle chaude",
+       1
+      ]
+     ],
+     [
+      [
+       "Œufs au plat",
+       "feu moyen",
+       3
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Assiette plate",
+     [
+      "Deux tortillas, deux œufs.",
+      "La salsa rouge autour du jaune.",
+      "L'avocat et le fromage émietté."
+     ],
+     "Avec un café de olla."
+    ]
+   },
+   "cuissonIngredients": "2:1.0;3:1.0;4:1.0;1:2.0;0:3.0",
+   "photosEtapes": "tomate galette oeufpoele plat",
+   "country": "Mexique",
+   "countryRegion": "Amérique latine",
+   "totalMin": 24,
+   "ingredients": [
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 8,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tortillas de maïs|pcs",
+     "name": "Tortillas de maïs",
+     "qty": 8,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Piments jalapeños|pcs",
+     "name": "Piments jalapeños",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Haricots noirs cuits|g",
+     "name": "Haricots noirs cuits",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Avocat|pcs",
+     "name": "Avocat",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Queso fresco|g",
+     "name": "Queso fresco",
+     "qty": 100,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "poke",
+   "name": "Poke au thon",
+   "type": "plat",
+   "countryCode": "US",
+   "region": "Hawaï",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Shoyu_and_onion_poke.jpg",
+   "description": "Cubes de thon cru marinés à la sauce soja et à l'huile de sésame, servis sur du riz avec de l'avocat et des algues.",
+   "history": "Poke veut dire « couper en morceaux » en hawaïen. Les pêcheurs mangeaient les chutes de poisson cru avec du sel et des algues. Les immigrés japonais ont ajouté la sauce soja et le sésame.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 15,
+   "servings": 4,
+   "diets": [
+    "poisson"
+   ],
+   "variants": [
+    [
+     "Au saumon",
+     "Avec du saumon cru à la place du thon."
+    ],
+    [
+     "Végétarien",
+     "Avec du tofu mariné."
+    ]
+   ],
+   "steps": [
+    [
+     "Riz",
+     "Faites cuire le riz.",
+     "Laissez-le tiédir : il ne doit pas cuire le poisson.",
+     [
+      "Faites cuire le riz 15 min à couvert, à feu doux."
+     ]
+    ],
+    [
+     "Couper",
+     "Coupez le thon et les garnitures.",
+     "Utilisez un couteau bien aiguisé.",
+     [
+      "Coupez le thon en cubes de 2 cm, l'avocat en dés et l'oignon en lamelles."
+     ]
+    ],
+    [
+     "Mariner",
+     "Faites mariner le thon.",
+     "Pas plus de 30 minutes, sinon il change de texture.",
+     [
+      "Mélangez le thon avec la sauce soja, l'huile de sésame et l'oignon."
+     ]
+    ],
+    [
+     "Assembler",
+     "Montez les bols.",
+     "Chaque ingrédient a sa place.",
+     [
+      "Mettez le riz, le thon, l'avocat et les algues, puis le sésame."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Riz",
+       "feu doux, couvert",
+       15
+      ]
+     ],
+     [],
+     [],
+     []
+    ],
+    "dressage": [
+     "Grand bol",
+     [
+      "Le riz au fond.",
+      "Le thon et l'avocat côte à côte.",
+      "Le sésame par-dessus."
+     ],
+     "Avec du gingembre mariné."
+    ]
+   },
+   "cuissonIngredients": "1:1.0",
+   "photosEtapes": "riz couper mariner poisson",
+   "country": "États-Unis",
+   "countryRegion": "Amérique du Nord",
+   "totalMin": 35,
+   "ingredients": [
+    {
+     "product": "Thon frais qualité sashimi|g",
+     "name": "Thon frais qualité sashimi",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Riz à sushi|g",
+     "name": "Riz à sushi",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Sauce soja|ml",
+     "name": "Sauce soja",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile de sésame|ml",
+     "name": "Huile de sésame",
+     "qty": 15,
+     "unit": "ml"
+    },
+    {
+     "product": "Avocat|pcs",
+     "name": "Avocat",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignon doux|pcs",
+     "name": "Oignon doux",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Algues wakame|g",
+     "name": "Algues wakame",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Graines de sésame|g",
+     "name": "Graines de sésame",
+     "qty": 10,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "gnocchi",
+   "name": "Gnocchi beurre et sauge",
+   "type": "plat",
+   "countryCode": "IT",
+   "region": "Nord de l'Italie",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Gnocchi_di_ricotta_burro_e_salvia.jpg",
+   "description": "Petites quenelles de pomme de terre pochées puis nappées de beurre noisette à la sauge et de parmesan.",
+   "history": "Les gnocchi existaient en Italie bien avant la pomme de terre, faits de pain ou de semoule. La version aux pommes de terre s'est répandue au XIXe siècle. À Rome, on les mangeait traditionnellement le jeudi.",
+   "difficulty": "Intermédiaire",
+   "prep": 40,
+   "cook": 30,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Alla sorrentina",
+     "Gratinés au four avec de la sauce tomate et de la mozzarella."
+    ],
+    [
+     "À la ricotta",
+     "Une pâte plus légère, sans pomme de terre."
+    ]
+   ],
+   "steps": [
+    [
+     "Pommes de terre",
+     "Faites cuire les pommes de terre.",
+     "Avec la peau : elles absorbent moins d'eau.",
+     [
+      "Faites cuire les pommes de terre 25 min dans l'eau frémissante.",
+      "Épluchez-les chaudes et écrasez-les au presse-purée."
+     ]
+    ],
+    [
+     "Pétrir",
+     "Formez la pâte et coupez les gnocchi.",
+     "Pétrissez le moins possible pour qu'ils restent légers.",
+     [
+      "Mélangez la purée avec la farine, l'œuf, le sel et la muscade.",
+      "Roulez des boudins et coupez des morceaux de 2 cm."
+     ]
+    ],
+    [
+     "Pocher",
+     "Faites cuire les gnocchi.",
+     "Ils sont cuits quand ils remontent.",
+     [
+      "Plongez les gnocchi dans l'eau bouillante salée 2 min."
+     ]
+    ],
+    [
+     "Napper",
+     "Préparez le beurre à la sauge.",
+     "Le beurre doit prendre une couleur noisette.",
+     [
+      "Faites chauffer le beurre et la sauge 3 min, ajoutez les gnocchi et le parmesan."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pommes de terre",
+       "eau frémissante",
+       25
+      ]
+     ],
+     [],
+     [
+      [
+       "Gnocchi",
+       "eau bouillante",
+       2
+      ]
+     ],
+     [
+      [
+       "Beurre à la sauge",
+       "feu moyen",
+       3
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse",
+     [
+      "Les gnocchi brillants de beurre.",
+      "Les feuilles de sauge croustillantes.",
+      "Le parmesan râpé."
+     ],
+     "Avec un vin blanc sec."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;3:4.0;4:4.0",
+   "photosEtapes": "patate petrir casserole herbes",
+   "country": "Italie",
+   "countryRegion": "Europe",
+   "totalMin": 70,
+   "ingredients": [
+    {
+     "product": "Pommes de terre farineuses|g",
+     "name": "Pommes de terre farineuses",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Œuf|pcs",
+     "name": "Œuf",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Sauge|pcs",
+     "name": "Sauge",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Parmesan|g",
+     "name": "Parmesan",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Noix de muscade|g",
+     "name": "Noix de muscade",
+     "qty": 1,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "carpaccio",
+   "name": "Carpaccio de bœuf",
+   "type": "entree",
+   "countryCode": "IT",
+   "region": "Venise",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Carpaccio_with_cheese_in_Warsaw.jpg/960px-Carpaccio_with_cheese_in_Warsaw.jpg",
+   "description": "Fines tranches de filet de bœuf cru, assaisonnées d'huile d'olive et de citron, avec de la roquette, du parmesan et des câpres.",
+   "history": "Le carpaccio a été inventé en 1950 au Harry's Bar de Venise pour une cliente à qui son médecin interdisait la viande cuite. Son nom rend hommage au peintre Vittore Carpaccio, célèbre pour ses rouges.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 0,
+   "servings": 4,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "De saumon",
+     "Avec du saumon très frais et de l'aneth."
+    ],
+    [
+     "Sauce Cipriani",
+     "La sauce d'origine, à la mayonnaise et à la moutarde."
+    ]
+   ],
+   "steps": [
+    [
+     "Raffermir",
+     "Mettez la viande au froid.",
+     "Une viande ferme se tranche beaucoup plus finement.",
+     [
+      "Mettez le filet 30 min au congélateur."
+     ]
+    ],
+    [
+     "Trancher",
+     "Coupez des tranches très fines.",
+     "Aplatissez-les entre deux feuilles de film si besoin.",
+     [
+      "Coupez la viande en tranches de 2 mm et étalez-les sur les assiettes."
+     ]
+    ],
+    [
+     "Assaisonner",
+     "Assaisonnez juste avant de servir.",
+     "Le citron cuit la viande s'il attend trop.",
+     [
+      "Arrosez d'huile et de citron, ajoutez la roquette, les copeaux de parmesan et les câpres."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Filet au congélateur",
+       "congélateur",
+       30
+      ]
+     ],
+     [],
+     []
+    ],
+    "dressage": [
+     "Grande assiette plate",
+     [
+      "Les tranches en rosace.",
+      "La roquette au centre.",
+      "Les copeaux de parmesan."
+     ],
+     "Avec du pain grillé."
+    ]
+   },
+   "cuissonIngredients": "0:1.0",
+   "photosEtapes": "viande couper salade",
+   "country": "Italie",
+   "countryRegion": "Europe",
+   "totalMin": 15,
+   "ingredients": [
+    {
+     "product": "Filet de bœuf|g",
+     "name": "Filet de bœuf",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Roquette|g",
+     "name": "Roquette",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Parmesan|g",
+     "name": "Parmesan",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Citron|pcs",
+     "name": "Citron",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Câpres|g",
+     "name": "Câpres",
+     "qty": 20,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "pan-con-tomate",
+   "name": "Pan con tomate",
+   "type": "entree",
+   "countryCode": "ES",
+   "region": "Catalogne",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Pa_amb_tomaquet.jpg/960px-Pa_amb_tomaquet.jpg",
+   "description": "Tranches de pain grillé frottées d'ail et de tomate bien mûre, arrosées d'huile d'olive et de fleur de sel.",
+   "history": "En Catalogne, on l'appelle pa amb tomàquet. Les paysans frottaient le pain rassis avec des tomates mûres pour le ramollir. On le sert aujourd'hui à presque tous les repas, avec de la charcuterie.",
+   "difficulty": "Facile",
+   "prep": 5,
+   "cook": 2,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Au jambon",
+     "Avec une tranche de jambon serrano."
+    ],
+    [
+     "Râpé",
+     "La tomate râpée et étalée à la cuillère."
+    ]
+   ],
+   "steps": [
+    [
+     "Griller",
+     "Faites griller le pain.",
+     "Il doit être croustillant dehors et moelleux dedans.",
+     [
+      "Faites griller les tranches 2 min de chaque côté."
+     ]
+    ],
+    [
+     "Frotter",
+     "Frottez le pain avec l'ail et la tomate.",
+     "Les tomates les plus mûres donnent le plus de jus.",
+     [
+      "Frottez légèrement l'ail puis la tomate coupée en deux sur le pain chaud."
+     ]
+    ],
+    [
+     "Assaisonner",
+     "Ajoutez l'huile et le sel.",
+     "Une bonne huile d'olive fait toute la différence.",
+     [
+      "Arrosez d'huile d'olive et saupoudrez de fleur de sel."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pain",
+       "gril chaud",
+       2
+      ]
+     ],
+     [],
+     []
+    ],
+    "dressage": [
+     "Planche",
+     [
+      "Les tranches côte à côte.",
+      "La tomate bien rouge.",
+      "Un filet d'huile."
+     ],
+     "Avec des tapas."
+    ]
+   },
+   "cuissonIngredients": "0:1.0",
+   "photosEtapes": "griller tomate plat",
+   "country": "Espagne",
+   "countryRegion": "Europe",
+   "totalMin": 7,
+   "ingredients": [
+    {
+     "product": "Pain de campagne|tranches",
+     "name": "Pain de campagne",
+     "qty": 8,
+     "unit": "tranches"
+    },
+    {
+     "product": "Tomates mûres|pcs",
+     "name": "Tomates mûres",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|pcs",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 50,
+     "unit": "ml"
+    },
+    {
+     "product": "Fleur de sel|g",
+     "name": "Fleur de sel",
+     "qty": 3,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "brik",
+   "name": "Brik à l'œuf",
+   "type": "entree",
+   "countryCode": "TN",
+   "region": "Tunisie",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Brikdish.jpg/960px-Brikdish.jpg",
+   "description": "Feuille de brick croustillante pliée en triangle autour d'un œuf entier, de thon, de persil et de câpres, puis frite.",
+   "history": "La brik viendrait du börek turc, arrivé en Tunisie avec les Ottomans. Elle est servie pendant le ramadan pour rompre le jeûne. On la mange avec les doigts en essayant de ne pas faire couler le jaune.",
+   "difficulty": "Intermédiaire",
+   "prep": 15,
+   "cook": 2,
+   "servings": 4,
+   "diets": [
+    "poisson"
+   ],
+   "variants": [
+    [
+     "À la viande",
+     "Avec de la viande hachée épicée."
+    ],
+    [
+     "Au fromage",
+     "Avec du fromage râpé et du persil."
+    ]
+   ],
+   "steps": [
+    [
+     "Farce",
+     "Préparez la farce au thon.",
+     "La farce doit former un creux pour l'œuf.",
+     [
+      "Mélangez le thon, la pomme de terre écrasée, le persil et les câpres."
+     ]
+    ],
+    [
+     "Plier",
+     "Garnissez et pliez la feuille.",
+     "Travaillez vite pour que la feuille ne se perce pas.",
+     [
+      "Posez la farce sur une moitié de feuille et cassez l'œuf au centre.",
+      "Pliez en triangle et appuyez sur les bords."
+     ]
+    ],
+    [
+     "Frire",
+     "Faites frire aussitôt.",
+     "Arrosez le dessus d'huile pendant la cuisson.",
+     [
+      "Faites frire 2 min, 1 minute de chaque côté, et égouttez."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [],
+     [
+      [
+       "Brik",
+       "huile à 180 °C",
+       2
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette plate",
+     [
+      "Le triangle bien doré.",
+      "Un quartier de citron.",
+      "Une serviette pour les doigts."
+     ],
+     "Avec de la harissa."
+    ]
+   },
+   "cuissonIngredients": "0:3.0;1:3.0;6:3.0",
+   "photosEtapes": "poisson abaisse friture",
+   "country": "Tunisie",
+   "countryRegion": "Afrique du Nord",
+   "totalMin": 17,
+   "ingredients": [
+    {
+     "product": "Feuilles de brick|pcs",
+     "name": "Feuilles de brick",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Thon à l'huile|g",
+     "name": "Thon à l'huile",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Pommes de terre cuites|g",
+     "name": "Pommes de terre cuites",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Persil|pcs",
+     "name": "Persil",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Câpres|g",
+     "name": "Câpres",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Huile de friture|ml",
+     "name": "Huile de friture",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "product": "Citron|pcs",
+     "name": "Citron",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "kelewele",
+   "name": "Kelewele",
+   "type": "entree",
+   "countryCode": "GH",
+   "region": "Accra",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Kelewele_with_roasted_Groundnuts_A_Ghanaian_Delicacy.jpg",
+   "description": "Dés de banane plantain bien mûre marinés au gingembre et au piment, frits et servis avec des cacahuètes grillées.",
+   "history": "Le kelewele est le snack de rue préféré du Ghana, vendu le soir par des marchandes au bord des routes d'Accra. Il se mange en dessert, en accompagnement ou à l'apéritif.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 4,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au four",
+     "Rôtis au four pour une version plus légère."
+    ],
+    [
+     "Avec du riz",
+     "En accompagnement du riz aux haricots."
+    ]
+   ],
+   "steps": [
+    [
+     "Couper",
+     "Coupez les plantains.",
+     "Ils doivent avoir la peau presque noire.",
+     [
+      "Épluchez les plantains et coupez-les en dés de 2 cm."
+     ]
+    ],
+    [
+     "Épices",
+     "Faites mariner les plantains.",
+     "Mixez les épices avec un peu d'eau.",
+     [
+      "Mixez le gingembre, le piment, l'oignon et les épices.",
+      "Enrobez les plantains et laissez mariner 15 minutes."
+     ]
+    ],
+    [
+     "Frire",
+     "Faites frire jusqu'à ce qu'ils caramélisent.",
+     "Ne remplissez pas trop la poêle.",
+     [
+      "Faites frire les plantains 4 min, jusqu'à ce qu'ils soient bien dorés."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [],
+     [
+      [
+       "Plantain",
+       "huile à 180 °C",
+       4
+      ]
+     ]
+    ],
+    "dressage": [
+     "Cornet en papier",
+     [
+      "Les dés bien caramélisés.",
+      "Les cacahuètes à côté.",
+      "Un cure-dent pour piquer."
+     ],
+     "En apéritif ou en dessert."
+    ]
+   },
+   "cuissonIngredients": "0:3.0;5:3.0",
+   "photosEtapes": "plantain epices friture",
+   "country": "Ghana",
+   "countryRegion": "Afrique",
+   "totalMin": 24,
+   "ingredients": [
+    {
+     "product": "Plantains bien mûrs|pcs",
+     "name": "Plantains bien mûrs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Gingembre|g",
+     "name": "Gingembre",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Piment|pcs",
+     "name": "Piment",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Clou de girofle et anis|g",
+     "name": "Clou de girofle et anis",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Huile de friture|ml",
+     "name": "Huile de friture",
+     "qty": 500,
+     "unit": "ml"
+    },
+    {
+     "product": "Cacahuètes grillées|g",
+     "name": "Cacahuètes grillées",
+     "qty": 100,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "kouign-amann",
+   "name": "Kouign-amann",
+   "type": "dessert",
+   "countryCode": "FR",
+   "region": "Douarnenez",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Kouignamann.JPG/960px-Kouignamann.JPG",
+   "description": "Gâteau breton feuilleté au beurre demi-sel et au sucre, caramélisé et fondant au cœur.",
+   "history": "Le kouign-amann, « gâteau au beurre » en breton, aurait été inventé vers 1860 à Douarnenez par un boulanger qui manquait de farine. Il a ajouté du beurre et du sucre à sa pâte à pain.",
+   "difficulty": "Avancé",
+   "prep": 40,
+   "cook": 35,
+   "servings": 8,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Individuels",
+     "En petites portions cuites dans des moules à muffins."
+    ],
+    [
+     "Aux pommes",
+     "Avec des lamelles de pomme entre les couches."
+    ]
+   ],
+   "steps": [
+    [
+     "Pétrir",
+     "Préparez une pâte à pain.",
+     "Laissez-la lever 1 heure, elle doit doubler.",
+     [
+      "Mélangez la farine, la levure, l'eau et le sel.",
+      "Pétrissez jusqu'à obtenir une pâte souple."
+     ]
+    ],
+    [
+     "Tourer",
+     "Enfermez le beurre et le sucre dans la pâte.",
+     "Le beurre doit être froid mais souple.",
+     [
+      "Étalez la pâte, posez le beurre et repliez la pâte dessus.",
+      "Étalez et pliez en trois, trois fois, en ajoutant du sucre à chaque fois."
+     ]
+    ],
+    [
+     "Cuire",
+     "Faites caraméliser au four.",
+     "Arrosez du beurre qui coule pendant la cuisson.",
+     [
+      "Mettez la pâte dans un moule beurré et enfournez 35 min à 200 °C."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [],
+     [
+      [
+       "Kouign-amann",
+       "four 200 °C",
+       35
+      ]
+     ]
+    ],
+    "dressage": [
+     "Plat rond",
+     [
+      "Le gâteau bien caramélisé.",
+      "Coupé en parts.",
+      "Servi tiède."
+     ],
+     "Avec un cidre brut."
+    ]
+   },
+   "cuissonIngredients": "3:3.0;4:3.0",
+   "photosEtapes": "petrir abaisse four",
+   "country": "France",
+   "countryRegion": "Europe",
+   "totalMin": 75,
+   "ingredients": [
+    {
+     "product": "Farine|g",
+     "name": "Farine",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Levure boulangère|g",
+     "name": "Levure boulangère",
+     "qty": 8,
+     "unit": "g"
+    },
+    {
+     "product": "Eau tiède|ml",
+     "name": "Eau tiède",
+     "qty": 180,
+     "unit": "ml"
+    },
+    {
+     "product": "Beurre demi-sel|g",
+     "name": "Beurre demi-sel",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Sel|g",
+     "name": "Sel",
+     "qty": 4,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "tarta-de-santiago",
+   "name": "Tarta de Santiago",
+   "type": "dessert",
+   "countryCode": "ES",
+   "region": "Galice",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Tarta_de_Santiago-2010.jpg/960px-Tarta_de_Santiago-2010.jpg",
+   "description": "Gâteau moelleux aux amandes, sans farine, décoré de la croix de saint Jacques en sucre glace.",
+   "history": "Cette tarte est servie aux pèlerins qui arrivent à Saint-Jacques-de-Compostelle depuis le Moyen Âge. La croix de l'ordre de Santiago dessinée au sucre glace est apparue au début du XXe siècle.",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 40,
+   "servings": 8,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "À l'orange",
+     "Avec du zeste d'orange à la place du citron."
+    ],
+    [
+     "À la liqueur",
+     "Avec un trait de liqueur d'orujo."
+    ]
+   ],
+   "steps": [
+    [
+     "Mélanger",
+     "Préparez la pâte aux amandes.",
+     "Battez les œufs jusqu'à ce qu'ils blanchissent.",
+     [
+      "Fouettez les œufs avec le sucre.",
+      "Ajoutez les amandes, le zeste et la cannelle."
+     ]
+    ],
+    [
+     "Cuire",
+     "Faites cuire au four.",
+     "Le dessus doit être doré et le centre encore moelleux.",
+     [
+      "Versez dans un moule beurré et enfournez 40 min à 180 °C."
+     ]
+    ],
+    [
+     "Décorer",
+     "Dessinez la croix au sucre glace.",
+     "Découpez un pochoir en papier en forme de croix.",
+     [
+      "Posez le pochoir sur la tarte froide et saupoudrez de sucre glace."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [
+      [
+       "Tarte",
+       "four 180 °C",
+       40
+      ]
+     ],
+     []
+    ],
+    "dressage": [
+     "Plat rond",
+     [
+      "La tarte entière.",
+      "La croix blanche au centre.",
+      "Une part déjà coupée."
+     ],
+     "Avec un vin doux ou un café."
+    ]
+   },
+   "cuissonIngredients": "0:2.0;2:2.0",
+   "photosEtapes": "fouet four plat",
+   "country": "Espagne",
+   "countryRegion": "Europe",
+   "totalMin": 55,
+   "ingredients": [
+    {
+     "product": "Poudre d'amandes|g",
+     "name": "Poudre d'amandes",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 5,
+     "unit": "pcs"
+    },
+    {
+     "product": "Citron (zeste)|pcs",
+     "name": "Citron (zeste)",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Cannelle|g",
+     "name": "Cannelle",
+     "qty": 2,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre glace|g",
+     "name": "Sucre glace",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre pour le moule|g",
+     "name": "Beurre pour le moule",
+     "qty": 10,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "bellini",
+   "name": "Bellini",
+   "type": "cocktail",
+   "alcool": true,
+   "countryCode": "IT",
+   "region": "Venise",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Bellini_Cipriani%2C_Macaroni_Grill%2C_Dunwoody_GA.jpg/960px-Bellini_Cipriani%2C_Macaroni_Grill%2C_Dunwoody_GA.jpg",
+   "description": "Avec alcool. Purée de pêches blanches allongée de prosecco bien frais, servie dans une flûte.",
+   "history": "Le bellini a été créé vers 1948 au Harry's Bar de Venise par Giuseppe Cipriani. Sa couleur rosée lui rappelait un tableau du peintre Giovanni Bellini, d'où son nom.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 0,
+   "servings": 6,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Rossini",
+     "Avec une purée de fraises."
+    ],
+    [
+     "Sans alcool",
+     "Avec de l'eau pétillante à la place du prosecco."
+    ]
+   ],
+   "steps": [
+    [
+     "Purée",
+     "Préparez la purée de pêches.",
+     "Les pêches blanches donnent la couleur rosée.",
+     [
+      "Mixez les pêches pelées avec le sucre et un trait de citron 1 min."
+     ]
+    ],
+    [
+     "Refroidir",
+     "Gardez tout bien froid.",
+     "Un prosecco tiède perd ses bulles.",
+     [
+      "Mettez la purée et le prosecco au frais, et les flûtes au congélateur."
+     ]
+    ],
+    [
+     "Verser",
+     "Versez doucement le prosecco.",
+     "Versez-le le long de la paroi pour garder les bulles.",
+     [
+      "Mettez un tiers de purée dans chaque flûte et complétez de prosecco."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Purée de pêches",
+       "mixeur",
+       1
+      ]
+     ],
+     [],
+     []
+    ],
+    "dressage": [
+     "Flûte",
+     [
+      "Le cocktail rose pâle.",
+      "Les bulles fines.",
+      "Une tranche de pêche sur le bord."
+     ],
+     "En apéritif."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;2:1.0",
+   "photosEtapes": "mixer glacons verser",
+   "country": "Italie",
+   "countryRegion": "Europe",
+   "totalMin": 10,
+   "ingredients": [
+    {
+     "product": "Pêches blanches|pcs",
+     "name": "Pêches blanches",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Prosecco|ml",
+     "name": "Prosecco",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Citron|pcs",
+     "name": "Citron",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "moscow-mule",
+   "name": "Moscow mule",
+   "type": "cocktail",
+   "alcool": true,
+   "countryCode": "US",
+   "region": "Los Angeles",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cocktail_Moscow_Mule_im_Kupferbecher_mit_Minze.jpg/960px-Cocktail_Moscow_Mule_im_Kupferbecher_mit_Minze.jpg",
+   "description": "Avec alcool. Vodka, ginger beer et citron vert sur beaucoup de glace, servi dans une tasse en cuivre.",
+   "history": "Le moscow mule est né en 1941 à Los Angeles. Un vendeur de vodka et le patron d'un bar qui n'arrivait pas à vendre sa ginger beer les ont mélangées. La tasse en cuivre l'a rendu célèbre.",
+   "difficulty": "Facile",
+   "prep": 5,
+   "cook": 0,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Kentucky mule",
+     "Avec du bourbon à la place de la vodka."
+    ],
+    [
+     "Sans alcool",
+     "Seulement la ginger beer et le citron vert."
+    ]
+   ],
+   "steps": [
+    [
+     "Glacer",
+     "Remplissez les tasses de glace.",
+     "Le cuivre garde la boisson très froide.",
+     [
+      "Remplissez 4 tasses en cuivre de glaçons."
+     ]
+    ],
+    [
+     "Verser",
+     "Versez la vodka et la ginger beer.",
+     "La ginger beer à la fin, pour garder les bulles.",
+     [
+      "Versez 50 ml de vodka et le jus d'un demi citron vert par tasse.",
+      "Complétez avec la ginger beer."
+     ]
+    ],
+    [
+     "Remuer",
+     "Remuez et décorez.",
+     "Remuez doucement, une seule fois.",
+     [
+      "Remuez 10 secondes et ajoutez une tranche de citron vert et de la menthe."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [],
+     [],
+     [
+      [
+       "Moscow mule",
+       "à la cuillère",
+       0.17
+      ]
+     ]
+    ],
+    "dressage": [
+     "Tasse en cuivre",
+     [
+      "La tasse givrée.",
+      "Une tranche de citron vert.",
+      "Un brin de menthe."
+     ],
+     "En apéritif."
+    ]
+   },
+   "cuissonIngredients": "0:3.0;1:3.0;2:3.0",
+   "photosEtapes": "glacons verser menthe",
+   "country": "États-Unis",
+   "countryRegion": "Amérique du Nord",
+   "totalMin": 5,
+   "ingredients": [
+    {
+     "product": "Vodka|ml",
+     "name": "Vodka",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "product": "Ginger beer|ml",
+     "name": "Ginger beer",
+     "qty": 600,
+     "unit": "ml"
+    },
+    {
+     "product": "Citrons verts|pcs",
+     "name": "Citrons verts",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Glaçons|pcs",
+     "name": "Glaçons",
+     "qty": 20,
+     "unit": "pcs"
+    },
+    {
+     "product": "Menthe|pcs",
+     "name": "Menthe",
+     "qty": 1,
+     "unit": "pcs"
     }
    ]
   }

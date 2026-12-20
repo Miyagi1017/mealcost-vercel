@@ -4198,5 +4198,205 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cooking_a_cachapa.jpg",
     "artist": "Wilfredo Rodríguez (Wilfredor)"
+  },
+  {
+    "license": "CeCILL",
+    "file": "Flameukeusche 2.jpg",
+    "title": "Flameukeusche 2",
+    "source": "https://commons.wikimedia.org/wiki/File:Flameukeusche_2.jpg",
+    "slug": "tarte-flambee",
+    "licenseUrl": "http://www.cecill.info/licences/Licence_CeCILL_V2-en.html",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Flameukeusche_2.jpg",
+    "artist": "Rama"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Cơm Tấm, Da Nang, Vietnam.jpg",
+    "title": "Cơm Tấm, Da Nang, Vietnam",
+    "source": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_T%E1%BA%A5m,_Da_Nang,_Vietnam.jpg",
+    "slug": "com-tam",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_T%E1%BA%A5m,_Da_Nang,_Vietnam.jpg",
+    "artist": "Christopher Crouzet"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Aloo Ghobi.jpg",
+    "title": "Aloo Ghobi",
+    "source": "https://commons.wikimedia.org/wiki/File:Aloo_Ghobi.jpg",
+    "slug": "aloo-gobi",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Aloo_Ghobi.jpg",
+    "artist": "Sapanabehl"
+  },
+  {
+    "license": "Public domain",
+    "file": "Char kway teow.jpg",
+    "title": "Char kway teow",
+    "source": "https://commons.wikimedia.org/wiki/File:Char_kway_teow.jpg",
+    "slug": "char-kway-teow",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Char_kway_teow.jpg",
+    "artist": "Elizetang"
+  },
+  {
+    "license": "CC0",
+    "file": "Beef curry rice 003.jpg",
+    "title": "Beef curry rice 003",
+    "source": "https://commons.wikimedia.org/wiki/File:Beef_curry_rice_003.jpg",
+    "slug": "curry-japonais",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Beef_curry_rice_003.jpg",
+    "artist": "Ocdp"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Shawarma 2.jpg",
+    "title": "Shawarma 2",
+    "source": "https://commons.wikimedia.org/wiki/File:Shawarma_2.jpg",
+    "slug": "shawarma",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shawarma_2.jpg",
+    "artist": "Vis M"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Kayseride bir restoranda Kayseri mantısı (cropped).jpg",
+    "title": "Kayseride bir restoranda Kayseri mantısı (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_(cropped).jpg",
+    "slug": "manti",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kayseride_bir_restoranda_Kayseri_mant%C4%B1s%C4%B1_(cropped).jpg",
+    "artist": "Kızılkum"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Bisteeya.jpg",
+    "title": "Bisteeya",
+    "source": "https://commons.wikimedia.org/wiki/File:Bisteeya.jpg",
+    "slug": "pastilla",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bisteeya.jpg",
+    "artist": "Krista"
+  },
+  {
+    "license": "CC BY 3.0",
+    "file": "Vatapá.jpg",
+    "title": "Vatapá",
+    "source": "https://commons.wikimedia.org/wiki/File:Vatap%C3%A1.jpg",
+    "slug": "vatapa",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Vatap%C3%A1.jpg",
+    "artist": "Elingunnur"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Mmm...huevos rancheros.jpg",
+    "title": "Mmm...huevos rancheros",
+    "source": "https://commons.wikimedia.org/wiki/File:Mmm...huevos_rancheros.jpg",
+    "slug": "huevos-rancheros",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Mmm...huevos_rancheros.jpg",
+    "artist": "jeffreyw"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Shoyu and onion poke.jpg",
+    "title": "Shoyu and onion poke",
+    "source": "https://commons.wikimedia.org/wiki/File:Shoyu_and_onion_poke.jpg",
+    "slug": "poke",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Shoyu_and_onion_poke.jpg",
+    "artist": "Aquateamhungerforce"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Gnocchi di ricotta burro e salvia.jpg",
+    "title": "Gnocchi di ricotta burro e salvia",
+    "source": "https://commons.wikimedia.org/wiki/File:Gnocchi_di_ricotta_burro_e_salvia.jpg",
+    "slug": "gnocchi",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Gnocchi_di_ricotta_burro_e_salvia.jpg",
+    "artist": "Paoletta S."
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Carpaccio with cheese in Warsaw.jpg",
+    "title": "Carpaccio with cheese in Warsaw",
+    "source": "https://commons.wikimedia.org/wiki/File:Carpaccio_with_cheese_in_Warsaw.jpg",
+    "slug": "carpaccio",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Carpaccio_with_cheese_in_Warsaw.jpg",
+    "artist": "MichalPL"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Pa amb tomaquet.jpg",
+    "title": "Pa amb tomaquet",
+    "source": "https://commons.wikimedia.org/wiki/File:Pa_amb_tomaquet.jpg",
+    "slug": "pan-con-tomate",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pa_amb_tomaquet.jpg",
+    "artist": "Jennifer Woodard Maderazo"
+  },
+  {
+    "license": "CC BY 3.0",
+    "file": "Brikdish.jpg",
+    "title": "Brikdish",
+    "source": "https://commons.wikimedia.org/wiki/File:Brikdish.jpg",
+    "slug": "brik",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Brikdish.jpg",
+    "artist": "Muckster"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Kelewele with roasted Groundnuts A Ghanaian Delicacy.jpg",
+    "title": "Kelewele with roasted Groundnuts A Ghanaian Delicacy",
+    "source": "https://commons.wikimedia.org/wiki/File:Kelewele_with_roasted_Groundnuts_A_Ghanaian_Delicacy.jpg",
+    "slug": "kelewele",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kelewele_with_roasted_Groundnuts_A_Ghanaian_Delicacy.jpg",
+    "artist": "Randybaah"
+  },
+  {
+    "license": "Public domain",
+    "file": "Kouignamann.JPG",
+    "title": "Kouignamann",
+    "source": "https://commons.wikimedia.org/wiki/File:Kouignamann.JPG",
+    "slug": "kouign-amann",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kouignamann.JPG",
+    "artist": "Haltopub"
+  },
+  {
+    "license": "CC BY-SA 2.0",
+    "file": "Tarta de Santiago-2010.jpg",
+    "title": "Tarta de Santiago-2010",
+    "source": "https://commons.wikimedia.org/wiki/File:Tarta_de_Santiago-2010.jpg",
+    "slug": "tarta-de-santiago",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tarta_de_Santiago-2010.jpg",
+    "artist": "Manel Zaera"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Bellini Cipriani, Macaroni Grill, Dunwoody GA.jpg",
+    "title": "Bellini Cipriani, Macaroni Grill, Dunwoody GA",
+    "source": "https://commons.wikimedia.org/wiki/File:Bellini_Cipriani,_Macaroni_Grill,_Dunwoody_GA.jpg",
+    "slug": "bellini",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bellini_Cipriani,_Macaroni_Grill,_Dunwoody_GA.jpg",
+    "artist": "John Phelan"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Cocktail Moscow Mule im Kupferbecher mit Minze.jpg",
+    "title": "Cocktail Moscow Mule im Kupferbecher mit Minze",
+    "source": "https://commons.wikimedia.org/wiki/File:Cocktail_Moscow_Mule_im_Kupferbecher_mit_Minze.jpg",
+    "slug": "moscow-mule",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cocktail_Moscow_Mule_im_Kupferbecher_mit_Minze.jpg",
+    "artist": "Gordito1869"
   }
 ]
