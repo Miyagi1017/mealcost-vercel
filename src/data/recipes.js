@@ -12,6 +12,11 @@ import { RAW_RECIPES_BATCH7 } from './recipes-batch7.js';
 import { RAW_RECIPES_BATCH8 } from './recipes-batch8.js';
 import { RAW_RECIPES_BATCH9 } from './recipes-batch9.js';
 import { RAW_RECIPES_BATCH10 } from './recipes-batch10.js';
+import { RAW_RECIPES_BATCH11 } from './recipes-batch11.js';
+import { RAW_RECIPES_BATCH12 } from './recipes-batch12.js';
+import { RAW_RECIPES_BATCH13 } from './recipes-batch13.js';
+import { RAW_RECIPES_BATCH14 } from './recipes-batch14.js';
+import { RAW_RECIPES_BATCH15 } from './recipes-batch15.js';
 
 export { DIETS } from '../js/format.js';
 
@@ -184,6 +189,9 @@ export const COUNTRIES = {
   GY: { name: 'Guyana', region: 'Amérique latine' },
   NI: { name: 'Nicaragua', region: 'Amérique latine' },
   GD: { name: 'Grenade', region: 'Caraïbes' },
+  HK: { name: 'Hong Kong', region: 'Asie' },
+  MO: { name: 'Macao', region: 'Asie' },
+  KP: { name: 'Corée du Nord', region: 'Asie' },
 };
 
 const RAW_RECIPES = [
@@ -2138,7 +2146,7 @@ const STARTERS = new Set([
   'ceviche', 'chorba-frik', 'empanadas', 'falafel', 'kibbeh', 'momos', 'shopska', 'smorrebrod', 'soupe-oignon-gratinee',
 ]);
 
-export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4, ...RAW_RECIPES_BATCH5, ...RAW_RECIPES_BATCH6, ...RAW_RECIPES_BATCH7, ...RAW_RECIPES_BATCH8, ...RAW_RECIPES_BATCH9, ...RAW_RECIPES_BATCH10].map((recipe) => {
+export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4, ...RAW_RECIPES_BATCH5, ...RAW_RECIPES_BATCH6, ...RAW_RECIPES_BATCH7, ...RAW_RECIPES_BATCH8, ...RAW_RECIPES_BATCH9, ...RAW_RECIPES_BATCH10, ...RAW_RECIPES_BATCH11, ...RAW_RECIPES_BATCH12, ...RAW_RECIPES_BATCH13, ...RAW_RECIPES_BATCH14, ...RAW_RECIPES_BATCH15].map((recipe) => {
   const ingredients = recipe.ingredients.map(([name, qty, unit, cost]) => ({ name, qty, unit, cost }));
   const totalCost = ingredients.reduce((sum, item) => sum + item.cost, 0);
   const country = COUNTRIES[recipe.countryCode];
