@@ -617,7 +617,7 @@
     "slug": "meat-pie",
     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Meat_pie.jpg",
-    "artist": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 17-40mm f/4 L"
+    "artist": "fir0002 (flagstaffotos)"
   },
   {
     "license": "Public domain",
@@ -3398,5 +3398,805 @@
     "licenseUrl": "",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Mochi_Ice_Cream.jpg",
     "artist": "Charles Nguyen"
+  },
+  {
+    "license": "CC BY-SA 2.0",
+    "file": "Sushi platter.jpg",
+    "title": "Sushi platter",
+    "source": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg",
+    "slug": "maki-sushi",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg",
+    "artist": "chidorian from Japan"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Tempura 01.jpg",
+    "title": "Tempura 01",
+    "source": "https://commons.wikimedia.org/wiki/File:Tempura_01.jpg",
+    "slug": "tempura",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tempura_01.jpg",
+    "artist": "Yaco*"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Cooking yakitori.jpg",
+    "title": "Cooking yakitori",
+    "source": "https://commons.wikimedia.org/wiki/File:Cooking_yakitori.jpg",
+    "slug": "yakitori",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cooking_yakitori.jpg",
+    "artist": "竹麦魚(Searobin)"
+  },
+  {
+    "license": "CC BY-SA 2.0",
+    "file": "Polish Korean Cuisine and Culture Exchanges Gradmother’s Recipes 05.jpg",
+    "title": "Polish Korean Cuisine and Culture Exchanges Gradmother’s Recipes 05",
+    "source": "https://commons.wikimedia.org/wiki/File:Polish_Korean_Cuisine_and_Culture_Exchanges_Gradmother%E2%80%99s_Recipes_05.jpg",
+    "slug": "japchae",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Polish_Korean_Cuisine_and_Culture_Exchanges_Gradmother%E2%80%99s_Recipes_05.jpg",
+    "artist": "korea.net"
+  },
+  {
+    "license": "CC0",
+    "file": "Samgye-tang 2.jpg",
+    "title": "Samgye-tang 2",
+    "source": "https://commons.wikimedia.org/wiki/File:Samgye-tang_2.jpg",
+    "slug": "samgyetang",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Samgye-tang_2.jpg",
+    "artist": "wizdata"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "台灣南投草屯水餃Nantou, Taiwan Caotun dumplings.jpg",
+    "title": "台灣南投草屯水餃Nantou, Taiwan Caotun dumplings",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou,_Taiwan_Caotun_dumplings.jpg",
+    "slug": "jiaozi",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou,_Taiwan_Caotun_dumplings.jpg",
+    "artist": "Yeepunchmen"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Dan-dan noodles, Shanghai.jpg",
+    "title": "Dan-dan noodles, Shanghai",
+    "source": "https://commons.wikimedia.org/wiki/File:Dan-dan_noodles,_Shanghai.jpg",
+    "slug": "dan-dan-mian",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Dan-dan_noodles,_Shanghai.jpg",
+    "artist": "Steven G. Johnson"
+  },
+  {
+    "license": "CC BY-SA 2.0",
+    "file": "Chinese fried rice by stu spivack in Cleveland, OH.jpg",
+    "title": "Chinese fried rice by stu spivack in Cleveland, OH",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinese_fried_rice_by_stu_spivack_in_Cleveland,_OH.jpg",
+    "slug": "riz-cantonais",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chinese_fried_rice_by_stu_spivack_in_Cleveland,_OH.jpg",
+    "artist": "stu_spivack"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Bánh mì thịt nướng.png",
+    "title": "Bánh mì thịt nướng",
+    "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng.png",
+    "slug": "banh-mi",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng.png",
+    "artist": "nsaum75 ¡שיחת! ‎"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Banh Xeo with fish sauce and vegetables.jpg",
+    "title": "Banh Xeo with fish sauce and vegetables",
+    "source": "https://commons.wikimedia.org/wiki/File:Banh_Xeo_with_fish_sauce_and_vegetables.jpg",
+    "slug": "banh-xeo",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Banh_Xeo_with_fish_sauce_and_vegetables.jpg",
+    "artist": "HungryHuy"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Khao Soi Northern Thai food ข้าวซอย ผักดอง.jpg",
+    "title": "Khao Soi Northern Thai food ข้าวซอย ผักดอง",
+    "source": "https://commons.wikimedia.org/wiki/File:Khao_Soi_Northern_Thai_food_%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%8B%E0%B8%AD%E0%B8%A2_%E0%B8%9C%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%87.jpg",
+    "slug": "khao-soi",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Khao_Soi_Northern_Thai_food_%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%8B%E0%B8%AD%E0%B8%A2_%E0%B8%9C%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%87.jpg",
+    "artist": "Chainwit."
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Flickr preppybyday 4711943668--Tom kha gai.jpg",
+    "title": "Flickr preppybyday 4711943668--Tom kha gai",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4711943668--Tom_kha_gai.jpg",
+    "slug": "tom-kha-gai",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4711943668--Tom_kha_gai.jpg",
+    "artist": "Evan Joshua Swigart"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Dosa at Sri Ganesha Restauran, Bangkok (44570742744).jpg",
+    "title": "Dosa at Sri Ganesha Restauran, Bangkok (44570742744)",
+    "source": "https://commons.wikimedia.org/wiki/File:Dosa_at_Sri_Ganesha_Restauran,_Bangkok_(44570742744).jpg",
+    "slug": "dosa",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Dosa_at_Sri_Ganesha_Restauran,_Bangkok_(44570742744).jpg",
+    "artist": "Vee Satayamas from Bangkok, Thailand"
+  },
+  {
+    "license": "CC BY 3.0",
+    "file": "Rogan Josh Kashmiri.jpg",
+    "title": "Rogan Josh Kashmiri",
+    "source": "https://commons.wikimedia.org/wiki/File:Rogan_Josh_Kashmiri.jpg",
+    "slug": "rogan-josh",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Rogan_Josh_Kashmiri.jpg",
+    "artist": "Spice Eats"
+  },
+  {
+    "license": "CC BY-SA 2.0",
+    "file": "Chickentandoori.jpg",
+    "title": "Chickentandoori",
+    "source": "https://commons.wikimedia.org/wiki/File:Chickentandoori.jpg",
+    "slug": "tandoori-chicken",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chickentandoori.jpg",
+    "artist": "kspoddar"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Gado gado jakarta.jpg",
+    "title": "Gado gado jakarta",
+    "source": "https://commons.wikimedia.org/wiki/File:Gado_gado_jakarta.jpg",
+    "slug": "gado-gado",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Gado_gado_jakarta.jpg",
+    "artist": "Piknikdong"
+  },
+  {
+    "license": "GFDL",
+    "file": "YosriRotiCanai.jpg",
+    "title": "YosriRotiCanai",
+    "source": "https://commons.wikimedia.org/wiki/File:YosriRotiCanai.jpg",
+    "slug": "roti-canai",
+    "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:YosriRotiCanai.jpg",
+    "artist": "Yosri at ms.wikipedia"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Pancit Ilonggo Style - 12110747826.jpg",
+    "title": "Pancit Ilonggo Style - 12110747826",
+    "source": "https://commons.wikimedia.org/wiki/File:Pancit_Ilonggo_Style_-_12110747826.jpg",
+    "slug": "pancit",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pancit_Ilonggo_Style_-_12110747826.jpg",
+    "artist": "pulaw"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Nalli Nihari India.jpg",
+    "title": "Nalli Nihari India",
+    "source": "https://commons.wikimedia.org/wiki/File:Nalli_Nihari_India.jpg",
+    "slug": "nihari",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Nalli_Nihari_India.jpg",
+    "artist": "Nilanjan Sasmal"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Pelmeni Russian.jpg",
+    "title": "Pelmeni Russian",
+    "source": "https://commons.wikimedia.org/wiki/File:Pelmeni_Russian.jpg",
+    "slug": "pelmeni",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pelmeni_Russian.jpg",
+    "artist": "Eugene Kim @ Flickr"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "50 блінкоў на талерцы 240 мм.jpg",
+    "title": "50 блінкоў на талерцы 240 мм",
+    "source": "https://commons.wikimedia.org/wiki/File:50_%D0%B1%D0%BB%D1%96%D0%BD%D0%BA%D0%BE%D1%9E_%D0%BD%D0%B0_%D1%82%D0%B0%D0%BB%D0%B5%D1%80%D1%86%D1%8B_240_%D0%BC%D0%BC.jpg",
+    "slug": "blini",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:50_%D0%B1%D0%BB%D1%96%D0%BD%D0%BA%D0%BE%D1%9E_%D0%BD%D0%B0_%D1%82%D0%B0%D0%BB%D0%B5%D1%80%D1%86%D1%8B_240_%D0%BC%D0%BC.jpg",
+    "artist": "Maksim L."
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Салат Оливье 03.jpg",
+    "title": "Салат Оливье 03",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BB%D0%B0%D1%82_%D0%9E%D0%BB%D0%B8%D0%B2%D1%8C%D0%B5_03.jpg",
+    "slug": "salade-olivier",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BB%D0%B0%D1%82_%D0%9E%D0%BB%D0%B8%D0%B2%D1%8C%D0%B5_03.jpg",
+    "artist": "Pannet"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Varenyky with Potatoes - 2026 -03.jpg",
+    "title": "Varenyky with Potatoes - 2026 -03",
+    "source": "https://commons.wikimedia.org/wiki/File:Varenyky_with_Potatoes_-_2026_-03.jpg",
+    "slug": "varenyky",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Varenyky_with_Potatoes_-_2026_-03.jpg",
+    "artist": "DemieK07"
+  },
+  {
+    "license": "CC BY-SA 2.0",
+    "file": "Chicken Kiev - Ukrainian East Village restaurant.jpg",
+    "title": "Chicken Kiev - Ukrainian East Village restaurant",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_Kiev_-_Ukrainian_East_Village_restaurant.jpg",
+    "slug": "poulet-kiev",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Kiev_-_Ukrainian_East_Village_restaurant.jpg",
+    "artist": "Jason Lam"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Syrniki6.jpg",
+    "title": "Syrniki6",
+    "source": "https://commons.wikimedia.org/wiki/File:Syrniki6.jpg",
+    "slug": "syrniki",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Syrniki6.jpg",
+    "artist": "Tatyana Morozyuk, color processing by Off-shell"
+  },
+  {
+    "license": "CC BY-SA 2.0",
+    "file": "Khinkali, Restaurant Aragvi.jpg",
+    "title": "Khinkali, Restaurant Aragvi",
+    "source": "https://commons.wikimedia.org/wiki/File:Khinkali,_Restaurant_Aragvi.jpg",
+    "slug": "khinkali",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Khinkali,_Restaurant_Aragvi.jpg",
+    "artist": "Sandra C from Canada"
+  },
+  {
+    "license": "CC BY 3.0",
+    "file": "Lobio with summer savory and ajika.jpg",
+    "title": "Lobio with summer savory and ajika",
+    "source": "https://commons.wikimedia.org/wiki/File:Lobio_with_summer_savory_and_ajika.jpg",
+    "slug": "lobio",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lobio_with_summer_savory_and_ajika.jpg",
+    "artist": "Georgian Recipes at Georgia About"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Chicken Paprikash (Csirke Paprikás).jpg",
+    "title": "Chicken Paprikash (Csirke Paprikás)",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_Paprikash_(Csirke_Paprik%C3%A1s).jpg",
+    "slug": "paprikash",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Paprikash_(Csirke_Paprik%C3%A1s).jpg",
+    "artist": "Atilla the Great"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Langos Eger Hungary.jpg",
+    "title": "Langos Eger Hungary",
+    "source": "https://commons.wikimedia.org/wiki/File:Langos_Eger_Hungary.jpg",
+    "slug": "langos",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Langos_Eger_Hungary.jpg",
+    "artist": "sikeri"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Dobos cake (Gerbeaud Confectionery Budapest Hungary).jpg",
+    "title": "Dobos cake (Gerbeaud Confectionery Budapest Hungary)",
+    "source": "https://commons.wikimedia.org/wiki/File:Dobos_cake_(Gerbeaud_Confectionery_Budapest_Hungary).jpg",
+    "slug": "dobos",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Dobos_cake_(Gerbeaud_Confectionery_Budapest_Hungary).jpg",
+    "artist": "Savannah Grandfather"
+  },
+  {
+    "license": "CC0",
+    "file": "SMAZENY SYR 2020.jpg",
+    "title": "SMAZENY SYR 2020",
+    "source": "https://commons.wikimedia.org/wiki/File:SMAZENY_SYR_2020.jpg",
+    "slug": "smazeny-syr",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:SMAZENY_SYR_2020.jpg",
+    "artist": "GALAXY 2018 A7"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Żurek soup served in PKP restaurant car.jpg",
+    "title": "Żurek soup served in PKP restaurant car",
+    "source": "https://commons.wikimedia.org/wiki/File:%C5%BBurek_soup_served_in_PKP_restaurant_car.jpg",
+    "slug": "zurek",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%C5%BBurek_soup_served_in_PKP_restaurant_car.jpg",
+    "artist": "Maksym Kozlenko"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "00101 Rindfleisch - Kohlroulade, Podkarpackie.JPG",
+    "title": "00101 Rindfleisch - Kohlroulade, Podkarpackie",
+    "source": "https://commons.wikimedia.org/wiki/File:00101_Rindfleisch_-_Kohlroulade,_Podkarpackie.JPG",
+    "slug": "golabki",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:00101_Rindfleisch_-_Kohlroulade,_Podkarpackie.JPG",
+    "artist": "Silar"
+  },
+  {
+    "license": "GFDL 1.2",
+    "file": "Polskie pączki.jpg",
+    "title": "Polskie pączki",
+    "source": "https://commons.wikimedia.org/wiki/File:Polskie_p%C4%85czki.jpg",
+    "slug": "paczki",
+    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Polskie_p%C4%85czki.jpg",
+    "artist": "fir0002 (flagstaffotos)"
+  },
+  {
+    "license": "CC BY 3.0",
+    "file": "Mititei aufm Grill.jpg",
+    "title": "Mititei aufm Grill",
+    "source": "https://commons.wikimedia.org/wiki/File:Mititei_aufm_Grill.jpg",
+    "slug": "mici",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Mititei_aufm_Grill.jpg",
+    "artist": "Stoschmidt"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Papanași Sinaia.jpg",
+    "title": "Papanași Sinaia",
+    "source": "https://commons.wikimedia.org/wiki/File:Papana%C8%99i_Sinaia.jpg",
+    "slug": "papanasi",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Papana%C8%99i_Sinaia.jpg",
+    "artist": "Toniher"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Вкусна домашна баница.JPG",
+    "title": "Вкусна домашна баница",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BA%D1%83%D1%81%D0%BD%D0%B0_%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B0_%D0%B1%D0%B0%D0%BD%D0%B8%D1%86%D0%B0.JPG",
+    "slug": "banitsa",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BA%D1%83%D1%81%D0%BD%D0%B0_%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B0_%D0%B1%D0%B0%D0%BD%D0%B8%D1%86%D0%B0.JPG",
+    "artist": "Sheku80"
+  },
+  {
+    "license": "CC BY 3.0",
+    "file": "Pleskavitsa.JPG",
+    "title": "Pleskavitsa",
+    "source": "https://commons.wikimedia.org/wiki/File:Pleskavitsa.JPG",
+    "slug": "pljeskavica",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pleskavitsa.JPG",
+    "artist": "Biso"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Lurid borscht.jpg",
+    "title": "Lurid borscht",
+    "source": "https://commons.wikimedia.org/wiki/File:Lurid_borscht.jpg",
+    "slug": "saltibarsciai",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lurid_borscht.jpg",
+    "artist": "User:TreasuryTag"
+  },
+  {
+    "license": "CC0",
+    "file": "Quiche.jpg",
+    "title": "Quiche",
+    "source": "https://commons.wikimedia.org/wiki/File:Quiche.jpg",
+    "slug": "quiche-lorraine",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Quiche.jpg",
+    "artist": "Ghouston"
+  },
+  {
+    "license": "CC BY-SA 2.5",
+    "file": "Croque monsieur.jpg",
+    "title": "Croque monsieur",
+    "source": "https://commons.wikimedia.org/wiki/File:Croque_monsieur.jpg",
+    "slug": "croque-monsieur",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Croque_monsieur.jpg",
+    "artist": "Michael Brewer"
+  },
+  {
+    "license": "CC BY 3.0",
+    "file": "Bullabessa.jpg",
+    "title": "Bullabessa",
+    "source": "https://commons.wikimedia.org/wiki/File:Bullabessa.jpg",
+    "slug": "bouillabaisse",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bullabessa.jpg",
+    "artist": "Slastic"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Gratin dauphinois.jpg",
+    "title": "Gratin dauphinois",
+    "source": "https://commons.wikimedia.org/wiki/File:Gratin_dauphinois.jpg",
+    "slug": "gratin-dauphinois",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Gratin_dauphinois.jpg",
+    "artist": "Ludovic Péron"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Spaghetti vongole 2.jpg",
+    "title": "Spaghetti vongole 2",
+    "source": "https://commons.wikimedia.org/wiki/File:Spaghetti_vongole_2.jpg",
+    "slug": "spaghetti-vongole",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Spaghetti_vongole_2.jpg",
+    "artist": "Popo le Chien"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Saltimbocca 01.jpg",
+    "title": "Saltimbocca 01",
+    "source": "https://commons.wikimedia.org/wiki/File:Saltimbocca_01.jpg",
+    "slug": "saltimbocca",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Saltimbocca_01.jpg",
+    "artist": "Arnaud 25"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Neapolitan pizza at Trappica (48701940197).jpg",
+    "title": "Neapolitan pizza at Trappica (48701940197)",
+    "source": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg",
+    "slug": "pizza-margherita",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg",
+    "artist": "Bex Walton from London, England"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Gambas al ajillo.jpg",
+    "title": "Gambas al ajillo",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambas_al_ajillo.jpg",
+    "slug": "gambas-al-ajillo",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Gambas_al_ajillo.jpg",
+    "artist": "Javier Lastras from España/Spain"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Polbo a feira.jpg",
+    "title": "Polbo a feira",
+    "source": "https://commons.wikimedia.org/wiki/File:Polbo_a_feira.jpg",
+    "slug": "pulpo-a-la-gallega",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Polbo_a_feira.jpg",
+    "artist": "José Antonio Gil Martínez"
+  },
+  {
+    "license": "CC BY-SA 3.0 at",
+    "file": "Full English breakfast (cropped).jpg",
+    "title": "Full English breakfast (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Full_English_breakfast_(cropped).jpg",
+    "slug": "full-english-breakfast",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Full_English_breakfast_(cropped).jpg",
+    "artist": "Joadl"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Cornish Pasty (cropped).jpeg",
+    "title": "Cornish Pasty (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Cornish_Pasty_(cropped).jpeg",
+    "slug": "cornish-pasty",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cornish_Pasty_(cropped).jpeg",
+    "artist": "David Johnson [1]"
+  },
+  {
+    "license": "CC BY-SA 2.5",
+    "file": "Scone varieties.jpg",
+    "title": "Scone varieties",
+    "source": "https://commons.wikimedia.org/wiki/File:Scone_varieties.jpg",
+    "slug": "scones",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Scone_varieties.jpg",
+    "artist": "User:Dave souza"
+  },
+  {
+    "license": "Public domain",
+    "file": "Colcannon.JPG",
+    "title": "Colcannon",
+    "source": "https://commons.wikimedia.org/wiki/File:Colcannon.JPG",
+    "slug": "colcannon",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Colcannon.JPG",
+    "artist": "Alison Cassidy"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "20220430 currywurst.jpg",
+    "title": "20220430 currywurst",
+    "source": "https://commons.wikimedia.org/wiki/File:20220430_currywurst.jpg",
+    "slug": "currywurst",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:20220430_currywurst.jpg",
+    "artist": "Ziko van Dijk"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Poffertjes-Melkhuis (cropped).jpg",
+    "title": "Poffertjes-Melkhuis (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Poffertjes-Melkhuis_(cropped).jpg",
+    "slug": "poffertjes",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Poffertjes-Melkhuis_(cropped).jpg",
+    "artist": "Illustratedjc"
+  },
+  {
+    "license": "CC0",
+    "file": "Liège waffles on a plate.jpg",
+    "title": "Liège waffles on a plate",
+    "source": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_waffles_on_a_plate.jpg",
+    "slug": "gaufres-de-liege",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_waffles_on_a_plate.jpg",
+    "artist": "Valereee"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Fondue dish.jpg",
+    "title": "Fondue dish",
+    "source": "https://commons.wikimedia.org/wiki/File:Fondue_dish.jpg",
+    "slug": "fondue-savoyarde",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Fondue_dish.jpg",
+    "artist": "Juliano Mendes"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Laxrätter.jpg",
+    "title": "Laxrätter",
+    "source": "https://commons.wikimedia.org/wiki/File:Laxr%C3%A4tter.jpg",
+    "slug": "gravlax",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Laxr%C3%A4tter.jpg",
+    "artist": "Esquilo"
+  },
+  {
+    "license": "Public domain",
+    "file": "Karjalanpiirakka-20060227.jpg",
+    "title": "Karjalanpiirakka-20060227",
+    "source": "https://commons.wikimedia.org/wiki/File:Karjalanpiirakka-20060227.jpg",
+    "slug": "karjalanpiirakka",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Karjalanpiirakka-20060227.jpg",
+    "artist": "Jarno Elonen"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Speca te mbushura me mish.JPG",
+    "title": "Speca te mbushura me mish",
+    "source": "https://commons.wikimedia.org/wiki/File:Speca_te_mbushura_me_mish.JPG",
+    "slug": "gemista",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Speca_te_mbushura_me_mish.JPG",
+    "artist": "Violetamyftari"
+  },
+  {
+    "license": "Public domain",
+    "file": "Cheeseburger.jpg",
+    "title": "Cheeseburger",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheeseburger.jpg",
+    "slug": "cheeseburger",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cheeseburger.jpg",
+    "artist": "Renee Comet (photographer)"
+  },
+  {
+    "license": "CC0",
+    "file": "Fried-Chicken-Set.jpg",
+    "title": "Fried-Chicken-Set",
+    "source": "https://commons.wikimedia.org/wiki/File:Fried-Chicken-Set.jpg",
+    "slug": "poulet-frit",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Fried-Chicken-Set.jpg",
+    "artist": "Evan-Amos"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Pulled pork while pulling.JPG",
+    "title": "Pulled pork while pulling",
+    "source": "https://commons.wikimedia.org/wiki/File:Pulled_pork_while_pulling.JPG",
+    "slug": "pulled-pork",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pulled_pork_while_pulling.JPG",
+    "artist": "Thogru"
+  },
+  {
+    "license": "CC0",
+    "file": "Foodiesfeed.com pouring-honey-on-pancakes-with-walnuts.jpg",
+    "title": "Foodiesfeed.com pouring-honey-on-pancakes-with-walnuts",
+    "source": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+    "slug": "pancakes",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+    "artist": "Mae Mu"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Buffalo wings-01.jpg",
+    "title": "Buffalo wings-01",
+    "source": "https://commons.wikimedia.org/wiki/File:Buffalo_wings-01.jpg",
+    "slug": "buffalo-wings",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Buffalo_wings-01.jpg",
+    "artist": "Clotee Pridgen Allochuku"
+  },
+  {
+    "license": "Public domain",
+    "file": "Tourtiere Fin.jpg",
+    "title": "Tourtiere Fin",
+    "source": "https://commons.wikimedia.org/wiki/File:Tourtiere_Fin.jpg",
+    "slug": "tourtiere",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tourtiere_Fin.jpg",
+    "artist": "Dominic Genest"
+  },
+  {
+    "license": "CC BY 2.5",
+    "file": "Nanaimo bar.JPG",
+    "title": "Nanaimo bar",
+    "source": "https://commons.wikimedia.org/wiki/File:Nanaimo_bar.JPG",
+    "slug": "nanaimo-bars",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Nanaimo_bar.JPG",
+    "artist": "Stephanie Spencer"
+  },
+  {
+    "license": "Public domain",
+    "file": "Enchilada Rice Beans.jpg",
+    "title": "Enchilada Rice Beans",
+    "source": "https://commons.wikimedia.org/wiki/File:Enchilada_Rice_Beans.jpg",
+    "slug": "enchiladas",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Enchilada_Rice_Beans.jpg",
+    "artist": "Jon Sullivan"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Green pozole, dressed (29161841908) (cropped).jpg",
+    "title": "Green pozole, dressed (29161841908) (cropped)",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_pozole,_dressed_(29161841908)_(cropped).jpg",
+    "slug": "pozole",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Green_pozole,_dressed_(29161841908)_(cropped).jpg",
+    "artist": "T.Tseng"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Tamal oaxaqueño.jpg",
+    "title": "Tamal oaxaqueño",
+    "source": "https://commons.wikimedia.org/wiki/File:Tamal_oaxaque%C3%B1o.jpg",
+    "slug": "tamales",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tamal_oaxaque%C3%B1o.jpg",
+    "artist": "Georgina Meneses"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Causa Rellena.jpg",
+    "title": "Causa Rellena",
+    "source": "https://commons.wikimedia.org/wiki/File:Causa_Rellena.jpg",
+    "slug": "causa-limena",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Causa_Rellena.jpg",
+    "artist": "spersper"
+  },
+  {
+    "license": "CC BY-SA 2.0",
+    "file": "Anticuchos - Grilled Beef Heart skewers.jpg",
+    "title": "Anticuchos - Grilled Beef Heart skewers",
+    "source": "https://commons.wikimedia.org/wiki/File:Anticuchos_-_Grilled_Beef_Heart_skewers.jpg",
+    "slug": "anticuchos",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Anticuchos_-_Grilled_Beef_Heart_skewers.jpg",
+    "artist": "Carly & Art"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "(2014-11-22) La Donosti - Agudos - Coxinha de Leitoa Romerito Pontes (15870107515).jpg",
+    "title": "(2014-11-22) La Donosti - Agudos - Coxinha de Leitoa Romerito Pontes (15870107515)",
+    "source": "https://commons.wikimedia.org/wiki/File:(2014-11-22)_La_Donosti_-_Agudos_-_Coxinha_de_Leitoa_Romerito_Pontes_(15870107515).jpg",
+    "slug": "coxinha",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:(2014-11-22)_La_Donosti_-_Agudos_-_Coxinha_de_Leitoa_Romerito_Pontes_(15870107515).jpg",
+    "artist": "Romerito Pontes from São Carlos"
+  },
+  {
+    "license": "Public domain",
+    "file": "Acaraje-Baiana.jpg",
+    "title": "Acaraje-Baiana",
+    "source": "https://commons.wikimedia.org/wiki/File:Acaraje-Baiana.jpg",
+    "slug": "acaraje",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Acaraje-Baiana.jpg",
+    "artist": "Claudia Baiana"
+  },
+  {
+    "license": "CC BY 2.5 ar",
+    "file": "Milanesa con fritas.png",
+    "title": "Milanesa con fritas",
+    "source": "https://commons.wikimedia.org/wiki/File:Milanesa_con_fritas.png",
+    "slug": "milanesa",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/ar/deed.en",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Milanesa_con_fritas.png",
+    "artist": "Unknown photographer Unknown photographer"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Pabellón Criollo Venezolano.jpg",
+    "title": "Pabellón Criollo Venezolano",
+    "source": "https://commons.wikimedia.org/wiki/File:Pabell%C3%B3n_Criollo_Venezolano.jpg",
+    "slug": "pabellon-criollo",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Pabell%C3%B3n_Criollo_Venezolano.jpg",
+    "artist": "Wilfredo Rodríguez (Wilfredor)"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Mofongo.jpg",
+    "title": "Mofongo",
+    "source": "https://commons.wikimedia.org/wiki/File:Mofongo.jpg",
+    "slug": "mofongo",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Mofongo.jpg",
+    "artist": "Diane"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Ackee and Saltfish.jpg",
+    "title": "Ackee and Saltfish",
+    "source": "https://commons.wikimedia.org/wiki/File:Ackee_and_Saltfish.jpg",
+    "slug": "ackee-saltfish",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ackee_and_Saltfish.jpg",
+    "artist": "gailf548 from New York State, USA"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "ButtertartS1360020.jpg",
+    "title": "ButtertartS1360020",
+    "source": "https://commons.wikimedia.org/wiki/File:ButtertartS1360020.jpg",
+    "slug": "butter-tarts",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:ButtertartS1360020.jpg",
+    "artist": "Alex Lozupone"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Charsiu.jpg",
+    "title": "Charsiu",
+    "source": "https://commons.wikimedia.org/wiki/File:Charsiu.jpg",
+    "slug": "char-siu",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Charsiu.jpg",
+    "artist": "Simon Shek"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Cooking a cachapa.jpg",
+    "title": "Cooking a cachapa",
+    "source": "https://commons.wikimedia.org/wiki/File:Cooking_a_cachapa.jpg",
+    "slug": "cachapas",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cooking_a_cachapa.jpg",
+    "artist": "Wilfredo Rodríguez (Wilfredor)"
   }
 ]

@@ -9,12 +9,12 @@ const PAGES = {
     path: '/',
     title: 'MealCost — Recettes & coût par portion',
     description:
-      '340 recettes du monde avec leur coût par portion, leurs ingrédients, un guide de cuisson et des minuteurs.',
+      '420 recettes du monde avec leur coût par portion, leurs ingrédients, un guide de cuisson et des minuteurs.',
   },
   '/minuteur.html': {
     path: '/minuteur.html',
     title: 'MealCost — Guide & minuteur de cuisson',
-    description: 'Minuteurs, étapes et conseils de dressage pour 340 recettes du monde.',
+    description: 'Minuteurs, étapes et conseils de dressage pour 420 recettes du monde.',
   },
   '/recette.html': {
     path: '/recette.html',
