@@ -8,7 +8,9 @@ import { stepCooking } from './cuisson-ingredients.js';
 import { adultHelp, heatHelp, simpleSteps, toolsFor } from './gestes-simples.js';
 
 const params = new URLSearchParams(window.location.search);
-const slug = params.get('recette') || '';
+// __MEALCOST_SLUG__ est injecté par le prérendu sur les URLs propres /recette/<slug>.html ;
+// sinon on lit ?recette=<slug> (compatibilité avec les liens existants).
+const slug = window.__MEALCOST_SLUG__ || params.get('recette') || '';
 const root = document.getElementById('recipe-root');
 const breadcrumb = document.getElementById('breadcrumb-name');
 const timerHref = `/minuteur.html${slug ? `?recette=${encodeURIComponent(slug)}` : ''}`;
@@ -426,7 +428,9 @@ const init = async () => {
   }
 
   const origin = window.location.origin;
-  const canonical = `${origin}/recette.html?recette=${encodeURIComponent(recipe.slug)}`;
+  // Canonical = l'URL propre prérendue, identique pour la variante ?recette= et /recette/<slug>.html
+  // (évite le contenu dupliqué ; une seule URL indexée par recette).
+  const canonical = `${origin}/recette/${encodeURIComponent(recipe.slug)}.html`;
   const title = `${recipe.name} — ${recipe.country} | MealCost`;
   document.title = title;
   if (breadcrumb) breadcrumb.textContent = recipe.name;
