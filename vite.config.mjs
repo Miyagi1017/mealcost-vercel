@@ -87,7 +87,8 @@ function recipeSeoHead(recipe, siteUrl) {
     `<meta name="twitter:image" content="${escapeHtml(image)}">`,
     jsonLdScript(jsonLd),
     // Permet à recipe.js d'afficher la bonne recette sur l'URL propre /recette/<slug>.html.
-    `<script>window.__MEALCOST_SLUG__=${JSON.stringify(recipe.slug)}</script>`,
+    // Balise meta plutôt qu'un script en ligne : la CSP (script-src 'self') bloque les scripts en ligne.
+    `<meta name="mealcost-slug" content="${escapeHtml(recipe.slug)}">`,
   ].join('\n    ');
   return { title, tags };
 }
@@ -130,7 +131,7 @@ function siteMetaPlugin(env) {
 
     // Prérendu SEO : une page statique par recette (/recette/<slug>.html) avec title,
     // meta, canonical, OG et JSON-LD Recipe déjà en dur, pour les robots qui n'exécutent
-    // pas le JavaScript. Les pages chargent le même bundle et s'hydratent via __MEALCOST_SLUG__.
+    // pas le JavaScript. Les pages chargent le même bundle et s'hydratent via la balise meta mealcost-slug.
     // writeBundle (après écriture sur disque) : recette.html y est garanti présent.
     writeBundle(options) {
       const outDir = options.dir ?? 'dist';
