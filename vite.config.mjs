@@ -114,6 +114,7 @@ function siteMetaPlugin(env) {
         '/minuteur.html',
         '/mentions-legales.html',
         '/confidentialite.html',
+        '/contact.html',
         ...RECIPES.map(({ slug }) => `/recette/${slug}.html`),
       ];
       this.emitFile({
