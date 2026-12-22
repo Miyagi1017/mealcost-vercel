@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — MealCost</title>
+  <meta name="description" content="Contactez MealCost : une question, une suggestion ou une correction de recette.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mealcost.vercel.app/contact.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    :root { --fg:#1a1a1a; --muted:#5b5b5b; --accent:#0a7d4b; --bg:#fbfbf9; --card:#fff; --line:#e6e6e0; --err:#c0392b; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: 'DM Sans', system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--fg); background:var(--bg); line-height:1.6; }
+    .wrap { max-width: 640px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    a { color: var(--accent); }
+    header a.back { display:inline-flex; align-items:center; gap:.4rem; text-decoration:none; font-weight:600; color:var(--accent); }
+    h1 { font-size: 1.9rem; margin: 1.2rem 0 .3rem; }
+    .lead { color: var(--muted); margin:0 0 1.5rem; }
+    form { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:1.25rem; }
+    label { display:block; font-weight:600; margin:.9rem 0 .3rem; font-size:.95rem; }
+    input, textarea { width:100%; padding:.6rem .7rem; border:1px solid var(--line); border-radius:8px; font:inherit; color:var(--fg); background:#fff; }
+    input:focus, textarea:focus { outline:2px solid var(--accent); outline-offset:1px; border-color:var(--accent); }
+    textarea { min-height:140px; resize:vertical; }
+    button { margin-top:1.1rem; background:var(--accent); color:#fff; border:0; border-radius:999px; padding:.7rem 1.4rem; font:inherit; font-weight:600; cursor:pointer; }
+    button:hover { filter:brightness(1.05); }
+    button:disabled { opacity:.6; cursor:default; }
+    .hp { position:absolute; left:-9999px; } /* honeypot anti-spam */
+    .msg { margin-top:1rem; padding:.7rem .9rem; border-radius:8px; font-size:.95rem; display:none; }
+    .msg.ok { display:block; background:#eaf6ef; border:1px solid #cfe8d8; color:#0a5; }
+    .msg.ko { display:block; background:#fdecea; border:1px solid #f5c6cb; color:var(--err); }
+    .note { color:var(--muted); font-size:.85rem; margin-top:.8rem; }
+    footer { margin-top:2rem; color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); padding-top:1rem; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><a class="back" href="/">← Retour à MealCost</a></header>
+    <h1>Contact</h1>
+    <p class="lead">Une question, une suggestion, ou une correction sur une recette ? Écris-nous, on lit tout.</p>
+
+    <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <!-- Clé d'accès publique Web3Forms (liée à l'e-mail de destination ; ne révèle pas l'adresse).
+           À créer gratuitement sur https://web3forms.com puis remplacer la valeur ci-dessous. -->
+      <input type="hidden" name="access_key" value="VOTRE_CLE_ACCESS_WEB3FORMS">
+      <input type="hidden" name="subject" value="Nouveau message depuis MealCost">
+      <input type="hidden" name="from_name" value="Formulaire MealCost">
+      <!-- Honeypot : rempli uniquement par les bots -->
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+
+      <label for="name">Ton nom</label>
+      <input type="text" id="name" name="name" required autocomplete="name">
+
+      <label for="email">Ton e-mail (pour la réponse)</label>
+      <input type="email" id="email" name="email" required autocomplete="email">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" required></textarea>
+
+      <button type="submit" id="submit-btn">Envoyer</button>
+      <p class="msg" id="form-msg" role="status" aria-live="polite"></p>
+      <p class="note">Ton e-mail sert uniquement à te répondre. Voir la <a href="/confidentialite.html">politique de confidentialité</a>.</p>
+    </form>
+
+    <footer>
+      <a href="/">Accueil</a> · <a href="/mentions-legales.html">Mentions légales</a> · <a href="/confidentialite.html">Confidentialité</a> · MealCost
+    </footer>
+  </div>
+
+  <script>
+    // Envoi en AJAX avec message inline ; repli : si le JS échoue, le <form> poste nativement vers Web3Forms.
+    const form = document.getElementById('contact-form');
+    const msg = document.getElementById('form-msg');
+    const btn = document.getElementById('submit-btn');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      msg.className = 'msg';
+      btn.disabled = true;
+      btn.textContent = 'Envoi…';
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new FormData(form),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.success) {
+          form.reset();
+          msg.textContent = 'Merci, ton message a bien été envoyé. On te répond dès que possible.';
+          msg.className = 'msg ok';
+          btn.textContent = 'Envoyé';
+        } else {
+          msg.textContent = (data && data.message) ? data.message : "L'envoi a échoué. Réessaie dans un instant.";
+          msg.className = 'msg ko';
+          btn.disabled = false;
+          btn.textContent = 'Envoyer';
+        }
+      } catch {
+        msg.textContent = "Impossible d'envoyer pour le moment. Vérifie ta connexion et réessaie.";
+        msg.className = 'msg ko';
+        btn.disabled = false;
+        btn.textContent = 'Envoyer';
+      }
+    });
+  </script>
+</body>
+</html>
