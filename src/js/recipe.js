@@ -8,7 +8,9 @@ import { stepCooking } from './cuisson-ingredients.js';
 import { adultHelp, heatHelp, simpleSteps, toolsFor } from './gestes-simples.js';
 
 const params = new URLSearchParams(window.location.search);
-const slug = params.get('recette') || '';
+// __MEALCOST_SLUG__ est injecté par le prérendu sur les URLs propres /recette/<slug>.html ;
+// sinon on lit ?recette=<slug> (compatibilité avec les liens existants).
+const slug = window.__MEALCOST_SLUG__ || params.get('recette') || '';
 const root = document.getElementById('recipe-root');
 const breadcrumb = document.getElementById('breadcrumb-name');
 const timerHref = `/minuteur.html${slug ? `?recette=${encodeURIComponent(slug)}` : ''}`;
@@ -426,7 +428,9 @@ const init = async () => {
   }
 
   const origin = window.location.origin;
-  const canonical = `${origin}/recette.html?recette=${encodeURIComponent(recipe.slug)}`;
+  // Canonical = l'URL propre prérendue, identique pour la variante ?recette= et /recette/<slug>.html
+  // (évite le contenu dupliqué ; une seule URL indexée par recette).
+  const canonical = `${origin}/recette/${encodeURIComponent(recipe.slug)}.html`;
   const title = `${recipe.name} — ${recipe.country} | MealCost`;
   document.title = title;
   if (breadcrumb) breadcrumb.textContent = recipe.name;
@@ -682,7 +686,7 @@ const init = async () => {
             ${related
               .map(
                 (item) => `
-              <a href="/recette.html?recette=${encodeURIComponent(item.slug)}" class="group flex items-center gap-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-2 hover:border-light-primary transition-colors">
+              <a href="/recette/${encodeURIComponent(item.slug)}.html" class="group flex items-center gap-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-2 hover:border-light-primary transition-colors">
                 <img ${photo(item.image)} sizes="56px" alt="" loading="lazy" class="h-14 w-14 rounded object-cover">
                 <span class="min-w-0 flex-1">
                   <span class="block truncate font-title text-title-sm text-light-on-surface group-hover:text-light-primary">${escapeHtml(item.name)}</span>
@@ -698,14 +702,14 @@ const init = async () => {
       </div>
 
       <nav class="flex flex-col sm:flex-row items-stretch justify-between gap-gutter-sm border-t border-light-outline-variant pt-gutter-lg" aria-label="Recettes précédente et suivante">
-        <a href="/recette.html?recette=${encodeURIComponent(previous.slug)}" class="group flex items-center gap-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md hover:border-light-primary transition-colors">
+        <a href="/recette/${encodeURIComponent(previous.slug)}.html" class="group flex items-center gap-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md hover:border-light-primary transition-colors">
           <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant" aria-hidden="true">arrow_back</span>
           <span>
             <span class="block font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Précédente</span>
             <span class="block font-title text-title-sm text-light-on-surface group-hover:text-light-primary">${escapeHtml(previous.name)}</span>
           </span>
         </a>
-        <a href="/recette.html?recette=${encodeURIComponent(next.slug)}" class="group flex items-center justify-end gap-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md text-right hover:border-light-primary transition-colors">
+        <a href="/recette/${encodeURIComponent(next.slug)}.html" class="group flex items-center justify-end gap-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md text-right hover:border-light-primary transition-colors">
           <span>
             <span class="block font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Suivante</span>
             <span class="block font-title text-title-sm text-light-on-surface group-hover:text-light-primary">${escapeHtml(next.name)}</span>
