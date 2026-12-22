@@ -686,7 +686,7 @@ const init = async () => {
             ${related
               .map(
                 (item) => `
-              <a href="/recette.html?recette=${encodeURIComponent(item.slug)}" class="group flex items-center gap-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-2 hover:border-light-primary transition-colors">
+              <a href="/recette/${encodeURIComponent(item.slug)}.html" class="group flex items-center gap-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-2 hover:border-light-primary transition-colors">
                 <img ${photo(item.image)} sizes="56px" alt="" loading="lazy" class="h-14 w-14 rounded object-cover">
                 <span class="min-w-0 flex-1">
                   <span class="block truncate font-title text-title-sm text-light-on-surface group-hover:text-light-primary">${escapeHtml(item.name)}</span>
@@ -702,14 +702,14 @@ const init = async () => {
       </div>
 
       <nav class="flex flex-col sm:flex-row items-stretch justify-between gap-gutter-sm border-t border-light-outline-variant pt-gutter-lg" aria-label="Recettes précédente et suivante">
-        <a href="/recette.html?recette=${encodeURIComponent(previous.slug)}" class="group flex items-center gap-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md hover:border-light-primary transition-colors">
+        <a href="/recette/${encodeURIComponent(previous.slug)}.html" class="group flex items-center gap-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md hover:border-light-primary transition-colors">
           <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant" aria-hidden="true">arrow_back</span>
           <span>
             <span class="block font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Précédente</span>
             <span class="block font-title text-title-sm text-light-on-surface group-hover:text-light-primary">${escapeHtml(previous.name)}</span>
           </span>
         </a>
-        <a href="/recette.html?recette=${encodeURIComponent(next.slug)}" class="group flex items-center justify-end gap-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md text-right hover:border-light-primary transition-colors">
+        <a href="/recette/${encodeURIComponent(next.slug)}.html" class="group flex items-center justify-end gap-3 rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md text-right hover:border-light-primary transition-colors">
           <span>
             <span class="block font-label text-[10px] uppercase tracking-wider text-light-on-surface-variant">Suivante</span>
             <span class="block font-title text-title-sm text-light-on-surface group-hover:text-light-primary">${escapeHtml(next.name)}</span>

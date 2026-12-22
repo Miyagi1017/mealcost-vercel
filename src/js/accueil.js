@@ -11,7 +11,7 @@ const cardClass =
 // Les anciens liens /?recette=<slug> ouvrent la fiche complète.
 const requested = new URLSearchParams(window.location.search).get('recette');
 if (requested && RECIPES.some((recipe) => recipe.slug === requested)) {
-  window.location.replace(`/recette.html?recette=${encodeURIComponent(requested)}`);
+  window.location.replace(`/recette/${encodeURIComponent(requested)}.html`);
 }
 
 // Le navigateur peut interdire le stockage (navigation privée) : la page marche alors sans mémoire.
@@ -71,7 +71,7 @@ const cardHtml = (recipe, idx) => `
     </div>
     <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
       <div class="flex flex-col gap-gutter-xs">
-        <h3 class="font-title text-title-lg text-light-on-surface"><a href="/recette.html?recette=${encodeURIComponent(recipe.slug)}" class="after:absolute after:inset-0 focus-visible:outline-none">${recipe.name}</a></h3>
+        <h3 class="font-title text-title-lg text-light-on-surface"><a href="/recette/${encodeURIComponent(recipe.slug)}.html" class="after:absolute after:inset-0 focus-visible:outline-none">${recipe.name}</a></h3>
         <p class="font-body text-body-sm text-light-on-surface-variant">${recipe.description}</p>
       </div>
       <div class="pt-gutter-sm border-t border-light-outline-variant flex items-baseline justify-between">

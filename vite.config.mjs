@@ -109,7 +109,13 @@ function siteMetaPlugin(env) {
   return {
     name: 'mealcost-site-meta',
     generateBundle() {
-      const paths = ['/', '/minuteur.html', ...RECIPES.map(({ slug }) => `/recette/${slug}.html`)];
+      const paths = [
+        '/',
+        '/minuteur.html',
+        '/mentions-legales.html',
+        '/confidentialite.html',
+        ...RECIPES.map(({ slug }) => `/recette/${slug}.html`),
+      ];
       this.emitFile({
         type: 'asset',
         fileName: 'sitemap.xml',
