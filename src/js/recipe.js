@@ -8,9 +8,11 @@ import { stepCooking } from './cuisson-ingredients.js';
 import { adultHelp, heatHelp, simpleSteps, toolsFor } from './gestes-simples.js';
 
 const params = new URLSearchParams(window.location.search);
-// __MEALCOST_SLUG__ est injecté par le prérendu sur les URLs propres /recette/<slug>.html ;
-// sinon on lit ?recette=<slug> (compatibilité avec les liens existants).
-const slug = window.__MEALCOST_SLUG__ || params.get('recette') || '';
+// Sur les URLs propres /recette/<slug>.html, le slug vient de la balise meta du prérendu,
+// sinon du chemin ; ?recette=<slug> reste lu pour les liens existants.
+const pathSlug = decodeURIComponent(window.location.pathname.match(/^\/recette\/([^/]+)\.html$/)?.[1] ?? '');
+const slug =
+  document.querySelector('meta[name="mealcost-slug"]')?.content || pathSlug || params.get('recette') || '';
 const root = document.getElementById('recipe-root');
 const breadcrumb = document.getElementById('breadcrumb-name');
 const timerHref = `/minuteur.html${slug ? `?recette=${encodeURIComponent(slug)}` : ''}`;
@@ -114,7 +116,7 @@ const stepPhoto = (recipe, stepIndex) => {
   const label = photo?.label ?? (stepIndex === recipe.steps.length - 1 ? 'Le plat terminé' : `Le plat : ${recipe.name}`);
   return `
     <figure class="mt-gutter-sm w-48 shrink-0 sm:mt-0">
-      <img src="${escapeHtml(src)}" ${unsplash ? `srcset="${escapeHtml(`${sized(240)} 240w, ${sized(480)} 480w, ${sized(720)} 720w`)}" sizes="192px"` : ''} alt="${escapeHtml(label)}" width="800" height="450" loading="lazy" decoding="async" onerror="this.closest('figure').remove()" class="aspect-video w-full rounded object-cover bg-light-surface-container-low">
+      <img src="${escapeHtml(src)}" ${unsplash ? `srcset="${escapeHtml(`${sized(240)} 240w, ${sized(480)} 480w, ${sized(720)} 720w`)}" sizes="192px"` : ''} alt="${escapeHtml(label)}" width="800" height="450" loading="lazy" decoding="async" data-step-photo class="aspect-video" w-full rounded object-cover bg-light-surface-container-low">
       <figcaption class="mt-gutter-xs font-body text-body-sm text-light-on-surface-variant">${photo ? 'Illustration : ' : ''}${escapeHtml(label)}${photo ? ` · Photo : <a href="${escapeHtml(photo.page)}" target="_blank" rel="noopener noreferrer" class="underline">${escapeHtml(photo.artist)}</a> (${escapeHtml(photo.source)})` : ''}</figcaption>
     </figure>`;
 };
@@ -385,6 +387,18 @@ const ranking = (recipe, ratio, stores) =>
       total: recipe.ingredients.reduce((sum, ingredient) => sum + (ingredient.prices?.[store.id] ?? 0) * ratio, 0),
     }))
     .sort((a, b) => a.total - b.total);
+
+// Une photo d'étape qui ne charge pas est retirée avec sa légende. Écouteur en phase de capture,
+// car l'événement error ne remonte pas : la CSP interdit les attributs onerror.
+root?.addEventListener(
+  'error',
+  (event) => {
+    if (event.target instanceof HTMLImageElement && event.target.matches('[data-step-photo]')) {
+      event.target.closest('figure')?.remove();
+    }
+  },
+  true,
+);
 
 const init = async () => {
   let catalogue;

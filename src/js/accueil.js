@@ -8,6 +8,10 @@ import credits from '../data/image-credits.json';
 const cardClass =
   'dish-card relative h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col justify-between hover:border-savings-green transition-colors duration-state-change ease-state-change has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-light-primary';
 
+// La grille reste masquée jusqu'au mélange des plats, pour ne pas les voir bouger ;
+// au plus tard après 4 secondes, même si le catalogue n'arrive pas.
+setTimeout(() => document.getElementById('dish-grid')?.classList.remove('invisible'), 4000);
+
 // Les anciens liens /?recette=<slug> ouvrent la fiche complète.
 const requested = new URLSearchParams(window.location.search).get('recette');
 if (requested && RECIPES.some((recipe) => recipe.slug === requested)) {

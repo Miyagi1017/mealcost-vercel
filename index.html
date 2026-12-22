@@ -117,15 +117,7 @@
           </div>
           <p id="recherche-resultats" class="font-body text-body-sm text-light-on-surface-variant" aria-live="polite"></p>
           <p id="favorites-status" class="sr-only" aria-live="polite"></p>
-          <div id="dish-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch"></div>
-          <script>
-            // Les plats sont mélangés dès que le catalogue arrive : on évite de les voir bouger.
-            (function () {
-              const grid = document.getElementById('dish-grid');
-              grid.classList.add('invisible');
-              setTimeout(() => grid.classList.remove('invisible'), 4000);
-            })();
-          </script>
+          <div id="dish-grid" class="invisible grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch"></div>
           <p data-api-error hidden role="alert" class="rounded-md bg-amber-bg px-gutter-md py-gutter-sm font-body text-body-sm text-amber-text">Les recettes n’ont pas pu être chargées. Rechargez la page pour réessayer.</p>
         </section>
 
