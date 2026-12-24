@@ -65,12 +65,12 @@
    "category": "Boucherie",
    "pack": 200,
    "prices": {
-    "lidl": 2.33,
-    "leclerc": 2.23,
-    "intermarche": 2.41,
-    "carrefour": 2.63,
-    "tang-freres": 2.53,
-    "paris-store": 2.58
+    "lidl": 2.38,
+    "leclerc": 2.28,
+    "intermarche": 2.46,
+    "carrefour": 2.69,
+    "tang-freres": 2.58,
+    "paris-store": 2.63
    }
   },
   {
@@ -155,12 +155,12 @@
    "category": "Crémerie",
    "pack": 250,
    "prices": {
-    "lidl": 2.25,
-    "leclerc": 2.49,
-    "intermarche": 2.59,
-    "carrefour": 2.73,
-    "tang-freres": 2.91,
-    "paris-store": 2.96
+    "lidl": 2.26,
+    "leclerc": 2.5,
+    "intermarche": 2.61,
+    "carrefour": 2.74,
+    "tang-freres": 2.93,
+    "paris-store": 2.98
    }
   },
   {
@@ -365,12 +365,12 @@
    "category": "Fruits & légumes",
    "pack": 10,
    "prices": {
-    "lidl": 0.54,
-    "leclerc": 0.62,
-    "intermarche": 0.65,
-    "carrefour": 0.69,
-    "tang-freres": 0.52,
-    "paris-store": 0.53
+    "lidl": 0.55,
+    "leclerc": 0.63,
+    "intermarche": 0.66,
+    "carrefour": 0.7,
+    "tang-freres": 0.53,
+    "paris-store": 0.54
    }
   },
   {
@@ -425,12 +425,12 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 3.73,
-    "leclerc": 4.08,
-    "intermarche": 4.3,
-    "carrefour": 4.52,
-    "tang-freres": 3.16,
-    "paris-store": 3.29
+    "lidl": 3.77,
+    "leclerc": 4.13,
+    "intermarche": 4.35,
+    "carrefour": 4.57,
+    "tang-freres": 3.19,
+    "paris-store": 3.33
    }
   },
   {
@@ -650,12 +650,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 4.26,
-    "leclerc": 4.67,
-    "intermarche": 4.92,
-    "carrefour": 5.17,
-    "tang-freres": 3.61,
-    "paris-store": 3.76
+    "lidl": 4.29,
+    "leclerc": 4.69,
+    "intermarche": 4.95,
+    "carrefour": 5.2,
+    "tang-freres": 3.63,
+    "paris-store": 3.79
    }
   },
   {
@@ -740,12 +740,12 @@
    "category": "Épices & condiments",
    "pack": 10,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.27,
-    "intermarche": 0.27,
-    "carrefour": 0.29,
-    "tang-freres": 0.21,
-    "paris-store": 0.22
+    "lidl": 0.32,
+    "leclerc": 0.34,
+    "intermarche": 0.35,
+    "carrefour": 0.38,
+    "tang-freres": 0.27,
+    "paris-store": 0.28
    }
   },
   {
@@ -860,12 +860,12 @@
    "category": "Épices & condiments",
    "pack": 5,
    "prices": {
-    "lidl": 0.22,
-    "leclerc": 0.24,
-    "intermarche": 0.24,
-    "carrefour": 0.26,
-    "tang-freres": 0.19,
-    "paris-store": 0.19
+    "lidl": 0.24,
+    "leclerc": 0.26,
+    "intermarche": 0.27,
+    "carrefour": 0.29,
+    "tang-freres": 0.2,
+    "paris-store": 0.21
    }
   },
   {
@@ -877,10 +877,10 @@
    "prices": {
     "lidl": 0.97,
     "leclerc": 1.07,
-    "intermarche": 1.12,
+    "intermarche": 1.11,
     "carrefour": 1.17,
     "tang-freres": 1.25,
-    "paris-store": 1.28
+    "paris-store": 1.27
    }
   },
   {
@@ -920,11 +920,11 @@
    "category": "Fruits & légumes",
    "pack": 1000,
    "prices": {
-    "lidl": 1.43,
+    "lidl": 1.44,
     "leclerc": 1.63,
-    "intermarche": 1.71,
+    "intermarche": 1.72,
     "carrefour": 1.82,
-    "tang-freres": 1.36,
+    "tang-freres": 1.37,
     "paris-store": 1.4
    }
   },
@@ -1087,7 +1087,7 @@
    "prices": {
     "lidl": 0.3,
     "leclerc": 0.34,
-    "intermarche": 0.35,
+    "intermarche": 0.36,
     "carrefour": 0.38,
     "tang-freres": 0.28,
     "paris-store": 0.29
@@ -1235,12 +1235,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.27,
-    "leclerc": 0.3,
-    "intermarche": 0.32,
-    "carrefour": 0.34,
-    "tang-freres": 0.26,
-    "paris-store": 0.26
+    "lidl": 0.28,
+    "leclerc": 0.32,
+    "intermarche": 0.34,
+    "carrefour": 0.36,
+    "tang-freres": 0.27,
+    "paris-store": 0.28
    }
   },
   {
@@ -1265,12 +1265,12 @@
    "category": "Épicerie",
    "pack": 200,
    "prices": {
-    "lidl": 1.25,
-    "leclerc": 1.37,
-    "intermarche": 1.44,
-    "carrefour": 1.51,
-    "tang-freres": 1.06,
-    "paris-store": 1.1
+    "lidl": 1.27,
+    "leclerc": 1.39,
+    "intermarche": 1.46,
+    "carrefour": 1.54,
+    "tang-freres": 1.08,
+    "paris-store": 1.12
    }
   },
   {
@@ -1400,12 +1400,12 @@
    "category": "Crémerie",
    "pack": 6,
    "prices": {
-    "lidl": 1.77,
-    "leclerc": 1.96,
-    "intermarche": 2.04,
-    "carrefour": 2.15,
-    "tang-freres": 2.29,
-    "paris-store": 2.33
+    "lidl": 1.76,
+    "leclerc": 1.95,
+    "intermarche": 2.03,
+    "carrefour": 2.14,
+    "tang-freres": 2.28,
+    "paris-store": 2.32
    }
   },
   {
@@ -1655,12 +1655,12 @@
    "category": "Boucherie",
    "pack": 1000,
    "prices": {
-    "lidl": 11.17,
-    "leclerc": 10.69,
-    "intermarche": 11.52,
-    "carrefour": 12.59,
-    "tang-freres": 12.12,
-    "paris-store": 12.36
+    "lidl": 11.33,
+    "leclerc": 10.85,
+    "intermarche": 11.69,
+    "carrefour": 12.78,
+    "tang-freres": 12.3,
+    "paris-store": 12.54
    }
   },
   {
@@ -1685,12 +1685,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.65,
-    "leclerc": 0.73,
-    "intermarche": 0.77,
-    "carrefour": 0.82,
-    "tang-freres": 0.61,
-    "paris-store": 0.63
+    "lidl": 0.66,
+    "leclerc": 0.74,
+    "intermarche": 0.78,
+    "carrefour": 0.83,
+    "tang-freres": 0.62,
+    "paris-store": 0.64
    }
   },
   {
@@ -1700,12 +1700,12 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 0.91,
-    "leclerc": 0.99,
-    "intermarche": 1.05,
-    "carrefour": 1.1,
-    "tang-freres": 0.77,
-    "paris-store": 0.8
+    "lidl": 0.93,
+    "leclerc": 1.02,
+    "intermarche": 1.08,
+    "carrefour": 1.13,
+    "tang-freres": 0.79,
+    "paris-store": 0.82
    }
   },
   {
@@ -1865,12 +1865,12 @@
    "category": "Crémerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.2,
-    "leclerc": 1.33,
-    "intermarche": 1.38,
-    "carrefour": 1.45,
-    "tang-freres": 1.55,
-    "paris-store": 1.58
+    "lidl": 1.21,
+    "leclerc": 1.34,
+    "intermarche": 1.4,
+    "carrefour": 1.47,
+    "tang-freres": 1.57,
+    "paris-store": 1.6
    }
   },
   {
@@ -1968,14 +1968,14 @@
    "name": "Cacahuètes",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 50,
+   "pack": 100,
    "prices": {
-    "lidl": 0.43,
-    "leclerc": 0.47,
-    "intermarche": 0.49,
-    "carrefour": 0.52,
-    "tang-freres": 0.36,
-    "paris-store": 0.38
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
    }
   },
   {
@@ -2015,10 +2015,10 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.26,
+    "lidl": 0.27,
     "leclerc": 0.3,
-    "intermarche": 0.31,
-    "carrefour": 0.33,
+    "intermarche": 0.32,
+    "carrefour": 0.34,
     "tang-freres": 0.25,
     "paris-store": 0.26
    }
@@ -2030,11 +2030,11 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.26,
+    "lidl": 0.27,
     "leclerc": 0.3,
     "intermarche": 0.32,
     "carrefour": 0.34,
-    "tang-freres": 0.25,
+    "tang-freres": 0.26,
     "paris-store": 0.26
    }
   },
@@ -2150,12 +2150,12 @@
    "category": "Cave",
    "pack": 200,
    "prices": {
-    "lidl": 1.16,
-    "leclerc": 1.25,
-    "intermarche": 1.28,
-    "carrefour": 1.36,
-    "tang-freres": 1.45,
-    "paris-store": 1.49
+    "lidl": 1.18,
+    "leclerc": 1.28,
+    "intermarche": 1.3,
+    "carrefour": 1.38,
+    "tang-freres": 1.47,
+    "paris-store": 1.51
    }
   },
   {
@@ -2285,12 +2285,12 @@
    "category": "Fruits & légumes",
    "pack": 500,
    "prices": {
-    "lidl": 0.87,
-    "leclerc": 0.98,
-    "intermarche": 1.04,
-    "carrefour": 1.1,
-    "tang-freres": 0.83,
-    "paris-store": 0.85
+    "lidl": 0.89,
+    "leclerc": 1.01,
+    "intermarche": 1.06,
+    "carrefour": 1.13,
+    "tang-freres": 0.85,
+    "paris-store": 0.87
    }
   },
   {
@@ -2420,12 +2420,12 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 3.64,
-    "leclerc": 3.98,
-    "intermarche": 4.19,
-    "carrefour": 4.41,
-    "tang-freres": 3.08,
-    "paris-store": 3.21
+    "lidl": 3.65,
+    "leclerc": 3.99,
+    "intermarche": 4.21,
+    "carrefour": 4.42,
+    "tang-freres": 3.09,
+    "paris-store": 3.22
    }
   },
   {
@@ -2840,12 +2840,12 @@
    "category": "Cave",
    "pack": 500,
    "prices": {
-    "lidl": 1.43,
-    "leclerc": 1.54,
-    "intermarche": 1.57,
-    "carrefour": 1.67,
-    "tang-freres": 1.78,
-    "paris-store": 1.83
+    "lidl": 1.4,
+    "leclerc": 1.51,
+    "intermarche": 1.54,
+    "carrefour": 1.63,
+    "tang-freres": 1.74,
+    "paris-store": 1.79
    }
   },
   {
@@ -2855,12 +2855,12 @@
    "category": "Cave",
    "pack": 1000,
    "prices": {
-    "lidl": 5.7,
-    "leclerc": 6.14,
-    "intermarche": 6.27,
-    "carrefour": 6.65,
-    "tang-freres": 7.09,
-    "paris-store": 7.28
+    "lidl": 6.17,
+    "leclerc": 6.65,
+    "intermarche": 6.79,
+    "carrefour": 7.2,
+    "tang-freres": 7.68,
+    "paris-store": 7.89
    }
   },
   {
@@ -2930,12 +2930,12 @@
    "category": "Épicerie",
    "pack": 200,
    "prices": {
-    "lidl": 0.91,
-    "leclerc": 1,
-    "intermarche": 1.05,
-    "carrefour": 1.11,
-    "tang-freres": 0.77,
-    "paris-store": 0.8
+    "lidl": 0.94,
+    "leclerc": 1.02,
+    "intermarche": 1.08,
+    "carrefour": 1.13,
+    "tang-freres": 0.79,
+    "paris-store": 0.83
    }
   },
   {
@@ -2945,12 +2945,12 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 2.42,
-    "leclerc": 2.65,
-    "intermarche": 2.79,
-    "carrefour": 2.93,
-    "tang-freres": 2.05,
-    "paris-store": 2.14
+    "lidl": 2.43,
+    "leclerc": 2.66,
+    "intermarche": 2.81,
+    "carrefour": 2.95,
+    "tang-freres": 2.06,
+    "paris-store": 2.15
    }
   },
   {
@@ -3035,12 +3035,12 @@
    "category": "Fruits & légumes",
    "pack": 500,
    "prices": {
-    "lidl": 1.91,
-    "leclerc": 2.17,
-    "intermarche": 2.29,
-    "carrefour": 2.43,
-    "tang-freres": 1.82,
-    "paris-store": 1.87
+    "lidl": 2.41,
+    "leclerc": 2.74,
+    "intermarche": 2.89,
+    "carrefour": 3.06,
+    "tang-freres": 2.3,
+    "paris-store": 2.36
    }
   },
   {
@@ -3635,12 +3635,12 @@
    "category": "Fruits & légumes",
    "pack": 500,
    "prices": {
-    "lidl": 2.01,
-    "leclerc": 2.28,
-    "intermarche": 2.41,
-    "carrefour": 2.55,
-    "tang-freres": 1.92,
-    "paris-store": 1.96
+    "lidl": 2.12,
+    "leclerc": 2.41,
+    "intermarche": 2.54,
+    "carrefour": 2.69,
+    "tang-freres": 2.02,
+    "paris-store": 2.07
    }
   },
   {
@@ -3680,12 +3680,12 @@
    "category": "Épicerie",
    "pack": 250,
    "prices": {
-    "lidl": 0.71,
-    "leclerc": 0.78,
-    "intermarche": 0.82,
-    "carrefour": 0.86,
-    "tang-freres": 0.6,
-    "paris-store": 0.63
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
    }
   },
   {
@@ -3860,12 +3860,12 @@
    "category": "Épicerie",
    "pack": 250,
    "prices": {
-    "lidl": 2.19,
-    "leclerc": 2.4,
-    "intermarche": 2.53,
-    "carrefour": 2.65,
-    "tang-freres": 1.86,
-    "paris-store": 1.93
+    "lidl": 2.42,
+    "leclerc": 2.64,
+    "intermarche": 2.79,
+    "carrefour": 2.93,
+    "tang-freres": 2.05,
+    "paris-store": 2.13
    }
   },
   {
@@ -4130,12 +4130,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.38,
-    "leclerc": 0.43,
+    "lidl": 0.39,
+    "leclerc": 0.44,
     "intermarche": 0.46,
     "carrefour": 0.49,
-    "tang-freres": 0.36,
-    "paris-store": 0.37
+    "tang-freres": 0.37,
+    "paris-store": 0.38
    }
   },
   {
@@ -4235,12 +4235,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 0.98,
-    "leclerc": 1.08,
-    "intermarche": 1.14,
-    "carrefour": 1.19,
-    "tang-freres": 0.83,
-    "paris-store": 0.87
+    "lidl": 0.97,
+    "leclerc": 1.06,
+    "intermarche": 1.12,
+    "carrefour": 1.18,
+    "tang-freres": 0.82,
+    "paris-store": 0.86
    }
   },
   {
@@ -4535,12 +4535,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.53,
+    "lidl": 0.54,
     "leclerc": 0.61,
-    "intermarche": 0.64,
-    "carrefour": 0.68,
+    "intermarche": 0.65,
+    "carrefour": 0.69,
     "tang-freres": 0.51,
-    "paris-store": 0.52
+    "paris-store": 0.53
    }
   },
   {
@@ -4580,12 +4580,12 @@
    "category": "Fruits & légumes",
    "pack": 50,
    "prices": {
-    "lidl": 1.19,
-    "leclerc": 1.35,
-    "intermarche": 1.43,
-    "carrefour": 1.51,
-    "tang-freres": 1.13,
-    "paris-store": 1.16
+    "lidl": 1.29,
+    "leclerc": 1.46,
+    "intermarche": 1.54,
+    "carrefour": 1.63,
+    "tang-freres": 1.23,
+    "paris-store": 1.26
    }
   },
   {
@@ -4670,12 +4670,12 @@
    "category": "Épicerie",
    "pack": 200,
    "prices": {
-    "lidl": 0.74,
-    "leclerc": 0.81,
-    "intermarche": 0.86,
-    "carrefour": 0.9,
-    "tang-freres": 0.63,
-    "paris-store": 0.66
+    "lidl": 0.88,
+    "leclerc": 0.96,
+    "intermarche": 1.01,
+    "carrefour": 1.06,
+    "tang-freres": 0.74,
+    "paris-store": 0.77
    }
   },
   {
@@ -4747,7 +4747,7 @@
    "prices": {
     "lidl": 0.03,
     "leclerc": 0.03,
-    "intermarche": 0.03,
+    "intermarche": 0.04,
     "carrefour": 0.04,
     "tang-freres": 0.03,
     "paris-store": 0.03
@@ -4893,14 +4893,14 @@
    "name": "Riz rond",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 200,
+   "pack": 500,
    "prices": {
-    "lidl": 0.55,
-    "leclerc": 0.61,
-    "intermarche": 0.64,
-    "carrefour": 0.67,
-    "tang-freres": 0.47,
-    "paris-store": 0.49
+    "lidl": 1.53,
+    "leclerc": 1.68,
+    "intermarche": 1.77,
+    "carrefour": 1.86,
+    "tang-freres": 1.3,
+    "paris-store": 1.35
    }
   },
   {
@@ -4970,12 +4970,12 @@
    "category": "Épicerie",
    "pack": 100,
    "prices": {
-    "lidl": 0.43,
-    "leclerc": 0.47,
-    "intermarche": 0.49,
-    "carrefour": 0.52,
-    "tang-freres": 0.36,
-    "paris-store": 0.38
+    "lidl": 0.48,
+    "leclerc": 0.52,
+    "intermarche": 0.55,
+    "carrefour": 0.58,
+    "tang-freres": 0.41,
+    "paris-store": 0.42
    }
   },
   {
@@ -5165,12 +5165,12 @@
    "category": "Fruits & légumes",
    "pack": 1000,
    "prices": {
-    "lidl": 4.25,
-    "leclerc": 4.82,
-    "intermarche": 5.08,
-    "carrefour": 5.4,
-    "tang-freres": 4.05,
-    "paris-store": 4.15
+    "lidl": 4.62,
+    "leclerc": 5.24,
+    "intermarche": 5.52,
+    "carrefour": 5.86,
+    "tang-freres": 4.39,
+    "paris-store": 4.51
    }
   },
   {
@@ -5360,12 +5360,12 @@
    "category": "Épicerie",
    "pack": 10,
    "prices": {
-    "lidl": 0.51,
-    "leclerc": 0.56,
-    "intermarche": 0.59,
-    "carrefour": 0.62,
-    "tang-freres": 0.43,
-    "paris-store": 0.45
+    "lidl": 0.5,
+    "leclerc": 0.55,
+    "intermarche": 0.58,
+    "carrefour": 0.61,
+    "tang-freres": 0.42,
+    "paris-store": 0.44
    }
   },
   {
@@ -5555,12 +5555,12 @@
    "category": "Épicerie",
    "pack": 250,
    "prices": {
-    "lidl": 2.54,
-    "leclerc": 2.78,
-    "intermarche": 2.93,
-    "carrefour": 3.08,
-    "tang-freres": 2.16,
-    "paris-store": 2.25
+    "lidl": 2.61,
+    "leclerc": 2.86,
+    "intermarche": 3.01,
+    "carrefour": 3.17,
+    "tang-freres": 2.21,
+    "paris-store": 2.31
    }
   },
   {
@@ -5615,12 +5615,12 @@
    "category": "Épicerie",
    "pack": 50,
    "prices": {
-    "lidl": 0.56,
-    "leclerc": 0.61,
-    "intermarche": 0.64,
-    "carrefour": 0.68,
-    "tang-freres": 0.47,
-    "paris-store": 0.49
+    "lidl": 0.58,
+    "leclerc": 0.64,
+    "intermarche": 0.67,
+    "carrefour": 0.71,
+    "tang-freres": 0.49,
+    "paris-store": 0.52
    }
   },
   {
@@ -5810,12 +5810,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 2.13,
-    "leclerc": 2.33,
-    "intermarche": 2.45,
-    "carrefour": 2.58,
-    "tang-freres": 1.8,
-    "paris-store": 1.88
+    "lidl": 2.34,
+    "leclerc": 2.56,
+    "intermarche": 2.7,
+    "carrefour": 2.83,
+    "tang-freres": 1.98,
+    "paris-store": 2.06
    }
   },
   {
@@ -5885,12 +5885,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.28,
-    "intermarche": 0.29,
-    "carrefour": 0.31,
-    "tang-freres": 0.23,
-    "paris-store": 0.24
+    "lidl": 0.3,
+    "leclerc": 0.34,
+    "intermarche": 0.36,
+    "carrefour": 0.38,
+    "tang-freres": 0.29,
+    "paris-store": 0.29
    }
   },
   {
@@ -5928,14 +5928,14 @@
    "name": "Noix",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 200,
+   "pack": 500,
    "prices": {
-    "lidl": 2.74,
-    "leclerc": 3,
-    "intermarche": 3.16,
-    "carrefour": 3.32,
-    "tang-freres": 2.32,
-    "paris-store": 2.42
+    "lidl": 6.52,
+    "leclerc": 7.14,
+    "intermarche": 7.52,
+    "carrefour": 7.9,
+    "tang-freres": 5.52,
+    "paris-store": 5.75
    }
   },
   {
@@ -6333,14 +6333,14 @@
    "name": "Rhum agricole blanc",
    "unit": "ml",
    "category": "Cave",
-   "pack": 100,
+   "pack": 200,
    "prices": {
-    "lidl": 2.25,
-    "leclerc": 2.42,
-    "intermarche": 2.48,
-    "carrefour": 2.63,
-    "tang-freres": 2.8,
-    "paris-store": 2.88
+    "lidl": 4.13,
+    "leclerc": 4.45,
+    "intermarche": 4.54,
+    "carrefour": 4.81,
+    "tang-freres": 5.13,
+    "paris-store": 5.27
    }
   },
   {
@@ -6440,12 +6440,12 @@
    "category": "Épicerie",
    "pack": 100,
    "prices": {
-    "lidl": 0.65,
-    "leclerc": 0.71,
-    "intermarche": 0.74,
-    "carrefour": 0.78,
-    "tang-freres": 0.55,
-    "paris-store": 0.57
+    "lidl": 0.68,
+    "leclerc": 0.75,
+    "intermarche": 0.79,
+    "carrefour": 0.83,
+    "tang-freres": 0.58,
+    "paris-store": 0.6
    }
   },
   {
@@ -6860,12 +6860,12 @@
    "category": "Crémerie",
    "pack": 500,
    "prices": {
-    "lidl": 2.55,
-    "leclerc": 2.82,
-    "intermarche": 2.94,
-    "carrefour": 3.09,
-    "tang-freres": 3.3,
-    "paris-store": 3.36
+    "lidl": 2.6,
+    "leclerc": 2.87,
+    "intermarche": 2.99,
+    "carrefour": 3.15,
+    "tang-freres": 3.36,
+    "paris-store": 3.42
    }
   },
   {
@@ -6920,12 +6920,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.44,
-    "leclerc": 0.5,
-    "intermarche": 0.52,
-    "carrefour": 0.55,
-    "tang-freres": 0.42,
-    "paris-store": 0.43
+    "lidl": 0.5,
+    "leclerc": 0.57,
+    "intermarche": 0.6,
+    "carrefour": 0.64,
+    "tang-freres": 0.48,
+    "paris-store": 0.49
    }
   },
   {
@@ -7265,12 +7265,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 0.43,
-    "leclerc": 0.47,
-    "intermarche": 0.49,
-    "carrefour": 0.52,
-    "tang-freres": 0.36,
-    "paris-store": 0.38
+    "lidl": 0.5,
+    "leclerc": 0.55,
+    "intermarche": 0.58,
+    "carrefour": 0.6,
+    "tang-freres": 0.42,
+    "paris-store": 0.44
    }
   },
   {
@@ -7340,12 +7340,12 @@
    "category": "Épicerie",
    "pack": 250,
    "prices": {
-    "lidl": 2.12,
-    "leclerc": 2.32,
-    "intermarche": 2.45,
-    "carrefour": 2.58,
-    "tang-freres": 1.8,
-    "paris-store": 1.87
+    "lidl": 2.33,
+    "leclerc": 2.55,
+    "intermarche": 2.69,
+    "carrefour": 2.83,
+    "tang-freres": 1.98,
+    "paris-store": 2.06
    }
   },
   {
@@ -7415,12 +7415,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 5.87,
-    "leclerc": 6.42,
-    "intermarche": 6.76,
-    "carrefour": 7.11,
-    "tang-freres": 4.97,
-    "paris-store": 5.18
+    "lidl": 6.04,
+    "leclerc": 6.61,
+    "intermarche": 6.96,
+    "carrefour": 7.32,
+    "tang-freres": 5.12,
+    "paris-store": 5.33
    }
   },
   {
@@ -7443,14 +7443,14 @@
    "name": "Cerneaux de noix",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 250,
+   "pack": 500,
    "prices": {
-    "lidl": 3.82,
-    "leclerc": 4.18,
-    "intermarche": 4.4,
-    "carrefour": 4.63,
-    "tang-freres": 3.23,
-    "paris-store": 3.37
+    "lidl": 7.44,
+    "leclerc": 8.14,
+    "intermarche": 8.57,
+    "carrefour": 9.01,
+    "tang-freres": 6.3,
+    "paris-store": 6.56
    }
   },
   {
@@ -7700,12 +7700,12 @@
    "category": "Épices & condiments",
    "pack": 1,
    "prices": {
-    "lidl": 0.23,
-    "leclerc": 0.25,
-    "intermarche": 0.26,
-    "carrefour": 0.28,
-    "tang-freres": 0.2,
-    "paris-store": 0.21
+    "lidl": 0.25,
+    "leclerc": 0.27,
+    "intermarche": 0.27,
+    "carrefour": 0.29,
+    "tang-freres": 0.21,
+    "paris-store": 0.22
    }
   },
   {
@@ -7850,12 +7850,12 @@
    "category": "Épicerie",
    "pack": 500,
    "prices": {
-    "lidl": 1.18,
-    "leclerc": 1.29,
-    "intermarche": 1.36,
-    "carrefour": 1.43,
-    "tang-freres": 1,
-    "paris-store": 1.04
+    "lidl": 1.34,
+    "leclerc": 1.47,
+    "intermarche": 1.55,
+    "carrefour": 1.63,
+    "tang-freres": 1.14,
+    "paris-store": 1.18
    }
   },
   {
@@ -7925,12 +7925,12 @@
    "category": "Épices & condiments",
    "pack": 20,
    "prices": {
-    "lidl": 0.92,
-    "leclerc": 0.99,
-    "intermarche": 1.01,
-    "carrefour": 1.08,
-    "tang-freres": 0.77,
-    "paris-store": 0.8
+    "lidl": 1.06,
+    "leclerc": 1.14,
+    "intermarche": 1.16,
+    "carrefour": 1.25,
+    "tang-freres": 0.89,
+    "paris-store": 0.92
    }
   },
   {
@@ -8345,12 +8345,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.56,
-    "leclerc": 0.63,
-    "intermarche": 0.67,
-    "carrefour": 0.71,
-    "tang-freres": 0.53,
-    "paris-store": 0.54
+    "lidl": 0.59,
+    "leclerc": 0.67,
+    "intermarche": 0.7,
+    "carrefour": 0.75,
+    "tang-freres": 0.56,
+    "paris-store": 0.57
    }
   },
   {
@@ -8450,12 +8450,12 @@
    "category": "Épices & condiments",
    "pack": 5,
    "prices": {
-    "lidl": 0.66,
-    "leclerc": 0.71,
-    "intermarche": 0.73,
-    "carrefour": 0.78,
-    "tang-freres": 0.55,
-    "paris-store": 0.58
+    "lidl": 0.77,
+    "leclerc": 0.83,
+    "intermarche": 0.85,
+    "carrefour": 0.91,
+    "tang-freres": 0.65,
+    "paris-store": 0.67
    }
   },
   {
@@ -9393,14 +9393,14 @@
    "name": "Huile d'arachide",
    "unit": "ml",
    "category": "Épicerie",
-   "pack": 50,
+   "pack": 100,
    "prices": {
-    "lidl": 0.32,
-    "leclerc": 0.35,
-    "intermarche": 0.37,
-    "carrefour": 0.39,
-    "tang-freres": 0.27,
-    "paris-store": 0.28
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
    }
   },
   {
@@ -9725,12 +9725,12 @@
    "category": "Épices & condiments",
    "pack": 5,
    "prices": {
-    "lidl": 0.24,
-    "leclerc": 0.26,
-    "intermarche": 0.27,
-    "carrefour": 0.29,
-    "tang-freres": 0.2,
-    "paris-store": 0.21
+    "lidl": 0.31,
+    "leclerc": 0.33,
+    "intermarche": 0.34,
+    "carrefour": 0.36,
+    "tang-freres": 0.26,
+    "paris-store": 0.27
    }
   },
   {
@@ -10323,14 +10323,14 @@
    "name": "Piment en poudre",
    "unit": "g",
    "category": "Fruits & légumes",
-   "pack": 5,
+   "pack": 10,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.28,
-    "intermarche": 0.29,
-    "carrefour": 0.31,
-    "tang-freres": 0.23,
-    "paris-store": 0.24
+    "lidl": 0.45,
+    "leclerc": 0.51,
+    "intermarche": 0.54,
+    "carrefour": 0.57,
+    "tang-freres": 0.43,
+    "paris-store": 0.44
    }
   },
   {
@@ -10490,12 +10490,12 @@
    "category": "Fruits & légumes",
    "pack": 1,
    "prices": {
-    "lidl": 0.25,
-    "leclerc": 0.28,
-    "intermarche": 0.29,
-    "carrefour": 0.31,
-    "tang-freres": 0.23,
-    "paris-store": 0.24
+    "lidl": 0.28,
+    "leclerc": 0.32,
+    "intermarche": 0.33,
+    "carrefour": 0.35,
+    "tang-freres": 0.27,
+    "paris-store": 0.27
    }
   },
   {
@@ -10792,9 +10792,9 @@
    "prices": {
     "lidl": 1.15,
     "leclerc": 1.24,
-    "intermarche": 1.26,
-    "carrefour": 1.35,
-    "tang-freres": 0.96,
+    "intermarche": 1.27,
+    "carrefour": 1.36,
+    "tang-freres": 0.97,
     "paris-store": 1
    }
   },
@@ -10895,12 +10895,12 @@
    "category": "Épicerie",
    "pack": 200,
    "prices": {
-    "lidl": 0.87,
-    "leclerc": 0.95,
-    "intermarche": 1,
-    "carrefour": 1.05,
-    "tang-freres": 0.74,
-    "paris-store": 0.77
+    "lidl": 0.99,
+    "leclerc": 1.09,
+    "intermarche": 1.14,
+    "carrefour": 1.2,
+    "tang-freres": 0.84,
+    "paris-store": 0.88
    }
   },
   {
@@ -11763,14 +11763,14 @@
    "name": "Dattes dénoyautées",
    "unit": "g",
    "category": "Épicerie",
-   "pack": 200,
+   "pack": 500,
    "prices": {
-    "lidl": 2.04,
-    "leclerc": 2.23,
-    "intermarche": 2.35,
-    "carrefour": 2.47,
-    "tang-freres": 1.73,
-    "paris-store": 1.8
+    "lidl": 4.53,
+    "leclerc": 4.96,
+    "intermarche": 5.23,
+    "carrefour": 5.49,
+    "tang-freres": 3.84,
+    "paris-store": 4
    }
   },
   {
@@ -11885,12 +11885,12 @@
    "category": "Épicerie",
    "pack": 1000,
    "prices": {
-    "lidl": 0.85,
-    "leclerc": 0.93,
-    "intermarche": 0.98,
-    "carrefour": 1.03,
-    "tang-freres": 0.72,
-    "paris-store": 0.75
+    "lidl": 1.13,
+    "leclerc": 1.24,
+    "intermarche": 1.31,
+    "carrefour": 1.37,
+    "tang-freres": 0.96,
+    "paris-store": 1
    }
   },
   {
@@ -16091,6 +16091,576 @@
     "carrefour": 0.42,
     "tang-freres": 0.31,
     "paris-store": 0.32
+   }
+  },
+  {
+   "key": "Farine de maïs blanc|g",
+   "name": "Farine de maïs blanc",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 1.87,
+    "leclerc": 2.05,
+    "intermarche": 2.16,
+    "carrefour": 2.27,
+    "tang-freres": 1.58,
+    "paris-store": 1.65
+   }
+  },
+  {
+   "key": "Feuilles de manioc pilées surgelées|g",
+   "name": "Feuilles de manioc pilées surgelées",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 4.25,
+    "leclerc": 4.65,
+    "intermarche": 4.9,
+    "carrefour": 5.15,
+    "tang-freres": 3.6,
+    "paris-store": 3.75
+   }
+  },
+  {
+   "key": "Farine de pois chiches (ou de pois cassés)|g",
+   "name": "Farine de pois chiches (ou de pois cassés)",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.68,
+    "leclerc": 0.74,
+    "intermarche": 0.78,
+    "carrefour": 0.82,
+    "tang-freres": 0.58,
+    "paris-store": 0.6
+   }
+  },
+  {
+   "key": "Curcuma moulu|g",
+   "name": "Curcuma moulu",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.26,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31,
+    "tang-freres": 0.22,
+    "paris-store": 0.23
+   }
+  },
+  {
+   "key": "Ciboule|tiges",
+   "name": "Ciboule",
+   "unit": "tiges",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.17,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21,
+    "tang-freres": 0.14,
+    "paris-store": 0.15
+   }
+  },
+  {
+   "key": "Chutney de mangue|g",
+   "name": "Chutney de mangue",
+   "unit": "g",
+   "category": "Fruits & légumes",
+   "pack": 200,
+   "prices": {
+    "lidl": 2.73,
+    "leclerc": 3.1,
+    "intermarche": 3.27,
+    "carrefour": 3.47,
+    "tang-freres": 2.6,
+    "paris-store": 2.67
+   }
+  },
+  {
+   "key": "Gîte de bœuf|g",
+   "name": "Gîte de bœuf",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 13.16,
+    "leclerc": 12.6,
+    "intermarche": 13.58,
+    "carrefour": 14.84,
+    "tang-freres": 14.28,
+    "paris-store": 14.56
+   }
+  },
+  {
+   "key": "Gnocchis|g",
+   "name": "Gnocchis",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 3.4,
+    "leclerc": 3.72,
+    "intermarche": 3.92,
+    "carrefour": 4.12,
+    "tang-freres": 2.88,
+    "paris-store": 3
+   }
+  },
+  {
+   "key": "Tranches de bœuf fines|g",
+   "name": "Tranches de bœuf fines",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 500,
+   "prices": {
+    "lidl": 7.52,
+    "leclerc": 7.2,
+    "intermarche": 7.76,
+    "carrefour": 8.48,
+    "tang-freres": 8.16,
+    "paris-store": 8.32
+   }
+  },
+  {
+   "key": "Piment jaune (locoto ou jalapeño)|pcs",
+   "name": "Piment jaune (locoto ou jalapeño)",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.41,
+    "leclerc": 0.47,
+    "intermarche": 0.49,
+    "carrefour": 0.52,
+    "tang-freres": 0.39,
+    "paris-store": 0.4
+   }
+  },
+  {
+   "key": "Cuisses de dinde|g",
+   "name": "Cuisses de dinde",
+   "unit": "g",
+   "category": "Boucherie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 6.27,
+    "leclerc": 6,
+    "intermarche": 6.47,
+    "carrefour": 7.07,
+    "tang-freres": 6.8,
+    "paris-store": 6.93
+   }
+  },
+  {
+   "key": "Tomatillos en conserve|g",
+   "name": "Tomatillos en conserve",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 2.55,
+    "leclerc": 2.79,
+    "intermarche": 2.94,
+    "carrefour": 3.09,
+    "tang-freres": 2.16,
+    "paris-store": 2.25
+   }
+  },
+  {
+   "key": "Piments guajillo secs|pcs",
+   "name": "Piments guajillo secs",
+   "unit": "pcs",
+   "category": "Épices & condiments",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.55,
+    "leclerc": 0.59,
+    "intermarche": 0.61,
+    "carrefour": 0.65,
+    "tang-freres": 0.46,
+    "paris-store": 0.48
+   }
+  },
+  {
+   "key": "Piment ancho sec|pcs",
+   "name": "Piment ancho sec",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.74,
+    "leclerc": 0.84,
+    "intermarche": 0.88,
+    "carrefour": 0.94,
+    "tang-freres": 0.7,
+    "paris-store": 0.72
+   }
+  },
+  {
+   "key": "Filets de poisson blanc|g",
+   "name": "Filets de poisson blanc",
+   "unit": "g",
+   "category": "Poissonnerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 7.28,
+    "leclerc": 7.2,
+    "intermarche": 7.5,
+    "carrefour": 7.8,
+    "tang-freres": 7.05,
+    "paris-store": 7.2
+   }
+  },
+  {
+   "key": "Curcuma frais|g",
+   "name": "Curcuma frais",
+   "unit": "g",
+   "category": "Épices & condiments",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.7,
+    "leclerc": 0.76,
+    "intermarche": 0.78,
+    "carrefour": 0.83,
+    "tang-freres": 0.59,
+    "paris-store": 0.62
+   }
+  },
+  {
+   "key": "Menthe et basilic thaï|botte",
+   "name": "Menthe et basilic thaï",
+   "unit": "botte",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 1.23,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.56,
+    "tang-freres": 1.17,
+    "paris-store": 1.2
+   }
+  },
+  {
+   "key": "Longe de thon|g",
+   "name": "Longe de thon",
+   "unit": "g",
+   "category": "Poissonnerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 10.67,
+    "leclerc": 10.56,
+    "intermarche": 11,
+    "carrefour": 11.44,
+    "tang-freres": 10.34,
+    "paris-store": 10.56
+   }
+  },
+  {
+   "key": "Manioc surgelé|g",
+   "name": "Manioc surgelé",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 4.25,
+    "leclerc": 4.65,
+    "intermarche": 4.9,
+    "carrefour": 5.15,
+    "tang-freres": 3.6,
+    "paris-store": 3.75
+   }
+  },
+  {
+   "key": "Feuilles de thé fermentées (lahpet)|g",
+   "name": "Feuilles de thé fermentées (lahpet)",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 5.1,
+    "leclerc": 5.58,
+    "intermarche": 5.88,
+    "carrefour": 6.18,
+    "tang-freres": 4.32,
+    "paris-store": 4.5
+   }
+  },
+  {
+   "key": "Fèves sèches pelées|g",
+   "name": "Fèves sèches pelées",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.85,
+    "leclerc": 0.93,
+    "intermarche": 0.98,
+    "carrefour": 1.03,
+    "tang-freres": 0.72,
+    "paris-store": 0.75
+   }
+  },
+  {
+   "key": "Ciboule|botte",
+   "name": "Ciboule",
+   "unit": "botte",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.68,
+    "leclerc": 0.74,
+    "intermarche": 0.78,
+    "carrefour": 0.82,
+    "tang-freres": 0.58,
+    "paris-store": 0.6
+   }
+  },
+  {
+   "key": "Vinaigre de vin blanc|ml",
+   "name": "Vinaigre de vin blanc",
+   "unit": "ml",
+   "category": "Cave",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.3,
+    "leclerc": 0.32,
+    "intermarche": 0.33,
+    "carrefour": 0.35,
+    "tang-freres": 0.37,
+    "paris-store": 0.38
+   }
+  },
+  {
+   "key": "Fromage à griller|g",
+   "name": "Fromage à griller",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 2.98,
+    "leclerc": 3.29,
+    "intermarche": 3.43,
+    "carrefour": 3.61,
+    "tang-freres": 3.85,
+    "paris-store": 3.92
+   }
+  },
+  {
+   "key": "Nouilles de blé épaisses|g",
+   "name": "Nouilles de blé épaisses",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 500,
+   "prices": {
+    "lidl": 2.13,
+    "leclerc": 2.33,
+    "intermarche": 2.45,
+    "carrefour": 2.58,
+    "tang-freres": 1.8,
+    "paris-store": 1.88
+   }
+  },
+  {
+   "key": "Beurre clarifié (ghee)|g",
+   "name": "Beurre clarifié (ghee)",
+   "unit": "g",
+   "category": "Crémerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 2.13,
+    "leclerc": 2.35,
+    "intermarche": 2.45,
+    "carrefour": 2.58,
+    "tang-freres": 2.75,
+    "paris-store": 2.8
+   }
+  },
+  {
+   "key": "Banane mûre|pcs",
+   "name": "Banane mûre",
+   "unit": "pcs",
+   "category": "Fruits & légumes",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.25,
+    "leclerc": 0.28,
+    "intermarche": 0.29,
+    "carrefour": 0.31,
+    "tang-freres": 0.23,
+    "paris-store": 0.24
+   }
+  },
+  {
+   "key": "Levure de boulanger fraîche|g",
+   "name": "Levure de boulanger fraîche",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 20,
+   "prices": {
+    "lidl": 0.34,
+    "leclerc": 0.37,
+    "intermarche": 0.39,
+    "carrefour": 0.41,
+    "tang-freres": 0.29,
+    "paris-store": 0.3
+   }
+  },
+  {
+   "key": "Vanille liquide|ml",
+   "name": "Vanille liquide",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.68,
+    "leclerc": 0.74,
+    "intermarche": 0.78,
+    "carrefour": 0.82,
+    "tang-freres": 0.58,
+    "paris-store": 0.6
+   }
+  },
+  {
+   "key": "Graines d'anis|g",
+   "name": "Graines d'anis",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 5,
+   "prices": {
+    "lidl": 0.51,
+    "leclerc": 0.56,
+    "intermarche": 0.59,
+    "carrefour": 0.62,
+    "tang-freres": 0.43,
+    "paris-store": 0.45
+   }
+  },
+  {
+   "key": "Jus de raisin pur|ml",
+   "name": "Jus de raisin pur",
+   "unit": "ml",
+   "category": "Épicerie",
+   "pack": 1000,
+   "prices": {
+    "lidl": 2.55,
+    "leclerc": 2.79,
+    "intermarche": 2.94,
+    "carrefour": 3.09,
+    "tang-freres": 2.16,
+    "paris-store": 2.25
+   }
+  },
+  {
+   "key": "Fil de cuisine|pcs",
+   "name": "Fil de cuisine",
+   "unit": "pcs",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 1.27,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.55,
+    "tang-freres": 1.08,
+    "paris-store": 1.13
+   }
+  },
+  {
+   "key": "Sucre de canne complet (panela)|g",
+   "name": "Sucre de canne complet (panela)",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 100,
+   "prices": {
+    "lidl": 0.77,
+    "leclerc": 0.84,
+    "intermarche": 0.88,
+    "carrefour": 0.93,
+    "tang-freres": 0.65,
+    "paris-store": 0.68
+   }
+  },
+  {
+   "key": "Pulpe de naranjilla surgelée (ou jus d'orange)|ml",
+   "name": "Pulpe de naranjilla surgelée (ou jus d'orange)",
+   "unit": "ml",
+   "category": "Fruits & légumes",
+   "pack": 500,
+   "prices": {
+    "lidl": 4.1,
+    "leclerc": 4.65,
+    "intermarche": 4.9,
+    "carrefour": 5.2,
+    "tang-freres": 3.9,
+    "paris-store": 4
+   }
+  },
+  {
+   "key": "Fécule de tapioca|g",
+   "name": "Fécule de tapioca",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 50,
+   "prices": {
+    "lidl": 0.57,
+    "leclerc": 0.62,
+    "intermarche": 0.65,
+    "carrefour": 0.69,
+    "tang-freres": 0.48,
+    "paris-store": 0.5
+   }
+  },
+  {
+   "key": "Feuilles de pandan (ou extrait)|pcs",
+   "name": "Feuilles de pandan (ou extrait)",
+   "unit": "pcs",
+   "category": "Épicerie",
+   "pack": 1,
+   "prices": {
+    "lidl": 0.17,
+    "leclerc": 0.19,
+    "intermarche": 0.2,
+    "carrefour": 0.21,
+    "tang-freres": 0.14,
+    "paris-store": 0.15
+   }
+  },
+  {
+   "key": "Sucre de palme (gula melaka)|g",
+   "name": "Sucre de palme (gula melaka)",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 2.83,
+    "leclerc": 3.1,
+    "intermarche": 3.27,
+    "carrefour": 3.43,
+    "tang-freres": 2.4,
+    "paris-store": 2.5
+   }
+  },
+  {
+   "key": "Haricots rouges azuki cuits|g",
+   "name": "Haricots rouges azuki cuits",
+   "unit": "g",
+   "category": "Épicerie",
+   "pack": 200,
+   "prices": {
+    "lidl": 1.27,
+    "leclerc": 1.4,
+    "intermarche": 1.47,
+    "carrefour": 1.55,
+    "tang-freres": 1.08,
+    "paris-store": 1.13
    }
   }
  ],
@@ -92289,6 +92859,2962 @@
      "name": "Eau",
      "qty": 1500,
      "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "sadza-ne-nyama",
+   "name": "Sadza ne nyama",
+   "type": "plat",
+   "countryCode": "ZW",
+   "region": "Zimbabwe",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/A_plate_of_sadza.jpg/960px-A_plate_of_sadza.jpg",
+   "description": "Pâte ferme de farine de maïs blanc servie avec un ragoût de bœuf à la tomate et des feuilles vertes sautées.",
+   "history": "Le sadza est l'aliment de base du Zimbabwe : on le mange presque tous les jours, à la main, en formant une boulette que l'on trempe dans la sauce. « Nyama » veut dire viande en shona.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 75,
+   "servings": 4,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Avec des légumes seuls",
+     "Le sadza s'accompagne aussi de covo, des feuilles vertes sautées à l'oignon, sans viande."
+    ],
+    [
+     "Au kapenta",
+     "De petits poissons séchés du lac Kariba remplacent la viande."
+    ]
+   ],
+   "steps": [
+    [
+     "Ragoût",
+     "Saisissez le bœuf puis laissez-le mijoter à la tomate.",
+     "Coupez la viande en cubes de 3 cm : elle reste fondante sans se défaire.",
+     [
+      "Faites dorer le bœuf en cubes dans l'huile 8 min.",
+      "Ajoutez les oignons et les tomates hachés, mouillez avec le bouillon et laissez mijoter 50 min."
+     ]
+    ],
+    [
+     "Légumes verts",
+     "Faites sauter le chou en lanières.",
+     "Retirez les côtes dures du chou avant de l'émincer.",
+     [
+      "Émincez finement le chou kale.",
+      "Faites-le sauter 6 min avec un peu d'huile et une pincée de sel."
+     ]
+    ],
+    [
+     "Sadza",
+     "Cuisez la farine dans l'eau en remuant fort.",
+     "Une spatule en bois solide aide : la pâte devient très épaisse.",
+     [
+      "Délayez 150 g de farine dans 500 ml d'eau froide, puis portez à ébullition en remuant et laissez épaissir 5 min.",
+      "Ajoutez le reste de farine petit à petit en écrasant les grumeaux, puis couvrez et laissez cuire 10 min à feu doux.",
+      "Façonnez des dômes avec une louche mouillée."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Bœuf",
+       "feu vif",
+       8
+      ],
+      [
+       "Ragoût",
+       "petits frémissements",
+       50
+      ]
+     ],
+     [
+      [
+       "Chou kale",
+       "feu moyen",
+       6
+      ]
+     ],
+     [
+      [
+       "Bouillie",
+       "feu moyen",
+       5
+      ],
+      [
+       "Sadza",
+       "feu doux, couvert",
+       10
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse",
+     [
+      "Le sadza en dôme à côté.",
+      "Le ragoût et sa sauce.",
+      "Les feuilles vertes en tas."
+     ],
+     "On le mange à la main, en roulant une petite boule de sadza."
+    ]
+   },
+   "cuissonIngredients": "1:1.0;5:1.0;2:1.1;3:1.1;6:1.1;4:2.0;0:3.0,3.1",
+   "photosEtapes": "mijoter chou remuer",
+   "country": "Zimbabwe",
+   "countryRegion": "Afrique",
+   "totalMin": 95,
+   "ingredients": [
+    {
+     "product": "Farine de maïs blanc|g",
+     "name": "Farine de maïs blanc",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Bœuf à braiser|g",
+     "name": "Bœuf à braiser",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Chou kale|g",
+     "name": "Chou kale",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 40,
+     "unit": "ml"
+    },
+    {
+     "product": "Bouillon de bœuf|ml",
+     "name": "Bouillon de bœuf",
+     "qty": 500,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "isombe",
+   "name": "Isombe",
+   "type": "plat",
+   "countryCode": "RW",
+   "region": "Rwanda",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/ISOMBE.jpg/960px-ISOMBE.jpg",
+   "description": "Feuilles de manioc pilées et mijotées longuement avec oignon, aubergine et pâte d'arachide.",
+   "history": "L'isombe se prépare au Rwanda et au Burundi, où les feuilles de manioc sont un légume de tous les jours. Il accompagne le riz, les bananes plantains ou le manioc bouilli.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 100,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au poisson fumé",
+     "On ajoute du poisson séché ou fumé émietté en fin de cuisson."
+    ],
+    [
+     "Sans arachide",
+     "Certaines familles ne lient la sauce qu'à l'huile de palme."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire les feuilles",
+     "Faites bouillir les feuilles de manioc longtemps.",
+     "La cuisson longue est indispensable : les feuilles crues ne se mangent pas.",
+     [
+      "Mettez les feuilles dégelées dans une marmite, couvrez d'eau et faites bouillir 60 min en remuant de temps en temps."
+     ]
+    ],
+    [
+     "Légumes",
+     "Ajoutez oignon, aubergine, poivron et épinards.",
+     "Coupez l'aubergine en petits dés : elle fond dans la sauce.",
+     [
+      "Ajoutez les oignons émincés, l'aubergine, le poivron et les épinards hachés.",
+      "Laissez cuire 25 min à découvert."
+     ]
+    ],
+    [
+     "Lier",
+     "Incorporez la pâte d'arachide et l'huile de palme.",
+     "Délayez la pâte d'arachide dans une louche de jus de cuisson avant de l'ajouter.",
+     [
+      "Ajoutez la pâte d'arachide délayée et l'huile de palme, salez.",
+      "Laissez mijoter 15 min à feu doux jusqu'à ce que la sauce épaississe."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Feuilles de manioc",
+       "ébullition",
+       60
+      ]
+     ],
+     [
+      [
+       "Légumes",
+       "feu moyen",
+       25
+      ]
+     ],
+     [
+      [
+       "Isombe",
+       "feu doux",
+       15
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse",
+     [
+      "L'isombe vert sombre au centre.",
+      "Le riz ou les plantains à côté.",
+      "Un filet d'huile de palme."
+     ],
+     "Avec des bananes plantains cuites à l'eau."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;2:2.0;3:2.0;4:2.0;6:2.0;1:3.0;5:3.0",
+   "photosEtapes": "mijoter legumes mijoter",
+   "country": "Rwanda",
+   "countryRegion": "Afrique",
+   "totalMin": 120,
+   "ingredients": [
+    {
+     "product": "Feuilles de manioc pilées surgelées|g",
+     "name": "Feuilles de manioc pilées surgelées",
+     "qty": 1000,
+     "unit": "g"
+    },
+    {
+     "product": "Pâte d'arachide|g",
+     "name": "Pâte d'arachide",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Aubergine|pcs",
+     "name": "Aubergine",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Poivron vert|pcs",
+     "name": "Poivron vert",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Huile de palme|ml",
+     "name": "Huile de palme",
+     "qty": 50,
+     "unit": "ml"
+    },
+    {
+     "product": "Épinards|g",
+     "name": "Épinards",
+     "qty": 200,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "bara",
+   "name": "Bara",
+   "type": "entree",
+   "countryCode": "SR",
+   "region": "Paramaribo",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Surinamese_bara_in_Rotterdam_%282019%29.jpg/960px-Surinamese_bara_in_Rotterdam_%282019%29.jpg",
+   "description": "Beignet moelleux de farine et de pois cassés moulus, parfumé au cumin et au curcuma, servi avec un chutney acide.",
+   "history": "La bara est arrivée au Suriname avec les travailleurs venus d'Inde au XIXe siècle. On la vend dans les échoppes de Paramaribo et dans les restaurants surinamais des Pays-Bas, souvent avec un chutney de mangue verte.",
+   "difficulty": "Facile",
+   "prep": 20,
+   "cook": 20,
+   "servings": 4,
+   "diets": [
+    "vegan"
+   ],
+   "variants": [
+    [
+     "Bara met kousenband",
+     "Fourrée de haricots kilomètre sautés, version de rue au Suriname."
+    ],
+    [
+     "Pimentée",
+     "Un piment antillais haché est ajouté à la pâte."
+    ]
+   ],
+   "steps": [
+    [
+     "Pâte",
+     "Mélangez les farines, les épices et la levure, puis laissez lever.",
+     "La pâte doit être collante et épaisse : c'est ce qui la rend moelleuse.",
+     [
+      "Mélangez les deux farines, la levure, le cumin, le curcuma, l'ail écrasé, la ciboule hachée et une pincée de sel.",
+      "Ajoutez 250 ml d'eau tiède, battez 3 min et laissez lever 60 min sous un torchon."
+     ]
+    ],
+    [
+     "Façonner",
+     "Formez des disques percés au centre.",
+     "Mouillez-vous les mains pour que la pâte ne colle pas.",
+     [
+      "Prélevez une boule de pâte, aplatissez-la en disque de 10 cm sur la main mouillée et percez un trou au centre.",
+      "Posez les disques sur une plaque huilée, laissez reposer 10 min."
+     ]
+    ],
+    [
+     "Frire",
+     "Faites frire les baras jusqu'à ce qu'elles soient dorées.",
+     "Une huile trop chaude colore le dehors avant de cuire le cœur.",
+     [
+      "Chauffez l'huile à 170 °C.",
+      "Faites frire les baras 2 min par face et égouttez-les.",
+      "Servez chaudes avec le chutney de mangue."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pâte",
+       "levée",
+       60
+      ]
+     ],
+     [
+      [
+       "Disques",
+       "repos",
+       10
+      ]
+     ],
+     [
+      [
+       "Bara",
+       "friture 170 °C, par face",
+       2
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette ou papier",
+     [
+      "Les baras dorées.",
+      "Le trou au centre bien visible.",
+      "Le chutney dans un petit bol."
+     ],
+     "Avec un chutney de mangue verte ou de tamarin."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;1:1.0;2:1.0;3:1.0;4:1.0;7:3.0",
+   "photosEtapes": "fouet galette friture",
+   "country": "Suriname",
+   "countryRegion": "Amérique latine",
+   "totalMin": 40,
+   "ingredients": [
+    {
+     "product": "Farine de blé|g",
+     "name": "Farine de blé",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Farine de pois chiches (ou de pois cassés)|g",
+     "name": "Farine de pois chiches (ou de pois cassés)",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Levure de boulanger sèche|g",
+     "name": "Levure de boulanger sèche",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "product": "Cumin moulu|g",
+     "name": "Cumin moulu",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Curcuma moulu|g",
+     "name": "Curcuma moulu",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 2,
+     "unit": "gousses"
+    },
+    {
+     "product": "Ciboule|tiges",
+     "name": "Ciboule",
+     "qty": 3,
+     "unit": "tiges"
+    },
+    {
+     "product": "Huile de friture|ml",
+     "name": "Huile de friture",
+     "qty": 1000,
+     "unit": "ml"
+    },
+    {
+     "product": "Chutney de mangue|g",
+     "name": "Chutney de mangue",
+     "qty": 150,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "pasticada",
+   "name": "Pašticada",
+   "type": "plat",
+   "countryCode": "HR",
+   "region": "Dalmatie",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Pa%C5%A1ticada_-_Dalmatinska_pa%C5%A1ticada.jpg/960px-Pa%C5%A1ticada_-_Dalmatinska_pa%C5%A1ticada.jpg",
+   "description": "Bœuf piqué de lard et d'ail, mariné au vinaigre puis braisé des heures dans une sauce au vin et aux pruneaux.",
+   "history": "La pašticada est le plat des grandes occasions en Dalmatie, sur la côte croate. On la sert surtout aux mariages et aux fêtes, avec des gnocchis maison.",
+   "difficulty": "Avancé",
+   "prep": 40,
+   "cook": 210,
+   "servings": 6,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Au prošek",
+     "Le vin doux de Dalmatie remplace une partie du vin rouge."
+    ],
+    [
+     "Avec des pâtes",
+     "Hors fête, on la sert avec des pâtes larges."
+    ]
+   ],
+   "steps": [
+    [
+     "Piquer et mariner",
+     "Piquez la viande de lard et d'ail, puis faites-la mariner.",
+     "Plus la marinade dure, plus la viande est tendre : une nuit au minimum.",
+     [
+      "Faites des entailles dans la viande et glissez-y les lardons et l'ail.",
+      "Couvrez de vinaigre allongé d'eau et laissez une nuit au frais.",
+      "Égouttez et séchez la viande, puis faites-la dorer 10 min sur toutes les faces."
+     ]
+    ],
+    [
+     "Braiser",
+     "Faites revenir les légumes puis braisez au vin.",
+     "Mouillez au fur et à mesure : la sauce doit rester sirupeuse.",
+     [
+      "Faites revenir les oignons et les carottes 10 min, ajoutez le concentré.",
+      "Remettez la viande, versez le vin, ajoutez les pruneaux et laissez braiser 3 h à couvert."
+     ]
+    ],
+    [
+     "Sauce et gnocchis",
+     "Mixez la sauce et faites cuire les gnocchis.",
+     "Tranchez la viande froide : les tranches restent nettes.",
+     [
+      "Retirez la viande et mixez la sauce.",
+      "Faites cuire les gnocchis 3 min dans l'eau bouillante salée.",
+      "Servez la viande tranchée nappée de sauce."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Bœuf",
+       "feu vif",
+       10
+      ]
+     ],
+     [
+      [
+       "Légumes",
+       "feu moyen",
+       10
+      ],
+      [
+       "Pašticada",
+       "feu doux, couvert",
+       180
+      ]
+     ],
+     [
+      [
+       "Gnocchis",
+       "eau bouillante",
+       3
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse",
+     [
+      "Deux tranches de bœuf.",
+      "Les gnocchis autour.",
+      "Beaucoup de sauce brune."
+     ],
+     "Avec un vin rouge de Dalmatie."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;1:1.0;2:1.0;5:2.0;6:2.0;8:2.0;4:2.1;7:2.1;9:3.0",
+   "photosEtapes": "mariner mijoter plat",
+   "country": "Croatie",
+   "countryRegion": "Europe",
+   "totalMin": 250,
+   "ingredients": [
+    {
+     "product": "Gîte de bœuf|g",
+     "name": "Gîte de bœuf",
+     "qty": 1500,
+     "unit": "g"
+    },
+    {
+     "product": "Lardons fumés|g",
+     "name": "Lardons fumés",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 6,
+     "unit": "gousses"
+    },
+    {
+     "product": "Vinaigre de vin|ml",
+     "name": "Vinaigre de vin",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "product": "Vin rouge|ml",
+     "name": "Vin rouge",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "product": "Oignons|pcs",
+     "name": "Oignons",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Carottes|pcs",
+     "name": "Carottes",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Pruneaux|g",
+     "name": "Pruneaux",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Concentré de tomate|g",
+     "name": "Concentré de tomate",
+     "qty": 40,
+     "unit": "g"
+    },
+    {
+     "product": "Gnocchis|g",
+     "name": "Gnocchis",
+     "qty": 800,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "silpancho",
+   "name": "Silpancho",
+   "type": "plat",
+   "countryCode": "BO",
+   "region": "Cochabamba",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Silpancho_Cochabambino.jpg/960px-Silpancho_Cochabambino.jpg",
+   "description": "Fine escalope de bœuf panée sur un lit de riz et de pommes de terre, avec un œuf au plat et une salade de tomate et oignon.",
+   "history": "Le silpancho est le plat emblématique de Cochabamba, en Bolivie. La viande est aplatie jusqu'à devenir presque aussi large que l'assiette.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 40,
+   "servings": 4,
+   "diets": [
+    "viande"
+   ],
+   "variants": [
+    [
+     "Trancapecho",
+     "Le silpancho est glissé dans un pain avec le riz et les pommes de terre."
+    ],
+    [
+     "Sans œuf",
+     "Certains le servent sans œuf, avec plus de salade."
+    ]
+   ],
+   "steps": [
+    [
+     "Riz et pommes de terre",
+     "Faites cuire le riz et les pommes de terre.",
+     "Cuisez les pommes de terre entières : elles se tiennent à la poêle.",
+     [
+      "Faites cuire le riz 12 min dans l'eau salée.",
+      "Faites cuire les pommes de terre 20 min à l'eau, puis coupez-les en rondelles et faites-les dorer 8 min."
+     ]
+    ],
+    [
+     "Escalopes",
+     "Aplatissez la viande et panez-la.",
+     "Tapez la viande à travers un film plastique : elle ne se déchire pas.",
+     [
+      "Aplatissez chaque tranche jusqu'à 3 mm, puis pressez-la dans la chapelure des deux côtés.",
+      "Faites-la frire 2 min par face dans l'huile chaude."
+     ]
+    ],
+    [
+     "Montage",
+     "Faites les œufs et la salade, puis montez l'assiette.",
+     "Gardez le jaune coulant : il sert de sauce.",
+     [
+      "Coupez tomates, oignon et piment en petits dés et salez.",
+      "Faites cuire les œufs au plat 3 min.",
+      "Montez : riz, pommes de terre, viande, œuf puis salade."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Riz",
+       "eau bouillante",
+       12
+      ],
+      [
+       "Pommes de terre",
+       "eau bouillante",
+       20
+      ],
+      [
+       "Rondelles",
+       "poêle, feu moyen",
+       8
+      ]
+     ],
+     [
+      [
+       "Escalope",
+       "friture, par face",
+       2
+      ]
+     ],
+     [
+      [
+       "Œufs",
+       "poêle, feu moyen",
+       3
+      ]
+     ]
+    ],
+    "dressage": [
+     "Grande assiette plate",
+     [
+      "Le riz et les pommes de terre au fond.",
+      "La viande par-dessus.",
+      "L'œuf et la salade sur le dessus."
+     ],
+     "Avec une sauce piquante llajwa."
+    ]
+   },
+   "cuissonIngredients": "2:1.0;3:1.1,1.2;0:2.0;1:2.0;7:2.0;4:3.0",
+   "photosEtapes": "riz friture oeufpoele",
+   "country": "Bolivie",
+   "countryRegion": "Amérique latine",
+   "totalMin": 70,
+   "ingredients": [
+    {
+     "product": "Tranches de bœuf fines|g",
+     "name": "Tranches de bœuf fines",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Chapelure|g",
+     "name": "Chapelure",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Riz long|g",
+     "name": "Riz long",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Pommes de terre|g",
+     "name": "Pommes de terre",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Oignon rouge|pcs",
+     "name": "Oignon rouge",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "product": "Piment jaune (locoto ou jalapeño)|pcs",
+     "name": "Piment jaune (locoto ou jalapeño)",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "kakik",
+   "name": "Kak'ik",
+   "type": "plat",
+   "countryCode": "GT",
+   "region": "Alta Verapaz",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2010.05.13.141849_Kac-iq_Fonda_Calle_Real_Antigua_Guatemala.jpg/960px-2010.05.13.141849_Kac-iq_Fonda_Calle_Real_Antigua_Guatemala.jpg",
+   "description": "Soupe rouge épicée de dinde aux tomates, piments secs grillés et coriandre, typique des Mayas q'eqchi'.",
+   "history": "Le kak'ik vient des communautés mayas q'eqchi' de Cobán, dans l'Alta Verapaz. Il a été déclaré patrimoine culturel immatériel du Guatemala en 2007.",
+   "difficulty": "Intermédiaire",
+   "prep": 25,
+   "cook": 90,
+   "servings": 6,
+   "diets": [
+    "viande",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au poulet",
+     "Le poulet remplace souvent la dinde, plus chère."
+    ],
+    [
+     "Avec tamalitos",
+     "On le sert avec des petits tamales de maïs à la place du riz."
+    ]
+   ],
+   "steps": [
+    [
+     "Bouillon de dinde",
+     "Faites cuire la dinde dans l'eau.",
+     "Écumez au début pour un bouillon clair.",
+     [
+      "Couvrez la dinde d'eau, ajoutez l'oignon, salez et faites cuire 60 min à frémissement."
+     ]
+    ],
+    [
+     "Recado",
+     "Grillez tomates et piments, puis mixez-les.",
+     "Ne laissez pas brûler les piments : ils deviendraient amers.",
+     [
+      "Faites griller à sec les tomates, les tomatillos et l'ail 8 min.",
+      "Faites griller les piments épépinés 1 min, puis mixez tout avec une louche de bouillon."
+     ]
+    ],
+    [
+     "Finir la soupe",
+     "Versez le recado dans le bouillon et faites cuire le riz.",
+     "Ajoutez la coriandre à la toute fin.",
+     [
+      "Versez le recado dans la marmite et laissez mijoter 20 min.",
+      "Faites cuire le riz 12 min à part.",
+      "Ajoutez la coriandre hachée et servez."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Dinde",
+       "petits frémissements",
+       60
+      ]
+     ],
+     [
+      [
+       "Tomates",
+       "poêle à sec",
+       8
+      ],
+      [
+       "Piments",
+       "poêle à sec",
+       1
+      ]
+     ],
+     [
+      [
+       "Kak'ik",
+       "petits frémissements",
+       20
+      ],
+      [
+       "Riz",
+       "eau bouillante",
+       12
+      ]
+     ]
+    ],
+    "dressage": [
+     "Bol profond",
+     [
+      "Un morceau de dinde.",
+      "Le bouillon rouge par-dessus.",
+      "Le riz à part."
+     ],
+     "Avec des tamalitos ou du riz blanc."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;6:1.0;1:2.0;2:2.0;5:2.0;3:2.1;4:2.1;7:3.0;8:3.1",
+   "photosEtapes": "mijoter mixer mijoter",
+   "country": "Guatemala",
+   "countryRegion": "Amérique latine",
+   "totalMin": 115,
+   "ingredients": [
+    {
+     "product": "Cuisses de dinde|g",
+     "name": "Cuisses de dinde",
+     "qty": 1500,
+     "unit": "g"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 6,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tomatillos en conserve|g",
+     "name": "Tomatillos en conserve",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Piments guajillo secs|pcs",
+     "name": "Piments guajillo secs",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Piment ancho sec|pcs",
+     "name": "Piment ancho sec",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 4,
+     "unit": "gousses"
+    },
+    {
+     "product": "Oignon|pcs",
+     "name": "Oignon",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Coriandre fraîche|botte",
+     "name": "Coriandre fraîche",
+     "qty": 1,
+     "unit": "botte"
+    },
+    {
+     "product": "Riz long|g",
+     "name": "Riz long",
+     "qty": 300,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "num-banh-chok",
+   "name": "Num banh chok",
+   "type": "plat",
+   "countryCode": "KH",
+   "region": "Cambodge",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Num_Banh_Chok_%28cropped%29.jpg/960px-Num_Banh_Chok_%28cropped%29.jpg",
+   "description": "Nouilles de riz fraîches nappées d'un bouillon vert au poisson et à la citronnelle, garnies d'herbes et de légumes crus.",
+   "history": "Le num banh chok est le petit-déjeuner populaire du Cambodge, vendu le matin par des marchandes ambulantes. Son bouillon vert vient du kroeung, une pâte de citronnelle, galanga et curcuma.",
+   "difficulty": "Intermédiaire",
+   "prep": 35,
+   "cook": 30,
+   "servings": 4,
+   "diets": [
+    "poisson",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au curry rouge",
+     "Une version au curry de poulet se sert les jours de fête."
+    ],
+    [
+     "Kampot",
+     "À Kampot, on ajoute du crabe au bouillon."
+    ]
+   ],
+   "steps": [
+    [
+     "Kroeung",
+     "Pilez la citronnelle, le galanga et le curcuma.",
+     "Émincez la citronnelle très finement avant de la piler.",
+     [
+      "Pilez ou mixez la citronnelle, le galanga et le curcuma en pâte.",
+      "Faites revenir la pâte 3 min dans une casserole avec un peu d'huile."
+     ]
+    ],
+    [
+     "Bouillon",
+     "Faites pocher le poisson et liez au lait de coco.",
+     "Le poisson doit s'effilocher dans le bouillon.",
+     [
+      "Ajoutez 800 ml d'eau et le poisson, laissez pocher 10 min.",
+      "Écrasez le poisson à la fourchette, versez le lait de coco et la sauce poisson et laissez frémir 10 min."
+     ]
+    ],
+    [
+     "Nouilles et garniture",
+     "Faites cuire les nouilles et préparez les légumes.",
+     "Rincez les nouilles à l'eau froide pour qu'elles ne collent pas.",
+     [
+      "Faites cuire les vermicelles 4 min, rincez-les.",
+      "Taillez le concombre en julienne et effeuillez les herbes.",
+      "Mettez les nouilles au fond des bols, versez le bouillon et garnissez."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Kroeung",
+       "feu moyen",
+       3
+      ]
+     ],
+     [
+      [
+       "Poisson",
+       "frémissement",
+       10
+      ],
+      [
+       "Bouillon au coco",
+       "frémissement",
+       10
+      ]
+     ],
+     [
+      [
+       "Nouilles",
+       "eau bouillante",
+       4
+      ]
+     ]
+    ],
+    "dressage": [
+     "Bol",
+     [
+      "Les nouilles blanches au fond.",
+      "Le bouillon vert-jaune.",
+      "Concombre, soja et herbes sur le dessus."
+     ],
+     "Avec un quartier de citron vert."
+    ]
+   },
+   "cuissonIngredients": "2:1.0;3:1.0;4:1.0;1:2.0;5:2.1;6:2.1;0:3.0",
+   "photosEtapes": "mortier poisson nouilles",
+   "country": "Cambodge",
+   "countryRegion": "Asie",
+   "totalMin": 65,
+   "ingredients": [
+    {
+     "product": "Vermicelles de riz|g",
+     "name": "Vermicelles de riz",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Filets de poisson blanc|g",
+     "name": "Filets de poisson blanc",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Citronnelle|tiges",
+     "name": "Citronnelle",
+     "qty": 3,
+     "unit": "tiges"
+    },
+    {
+     "product": "Galanga|g",
+     "name": "Galanga",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Curcuma frais|g",
+     "name": "Curcuma frais",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Lait de coco|ml",
+     "name": "Lait de coco",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "product": "Sauce poisson|ml",
+     "name": "Sauce poisson",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Concombre|pcs",
+     "name": "Concombre",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Germes de soja|g",
+     "name": "Germes de soja",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Menthe et basilic thaï|botte",
+     "name": "Menthe et basilic thaï",
+     "qty": 1,
+     "unit": "botte"
+    }
+   ]
+  },
+  {
+   "slug": "encebollado",
+   "name": "Encebollado",
+   "type": "plat",
+   "countryCode": "EC",
+   "region": "Côte équatorienne",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Encebollado_Ecuatoriano.jpg/960px-Encebollado_Ecuatoriano.jpg",
+   "description": "Soupe de thon et de manioc, surmontée d'oignons rouges marinés au citron et de coriandre.",
+   "history": "L'encebollado est le plat le plus populaire de la côte de l'Équateur, surtout à Guayaquil. On le mange le matin, et il a la réputation de remettre d'aplomb après une soirée.",
+   "difficulty": "Facile",
+   "prep": 25,
+   "cook": 45,
+   "servings": 4,
+   "diets": [
+    "poisson",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Mixto",
+     "On ajoute des crevettes au thon."
+    ],
+    [
+     "Avec chifles",
+     "Servi avec des chips de banane plantain verte."
+    ]
+   ],
+   "steps": [
+    [
+     "Oignons marinés",
+     "Faites mariner l'oignon rouge au citron.",
+     "Rincez l'oignon émincé à l'eau froide : il perd son âcreté.",
+     [
+      "Émincez finement les oignons, ajoutez une tomate en dés, le jus des citrons et du sel.",
+      "Laissez mariner 20 min."
+     ]
+    ],
+    [
+     "Bouillon",
+     "Faites cuire le thon dans un bouillon parfumé.",
+     "Ne faites pas bouillir trop fort : le thon durcit.",
+     [
+      "Faites revenir la tomate restante et le cumin dans l'huile 3 min.",
+      "Ajoutez 1,5 l d'eau et le thon, laissez frémir 15 min, puis effeuillez le thon."
+     ]
+    ],
+    [
+     "Manioc",
+     "Faites cuire le manioc dans le bouillon et servez.",
+     "Retirez la fibre centrale du manioc après cuisson.",
+     [
+      "Ajoutez le manioc en morceaux et faites cuire 25 min.",
+      "Servez dans des bols, avec les oignons marinés et la coriandre."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Oignons",
+       "marinade",
+       20
+      ]
+     ],
+     [
+      [
+       "Tomate et cumin",
+       "feu moyen",
+       3
+      ],
+      [
+       "Thon",
+       "frémissement",
+       15
+      ]
+     ],
+     [
+      [
+       "Manioc",
+       "frémissement",
+       25
+      ]
+     ]
+    ],
+    "dressage": [
+     "Bol profond",
+     [
+      "Le manioc et le thon.",
+      "Le bouillon fumant.",
+      "Les oignons rouges et la coriandre."
+     ],
+     "Avec du pop-corn ou des chifles, comme à Guayaquil."
+    ]
+   },
+   "cuissonIngredients": "2:1.0;4:1.0;3:2.0;6:2.0;7:2.0;0:2.1;1:3.0",
+   "photosEtapes": "oignon poisson mijoter",
+   "country": "Équateur",
+   "countryRegion": "Amérique latine",
+   "totalMin": 70,
+   "ingredients": [
+    {
+     "product": "Longe de thon|g",
+     "name": "Longe de thon",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Manioc surgelé|g",
+     "name": "Manioc surgelé",
+     "qty": 600,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons rouges|pcs",
+     "name": "Oignons rouges",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Citrons verts|pcs",
+     "name": "Citrons verts",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Coriandre fraîche|botte",
+     "name": "Coriandre fraîche",
+     "qty": 1,
+     "unit": "botte"
+    },
+    {
+     "product": "Cumin moulu|g",
+     "name": "Cumin moulu",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 30,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "lahpet-thoke",
+   "name": "Lahpet thoke",
+   "type": "entree",
+   "countryCode": "MM",
+   "region": "Birmanie",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Laphet_thoke.JPG/960px-Laphet_thoke.JPG",
+   "description": "Salade de feuilles de thé fermentées, chou, tomate, cacahuètes, fèves frites et graines de sésame grillées.",
+   "history": "En Birmanie, les feuilles de thé ne se boivent pas seulement : on les fait fermenter pour les manger. La salade lahpet thoke se partage avec les invités, en signe d'accueil.",
+   "difficulty": "Facile",
+   "prep": 25,
+   "cook": 10,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Lahpet en plateau",
+     "Les ingrédients sont servis séparés, chacun compose sa bouchée."
+    ],
+    [
+     "Aux crevettes séchées",
+     "Une version non végétale ajoute des crevettes séchées."
+    ]
+   ],
+   "steps": [
+    [
+     "Croquant",
+     "Faites frire l'ail, les fèves et griller le sésame.",
+     "Faites tremper les fèves une nuit : elles gonflent et croustillent à la friture.",
+     [
+      "Faites frire l'ail émincé 2 min dans l'huile, gardez l'huile parfumée.",
+      "Faites frire les fèves trempées et séchées 5 min.",
+      "Faites griller le sésame à sec 2 min."
+     ]
+    ],
+    [
+     "Thé",
+     "Assaisonnez les feuilles de thé.",
+     "Goûtez le lahpet avant : certains sont très salés.",
+     [
+      "Mélangez les feuilles de thé avec deux cuillères d'huile à l'ail et le jus du citron."
+     ]
+    ],
+    [
+     "Salade",
+     "Mélangez tout au dernier moment.",
+     "Mélangez à la main : les saveurs se répartissent mieux.",
+     [
+      "Émincez le chou très fin et coupez les tomates en dés.",
+      "Mélangez le chou, les tomates et le thé, puis ajoutez les cacahuètes, les fèves, l'ail frit et le sésame.",
+      "Laissez reposer 1 min et servez."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Ail",
+       "friture douce",
+       2
+      ],
+      [
+       "Fèves",
+       "friture",
+       5
+      ],
+      [
+       "Sésame",
+       "poêle à sec",
+       2
+      ]
+     ],
+     [
+      [
+       "Thé",
+       "repos",
+       5
+      ]
+     ],
+     [
+      [
+       "Salade",
+       "repos",
+       1
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette creuse",
+     [
+      "Le chou et la tomate en dessous.",
+      "Le thé vert sombre au centre.",
+      "Les croquants par-dessus."
+     ],
+     "Avec un thé vert chaud, comme en Birmanie."
+    ]
+   },
+   "cuissonIngredients": "6:1.0;8:1.0;4:1.1;5:1.2;0:2.0;7:2.0;1:3.0;2:3.0;3:3.0",
+   "photosEtapes": "friture herbes salade",
+   "country": "Birmanie",
+   "countryRegion": "Asie",
+   "totalMin": 35,
+   "ingredients": [
+    {
+     "product": "Feuilles de thé fermentées (lahpet)|g",
+     "name": "Feuilles de thé fermentées (lahpet)",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Chou blanc|g",
+     "name": "Chou blanc",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Cacahuètes|g",
+     "name": "Cacahuètes",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Fèves sèches pelées|g",
+     "name": "Fèves sèches pelées",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Graines de sésame|g",
+     "name": "Graines de sésame",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Citron vert|pcs",
+     "name": "Citron vert",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Huile d'arachide|ml",
+     "name": "Huile d'arachide",
+     "qty": 60,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "qutab",
+   "name": "Qutab",
+   "type": "entree",
+   "countryCode": "AZ",
+   "region": "Azerbaïdjan",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Azerbaijani_national_dish_Qutab_with_herbs.jpg/960px-Azerbaijani_national_dish_Qutab_with_herbs.jpg",
+   "description": "Galettes très fines pliées en demi-lune, farcies d'herbes fraîches, cuites à sec et beurrées à la sortie de la poêle.",
+   "history": "Le qutab est un en-cas de tous les jours en Azerbaïdjan, vendu dans la rue et préparé à la maison. On le farcit d'herbes au printemps, de viande ou de potiron le reste de l'année.",
+   "difficulty": "Intermédiaire",
+   "prep": 40,
+   "cook": 20,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Ət qutabı",
+     "Farci de viande d'agneau hachée."
+    ],
+    [
+     "Au potiron",
+     "Une farce de potiron et de grenade, en automne."
+    ]
+   ],
+   "steps": [
+    [
+     "Pâte",
+     "Pétrissez une pâte souple et laissez-la reposer.",
+     "La pâte doit être assez molle pour s'étaler très fin.",
+     [
+      "Mélangez la farine avec 220 ml d'eau tiède et une pincée de sel.",
+      "Pétrissez 8 min puis laissez reposer 30 min sous un torchon."
+     ]
+    ],
+    [
+     "Farce",
+     "Faites tomber les herbes rapidement.",
+     "Pressez bien les herbes : trop d'eau ferait éclater les galettes.",
+     [
+      "Hachez les épinards, les herbes et la ciboule.",
+      "Faites-les tomber 3 min dans une noix de beurre, salez et laissez tiédir."
+     ]
+    ],
+    [
+     "Galettes",
+     "Étalez, garnissez, pliez et cuisez à sec.",
+     "Une poêle bien chaude sans matière grasse donne les taches dorées.",
+     [
+      "Divisez la pâte en 12 boules et étalez-les en disques très fins.",
+      "Garnissez une moitié de farce, repliez et pincez les bords.",
+      "Faites cuire 2 min par face dans une poêle sèche, puis badigeonnez de beurre."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pâte",
+       "repos",
+       30
+      ]
+     ],
+     [
+      [
+       "Herbes",
+       "feu moyen",
+       3
+      ]
+     ],
+     [
+      [
+       "Qutab",
+       "poêle sèche, par face",
+       2
+      ]
+     ]
+    ],
+    "dressage": [
+     "Plat",
+     [
+      "Les qutabs empilés.",
+      "Saupoudrés de sumac.",
+      "Un bol de yaourt à côté."
+     ],
+     "Avec du yaourt et un thé noir."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;1:2.0;2:2.0;3:2.0;4:2.0;5:3.0",
+   "photosEtapes": "petrir herbes galette",
+   "country": "Azerbaïdjan",
+   "countryRegion": "Asie",
+   "totalMin": 60,
+   "ingredients": [
+    {
+     "product": "Farine de blé|g",
+     "name": "Farine de blé",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Épinards frais|g",
+     "name": "Épinards frais",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Coriandre fraîche|botte",
+     "name": "Coriandre fraîche",
+     "qty": 1,
+     "unit": "botte"
+    },
+    {
+     "product": "Aneth|botte",
+     "name": "Aneth",
+     "qty": 1,
+     "unit": "botte"
+    },
+    {
+     "product": "Ciboule|botte",
+     "name": "Ciboule",
+     "qty": 1,
+     "unit": "botte"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 80,
+     "unit": "g"
+    },
+    {
+     "product": "Yaourt nature|g",
+     "name": "Yaourt nature",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Sumac|g",
+     "name": "Sumac",
+     "qty": 10,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "mangu",
+   "name": "Mangú",
+   "type": "entree",
+   "countryCode": "DO",
+   "region": "République dominicaine",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mang%C3%BA_with_Veggie_Meat.JPG/960px-Mang%C3%BA_with_Veggie_Meat.JPG",
+   "description": "Purée de bananes plantains vertes au beurre, couverte d'oignons rouges confits au vinaigre.",
+   "history": "Le mangú est le petit-déjeuner dominicain par excellence. Servi avec du salami frit, du fromage frit et un œuf, il forme les « tres golpes ».",
+   "difficulty": "Facile",
+   "prep": 15,
+   "cook": 25,
+   "servings": 4,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Los tres golpes",
+     "Avec salami frit, fromage frit et œuf au plat."
+    ],
+    [
+     "À l'eau froide",
+     "On ajoute de l'eau froide en écrasant pour une purée plus lisse."
+    ]
+   ],
+   "steps": [
+    [
+     "Plantains",
+     "Épluchez et faites bouillir les plantains.",
+     "Incisez la peau dans la longueur : elle s'enlève d'un coup.",
+     [
+      "Épluchez les plantains, coupez-les en tronçons et faites-les cuire 20 min dans l'eau salée."
+     ]
+    ],
+    [
+     "Oignons",
+     "Faites revenir les oignons et déglacez au vinaigre.",
+     "Gardez les oignons un peu croquants.",
+     [
+      "Faites revenir les oignons en rondelles dans l'huile 5 min, versez le vinaigre et salez.",
+      "Faites dorer le fromage en tranches 2 min par face."
+     ]
+    ],
+    [
+     "Écraser",
+     "Écrasez les plantains avec le beurre.",
+     "Écrasez tant que c'est chaud, avec un peu d'eau de cuisson.",
+     [
+      "Égouttez les plantains en gardant un verre d'eau.",
+      "Écrasez-les avec le beurre et un peu d'eau de cuisson jusqu'à une purée lisse.",
+      "Servez couvert d'oignons, avec le fromage grillé."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Plantains",
+       "eau bouillante",
+       20
+      ]
+     ],
+     [
+      [
+       "Oignons",
+       "feu moyen",
+       5
+      ],
+      [
+       "Fromage",
+       "poêle, par face",
+       2
+      ]
+     ],
+     [
+      [
+       "Purée",
+       "repos",
+       1
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette plate",
+     [
+      "La purée en dôme.",
+      "Les oignons roses dessus.",
+      "Le fromage doré à côté."
+     ],
+     "Avec un café noir, au petit-déjeuner."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;2:2.0;3:2.0;4:2.0;5:2.1;1:3.0",
+   "photosEtapes": "plantain oignon hache",
+   "country": "République dominicaine",
+   "countryRegion": "Caraïbes",
+   "totalMin": 40,
+   "ingredients": [
+    {
+     "product": "Bananes plantains vertes|pcs",
+     "name": "Bananes plantains vertes",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Oignons rouges|pcs",
+     "name": "Oignons rouges",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Vinaigre de vin blanc|ml",
+     "name": "Vinaigre de vin blanc",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 30,
+     "unit": "ml"
+    },
+    {
+     "product": "Fromage à griller|g",
+     "name": "Fromage à griller",
+     "qty": 200,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "ashlan-fu",
+   "name": "Ashlan-fu",
+   "type": "entree",
+   "countryCode": "KG",
+   "region": "Karakol",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ashlan-fu_in_Karakol.jpg/960px-Ashlan-fu_in_Karakol.jpg",
+   "description": "Soupe froide et pimentée de nouilles épaisses et de gelée d'amidon, avec un bouillon vinaigré et des œufs.",
+   "history": "L'ashlan-fu est la spécialité de Karakol, au bord du lac Issyk-Koul. Elle vient des Doungans, des musulmans d'origine chinoise installés au Kirghizistan au XIXe siècle.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 30,
+   "servings": 4,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Chaude",
+     "En hiver, certains cafés la servent tiède."
+    ],
+    [
+     "À la viande",
+     "Une version ajoute du bœuf sauté au poivron."
+    ]
+   ],
+   "steps": [
+    [
+     "Gelée",
+     "Préparez la gelée d'amidon.",
+     "Remuez sans arrêt : la fécule épaissit d'un coup.",
+     [
+      "Délayez la fécule dans 600 ml d'eau et faites cuire 6 min en remuant jusqu'à ce que le mélange devienne translucide.",
+      "Versez dans un plat, laissez refroidir puis coupez en bâtonnets."
+     ]
+    ],
+    [
+     "Sauce",
+     "Faites revenir légumes, ail et piment.",
+     "Le piment chauffé dans l'huile donne la couleur rouge.",
+     [
+      "Faites revenir le poivron, les tomates et l'ail 8 min dans l'huile avec le piment.",
+      "Ajoutez 1 l d'eau et le vinaigre, salez et laissez refroidir.",
+      "Faites une omelette fine 2 min et coupez-la en lanières."
+     ]
+    ],
+    [
+     "Nouilles",
+     "Faites cuire les nouilles et montez les bols.",
+     "Rincez les nouilles à l'eau froide.",
+     [
+      "Faites cuire les nouilles 8 min, rincez-les à l'eau froide.",
+      "Mettez nouilles, gelée et omelette dans les bols, puis versez le bouillon froid."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Gelée",
+       "feu moyen",
+       6
+      ]
+     ],
+     [
+      [
+       "Légumes pimentés",
+       "feu moyen",
+       8
+      ],
+      [
+       "Omelette",
+       "poêle",
+       2
+      ]
+     ],
+     [
+      [
+       "Nouilles",
+       "eau bouillante",
+       8
+      ]
+     ]
+    ],
+    "dressage": [
+     "Bol",
+     [
+      "Les nouilles et la gelée.",
+      "Le bouillon rouge froid.",
+      "Les lanières d'œuf dessus."
+     ],
+     "Avec des petits pains frits doungans."
+    ]
+   },
+   "cuissonIngredients": "1:1.0;3:2.0;4:2.0;5:2.0;7:2.0;8:2.0;6:2.0;2:2.1;0:3.0",
+   "photosEtapes": "fouet legumes nouilles",
+   "country": "Kirghizistan",
+   "countryRegion": "Asie",
+   "totalMin": 60,
+   "ingredients": [
+    {
+     "product": "Nouilles de blé épaisses|g",
+     "name": "Nouilles de blé épaisses",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Fécule de pomme de terre|g",
+     "name": "Fécule de pomme de terre",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Poivron rouge|pcs",
+     "name": "Poivron rouge",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Tomates|pcs",
+     "name": "Tomates",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Ail|gousses",
+     "name": "Ail",
+     "qty": 3,
+     "unit": "gousses"
+    },
+    {
+     "product": "Vinaigre de riz|ml",
+     "name": "Vinaigre de riz",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Piment en poudre|g",
+     "name": "Piment en poudre",
+     "qty": 10,
+     "unit": "g"
+    },
+    {
+     "product": "Huile neutre|ml",
+     "name": "Huile neutre",
+     "qty": 40,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "sel-roti",
+   "name": "Sel roti",
+   "type": "dessert",
+   "countryCode": "NP",
+   "region": "Népal",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Sel_Roti_Nepal.jpg/960px-Sel_Roti_Nepal.jpg",
+   "description": "Anneaux de pâte de riz sucrée frits, croustillants dehors et moelleux dedans.",
+   "history": "Le sel roti se prépare au Népal pour les grandes fêtes, surtout Tihar et Dashain. On le façonne à la main en versant la pâte en cercle dans l'huile chaude.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 30,
+   "servings": 6,
+   "diets": [
+    "vegetarien",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Sans banane",
+     "La pâte est faite seulement de riz, sucre, ghee et lait."
+    ],
+    [
+     "Salé",
+     "Rare, mais certaines familles en font sans sucre pour accompagner les currys."
+    ]
+   ],
+   "steps": [
+    [
+     "Tremper le riz",
+     "Faites tremper le riz une nuit.",
+     "Le trempage permet de mixer le riz cru en pâte fine.",
+     [
+      "Couvrez le riz d'eau et laissez tremper une nuit.",
+      "Égouttez."
+     ]
+    ],
+    [
+     "Pâte",
+     "Mixez le riz avec les autres ingrédients.",
+     "La pâte doit couler comme une pâte à crêpes épaisse.",
+     [
+      "Mixez le riz avec le sucre, la banane, le ghee, le lait et la cardamome.",
+      "Laissez reposer 30 min."
+     ]
+    ],
+    [
+     "Frire",
+     "Versez la pâte en anneaux dans l'huile chaude.",
+     "Un flacon souple aide à former des cercles réguliers.",
+     [
+      "Chauffez l'huile à 170 °C.",
+      "Versez la pâte en cercle, faites frire 1 min par face et retournez avec une baguette.",
+      "Égouttez sur du papier absorbant."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Riz",
+       "trempage",
+       480
+      ]
+     ],
+     [
+      [
+       "Pâte",
+       "repos",
+       30
+      ]
+     ],
+     [
+      [
+       "Sel roti",
+       "friture 170 °C, par face",
+       1
+      ]
+     ]
+    ],
+    "dressage": [
+     "Panier ou assiette",
+     [
+      "Les anneaux empilés.",
+      "Dorés et brillants.",
+      "Encore tièdes."
+     ],
+     "Avec un thé au lait épicé."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;1:2.0;2:2.0;3:2.0;4:2.0;5:2.0;6:3.0",
+   "photosEtapes": "riz mixer friture",
+   "country": "Népal",
+   "countryRegion": "Asie",
+   "totalMin": 60,
+   "ingredients": [
+    {
+     "product": "Riz rond|g",
+     "name": "Riz rond",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 120,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre clarifié (ghee)|g",
+     "name": "Beurre clarifié (ghee)",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Banane mûre|pcs",
+     "name": "Banane mûre",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Lait|ml",
+     "name": "Lait",
+     "qty": 200,
+     "unit": "ml"
+    },
+    {
+     "product": "Cardamome moulue|g",
+     "name": "Cardamome moulue",
+     "qty": 3,
+     "unit": "g"
+    },
+    {
+     "product": "Huile de friture|ml",
+     "name": "Huile de friture",
+     "qty": 1000,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "potica",
+   "name": "Potica",
+   "type": "dessert",
+   "countryCode": "SI",
+   "region": "Slovénie",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Potica_%289501040588%29.jpg/960px-Potica_%289501040588%29.jpg",
+   "description": "Brioche roulée en spirale autour d'une farce aux noix, au miel et à la cannelle, cuite dans un moule rond.",
+   "history": "La potica est le gâteau de fête de la Slovénie, servi à Pâques et à Noël. Il en existe des dizaines de garnitures, mais la farce aux noix reste la plus courante.",
+   "difficulty": "Avancé",
+   "prep": 60,
+   "cook": 60,
+   "servings": 10,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "À l'estragon",
+     "Une farce de fromage frais et d'estragon."
+    ],
+    [
+     "Aux graines de pavot",
+     "Une farce de pavot moulu au lait."
+    ]
+   ],
+   "steps": [
+    [
+     "Pâte",
+     "Pétrissez une pâte levée et laissez-la pousser.",
+     "Une pâte souple s'étale plus fin.",
+     [
+      "Mélangez la farine, 200 ml de lait tiède avec la levure, 80 g de beurre fondu, la moitié du sucre et deux jaunes.",
+      "Pétrissez 10 min, puis laissez lever 60 min."
+     ]
+    ],
+    [
+     "Farce",
+     "Préparez la farce aux noix.",
+     "Moulez les noix finement : la spirale est plus nette.",
+     [
+      "Portez 250 ml de lait à ébullition avec le miel et le reste de beurre, versez sur les noix moulues.",
+      "Ajoutez la cannelle, le reste de sucre et un blanc d'œuf, mélangez."
+     ]
+    ],
+    [
+     "Rouler et cuire",
+     "Étalez, garnissez, roulez et faites cuire.",
+     "Laissez refroidir avant de démouler : elle se casse tiède.",
+     [
+      "Étalez la pâte en rectangle fin, couvrez de farce et roulez serré.",
+      "Placez dans un moule rond beurré, laissez lever 30 min et dorez à l'œuf.",
+      "Faites cuire 60 min au four à 170 °C."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pâte",
+       "levée",
+       60
+      ]
+     ],
+     [
+      [
+       "Lait au miel",
+       "feu moyen",
+       3
+      ]
+     ],
+     [
+      [
+       "Potica",
+       "four 170 °C",
+       60
+      ]
+     ]
+    ],
+    "dressage": [
+     "Planche",
+     [
+      "La potica en tranches.",
+      "La spirale bien visible.",
+      "Saupoudrée de sucre glace."
+     ],
+     "Avec un café ou un vin blanc doux."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;2:1.0;4:1.0;7:2.0;6:2.0;8:2.0;1:2.0;3:1.0;5:3.0",
+   "photosEtapes": "petrir noix four",
+   "country": "Slovénie",
+   "countryRegion": "Europe",
+   "totalMin": 120,
+   "ingredients": [
+    {
+     "product": "Farine de blé|g",
+     "name": "Farine de blé",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Lait|ml",
+     "name": "Lait",
+     "qty": 450,
+     "unit": "ml"
+    },
+    {
+     "product": "Levure de boulanger fraîche|g",
+     "name": "Levure de boulanger fraîche",
+     "qty": 20,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 130,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 3,
+     "unit": "pcs"
+    },
+    {
+     "product": "Noix|g",
+     "name": "Noix",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Miel|g",
+     "name": "Miel",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Cannelle|g",
+     "name": "Cannelle",
+     "qty": 5,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "gata",
+   "name": "Gata",
+   "type": "dessert",
+   "countryCode": "AM",
+   "region": "Arménie",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Gata_%28p%C3%A2tisserie%29.jpg/960px-Gata_%28p%C3%A2tisserie%29.jpg",
+   "description": "Gâteau feuilleté et brioché garni d'un mélange sablé de farine, beurre et sucre, appelé khoriz.",
+   "history": "La gata est une pâtisserie arménienne de fête, préparée notamment pour la Chandeleur arménienne (Tyarnndaraj). Les régions ont chacune leur forme, ronde ou roulée, et leur décor.",
+   "difficulty": "Intermédiaire",
+   "prep": 45,
+   "cook": 35,
+   "servings": 8,
+   "diets": [
+    "vegetarien"
+   ],
+   "variants": [
+    [
+     "Gata de Garni",
+     "Une version roulée et coupée en tronçons."
+    ],
+    [
+     "Aux noix",
+     "Des noix hachées sont ajoutées au khoriz."
+    ]
+   ],
+   "steps": [
+    [
+     "Pâte",
+     "Mélangez farine, crème, beurre et levure.",
+     "Pâte souple mais non collante : ajoutez un peu de farine si besoin.",
+     [
+      "Mélangez 350 g de farine, la crème, 120 g de beurre fondu, la levure et un œuf.",
+      "Pétrissez puis laissez reposer 60 min au frais."
+     ]
+    ],
+    [
+     "Khoriz",
+     "Préparez la garniture sablée.",
+     "Le beurre doit être mou, pas fondu.",
+     [
+      "Mélangez le reste de farine, le reste de beurre, le sucre et la vanille du bout des doigts."
+     ]
+    ],
+    [
+     "Façonner et cuire",
+     "Garnissez, roulez et dorez.",
+     "Piquez le dessus pour qu'il ne gonfle pas.",
+     [
+      "Étalez la pâte en rectangle, couvrez de khoriz, roulez puis aplatissez en galette.",
+      "Dorez au jaune d'œuf, dessinez des motifs à la fourchette.",
+      "Faites cuire 35 min au four à 180 °C."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Pâte",
+       "repos au frais",
+       60
+      ]
+     ],
+     [
+      [
+       "Khoriz",
+       "repos",
+       5
+      ]
+     ],
+     [
+      [
+       "Gata",
+       "four 180 °C",
+       35
+      ]
+     ]
+    ],
+    "dressage": [
+     "Planche",
+     [
+      "La gata en parts.",
+      "Le dessus doré et décoré.",
+      "La garniture sablée visible."
+     ],
+     "Avec un café arménien."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;2:1.0;3:1.0;4:2.0;6:2.0;1:1.0;5:3.0",
+   "photosEtapes": "petrir abaisse four",
+   "country": "Arménie",
+   "countryRegion": "Asie",
+   "totalMin": 80,
+   "ingredients": [
+    {
+     "product": "Farine de blé|g",
+     "name": "Farine de blé",
+     "qty": 500,
+     "unit": "g"
+    },
+    {
+     "product": "Beurre|g",
+     "name": "Beurre",
+     "qty": 250,
+     "unit": "g"
+    },
+    {
+     "product": "Crème fraîche|g",
+     "name": "Crème fraîche",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Levure de boulanger sèche|g",
+     "name": "Levure de boulanger sèche",
+     "qty": 7,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Œufs|pcs",
+     "name": "Œufs",
+     "qty": 2,
+     "unit": "pcs"
+    },
+    {
+     "product": "Vanille liquide|ml",
+     "name": "Vanille liquide",
+     "qty": 5,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "imqaret",
+   "name": "Imqaret",
+   "type": "dessert",
+   "countryCode": "MT",
+   "region": "Malte",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Homemade_Imqaret.jpg/960px-Homemade_Imqaret.jpg",
+   "description": "Losanges de pâte frits, fourrés de dattes parfumées à l'anis, aux agrumes et au clou de girofle.",
+   "history": "Les imqaret se vendent sur les marchés et dans les fêtes de village à Malte. Leur origine est liée aux pâtisseries de dattes d'Afrique du Nord, comme le makroud.",
+   "difficulty": "Intermédiaire",
+   "prep": 40,
+   "cook": 20,
+   "servings": 6,
+   "diets": [
+    "vegan"
+   ],
+   "variants": [
+    [
+     "Au four",
+     "Une version plus légère est cuite au four."
+    ],
+    [
+     "Avec de la glace",
+     "On les sert chauds avec une boule de glace vanille."
+    ]
+   ],
+   "steps": [
+    [
+     "Farce",
+     "Faites cuire les dattes avec les épices.",
+     "Une pâte de dattes bien lisse s'étale plus facilement.",
+     [
+      "Faites cuire les dattes avec 100 ml d'eau, le zeste d'orange, l'anis et le girofle 8 min en écrasant.",
+      "Laissez refroidir."
+     ]
+    ],
+    [
+     "Pâte",
+     "Pétrissez une pâte à l'huile et au vin.",
+     "Laissez reposer : la pâte se détend.",
+     [
+      "Mélangez la farine, l'huile d'olive, le vin et un peu d'eau.",
+      "Laissez reposer 30 min."
+     ]
+    ],
+    [
+     "Façonner et frire",
+     "Roulez la farce dans la pâte, coupez et faites frire.",
+     "Coupez en biais pour la forme en losange.",
+     [
+      "Étalez la pâte en bandes, posez un boudin de farce, repliez et soudez.",
+      "Coupez en losanges.",
+      "Faites frire 4 min dans l'huile à 170 °C et égouttez."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Dattes",
+       "feu doux",
+       8
+      ]
+     ],
+     [
+      [
+       "Pâte",
+       "repos",
+       30
+      ]
+     ],
+     [
+      [
+       "Imqaret",
+       "friture 170 °C",
+       4
+      ]
+     ]
+    ],
+    "dressage": [
+     "Assiette",
+     [
+      "Les losanges dorés.",
+      "La farce sombre visible sur les côtés.",
+      "Encore chauds."
+     ],
+     "Avec une glace à la vanille."
+    ]
+   },
+   "cuissonIngredients": "1:1.0;3:1.0;4:1.0;5:1.0;0:2.0;2:2.0;6:2.0;7:3.0",
+   "photosEtapes": "mijoter petrir friture",
+   "country": "Malte",
+   "countryRegion": "Europe",
+   "totalMin": 60,
+   "ingredients": [
+    {
+     "product": "Farine de blé|g",
+     "name": "Farine de blé",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Dattes dénoyautées|g",
+     "name": "Dattes dénoyautées",
+     "qty": 400,
+     "unit": "g"
+    },
+    {
+     "product": "Huile d'olive|ml",
+     "name": "Huile d'olive",
+     "qty": 60,
+     "unit": "ml"
+    },
+    {
+     "product": "Graines d'anis|g",
+     "name": "Graines d'anis",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Orange|pcs",
+     "name": "Orange",
+     "qty": 1,
+     "unit": "pcs"
+    },
+    {
+     "product": "Clous de girofle moulus|g",
+     "name": "Clous de girofle moulus",
+     "qty": 2,
+     "unit": "g"
+    },
+    {
+     "product": "Vin blanc|ml",
+     "name": "Vin blanc",
+     "qty": 80,
+     "unit": "ml"
+    },
+    {
+     "product": "Huile de friture|ml",
+     "name": "Huile de friture",
+     "qty": 1000,
+     "unit": "ml"
+    }
+   ]
+  },
+  {
+   "slug": "churchkhela",
+   "name": "Churchkhela",
+   "type": "dessert",
+   "countryCode": "GE",
+   "region": "Kakhétie",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%C3%87ur%C3%A7hela.jpg/960px-%C3%87ur%C3%A7hela.jpg",
+   "description": "Chapelets de noix enfilés sur un fil et enrobés de jus de raisin épaissi à la farine, puis séchés.",
+   "history": "La churchkhela se fabrique en Géorgie à l'automne, après les vendanges, avec le jus de raisin frais. Les chapelets sèchent pendant des jours et se gardent pour l'hiver.",
+   "difficulty": "Avancé",
+   "prep": 40,
+   "cook": 30,
+   "servings": 6,
+   "diets": [
+    "vegan"
+   ],
+   "variants": [
+    [
+     "Aux noisettes",
+     "En Iméréthie, on utilise des noisettes."
+    ],
+    [
+     "Au jus de grenade",
+     "Une version au jus de grenade, plus acidulée."
+    ]
+   ],
+   "steps": [
+    [
+     "Enfiler",
+     "Enfilez les noix sur du fil.",
+     "Faites un nœud en bout de fil pour retenir la première noix.",
+     [
+      "Avec une aiguille, enfilez les cerneaux sur des fils de 30 cm.",
+      "Laissez une boucle en haut pour suspendre."
+     ]
+    ],
+    [
+     "Tatara",
+     "Épaississez le jus de raisin avec la farine.",
+     "Fouettez sans arrêt pour éviter les grumeaux.",
+     [
+      "Faites réduire 1,2 l de jus avec le sucre 15 min.",
+      "Délayez la farine dans le reste de jus froid, versez et faites épaissir 10 min en fouettant."
+     ]
+    ],
+    [
+     "Enrober",
+     "Trempez les chapelets plusieurs fois.",
+     "Attendez que chaque couche fige avant la suivante.",
+     [
+      "Trempez chaque chapelet dans la crème chaude et suspendez-le.",
+      "Recommencez trois fois à 10 min d'intervalle.",
+      "Laissez sécher plusieurs jours dans un endroit aéré."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Chapelets",
+       "préparation",
+       15
+      ]
+     ],
+     [
+      [
+       "Jus de raisin",
+       "feu moyen",
+       15
+      ],
+      [
+       "Tatara",
+       "feu doux",
+       10
+      ]
+     ],
+     [
+      [
+       "Couches",
+       "séchage entre deux bains",
+       10
+      ]
+     ]
+    ],
+    "dressage": [
+     "Planche",
+     [
+      "La churchkhela coupée en rondelles.",
+      "Les noix visibles au centre.",
+      "L'enrobage brillant."
+     ],
+     "Avec un verre de vin rouge géorgien."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;4:1.0;1:2.0,2.1;3:2.0;2:2.1",
+   "photosEtapes": "noix fouet plat",
+   "country": "Géorgie",
+   "countryRegion": "Europe",
+   "totalMin": 70,
+   "ingredients": [
+    {
+     "product": "Cerneaux de noix|g",
+     "name": "Cerneaux de noix",
+     "qty": 300,
+     "unit": "g"
+    },
+    {
+     "product": "Jus de raisin pur|ml",
+     "name": "Jus de raisin pur",
+     "qty": 1500,
+     "unit": "ml"
+    },
+    {
+     "product": "Farine de blé|g",
+     "name": "Farine de blé",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Fil de cuisine|pcs",
+     "name": "Fil de cuisine",
+     "qty": 1,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "canelazo",
+   "name": "Canelazo",
+   "type": "cocktail",
+   "countryCode": "EC",
+   "region": "Andes équatoriennes",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Canelazo.jpg/960px-Canelazo.jpg",
+   "description": "Boisson chaude à la cannelle, au jus de naranjilla et au sucre de canne, relevée d'alcool de canne.",
+   "history": "Le canelazo se boit dans les Andes, en Équateur et en Colombie, pour lutter contre le froid des hauts plateaux. On le sert pendant les fêtes de Quito, en décembre.",
+   "difficulty": "Facile",
+   "prep": 10,
+   "cook": 20,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Sans alcool",
+     "Les enfants boivent la même infusion sans rhum."
+    ],
+    [
+     "À la mûre",
+     "Du jus de mûre remplace la naranjilla."
+    ]
+   ],
+   "steps": [
+    [
+     "Infusion",
+     "Faites bouillir l'eau avec la cannelle et le sucre.",
+     "Laissez infuser longtemps pour un goût de cannelle prononcé.",
+     [
+      "Faites bouillir 1 l d'eau avec la cannelle, le girofle et la panela 15 min."
+     ]
+    ],
+    [
+     "Fruit",
+     "Ajoutez le jus de naranjilla.",
+     "Ne faites plus bouillir après le jus.",
+     [
+      "Versez la pulpe de naranjilla et chauffez 5 min.",
+      "Filtrez."
+     ]
+    ],
+    [
+     "Servir",
+     "Ajoutez l'alcool dans les tasses.",
+     "Servez très chaud.",
+     [
+      "Versez 40 ml de rhum par tasse et complétez avec l'infusion chaude.",
+      "Servez aussitôt, 1 min après le mélange."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Infusion",
+       "ébullition",
+       15
+      ]
+     ],
+     [
+      [
+       "Naranjilla",
+       "feu doux",
+       5
+      ]
+     ],
+     [
+      [
+       "Canelazo",
+       "service",
+       1
+      ]
+     ]
+    ],
+    "dressage": [
+     "Tasse",
+     [
+      "La boisson fumante.",
+      "Un bâton de cannelle.",
+      "Un sucre de canne sur le bord."
+     ],
+     "Avec des empanadas de viento."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;1:1.0;4:1.0;2:2.0;3:3.0",
+   "photosEtapes": "casserole verser verser",
+   "country": "Équateur",
+   "countryRegion": "Amérique latine",
+   "totalMin": 30,
+   "ingredients": [
+    {
+     "product": "Bâtons de cannelle|pcs",
+     "name": "Bâtons de cannelle",
+     "qty": 4,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sucre de canne complet (panela)|g",
+     "name": "Sucre de canne complet (panela)",
+     "qty": 100,
+     "unit": "g"
+    },
+    {
+     "product": "Pulpe de naranjilla surgelée (ou jus d'orange)|ml",
+     "name": "Pulpe de naranjilla surgelée (ou jus d'orange)",
+     "qty": 300,
+     "unit": "ml"
+    },
+    {
+     "product": "Rhum agricole blanc|ml",
+     "name": "Rhum agricole blanc",
+     "qty": 160,
+     "unit": "ml"
+    },
+    {
+     "product": "Clous de girofle|pcs",
+     "name": "Clous de girofle",
+     "qty": 4,
+     "unit": "pcs"
+    }
+   ]
+  },
+  {
+   "slug": "cendol",
+   "name": "Cendol",
+   "type": "cocktail",
+   "countryCode": "MY",
+   "region": "Penang",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Cendol_in_a_Glass.JPG/960px-Cendol_in_a_Glass.JPG",
+   "description": "Boisson glacée au lait de coco, sirop de sucre de palme et petits vermicelles verts au pandan.",
+   "history": "Le cendol se vend dans la rue en Malaisie, à Singapour et en Indonésie, où il s'appelle aussi dawet. Le vert des vermicelles vient de la feuille de pandan.",
+   "difficulty": "Intermédiaire",
+   "prep": 30,
+   "cook": 15,
+   "servings": 4,
+   "diets": [
+    "vegan",
+    "sans-gluten"
+   ],
+   "variants": [
+    [
+     "Au durian",
+     "À Penang, on ajoute de la pulpe de durian."
+    ],
+    [
+     "Es dawet",
+     "En Indonésie, le cendol est servi avec du jacquier."
+    ]
+   ],
+   "steps": [
+    [
+     "Sirop",
+     "Faites fondre le sucre de palme.",
+     "Le sucre de palme se râpe plus facilement s'il est froid.",
+     [
+      "Faites fondre le sucre de palme râpé avec 100 ml d'eau et une feuille de pandan 8 min.",
+      "Filtrez et laissez refroidir."
+     ]
+    ],
+    [
+     "Vermicelles",
+     "Faites cuire la pâte de pandan et formez les vermicelles.",
+     "Préparez un saladier d'eau glacée avant de commencer.",
+     [
+      "Mixez les feuilles de pandan avec 400 ml d'eau et filtrez.",
+      "Mélangez avec la farine de riz et la fécule, puis faites épaissir 6 min en remuant.",
+      "Pressez la pâte à travers une passoire à gros trous au-dessus de l'eau glacée."
+     ]
+    ],
+    [
+     "Servir",
+     "Montez les verres.",
+     "Servez aussitôt : la glace fond vite.",
+     [
+      "Mettez vermicelles et haricots rouges au fond des verres.",
+      "Ajoutez la glace pilée, versez le lait de coco salé puis le sirop."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Sirop de palme",
+       "feu doux",
+       8
+      ]
+     ],
+     [
+      [
+       "Pâte de pandan",
+       "feu moyen",
+       6
+      ]
+     ],
+     [
+      [
+       "Cendol",
+       "service",
+       1
+      ]
+     ]
+    ],
+    "dressage": [
+     "Grand verre ou bol",
+     [
+      "Les vermicelles verts au fond.",
+      "La glace pilée.",
+      "Le sirop brun qui coule."
+     ],
+     "Avec une cuillère et une paille."
+    ]
+   },
+   "cuissonIngredients": "3:1.0;2:1.0,2.0;0:2.0;1:2.0;4:3.0;5:3.0;6:3.0",
+   "photosEtapes": "casserole remuer glacons",
+   "country": "Malaisie",
+   "countryRegion": "Asie",
+   "totalMin": 45,
+   "ingredients": [
+    {
+     "product": "Farine de riz|g",
+     "name": "Farine de riz",
+     "qty": 60,
+     "unit": "g"
+    },
+    {
+     "product": "Fécule de tapioca|g",
+     "name": "Fécule de tapioca",
+     "qty": 30,
+     "unit": "g"
+    },
+    {
+     "product": "Feuilles de pandan (ou extrait)|pcs",
+     "name": "Feuilles de pandan (ou extrait)",
+     "qty": 10,
+     "unit": "pcs"
+    },
+    {
+     "product": "Sucre de palme (gula melaka)|g",
+     "name": "Sucre de palme (gula melaka)",
+     "qty": 150,
+     "unit": "g"
+    },
+    {
+     "product": "Lait de coco|ml",
+     "name": "Lait de coco",
+     "qty": 400,
+     "unit": "ml"
+    },
+    {
+     "product": "Haricots rouges azuki cuits|g",
+     "name": "Haricots rouges azuki cuits",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Glace pilée|g",
+     "name": "Glace pilée",
+     "qty": 500,
+     "unit": "g"
+    }
+   ]
+  },
+  {
+   "slug": "boza",
+   "name": "Boza",
+   "type": "cocktail",
+   "countryCode": "BG",
+   "region": "Bulgarie",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Boza_bg.jpg/960px-Boza_bg.jpg",
+   "description": "Boisson épaisse et légèrement fermentée de céréales, douce et acidulée.",
+   "history": "La boza se boit dans les Balkans et en Turquie depuis des siècles. En Bulgarie, elle accompagne traditionnellement la banitsa au petit-déjeuner.",
+   "difficulty": "Intermédiaire",
+   "prep": 20,
+   "cook": 30,
+   "servings": 6,
+   "diets": [
+    "vegan"
+   ],
+   "variants": [
+    [
+     "Turque",
+     "En Turquie, on la saupoudre de cannelle et de pois chiches grillés."
+    ],
+    [
+     "Au millet",
+     "La boza traditionnelle se fait au millet."
+    ]
+   ],
+   "steps": [
+    [
+     "Cuire les céréales",
+     "Faites cuire le boulgour jusqu'à ce qu'il se défasse.",
+     "Remuez souvent : il attache au fond.",
+     [
+      "Faites cuire le boulgour avec 1,5 l d'eau 30 min à feu doux.",
+      "Mixez finement et passez au tamis."
+     ]
+    ],
+    [
+     "Fermenter",
+     "Ajoutez farine, sucre et levure, puis laissez fermenter.",
+     "Une cuisine tiède accélère la fermentation.",
+     [
+      "Délayez la farine dans un peu d'eau, ajoutez-la avec la moitié du sucre.",
+      "Ajoutez la levure quand le mélange est tiède et laissez fermenter 24 h à température ambiante."
+     ]
+    ],
+    [
+     "Servir",
+     "Sucrez et servez frais.",
+     "Gardez-la au frais : elle continue de fermenter.",
+     [
+      "Ajoutez le reste de sucre, mélangez et réfrigérez 2 h.",
+      "Servez saupoudrée de cannelle."
+     ]
+    ]
+   ],
+   "cuisson": {
+    "etapes": [
+     [
+      [
+       "Boulgour",
+       "feu doux",
+       30
+      ]
+     ],
+     [
+      [
+       "Fermentation",
+       "température ambiante",
+       1440
+      ]
+     ],
+     [
+      [
+       "Boza",
+       "réfrigérateur",
+       120
+      ]
+     ]
+    ],
+    "dressage": [
+     "Verre",
+     [
+      "La boza épaisse, beige clair.",
+      "Un nuage de cannelle.",
+      "Bien fraîche."
+     ],
+     "Avec une part de banitsa."
+    ]
+   },
+   "cuissonIngredients": "0:1.0;1:2.0;3:2.0;2:2.0,3.0;4:3.0",
+   "photosEtapes": "mixer fouet verser",
+   "country": "Bulgarie",
+   "countryRegion": "Europe",
+   "totalMin": 50,
+   "ingredients": [
+    {
+     "product": "Boulgour fin|g",
+     "name": "Boulgour fin",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Farine de blé|g",
+     "name": "Farine de blé",
+     "qty": 50,
+     "unit": "g"
+    },
+    {
+     "product": "Sucre|g",
+     "name": "Sucre",
+     "qty": 200,
+     "unit": "g"
+    },
+    {
+     "product": "Levure de boulanger sèche|g",
+     "name": "Levure de boulanger sèche",
+     "qty": 5,
+     "unit": "g"
+    },
+    {
+     "product": "Cannelle moulue|g",
+     "name": "Cannelle moulue",
+     "qty": 5,
+     "unit": "g"
     }
    ]
   }
