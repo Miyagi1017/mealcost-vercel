@@ -4998,5 +4998,95 @@
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Boza_bg.jpg",
     "artist": "Ikonact"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Casado Tico.jpg",
+    "title": "Casado",
+    "source": "https://commons.wikimedia.org/wiki/File:Casado_Tico.jpg",
+    "slug": "casado",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Casado_Tico.jpg",
+    "artist": "Richie Diesterheft from Chicago, IL, USA"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Traditional Albanian Fërgesë.jpg",
+    "title": "Fërgesë",
+    "source": "https://commons.wikimedia.org/wiki/File:Traditional_Albanian_F%C3%ABrges%C3%AB.jpg",
+    "slug": "fergese",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Traditional_Albanian_F%C3%ABrges%C3%AB.jpg",
+    "artist": "Vleraa57"
+  },
+  {
+    "license": "Public domain",
+    "file": "Kapustnica.JPG",
+    "title": "Kapustnica",
+    "source": "https://commons.wikimedia.org/wiki/File:Kapustnica.JPG",
+    "slug": "kapustnica",
+    "licenseUrl": "",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kapustnica.JPG",
+    "artist": "Foxburg"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Dholl puri.jpg",
+    "title": "Dholl puri",
+    "source": "https://commons.wikimedia.org/wiki/File:Dholl_puri.jpg",
+    "slug": "dholl-puri",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Dholl_puri.jpg",
+    "artist": "Yoann74"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Ravitoto.jpg",
+    "title": "Ravitoto",
+    "source": "https://commons.wikimedia.org/wiki/File:Ravitoto.jpg",
+    "slug": "ravitoto",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ravitoto.jpg",
+    "artist": "lovarakotomalala"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Typical Greek Cypriot plate, sheftalia (in greek; σεφταλιά).jpg",
+    "title": "Sheftalia",
+    "source": "https://commons.wikimedia.org/wiki/File:Typical_Greek_Cypriot_plate,_sheftalia_(in_greek;_%CF%83%CE%B5%CF%86%CF%84%CE%B1%CE%BB%CE%B9%CE%AC).jpg",
+    "slug": "sheftalia",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Typical_Greek_Cypriot_plate,_sheftalia_(in_greek;_%CF%83%CE%B5%CF%86%CF%84%CE%B1%CE%BB%CE%B9%CE%AC).jpg",
+    "artist": "G-Lignum"
+  },
+  {
+    "license": "CC BY 3.0",
+    "file": "Kamadessert i Palmse.JPG",
+    "title": "Kama",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamadessert_i_Palmse.JPG",
+    "slug": "kama",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kamadessert_i_Palmse.JPG",
+    "artist": "Orf3us"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Butter tea, Bhutan.JPG",
+    "title": "Suja",
+    "source": "https://commons.wikimedia.org/wiki/File:Butter_tea,_Bhutan.JPG",
+    "slug": "suja",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Butter_tea,_Bhutan.JPG",
+    "artist": "User: (WT-shared) Shoestring at wts wikivoyage"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "HK Cafe de Coral Tea time Milk Tea Jan-2012.jpg",
+    "title": "Thé au lait de Hong Kong",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_Cafe_de_Coral_Tea_time_Milk_Tea_Jan-2012.jpg",
+    "slug": "the-au-lait-hong-kong",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:HK_Cafe_de_Coral_Tea_time_Milk_Tea_Jan-2012.jpg",
+    "artist": "Gloumetcadao"
   }
 ]
