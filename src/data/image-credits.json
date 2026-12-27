@@ -5288,5 +5288,205 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Fasolada.JPG",
     "artist": "Miansari66"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "İmam bayıldı AvL.JPG",
+    "title": "İmam bayıldı",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%B0mam_bay%C4%B1ld%C4%B1_AvL.JPG",
+    "slug": "imam-bayildi",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%C4%B0mam_bay%C4%B1ld%C4%B1_AvL.JPG",
+    "artist": "AlexanderVanLoon"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Greece Food Horiatiki.JPG",
+    "title": "Horiatiki",
+    "source": "https://commons.wikimedia.org/wiki/File:Greece_Food_Horiatiki.JPG",
+    "slug": "horiatiki",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Greece_Food_Horiatiki.JPG",
+    "artist": "User: (WT-shared) Jpatokal at wts wikivoyage"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Mac MG 5939.jpg",
+    "title": "Kare-kare",
+    "source": "https://commons.wikimedia.org/wiki/File:Mac_MG_5939.jpg",
+    "slug": "kare-kare",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Mac_MG_5939.jpg",
+    "artist": "GwennVienn"
+  },
+  {
+    "license": "CC BY-SA 2.1 jp",
+    "file": "Soto ayam.JPG",
+    "title": "Soto ayam",
+    "source": "https://commons.wikimedia.org/wiki/File:Soto_ayam.JPG",
+    "slug": "soto-ayam",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Soto_ayam.JPG",
+    "artist": "Sakurai Midori"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Ghanaian Red-Red with Fish.jpg",
+    "title": "Red red",
+    "source": "https://commons.wikimedia.org/wiki/File:Ghanaian_Red-Red_with_Fish.jpg",
+    "slug": "red-red",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ghanaian_Red-Red_with_Fish.jpg",
+    "artist": "benketaro"
+  },
+  {
+    "license": "CC BY-SA 2.0",
+    "file": "Korean pancake-Pajeon-05.jpg",
+    "title": "Pajeon",
+    "source": "https://commons.wikimedia.org/wiki/File:Korean_pancake-Pajeon-05.jpg",
+    "slug": "pajeon",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Korean_pancake-Pajeon-05.jpg",
+    "artist": "Tales of an LA Addict (Abby)"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Zaatar Mankousheh.jpg",
+    "title": "Manakish au zaatar",
+    "source": "https://commons.wikimedia.org/wiki/File:Zaatar_Mankousheh.jpg",
+    "slug": "manakish-zaatar",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Zaatar_Mankousheh.jpg",
+    "artist": "Elie.ghob"
+  },
+  {
+    "license": "CC BY 3.0",
+    "file": "Papa a la huancaina.jpg",
+    "title": "Papa a la huancaína",
+    "source": "https://commons.wikimedia.org/wiki/File:Papa_a_la_huancaina.jpg",
+    "slug": "papa-a-la-huancaina",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Papa_a_la_huancaina.jpg",
+    "artist": "Feralbt"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Ash Reshteh.JPG",
+    "title": "Ash reshteh",
+    "source": "https://commons.wikimedia.org/wiki/File:Ash_Reshteh.JPG",
+    "slug": "ash-reshteh",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ash_Reshteh.JPG",
+    "artist": "AilinParsa"
+  },
+  {
+    "license": "CC0",
+    "file": "Moin-Moin-good.jpg",
+    "title": "Moi moi",
+    "source": "https://commons.wikimedia.org/wiki/File:Moin-Moin-good.jpg",
+    "slug": "moi-moi",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Moin-Moin-good.jpg",
+    "artist": "ProVeg International"
+  },
+  {
+    "license": "CC BY 2.0",
+    "file": "Ugali & Sukuma Wiki.jpg",
+    "title": "Ugali et sukuma wiki",
+    "source": "https://commons.wikimedia.org/wiki/File:Ugali_%26_Sukuma_Wiki.jpg",
+    "slug": "ugali-sukuma-wiki",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ugali_%26_Sukuma_Wiki.jpg",
+    "artist": "Paresh Jai from Nairobi, Kenya"
+  },
+  {
+    "license": "CC BY 3.0",
+    "file": "Galaktoboureko.jpg",
+    "title": "Galaktoboureko",
+    "source": "https://commons.wikimedia.org/wiki/File:Galaktoboureko.jpg",
+    "slug": "galaktoboureko",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Galaktoboureko.jpg",
+    "artist": "Badseed"
+  },
+  {
+    "license": "CC0",
+    "file": "Eton Mess 2025-2 (cropped).jpg",
+    "title": "Eton mess",
+    "source": "https://commons.wikimedia.org/wiki/File:Eton_Mess_2025-2_(cropped).jpg",
+    "slug": "eton-mess",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Eton_Mess_2025-2_(cropped).jpg",
+    "artist": "Exx8"
+  },
+  {
+    "license": "CC BY-SA 2.5",
+    "file": "Quindim.jpg",
+    "title": "Quindim",
+    "source": "https://commons.wikimedia.org/wiki/File:Quindim.jpg",
+    "slug": "quindim",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Quindim.jpg",
+    "artist": "Leonardo \"Leguas\" Carvalho"
+  },
+  {
+    "license": "CC BY-SA 2.0",
+    "file": "Cà phê trứng.jpg",
+    "title": "Cà phê trứng",
+    "source": "https://commons.wikimedia.org/wiki/File:C%C3%A0_ph%C3%AA_tr%E1%BB%A9ng.jpg",
+    "slug": "ca-phe-trung",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A0_ph%C3%AA_tr%E1%BB%A9ng.jpg",
+    "artist": "travel oriented"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Janssons frestelse.jpg",
+    "title": "Janssons frestelse",
+    "source": "https://commons.wikimedia.org/wiki/File:Janssons_frestelse.jpg",
+    "slug": "janssons-frestelse",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Janssons_frestelse.jpg",
+    "artist": "Andejons"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Mors (ru. Морс - прохладительный негазированный напиток).JPG",
+    "title": "Mors",
+    "source": "https://commons.wikimedia.org/wiki/File:Mors_(ru._%D0%9C%D0%BE%D1%80%D1%81_-_%D0%BF%D1%80%D0%BE%D1%85%D0%BB%D0%B0%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BD%D0%B5%D0%B3%D0%B0%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BD%D0%B0%D0%BF%D0%B8%D1%82%D0%BE%D0%BA).JPG",
+    "slug": "mors",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Mors_(ru._%D0%9C%D0%BE%D1%80%D1%81_-_%D0%BF%D1%80%D0%BE%D1%85%D0%BB%D0%B0%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BD%D0%B5%D0%B3%D0%B0%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BD%D0%B0%D0%BF%D0%B8%D1%82%D0%BE%D0%BA).JPG",
+    "artist": "Schekinov Alexey Victorovich"
+  },
+  {
+    "license": "CC BY-SA 4.0",
+    "file": "Porto-style Bifana sandwich with egg.jpg",
+    "title": "Bifana",
+    "source": "https://commons.wikimedia.org/wiki/File:Porto-style_Bifana_sandwich_with_egg.jpg",
+    "slug": "bifana",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Porto-style_Bifana_sandwich_with_egg.jpg",
+    "artist": "Siliconred"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Molokheya Egypt, 2012.JPG",
+    "title": "Molokhia",
+    "source": "https://commons.wikimedia.org/wiki/File:Molokheya_Egypt,_2012.JPG",
+    "slug": "molokhia",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Molokheya_Egypt,_2012.JPG",
+    "artist": "Habib M'henni"
+  },
+  {
+    "license": "CC BY-SA 3.0",
+    "file": "Michelada mexicana.jpg",
+    "title": "Michelada",
+    "source": "https://commons.wikimedia.org/wiki/File:Michelada_mexicana.jpg",
+    "slug": "michelada",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Michelada_mexicana.jpg",
+    "artist": "Martintoy"
   }
 ]
