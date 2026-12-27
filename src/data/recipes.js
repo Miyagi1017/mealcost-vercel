@@ -27,6 +27,7 @@ import { RAW_RECIPES_BATCH22 } from './recipes-batch22.js';
 import { RAW_RECIPES_BATCH23 } from './recipes-batch23.js';
 import { RAW_RECIPES_BATCH24 } from './recipes-batch24.js';
 import { RAW_RECIPES_BATCH25 } from './recipes-batch25.js';
+import { RAW_RECIPES_BATCH26 } from './recipes-batch26.js';
 
 export { DIETS } from '../js/format.js';
 
@@ -2162,7 +2163,7 @@ const STARTERS = new Set([
   'ceviche', 'chorba-frik', 'empanadas', 'falafel', 'kibbeh', 'momos', 'shopska', 'smorrebrod', 'soupe-oignon-gratinee',
 ]);
 
-export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4, ...RAW_RECIPES_BATCH5, ...RAW_RECIPES_BATCH6, ...RAW_RECIPES_BATCH7, ...RAW_RECIPES_BATCH8, ...RAW_RECIPES_BATCH9, ...RAW_RECIPES_BATCH10, ...RAW_RECIPES_BATCH11, ...RAW_RECIPES_BATCH12, ...RAW_RECIPES_BATCH13, ...RAW_RECIPES_BATCH14, ...RAW_RECIPES_BATCH15, ...RAW_RECIPES_BATCH16, ...RAW_RECIPES_BATCH17, ...RAW_RECIPES_BATCH18, ...RAW_RECIPES_BATCH19, ...RAW_RECIPES_BATCH20, ...RAW_RECIPES_BATCH21, ...RAW_RECIPES_BATCH22, ...RAW_RECIPES_BATCH23, ...RAW_RECIPES_BATCH24, ...RAW_RECIPES_BATCH25].map((recipe) => {
+export const RECIPES = [...RAW_RECIPES, ...RAW_RECIPES_BATCH2, ...RAW_RECIPES_BATCH3, ...RAW_RECIPES_BATCH4, ...RAW_RECIPES_BATCH5, ...RAW_RECIPES_BATCH6, ...RAW_RECIPES_BATCH7, ...RAW_RECIPES_BATCH8, ...RAW_RECIPES_BATCH9, ...RAW_RECIPES_BATCH10, ...RAW_RECIPES_BATCH11, ...RAW_RECIPES_BATCH12, ...RAW_RECIPES_BATCH13, ...RAW_RECIPES_BATCH14, ...RAW_RECIPES_BATCH15, ...RAW_RECIPES_BATCH16, ...RAW_RECIPES_BATCH17, ...RAW_RECIPES_BATCH18, ...RAW_RECIPES_BATCH19, ...RAW_RECIPES_BATCH20, ...RAW_RECIPES_BATCH21, ...RAW_RECIPES_BATCH22, ...RAW_RECIPES_BATCH23, ...RAW_RECIPES_BATCH24, ...RAW_RECIPES_BATCH25, ...RAW_RECIPES_BATCH26].map((recipe) => {
   const ingredients = recipe.ingredients.map(([name, qty, unit, cost]) => ({ name, qty, unit, cost }));
   const totalCost = ingredients.reduce((sum, item) => sum + item.cost, 0);
   const country = COUNTRIES[recipe.countryCode];
